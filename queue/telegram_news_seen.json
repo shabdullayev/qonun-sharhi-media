@@ -1,17 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/putin-yevropa-yetakchilarini-moskvaga-taklif-qildi-zelenskiy-munosabat-bildirdi/",
-  "https://kun.uz/news/2026/11/20/ozbekistonda-maktabni-bitirish-va-otmga-kirish-uchun-yagona-imtihon-joriy-etilmoqchi-61498",
-  "https://kun.uz/news/2026/11/20/rossiya-bilan-muzokaralarga-evropaning-besh-davlati-qoshiladi-zelenskiy-61494",
-  "https://qalampir.uz/uz/news/namanganda-51-yeshli-shakhs-3-kg-gashish-bilan-k-ulga-tushdi-146653",
-  "https://qalampir.uz/uz/news/chekhiyada-ogir-vaziyatga-tushib-k-olgan-uzbekistonlik-mamlakatga-k-aytarildi-146652",
-  "https://daryo.uz/2026/11/20/ozbekistonda-chet-el-fuqarolarini-vaqtincha-saqlash-markazlari-tashkil-etiladi/",
-  "https://qalampir.uz/uz/news/bugun-prezident-parkentga-boradi-146654",
-  "https://kun.uz/news/2026/11/20/rossiyaning-strategik-bombardimonchilari-vetnamda-paydo-boldi-61505",
-  "https://kun.uz/news/2026/11/20/latviya-rus-tilidan-foydalanishni-cheklashga-tayyorlanmoqda-61500",
-  "https://qalampir.uz/uz/news/ak-sh-va-venesuela-%D2%B3arbiy-%D2%B3amkorlikni-tikladi-146655",
-  "https://kun.uz/news/2026/11/20/151-robotning-raqsi-ginness-rekordlar-kitobiga-kirdi-61507",
-  "https://daryo.uz/2026/11/20/osiyo-futbol-konfederatsiyasi-yilning-eng-yaxshi-futbolchisi-nomini-elon-qildi/",
   "https://daryo.uz/2026/11/20/ozbekistonda-aholi-sezayotgan-inflyatsiya-yana-10-foizdan-oshdi/",
   "https://qalampir.uz/uz/news/uzbekistonda-30-mingga-yak-in-pedagog-kasbiy-sinovdan-uta-olmadi-146656",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
@@ -1999,7 +1987,19 @@
   "https://www.advice.uz/oz/document/4763",
   "https://www.advice.uz/oz/document/4766",
   "https://www.advice.uz/oz/document/4767",
-  "https://www.advice.uz/oz/document/4768"
+  "https://www.advice.uz/oz/document/4768",
+  "https://daryo.uz/2026/11/28/sindorov-kasparovning-tarixiy-xatosini-takrorlash-xavfidan-ogohlantirildi/",
+  "https://daryo.uz/2026/11/28/rossiya-va-aqsh-ortasidagi-josuslik-mojarosiga-braziliyalik-sportchi-ham-aralashib-qoldi-bloomberg/",
+  "https://qalampir.uz/uz/news/endi-ayrim-khodimlar-sms-ork-ali-ishdan-bushatiladi-147163",
+  "https://qalampir.uz/uz/news/kimlar-kuprok-va-tinchrok-ukhlaydi-olimlar-zhavobini-aytdi-147162",
+  "https://qalampir.uz/uz/news/%D2%B3oland-siti-dan-ket-sa-barselona-ni-afzal-kuradi-oav-147161",
+  "https://www.advice.uz/oz/document/4786",
+  "https://www.advice.uz/oz/document/4799",
+  "https://www.advice.uz/oz/document/4800",
+  "https://www.advice.uz/oz/document/4801",
+  "https://www.advice.uz/oz/document/4802",
+  "https://www.advice.uz/oz/document/4803",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -3077,6 +3077,12 @@
    "title": "Xorijliklarga JSHSHIRni onlayn berish platformasi bir yildan ortiq vaqtdan beri ishga tushirilmagan — Senat",
    "link": "https://daryo.uz/2026/11/28/xorijliklarga-jshshirni-onlayn-berish-platformasi-bir-yildan-ortiq-vaqtdan-beri-ishga-tushirilmagan-senat/",
    "at": "2026-11-28T16:03:15+05:00"
+  },
+  {
+   "message_id": 5017,
+   "title": "Как организуют тендеры для крупных проектов градостроительства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
+   "at": "2026-11-28T16:43:37+05:00"
   }
  ],
  "maxid": {
