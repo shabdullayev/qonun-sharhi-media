@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/uy-tamiri-uchun-22-mln-somni-qanday-olish-mumkin",
-  "https://daryo.uz/2026/11/20/qirgizistonda-prezidentlikka-mavjud-bolmagan-12-nomzod-paydo-boldi/",
-  "https://yuridikmaslahat.uz/maqolalar/id-karta-online-qanday-rasmiylashtiriladi-id-karta-olish-narxi-2026",
-  "https://yuridikmaslahat.uz/maqolalar/1-mln-som-yordam-puli-isitish-mavsumida-kimlarga-beriladi",
   "https://yuridikmaslahat.uz/maqolalar/yangi-ozbek-alifbosi-qonun-imzolandi-qaysi-harflar-ozgaradi",
   "https://yuridikmaslahat.uz/maqolalar/texnikumda-qizlarga-grant-kontraktni-davlat-tolaydigan-5-ta-soha",
   "https://yuridikmaslahat.uz/maqolalar/sudsiz-ajrashish-mumkinmi-fhdyo-orqali-ajrashish-shartlari-2026",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/",
   "https://daryo.uz/2026/11/28/diomande-u-haqda-mish-mish-tarqatayotganlarni-ogohlantirdi/",
   "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
-  "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli"
+  "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
+  "https://daryo.uz/2026/11/29/foydalanishga-topshirilmagan-uylarga-kochib-kirishga-yol-qoyganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
+  "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
+  "https://yuridikmaslahat.uz/maqolalar/bir-oylik-armiya-bepul-kimlar-pul-tolamasdan-armiyaga-bora-oladi",
+  "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish"
  ],
  "seeded": [
   "Kun.uz",
@@ -3209,6 +3209,30 @@
    "title": "Aliment sabab chet elga chiqish taqiqini olib tashlashning 5 yo‘li",
    "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
    "at": "2026-11-28T23:55:10+05:00"
+  },
+  {
+   "message_id": 5039,
+   "title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
+   "link": "https://daryo.uz/2026/11/29/foydalanishga-topshirilmagan-uylarga-kochib-kirishga-yol-qoyganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
+   "at": "2026-11-29T00:04:54+05:00"
+  },
+  {
+   "message_id": 5040,
+   "title": "Mehnat ta’tilini boshqa vaqtga ko‘chirish: ta’tilda vaqtida kasal bo‘lsa ta’til kuyadimi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
+   "at": "2026-11-29T00:05:08+05:00"
+  },
+  {
+   "message_id": 5041,
+   "title": "Bir oylik armiya bepul: kimlar pul to‘lamasdan armiyaga bora oladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bir-oylik-armiya-bepul-kimlar-pul-tolamasdan-armiyaga-bora-oladi",
+   "at": "2026-11-29T00:05:10+05:00"
+  },
+  {
+   "message_id": 5042,
+   "title": "Bola 3 yoshga to‘lguncha ona ta’minoti uchun aliment undirish",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish",
+   "at": "2026-11-29T00:05:13+05:00"
   }
  ],
  "maxid": {
