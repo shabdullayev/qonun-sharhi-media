@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
-  "https://kun.uz/news/2026/11/20/shavkat-mirziyoev-toshkentdan-parkentga-elektropoezdda-bordi-61554",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_karakalpakstane_planiruyut_privlech_usd_5_mlrd_investiciy_i_sozdat_513_tys_rabochih_mest",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_provoditsya_ocenka_i_kompensaciya_ushcherba_ot_tehnogennyh_chrezvychaynyh_situaciy",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
   "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
   "https://daryo.uz/2026/11/28/singil-sotdi-opa-qaytarib-oldi-xaridor-esa-85-ming-dollarga-tushdi/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
+  "https://qalampir.uz/uz/news/mercedes-khodimlariga-ishdan-bushash-evaziga-422-ming-yevrogacha-pul-taklif-k-ildi-147178",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu"
  ],
  "seeded": [
   "Kun.uz",
@@ -3143,6 +3143,18 @@
    "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
    "at": "2026-11-28T21:04:31+05:00"
+  },
+  {
+   "message_id": 5028,
+   "title": "Вводится цифровой контроль криминогенной ситуации",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
+   "at": "2026-11-28T21:14:36+05:00"
+  },
+  {
+   "message_id": 5029,
+   "title": "Волонтерство поможет попасть в кадровый резерв и на работу",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
+   "at": "2026-11-28T21:14:38+05:00"
   }
  ],
  "maxid": {
