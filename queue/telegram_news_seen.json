@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/toshkentda-uylar-hovlisidagi-yer-salkam-5-mln-dollarga-sotuvga-qoyilgani-rad-etildi/",
-  "https://qalampir.uz/uz/news/maktab-uk-uvchilari-uchun-yangi-imti%D2%B3on-tizimi-zhoriy-etilishi-mumkin-146661",
   "https://kun.uz/news/2026/11/20/mogulistonda-teskari-piramida-shaklidagi-maqbara-topildi-61530",
   "https://daryo.uz/2026/11/20/voqealar-zanjiri-ukraina-qrim-koprigiga-niderlandiya-raketalari-bilan-zarba-berdi-rossiya-droni-niderlandiya-elchixonasi-yaqiniga-qulab-tushdi/",
   "https://qalampir.uz/uz/news/dada-meni-uldirmang-ota-farzandlari-va-khotinini-otib-sung-uzini-uldirdi-146662",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/neftchi-7-marta-uzbekison-chempioni-buldi-147172",
   "https://kun.uz/news/2026/11/28/neftchi-dinamo-bilan-durang-oynab-ettinchi-bor-chempionlikni-qolga-kiritdi-62689",
   "https://daryo.uz/2026/11/28/neftchi-ozbekiston-superligasi-golibi/",
-  "https://daryo.uz/2026/11/28/tolibon-hujjatlarda-afgon-ayollarining-ismlarini-bibi-bilan-almashtirishni-buyurdi-oav/"
+  "https://daryo.uz/2026/11/28/tolibon-hujjatlarda-afgon-ayollarining-ismlarini-bibi-bilan-almashtirishni-buyurdi-oav/",
+  "https://daryo.uz/2026/11/28/toshkentning-ayrim-kochalarida-10-yanvargacha-transport-harakati-cheklanadi/",
+  "https://qalampir.uz/uz/news/senat-safarbarlik-tayyergarligi-tugrisidagi-k-onunni-ma-k-ulladi-147173"
  ],
  "seeded": [
   "Kun.uz",
@@ -3101,6 +3101,12 @@
    "title": "General-leytenant G‘ayratullo Yoziev 15 yilga qamaldi",
    "link": "https://kun.uz/news/2026/11/28/general-leytenant-gayratullo-yoziev-15-yilga-qamaldi-62684",
    "at": "2026-11-28T17:53:43+05:00"
+  },
+  {
+   "message_id": 5021,
+   "title": "Senat safarbarlik tayyorgarligi to‘g‘risidagi qonunni ma’qulladi",
+   "link": "https://qalampir.uz/uz/news/senat-safarbarlik-tayyergarligi-tugrisidagi-k-onunni-ma-k-ulladi-147173",
+   "at": "2026-11-28T18:54:00+05:00"
   }
  ],
  "maxid": {
