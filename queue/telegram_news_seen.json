@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/suniy-intellekt-dasturlari-ozbek-tilini-yaxshiroq-tushunishi-uchun-6-mlrd-sozli-baza-ochildi/",
-  "https://daryo.uz/2026/11/20/meksika-prezidenti-xitoyga-21-soatlik-parvozni-ekonom-klassda-amalga-oshirdi/",
-  "https://qalampir.uz/uz/news/sanzhik-bosh-chiligidagi-guru%D2%B3-fuk-arolarning-k-ariyb-1-mlrd-sumini-uzlashtirgani-anik-landi-146658",
-  "https://daryo.uz/2026/11/20/muzlik-davri-6-multfilmining-ilk-treyleri-taqdim-etildi-video/",
   "https://kun.uz/news/2026/11/20/muzli-halqalar-oz-sayyoralaridan-onlab-baravar-yorqinroq-chiqdi-61518",
   "https://kun.uz/news/2026/11/20/haval-katta-tanlov-katta-foyda-aktsiyasini-boshlamoqda-avtomobil-xaridida-40-mln-somgacha-foyda-61521",
   "https://kun.uz/news/2026/11/20/aptera-ilk-seriyali-quyosh-elektromobilini-tayyorladi-61516",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/%D2%B3indistonda-poyezdni-11-ming-vol-tli-elektr-simi-ostida-k-oldi-video-147164",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
   "https://daryo.uz/2026/11/28/mercedes-oz-xohishi-bilan-ishdan-ketgan-xodimlarga-422-ming-yevrogacha-pul-taklif-qildi/",
-  "https://qalampir.uz/uz/news/kannavaro-zidanning-kalla-si-unga-oltin-tup-ni-yutishda-yerdam-berganini-tan-oldi-147166"
+  "https://qalampir.uz/uz/news/kannavaro-zidanning-kalla-si-unga-oltin-tup-ni-yutishda-yerdam-berganini-tan-oldi-147166",
+  "https://kun.uz/news/2026/11/28/general-leytenant-gayratullo-yoziev-15-yilga-qamaldi-62684",
+  "https://daryo.uz/2026/11/28/ofa-rahbariyati-bilan-gaplashishim-kerak-kannavaro-milliy-jamoadagi-kelajagi-haqida/",
+  "https://daryo.uz/2026/11/28/rangi-toq-bolsa-da-nordon-chiqishi-mumkin-dokonda-shirin-va-danaksiz-mandarin-tanlash-uchun-beshta-layfhak/",
+  "https://qalampir.uz/uz/news/toshkentda-somsa-sotgan-shakhs-zhazolanib-somsalari-olib-k-uyildi-147167"
  ],
  "seeded": [
   "Kun.uz",
@@ -3095,6 +3095,12 @@
    "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
    "at": "2026-11-28T17:23:49+05:00"
+  },
+  {
+   "message_id": 5020,
+   "title": "General-leytenant G‘ayratullo Yoziev 15 yilga qamaldi",
+   "link": "https://kun.uz/news/2026/11/28/general-leytenant-gayratullo-yoziev-15-yilga-qamaldi-62684",
+   "at": "2026-11-28T17:53:43+05:00"
   }
  ],
  "maxid": {
