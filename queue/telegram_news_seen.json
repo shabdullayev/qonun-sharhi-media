@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/mualliflari-nobel-mukofotiga-sazovor-bolgan-xxi-asrning-7-ta-qiziqarli-kitobi/",
   "https://qalampir.uz/uz/news/duneda-k-urolli-mozharolar-%D2%B3ududida-yashayetgan-bolalar-soni-rekord-darazhaga-yetdi-146664",
   "https://qalampir.uz/uz/news/%D2%B3usiylar-ar-riyeddagi-eng-baland-binoga-zarba-berdi-146665",
   "https://qalampir.uz/uz/news/ertaga-ob-%D2%B3avo-k-anday-buladi-32-146663",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/11/28/collider-reytingi-2026-yilning-eng-yaxshi-15-ta-trilleri-malum-qilindi/",
   "https://daryo.uz/2026/11/28/ozbekistonda-prokuror-tekshiruvlari-va-dastlabki-tergov-davomida-2-3-trln-somlik-zarar-undirilgan/",
   "https://daryo.uz/2026/11/28/germaniyada-57-yoshli-ayol-rossiya-foydasiga-josuslik-qilishda-ayblanmoqda/",
-  "https://daryo.uz/2026/11/28/yangi-toshkentga-aholi-2027-yilning-bahoridan-kochib-kirishni-boshlaydi/"
+  "https://daryo.uz/2026/11/28/yangi-toshkentga-aholi-2027-yilning-bahoridan-kochib-kirishni-boshlaydi/",
+  "https://kun.uz/news/2026/11/28/harbiy-xizmatga-chaqirilgan-fuqarolar-safarbarlik-davrida-soliqlar-va-boshqa-majburiy-tolovlarni-tolashdan-ozod-etiladi-62693"
  ],
  "seeded": [
   "Kun.uz",
@@ -3107,6 +3107,12 @@
    "title": "Senat safarbarlik tayyorgarligi to‘g‘risidagi qonunni ma’qulladi",
    "link": "https://qalampir.uz/uz/news/senat-safarbarlik-tayyergarligi-tugrisidagi-k-onunni-ma-k-ulladi-147173",
    "at": "2026-11-28T18:54:00+05:00"
+  },
+  {
+   "message_id": 5022,
+   "title": "Harbiy xizmatga chaqirilgan fuqarolar safarbarlik davrida soliqlar va boshqa majburiy to‘lovlarni to‘lashdan ozod etilad",
+   "link": "https://kun.uz/news/2026/11/28/harbiy-xizmatga-chaqirilgan-fuqarolar-safarbarlik-davrida-soliqlar-va-boshqa-majburiy-tolovlarni-tolashdan-ozod-etiladi-62693",
+   "at": "2026-11-28T19:44:08+05:00"
   }
  ],
  "maxid": {
