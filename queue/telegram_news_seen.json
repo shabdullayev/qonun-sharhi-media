@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/startovala_podgotovka_k_provedeniyu_mejdunarodnogo_konkursa_startapov_s_prizovym_fondom_usd_5_mln",
-  "https://daryo.uz/2026/11/20/hammasi-boshqacha-bolishi-mumkin-edi-avvaliga-deniyel-stern-uyda-yolgiz-filmidagi-marv-roliga-tasdiqlanmagan/",
-  "https://daryo.uz/2026/11/20/ai-80-benzini-birjaga-chiqarildi-ammo-ayqshlarda-sotilmaydi-energetika-vazirligi/",
-  "https://daryo.uz/2026/11/20/ar-riyoddagi-eng-baland-bino-husiylar-hujumiga-uchradi/",
-  "https://qalampir.uz/uz/news/ai-80-benzini-birzhada-savdoga-chik-arildi-u-zapravka-larda-%D2%B3am-sotiladimi-146669",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_edinyy_platejnyy_svitch_dlya_obrabotki_mejbankovskih_platejey",
   "https://daryo.uz/2026/11/20/harri-keyn-olisening-oltin-topni-yutish-imkoniyatlarini-baholadi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/smeta_po-novomu_k_chemu_gotovitsya_stroitelnym_kompaniyam_s_2027_goda",
@@ -1999,7 +1994,12 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
   "https://kun.uz/news/2026/11/28/andijonda-19-tup-tut-daraxti-qoporib-tashlanishi-natijasida-tabiatga-15-mlrd-somdan-ortiq-zarar-etkazildi-62704",
   "https://daryo.uz/2026/11/28/tuman-torlaridan-filtrlargacha-qurgoqchil-hududlarda-odamlarni-suv-bilan-taminlashga-yordam-beradigan-yetti-texnologiya/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
+  "https://kun.uz/news/2026/11/28/gapirilmaydigan-tarix-evropada-islom-dunyosi-subyektiv-62706",
+  "https://daryo.uz/2026/11/28/ikkinchi-raqamli-tennischi-aus-open-turnirini-otkazib-yuboradi/",
+  "https://daryo.uz/2026/11/28/bostonliqda-bir-martalik-plastik-paket-va-idishlardan-foydalanish-cheklanishi-mumkin/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm"
  ],
  "seeded": [
   "Kun.uz",
@@ -3173,6 +3173,18 @@
    "title": "Пожарный аудит вместо проверок: ТЦ и рынки обяжут страховаться от пожаров",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
    "at": "2026-11-28T21:34:37+05:00"
+  },
+  {
+   "message_id": 5033,
+   "title": "Частный сектор начнут привлекать в медицину на основе аутсорсинга",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
+   "at": "2026-11-28T21:44:37+05:00"
+  },
+  {
+   "message_id": 5034,
+   "title": "Изменена ответственность за экстремизм",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
+   "at": "2026-11-28T21:44:40+05:00"
   }
  ],
  "maxid": {
