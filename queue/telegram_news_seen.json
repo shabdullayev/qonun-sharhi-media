@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-30-mingga-yak-in-pedagog-kasbiy-sinovdan-uta-olmadi-146656",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
-  "https://kun.uz/news/2026/11/20/husiylar-ar-riyodning-eng-baland-minorasiga-zarba-berdi-61509",
-  "https://qalampir.uz/uz/news/ikki-viloyatda-334-7-mln-sumlik-gaz-umarildi-146657",
   "https://kun.uz/news/2026/11/20/yashil-qahva-eksportida-robusta-ulushi-ilk-bor-40-foizdan-oshdi-61513",
   "https://kun.uz/news/2026/11/20/strategik-sheriklik-ozbekistonga-portlar-va-investitsiya-kerak-omonga-chi-61311",
   "https://kun.uz/news/2026/11/20/dunyoning-eng-qurgoqchil-chollaridan-biri-gullarga-burkandi-61511",
@@ -1999,7 +1995,11 @@
   "https://www.advice.uz/oz/document/4802",
   "https://www.advice.uz/oz/document/4803",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
-  "https://daryo.uz/2026/11/28/hind-kinosining-noodatiy-qiyofasi-qoshiq-va-raqslarsiz-suratga-olingan-5-ta-film/"
+  "https://daryo.uz/2026/11/28/hind-kinosining-noodatiy-qiyofasi-qoshiq-va-raqslarsiz-suratga-olingan-5-ta-film/",
+  "https://kun.uz/news/2026/11/28/yunusobodda-somsa-sotgan-shaxs-jarimaga-tortilib-somsalari-yoq-qilinishi-belgilandi-62681",
+  "https://daryo.uz/2026/11/28/ozbekistonda-safarbarlik-davrida-harbiy-xizmatga-chaqirilgan-fuqarolarga-soliq-va-kredit-imtiyozlari-berilishi-mumkin/",
+  "https://qalampir.uz/uz/news/yer-saturndagi-kabi-%D2%B3alk-aga-ega-bulsa-nimalar-uzgaradi-147165",
+  "https://qalampir.uz/uz/news/%D2%B3indistonda-poyezdni-11-ming-vol-tli-elektr-simi-ostida-k-oldi-video-147164"
  ],
  "seeded": [
   "Kun.uz",
@@ -3083,6 +3083,12 @@
    "title": "Как организуют тендеры для крупных проектов градостроительства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
    "at": "2026-11-28T16:43:37+05:00"
+  },
+  {
+   "message_id": 5018,
+   "title": "O‘zbekistonda safarbarlik davrida harbiy xizmatga chaqirilgan fuqarolarga soliq va kredit imtiyozlari berilishi mumkin",
+   "link": "https://daryo.uz/2026/11/28/ozbekistonda-safarbarlik-davrida-harbiy-xizmatga-chaqirilgan-fuqarolarga-soliq-va-kredit-imtiyozlari-berilishi-mumkin/",
+   "at": "2026-11-28T17:13:36+05:00"
   }
  ],
  "maxid": {
