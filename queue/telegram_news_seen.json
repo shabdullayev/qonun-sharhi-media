@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
   "https://kun.uz/news/2026/11/20/shavkat-mirziyoev-toshkentdan-parkentga-elektropoezdda-bordi-61554",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/11/28/liviya-bengazi-portidagi-hujum-uchun-ukrainadan-tovon-puli-talab-qiladi/",
   "https://kun.uz/news/2026/11/28/engil-sanoat-korxonalarining-ayrim-xarajatlari-qoplab-beriladi-62702",
   "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
-  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi"
+  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
+  "https://daryo.uz/2026/11/28/singil-sotdi-opa-qaytarib-oldi-xaridor-esa-85-ming-dollarga-tushdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov"
  ],
  "seeded": [
   "Kun.uz",
@@ -3137,6 +3137,12 @@
    "title": "Haqorat uchun jarima qancha va jabrlanuvchi qayerga murojaat qiladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
    "at": "2026-11-28T20:54:37+05:00"
+  },
+  {
+   "message_id": 5027,
+   "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
+   "at": "2026-11-28T21:04:31+05:00"
   }
  ],
  "maxid": {
