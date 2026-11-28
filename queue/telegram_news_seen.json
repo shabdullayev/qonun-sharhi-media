@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/ozbekiston-bmtning-elektron-hukumatni-rivojlantirish-indeksida-31-pogonaga-kotarildi/",
-  "https://qalampir.uz/uz/news/titanlar-uchrashuvi-146660",
   "https://kun.uz/news/2026/11/20/tramp-evropa-etakchilariga-putin-urushni-yakunlashni-xohlashini-aytdi-61546",
   "https://kun.uz/news/2026/11/20/ozbekiston-avtomobil-bozorida-chevroletning-ulushi-74-foizgacha-pasaydi-61548",
   "https://daryo.uz/2026/11/20/prezident-toshkentdan-parkentga-elektropoyezdda-keldi/",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/11/28/toshkentdagi-ikkita-kochaning-bir-qismida-transport-harakati-40-kunga-cheklanadi-62695",
   "https://daryo.uz/2026/11/28/yerning-saturndagi-kabi-halqalari-bolganida-nima-roy-berardi/",
   "https://qalampir.uz/uz/news/toshkentning-ayrim-kuchalari-vak-tinchalik-yepiladi-147176",
-  "https://qalampir.uz/uz/news/ukraina-k-rim-kuprigiga-%D2%B3uzhumda-isroil-k-urilmasidan-foydalangan-wsj-147175"
+  "https://qalampir.uz/uz/news/ukraina-k-rim-kuprigiga-%D2%B3uzhumda-isroil-k-urilmasidan-foydalangan-wsj-147175",
+  "https://daryo.uz/2026/11/28/toshkent-viloyatida-sifatsiz-benzin-sotgan-ayqsh-faoliyati-toxtatildi/",
+  "https://qalampir.uz/uz/news/k-urilishi-tugamagan-uylarga-a%D2%B3olini-kiritgan-mas-ullar-k-amalishi-mumkin-147177"
  ],
  "seeded": [
   "Kun.uz",
@@ -3113,6 +3113,12 @@
    "title": "Harbiy xizmatga chaqirilgan fuqarolar safarbarlik davrida soliqlar va boshqa majburiy to‘lovlarni to‘lashdan ozod etilad",
    "link": "https://kun.uz/news/2026/11/28/harbiy-xizmatga-chaqirilgan-fuqarolar-safarbarlik-davrida-soliqlar-va-boshqa-majburiy-tolovlarni-tolashdan-ozod-etiladi-62693",
    "at": "2026-11-28T19:44:08+05:00"
+  },
+  {
+   "message_id": 5023,
+   "title": "Toshkent viloyatida sifatsiz benzin sotgan AYQSH faoliyati to‘xtatildi",
+   "link": "https://daryo.uz/2026/11/28/toshkent-viloyatida-sifatsiz-benzin-sotgan-ayqsh-faoliyati-toxtatildi/",
+   "at": "2026-11-28T20:04:10+05:00"
   }
  ],
  "maxid": {
