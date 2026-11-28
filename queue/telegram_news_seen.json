@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/prezident-parkentdagi-oilaviy-dam-olish-majmuasini-borib-kordi/",
-  "https://qalampir.uz/uz/news/toshkentda-k-olib-ketgan-k-irgizistonlik-ziyeratchilarning-tak-diri-nima-buldi-146674",
   "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
   "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
   "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/mubashshir-a%D2%B3mad-ishi-kassatsiya-tartibida-kuriladi-147181",
   "https://daryo.uz/2026/11/28/toshkentda-uchta-noqonuniy-koll-markaz-fosh-etildi/",
   "https://kun.uz/news/2026/11/28/andijonda-22-mingdan-ortiq-pirotexnika-vositalarining-noqonuniy-muomalasiga-chek-qoyildi-62716",
-  "https://daryo.uz/2026/11/28/apple-2027-yilda-oltita-yangi-iphone-taqdim-etishi-mumkin/"
+  "https://daryo.uz/2026/11/28/apple-2027-yilda-oltita-yangi-iphone-taqdim-etishi-mumkin/",
+  "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
+  "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3185,6 +3185,18 @@
    "title": "Изменена ответственность за экстремизм",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
    "at": "2026-11-28T21:44:40+05:00"
+  },
+  {
+   "message_id": 5035,
+   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
+   "at": "2026-11-28T23:34:57+05:00"
+  },
+  {
+   "message_id": 5036,
+   "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
+   "at": "2026-11-28T23:34:59+05:00"
   }
  ],
  "maxid": {
