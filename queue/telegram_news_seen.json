@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
-  "https://qalampir.uz/uz/news/tbilisida-5-k-avatli-bino-portladi-k-urbonlar-bor-video-146668",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/startovala_podgotovka_k_provedeniyu_mejdunarodnogo_konkursa_startapov_s_prizovym_fondom_usd_5_mln",
   "https://daryo.uz/2026/11/20/hammasi-boshqacha-bolishi-mumkin-edi-avvaliga-deniyel-stern-uyda-yolgiz-filmidagi-marv-roliga-tasdiqlanmagan/",
   "https://daryo.uz/2026/11/20/ai-80-benzini-birjaga-chiqarildi-ammo-ayqshlarda-sotilmaydi-energetika-vazirligi/",
@@ -1999,7 +1996,10 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
   "https://kun.uz/news/2026/11/28/amerikaliklar-yilning-eng-katta-xarid-mavsumiga-shongidi-62672",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
+  "https://kun.uz/news/2026/11/28/andijonda-19-tup-tut-daraxti-qoporib-tashlanishi-natijasida-tabiatga-15-mlrd-somdan-ortiq-zarar-etkazildi-62704",
+  "https://daryo.uz/2026/11/28/tuman-torlaridan-filtrlargacha-qurgoqchil-hududlarda-odamlarni-suv-bilan-taminlashga-yordam-beradigan-yetti-texnologiya/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov"
  ],
  "seeded": [
   "Kun.uz",
@@ -3167,6 +3167,12 @@
    "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
    "at": "2026-11-28T21:24:39+05:00"
+  },
+  {
+   "message_id": 5032,
+   "title": "Пожарный аудит вместо проверок: ТЦ и рынки обяжут страховаться от пожаров",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
+   "at": "2026-11-28T21:34:37+05:00"
   }
  ],
  "maxid": {
