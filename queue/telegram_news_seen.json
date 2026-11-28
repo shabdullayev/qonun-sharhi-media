@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/shoyguning-sobiq-orinbosari-10-yilga-hukm-qilindi/",
-  "https://qalampir.uz/uz/news/putin-tozhikistonda-u-ra%D2%B3mon-bilan-201-%D2%B3arbiy-baza-kelazhagini-mu%D2%B3okama-k-iladi-146667",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/11/28/qatar-airways-ozbekiston-fuqarolarini-ishga-taklif-etmoqda-62700",
   "https://kun.uz/news/2026/11/28/2027-yil-turkiy-dunyoda-cholpon-yili-deb-elon-qilindi-62698",
   "https://daryo.uz/2026/11/28/an-nassr-futbolda-noyob-jahon-rekordini-ornatdi/",
-  "https://daryo.uz/2026/11/28/liviya-bengazi-portidagi-hujum-uchun-ukrainadan-tovon-puli-talab-qiladi/"
+  "https://daryo.uz/2026/11/28/liviya-bengazi-portidagi-hujum-uchun-ukrainadan-tovon-puli-talab-qiladi/",
+  "https://kun.uz/news/2026/11/28/engil-sanoat-korxonalarining-ayrim-xarajatlari-qoplab-beriladi-62702",
+  "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
+  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3119,6 +3119,24 @@
    "title": "Toshkent viloyatida sifatsiz benzin sotgan AYQSH faoliyati to‘xtatildi",
    "link": "https://daryo.uz/2026/11/28/toshkent-viloyatida-sifatsiz-benzin-sotgan-ayqsh-faoliyati-toxtatildi/",
    "at": "2026-11-28T20:04:10+05:00"
+  },
+  {
+   "message_id": 5024,
+   "title": "Yengil sanoat korxonalarining ayrim xarajatlari qoplab beriladi",
+   "link": "https://kun.uz/news/2026/11/28/engil-sanoat-korxonalarining-ayrim-xarajatlari-qoplab-beriladi-62702",
+   "at": "2026-11-28T20:54:18+05:00"
+  },
+  {
+   "message_id": 5025,
+   "title": "O‘zbekistonda bojxona bojlarini to‘lashdan bo‘yin tovlaganlik uchun jinoiy javobgarlik belgilanishi mumkin",
+   "link": "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
+   "at": "2026-11-28T20:54:22+05:00"
+  },
+  {
+   "message_id": 5026,
+   "title": "Haqorat uchun jarima qancha va jabrlanuvchi qayerga murojaat qiladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
+   "at": "2026-11-28T20:54:37+05:00"
   }
  ],
  "maxid": {
