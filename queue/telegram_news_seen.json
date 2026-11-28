@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
-  "https://yuridikmaslahat.uz/maqolalar/bir-oylik-armiya-bepul-kimlar-pul-tolamasdan-armiyaga-bora-oladi",
-  "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish",
   "https://yuridikmaslahat.uz/maqolalar/uy-tamiri-uchun-22-mln-somni-qanday-olish-mumkin",
   "https://daryo.uz/2026/11/20/qirgizistonda-prezidentlikka-mavjud-bolmagan-12-nomzod-paydo-boldi/",
   "https://yuridikmaslahat.uz/maqolalar/id-karta-online-qanday-rasmiylashtiriladi-id-karta-olish-narxi-2026",
@@ -1999,7 +1996,10 @@
   "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
   "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
   "https://kun.uz/news/2026/11/28/mirzo-ulugbek-tumanida-uchta-koll-markaz-faoliyatiga-chek-qoyildi-62718",
-  "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/"
+  "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/",
+  "https://daryo.uz/2026/11/28/diomande-u-haqda-mish-mish-tarqatayotganlarni-ogohlantirdi/",
+  "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
+  "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli"
  ],
  "seeded": [
   "Kun.uz",
@@ -3197,6 +3197,18 @@
    "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
    "at": "2026-11-28T23:34:59+05:00"
+  },
+  {
+   "message_id": 5037,
+   "title": "Yo‘l harakati qoidalarini buzganlik uchun jarima yuzasidan shikoyat berish",
+   "link": "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
+   "at": "2026-11-28T23:55:07+05:00"
+  },
+  {
+   "message_id": 5038,
+   "title": "Aliment sabab chet elga chiqish taqiqini olib tashlashning 5 yo‘li",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
+   "at": "2026-11-28T23:55:10+05:00"
   }
  ],
  "maxid": {
