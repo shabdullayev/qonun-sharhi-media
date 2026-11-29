@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/ozbekistonda-uch-oyda-dissertatsiya-himoyasi-uchun-9-mingdan-ortiq-hujjat-topshirildi/",
   "https://kun.uz/news/2026/11/20/navbahor-gollarga-boy-vodiy-derbisida-neftchini-maglub-etdi-61637",
   "https://daryo.uz/2026/11/20/fargonada-tanishining-sirlarini-oshkor-qilish-bilan-qorqitib-20-mln-som-talab-qilgan-ayol-ushlandi/",
   "https://daryo.uz/2026/11/20/superliga-navbahor-vodiy-derbisida-neftchiga-imkon-qoldirmadi/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/11/29/soliq-qomitasi-26-ta-somsa-masalasi-boyicha-rasmiy-munosabat-bildirdi/",
   "https://kun.uz/news/2026/11/29/gukesh-sindarov-bahsi-hindistonlik-shaxmatchi-taslim-boldi-62763",
   "https://daryo.uz/2026/11/29/javohir-sindorov-fide-jahon-chempionatining-beshinchi-partiyasida-gukesh-ustidan-galaba-qozondi/",
-  "https://daryo.uz/2026/11/29/apl-manchester-siti-arsenalga-qarshi-bahsda-galabani-qoldan-chiqardi/"
+  "https://daryo.uz/2026/11/29/apl-manchester-siti-arsenalga-qarshi-bahsda-galabani-qoldan-chiqardi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty"
  ],
  "seeded": [
   "Kun.uz",
@@ -3281,6 +3281,12 @@
    "title": "Toshkentda bir oilaning sirlarini oshkor etish bilan qo‘rqitib, ulardan 40 ming dollar talab qilgan er-xotin ushlandi",
    "link": "https://kun.uz/news/2026/11/29/toshkentda-bir-oilaning-sirlarini-oshkor-etish-bilan-qorqitib-ulardan-40-ming-dollar-talab-qilgan-er-xotin-ushlandi-62758",
    "at": "2026-11-29T21:38:46+05:00"
+  },
+  {
+   "message_id": 5052,
+   "title": "Крупные градостроительные проекты получат дополнительные льготы",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
+   "at": "2026-11-29T23:39:18+05:00"
   }
  ],
  "maxid": {
