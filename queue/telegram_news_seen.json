@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/polsha-hududiga-rossiya-raketalari-va-droni-qulab-tushdi/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
   "https://daryo.uz/2026/11/20/prezident-parkentdagi-700-mlrd-somlik-sayyohlik-majmuasi-bilan-tanishdi/",
   "https://daryo.uz/2026/11/20/haval-katta-tanlov-katta-foyda-aksiyasini-boshlamoqda-avtomobillarga-ega-bolishda-40-mln-somgacha-foydaga-erishish-imkoniyati/",
   "https://daryo.uz/2026/11/20/niderlandiya-aholini-aqlli-kozoynak-sotib-olmaslikka-chaqirdi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/olmaotadagi-fozhiada-%D2%B3alok-bulganlarning-zhasadi-uzbekistonga-k-aytarildi-147186",
   "https://daryo.uz/2026/11/29/olmaotadagi-yonginda-halok-bolgan-ikki-ozbekistonlik-jasadi-vatanga-olib-kelindi/",
   "https://kun.uz/news/2026/11/29/zelenskiy-harbiylarga-qrim-koprigini-butunlay-vayron-qilishni-buyurdi-62732",
-  "https://daryo.uz/2026/11/29/sakkizta-davlat-falastinda-saylov-otkazishga-chaqirdi/"
+  "https://daryo.uz/2026/11/29/sakkizta-davlat-falastinda-saylov-otkazishga-chaqirdi/",
+  "https://qalampir.uz/uz/news/47-ming-ayel-yak-inlari-tomonidan-uldirildi-bmt-147187",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii"
  ],
  "seeded": [
   "Kun.uz",
@@ -3245,6 +3245,12 @@
    "title": "Netanyaxu Ayzenkotga navbatma navbat bosh vazir bo‘lishni taklif qildi",
    "link": "https://daryo.uz/2026/11/29/netanyaxu-ayzenkotga-navbatma-navbat-bosh-vazir-bolishni-taklif-qildi/",
    "at": "2026-11-29T10:46:46+05:00"
+  },
+  {
+   "message_id": 5045,
+   "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
+   "at": "2026-11-29T13:57:30+05:00"
   }
  ],
  "maxid": {
