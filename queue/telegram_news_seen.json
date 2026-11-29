@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/real-arsenal-futbolchisi-transferidan-voz-kechdi-oav/",
-  "https://kun.uz/news/2026/11/20/qozogiston-va-ozbekiston-chegarasidagi-tirbandlik-tomonlar-qanday-sabablar-keltirmoqda-61630",
   "https://qalampir.uz/uz/news/arab-koalitsiyasi-%D2%B3usiylarga-k-arshi-operatsiya-boshladi-146695",
   "https://kun.uz/news/2026/11/20/maktab-hojatxonasi-talimning-muhim-qismi-61612",
   "https://kun.uz/news/2026/11/20/prezident-parkentga-elektropoezdda-bordi-va-sergelidagi-suniy-kol-mahalliy-dayjest-61629",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/11/29/abduvohid-nematov-faoliyatini-sparta-klubida-davom-ettirishi-mumkin/",
   "https://daryo.uz/2026/11/29/namanganda-3-kilo-gashish-sotishga-uringan-shaxs-qolga-olindi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
-  "https://kun.uz/news/2026/11/29/vashingtondan-putinga-maqtovlar-hafta-dayjesti-62756"
+  "https://kun.uz/news/2026/11/29/vashingtondan-putinga-maqtovlar-hafta-dayjesti-62756",
+  "https://kun.uz/news/2026/11/29/toshkentda-bir-oilaning-sirlarini-oshkor-etish-bilan-qorqitib-ulardan-40-ming-dollar-talab-qilgan-er-xotin-ushlandi-62758",
+  "https://daryo.uz/2026/11/29/eron-aqsh-harbiy-obyektlariga-hujumlarda-starlinkdan-foydalangan-wp/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3275,6 +3275,12 @@
    "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
    "at": "2026-11-29T21:08:48+05:00"
+  },
+  {
+   "message_id": 5051,
+   "title": "Toshkentda bir oilaning sirlarini oshkor etish bilan qo‘rqitib, ulardan 40 ming dollar talab qilgan er-xotin ushlandi",
+   "link": "https://kun.uz/news/2026/11/29/toshkentda-bir-oilaning-sirlarini-oshkor-etish-bilan-qorqitib-ulardan-40-ming-dollar-talab-qilgan-er-xotin-ushlandi-62758",
+   "at": "2026-11-29T21:38:46+05:00"
   }
  ],
  "maxid": {
