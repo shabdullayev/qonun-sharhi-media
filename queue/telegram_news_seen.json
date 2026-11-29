@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/chevrolet-uzbekiston-bozoridagi-ulushini-yuk-otmok-da-146675",
-  "https://qalampir.uz/uz/news/dunedagi-eng-mash%D2%B3ur-begemot-uldi-146676",
-  "https://daryo.uz/2026/11/20/ozbekiston-qurilish-materiallari-eksportini-5-mlrd-dollarga-yetkazishni-rejalashtirmoqda/",
   "https://daryo.uz/2026/11/20/real-madrid-valverde-bilan-shartnomasini-2031-yilga-qadar-uzaytiradi/",
   "https://kun.uz/news/2026/11/20/said-abdulaziz-yusupov-10-yilga-qamaldi-61580",
   "https://daryo.uz/2026/11/20/tramp-putin-kelishuvi-doirasida-aqshga-yuborilgan-rossiya-dizeli-braziliyaga-keldi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/11/29/ozbekistonda-uy-joylar-reklamasiga-cheklov-joriy-etilishi-mumkin/",
   "https://daryo.uz/2026/11/29/ozgidromet-hafta-boshida-qanday-ob-havo-kutilayotganini-malum-qildi-3/",
   "https://daryo.uz/2026/11/29/hayotning-manosi-haqida-hikoya-qiluvchi-qiziqarli-film-va-seriallar/",
-  "https://daryo.uz/2026/11/29/huawei-watch-gt-7-watch-d3-va-boshqa-yangiliklar-toshkentda-huawei-taqdimoti-bolib-otdi/"
+  "https://daryo.uz/2026/11/29/huawei-watch-gt-7-watch-d3-va-boshqa-yangiliklar-toshkentda-huawei-taqdimoti-bolib-otdi/",
+  "https://kun.uz/news/2026/11/29/huawei-watch-gt-7-watch-d3-va-boshqa-yangiliklar-toshkentda-huawei-taqdimoti-bolib-otdi-62723",
+  "https://daryo.uz/2026/11/29/netanyaxu-ayzenkotga-navbatma-navbat-bosh-vazir-bolishni-taklif-qildi/",
+  "https://qalampir.uz/uz/news/o%D2%B3angaronda-17-yashar-yigit-narkotik-bilan-ushlandi-147184"
  ],
  "seeded": [
   "Kun.uz",
@@ -3239,6 +3239,12 @@
    "title": "Prezidentning maktubi, “Tolibon”ning raddiyasi va poyabzalga tamg‘a - hafta dayjesti",
    "link": "https://kun.uz/news/2026/11/29/prezidentning-maktubi-tolibonning-raddiyasi-va-poyabzalga-tamga-hafta-dayjesti-62720",
    "at": "2026-11-29T08:46:21+05:00"
+  },
+  {
+   "message_id": 5044,
+   "title": "Netanyaxu Ayzenkotga navbatma navbat bosh vazir bo‘lishni taklif qildi",
+   "link": "https://daryo.uz/2026/11/29/netanyaxu-ayzenkotga-navbatma-navbat-bosh-vazir-bolishni-taklif-qildi/",
+   "at": "2026-11-29T10:46:46+05:00"
   }
  ],
  "maxid": {
