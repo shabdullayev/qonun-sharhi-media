@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/prezident-parkentdagi-700-mlrd-somlik-sayyohlik-majmuasi-bilan-tanishdi/",
-  "https://daryo.uz/2026/11/20/haval-katta-tanlov-katta-foyda-aksiyasini-boshlamoqda-avtomobillarga-ega-bolishda-40-mln-somgacha-foydaga-erishish-imkoniyati/",
   "https://daryo.uz/2026/11/20/niderlandiya-aholini-aqlli-kozoynak-sotib-olmaslikka-chaqirdi/",
   "https://qalampir.uz/uz/news/estoniya-rossiya-bilan-barcha-chegara-punktlarini-yepadi-146680",
   "https://daryo.uz/2026/11/20/internet-yulduziga-aylangan-begemot-shapka-yegani-ortidan-nobud-boldi/",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/11/29/zelenskiy-harbiylarga-qrim-koprigini-butunlay-vayron-qilishni-buyurdi-62732",
   "https://daryo.uz/2026/11/29/sakkizta-davlat-falastinda-saylov-otkazishga-chaqirdi/",
   "https://qalampir.uz/uz/news/47-ming-ayel-yak-inlari-tomonidan-uldirildi-bmt-147187",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
+  "https://daryo.uz/2026/11/29/jarima-ballari-12-dan-yuqori-haydovchilar-soni-4-ming-nafardan-oshdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno"
  ],
  "seeded": [
   "Kun.uz",
@@ -3251,6 +3251,12 @@
    "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
    "at": "2026-11-29T13:57:30+05:00"
+  },
+  {
+   "message_id": 5046,
+   "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
+   "at": "2026-11-29T14:07:30+05:00"
   }
  ],
  "maxid": {
