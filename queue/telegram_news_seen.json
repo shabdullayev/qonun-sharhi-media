@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/20/putin-xitoyga-olib-borgan-yadro-jomadoni-u-aslida-nima-va-yana-kimlarda-bor-61613",
-  "https://daryo.uz/2026/11/20/dunyoni-ozgartirishi-kutilgan-laboratoriya-goshti-nega-haligacha-ommalashmadi/",
   "https://daryo.uz/2026/11/20/emirates-ozbekistonga-muntazam-aviaqatnovlarni-yolga-qoyish-imkoniyatini-korib-chiqmoqda/",
   "https://daryo.uz/2026/11/20/real-arsenal-futbolchisi-transferidan-voz-kechdi-oav/",
   "https://kun.uz/news/2026/11/20/qozogiston-va-ozbekiston-chegarasidagi-tirbandlik-tomonlar-qanday-sabablar-keltirmoqda-61630",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/11/29/moynoqda-yangi-gazkondensat-koni-ochildi/",
   "https://kun.uz/news/2026/11/29/havo-sifati-yomonlashishining-oldini-olishga-qaratilgan-qaror-loyihasi-jamoatchilik-muhokamasiga-qoyildi-62754",
   "https://daryo.uz/2026/11/29/britaniyada-ovqat-pishirish-va-uy-tozalashning-havoga-tasiri-organiladi/",
-  "https://daryo.uz/2026/11/29/abduvohid-nematov-faoliyatini-sparta-klubida-davom-ettirishi-mumkin/"
+  "https://daryo.uz/2026/11/29/abduvohid-nematov-faoliyatini-sparta-klubida-davom-ettirishi-mumkin/",
+  "https://daryo.uz/2026/11/29/namanganda-3-kilo-gashish-sotishga-uringan-shaxs-qolga-olindi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm"
  ],
  "seeded": [
   "Kun.uz",
@@ -3269,6 +3269,12 @@
    "title": "Toshkentda bir skuterda uch kishi bo‘lib harakatlangan yigitlar javobgarlikka tortildi",
    "link": "https://daryo.uz/2026/11/29/toshkentda-bir-skuterda-uch-kishi-bolib-harakatlangan-yigitlar-javobgarlikka-tortildi/",
    "at": "2026-11-29T18:28:07+05:00"
+  },
+  {
+   "message_id": 5050,
+   "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
+   "at": "2026-11-29T21:08:48+05:00"
   }
  ],
  "maxid": {
