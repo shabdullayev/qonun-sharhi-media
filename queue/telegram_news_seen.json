@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekiston-k-ozogiston-chegarasida-kilometrlab-tirbandlik-yuzaga-keldi-146689",
-  "https://daryo.uz/2026/11/20/bojxona-qomitasi-ozbekiston-qozogiston-chegarasidagi-yuk-mashinalari-tirbandligiga-izoh-berdi/",
   "https://kun.uz/news/2026/11/20/toshkent-metrosida-poezdlarga-beshinchi-vagon-qoshish-rejalashtirilmoqda-61614",
   "https://daryo.uz/2026/11/20/osiyoning-eng-badavlat-oilasi-ambanilar-bugun-qanday-hayot-kechirmoqda/",
   "https://qalampir.uz/uz/news/putin-ra%D2%B3mon-bilan-201-%D2%B3arbiy-baza-faoliyatini-mu%D2%B3okama-k-ildi-146691",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/11/29/andijonda-100-mln-somlik-pirotexnika-vositalari-musodara-qilindi/",
   "https://qalampir.uz/uz/news/istanbulda-uzbekistonlik-ayellarni-aldab-ishlatganlar-k-ulga-olindi-147193",
   "https://qalampir.uz/uz/news/zharimadan-norozi-bulib-y%D2%B3khb-botiga-sukib-yezganlar-k-amaldi-147194",
-  "https://kun.uz/news/2026/11/29/olmaotadagi-yonginda-halok-bolgan-ikki-fuqaro-jasadi-ozbekistonga-qaytarildi-62741"
+  "https://kun.uz/news/2026/11/29/olmaotadagi-yonginda-halok-bolgan-ikki-fuqaro-jasadi-ozbekistonga-qaytarildi-62741",
+  "https://daryo.uz/2026/11/29/toshkentda-bir-skuterda-uch-kishi-bolib-harakatlangan-yigitlar-javobgarlikka-tortildi/",
+  "https://daryo.uz/2026/11/29/superliga-nasaf-va-andijondan-galaba-navbahor-maglub-boldi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3263,6 +3263,12 @@
    "title": "Yer ijarasi muddatini 49 yilgacha uzaytirish ko‘zda tutilgan qonun Senatda ma’qullandi",
    "link": "https://daryo.uz/2026/11/29/yer-ijarasi-muddatini-49-yilgacha-uzaytirish-kozda-tutilgan-qonun-senatda-maqullandi/",
    "at": "2026-11-29T17:07:52+05:00"
+  },
+  {
+   "message_id": 5048,
+   "title": "Toshkentda bir skuterda uch kishi bo‘lib harakatlangan yigitlar javobgarlikka tortildi",
+   "link": "https://daryo.uz/2026/11/29/toshkentda-bir-skuterda-uch-kishi-bolib-harakatlangan-yigitlar-javobgarlikka-tortildi/",
+   "at": "2026-11-29T18:28:07+05:00"
   }
  ],
  "maxid": {
