@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/20/superliga-navbahor-vodiy-derbisida-neftchiga-imkon-qoldirmadi/",
   "https://daryo.uz/2026/11/20/malayziya-10-ming-rohinja-qochqinini-turkiyaga-joylashtiradi/",
   "https://daryo.uz/2026/11/20/namanganda-8-sotix-yerni-12-ming-dollarga-rasmiylashtirib-berishni-vada-qilgan-shaxs-ushlandi/",
   "https://qalampir.uz/uz/news/instagram-da-%D2%B3ikoyani-ta%D2%B3rirlash-imkoni-paydo-buldi-146698",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/11/29/apl-manchester-siti-arsenalga-qarshi-bahsda-galabani-qoldan-chiqardi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
   "https://kun.uz/news/2026/11/29/liviya-ukrainadagi-elchisini-chaqirib-oldi-62765",
-  "https://daryo.uz/2026/11/29/durov-ispaniyada-telegramga-qarshi-tekshiruv-boshlanganini-aytdi/"
+  "https://daryo.uz/2026/11/29/durov-ispaniyada-telegramga-qarshi-tekshiruv-boshlanganini-aytdi/",
+  "https://daryo.uz/2026/11/29/shveysariyada-qurol-eksportiga-qoyilgan-cheklovlarni-yumshatish-maqullandi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3287,6 +3287,12 @@
    "title": "Крупные градостроительные проекты получат дополнительные льготы",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
    "at": "2026-11-29T23:39:18+05:00"
+  },
+  {
+   "message_id": 5053,
+   "title": "Shveysariyada qurol eksportiga qo‘yilgan cheklovlarni yumshatish ma’qullandi",
+   "link": "https://daryo.uz/2026/11/29/shveysariyada-qurol-eksportiga-qoyilgan-cheklovlarni-yumshatish-maqullandi/",
+   "at": "2026-11-29T23:59:12+05:00"
   }
  ],
  "maxid": {
