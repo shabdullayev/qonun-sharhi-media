@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Ko‘chada telefon topib oldingizmi? O‘zingizga olib qolsangiz bo‘ladimi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Yo‘q. Fuqarolik kodeksining bir yuz to‘qson ikkinchi moddasiga ko‘ra, egasini darhol xabardor qilib, qaytarishingiz shart. Egasi noma’lum bo‘lsa, ichki ishlar organiga yoki mahallaga xabar bering.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Qaytarsam, biror narsa olamanmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Bir yuz to‘qson to‘rtinchi moddaga ko‘ra, buyum qiymatining yigirma foizigacha mukofot so‘rashga haqlisiz. Topilmani yashirsangiz, bu huquqni yo‘qotasiz.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

@@ -29,7 +29,11 @@ async def main():
             continue
         os.makedirs(out, exist_ok=True)
         for i, t in enumerate(d["segments"]):
-            await one(t, d["voice"], f"{out}/{i:02d}.mp3", d.get("rate", DEFAULT_RATE))
+            # segment matn yoki {"text", "voice", "rate"} — har bir obraz o‘z ovozida
+            if isinstance(t, dict):
+                await one(t["text"], t.get("voice", d.get("voice")), f"{out}/{i:02d}.mp3", t.get("rate", d.get("rate", DEFAULT_RATE)))
+            else:
+                await one(t, d["voice"], f"{out}/{i:02d}.mp3", d.get("rate", DEFAULT_RATE))
         json.dump(d, open(out + "/done.json", "w", encoding="utf-8"), ensure_ascii=False)
         print("tayyor", key, len(d["segments"]))
 

@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Sobiq turmush o‘rtog‘ingiz bolaga aliment bermayaptimi? Qancha undirilishini bilasizmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Oila kodeksining to‘qson to‘qqizinchi moddasi aniq: bir bola uchun daromadning to‘rtdan bir qismi, ikki bola uchun uchdan bir qismi, uch va undan ortiq bola uchun yarmi undiriladi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Daromadi juda kam bo‘lsa-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Har bir bola uchun aliment eng kam ish haqining yigirma olti yarim foizidan kam bo‘lmaydi. Kelishuv bo‘lmasa, sudga ariza bering.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va kerakli odamga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
