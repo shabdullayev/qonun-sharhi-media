@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-11-26T11:30:02+05:00",
+ "last_sent": "2026-11-30T16:42:11+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1213,10 +1213,13 @@
    "due": "2026-11-30T16:39:51+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6a3212b0d3580c0f50a485bae346c028c91c2ae3/videos/2026-12-01/0800_hayot_20261201_aliment_tg.mp4",
    "caption": "Bolangizga aliment berilmayaptimi? 👶\n\nKelishuv bo‘lmasa, sud ota-onaning har oylik daromadidan undiradi: 1 bola uchun — 1/4, 2 bola uchun — 1/3, 3 va undan ortiq bola uchun — yarmi.\nHar bir bola uchun aliment eng kam ish haqining 26,5 foizidan kam bo‘lmasligi kerak.\n✅ Kelishuv bo‘lmasa — sudga ariza bering.\n\n📚 Manba: Oila kodeksi, 99-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #aliment #oilakodeksi #farzand",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-11-30T16:42:11+05:00",
+   "message_id": 5060,
+   "signed": true
   },
   {
    "id": "2026-12-01_hayot_20261201_topilma",
