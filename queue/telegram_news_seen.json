@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/21/yevropa-sanksiyalaridan-song-tatyana-kim-wildberries-bosh-direktori-lavozimini-tark-etdi/",
-  "https://daryo.uz/2026/11/21/atp-finals-alkaras-birinchi-chempionlik-zverev-esa-tarixiy-natija-uchun-kortga-chiqadi/",
-  "https://daryo.uz/2026/11/21/boyovutda-meyordan-ortiq-bola-tashigan-damas-haydovchilari-ushlandi/",
-  "https://kun.uz/news/2026/11/21/rossiya-isroil-va-aqsh-qotil-robotlarni-cheklash-boyicha-muzokaralar-boshlanishiga-tosqinlik-qildi-61749",
   "https://kun.uz/news/2026/11/21/halokatga-uchragan-costa-concordia-kapitani-9-yildan-ortiq-qamoqda-otirgach-ozodlikka-chiqdi-61747",
   "https://daryo.uz/2026/11/21/hakerlar-yana-fqb-tizimini-buzib-kirgan-bolishi-mumkin/",
   "https://qalampir.uz/uz/news/%D2%B3uzhzhatlar-darsliklar-oav-faoliyati-yangi-alifboga-utish-tartibi-belgilanmok-da-146755",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/11/30/qozogistonda-mudofaa-vazirligidagi-korruptsiya-yuzasidan-60-dan-ortiq-jinoiy-ish-qozgatildi-62913",
   "https://kun.uz/news/2026/11/30/qozogistonda-davlat-xizmatchilari-narkotik-moddalar-istemoli-boyicha-tekshiruvdan-otkaziladi-62904",
   "https://daryo.uz/2026/11/30/toshkent-viloyatidagi-toglarda-adashib-qolgan-13-kishi-qutqarildi/",
-  "https://daryo.uz/2026/11/30/turkiya-hududidagi-qadimiy-shaharda-podshohning-tugilgan-kuni-har-oy-nishonlangani-aniqlandi/"
+  "https://daryo.uz/2026/11/30/turkiya-hududidagi-qadimiy-shaharda-podshohning-tugilgan-kuni-har-oy-nishonlangani-aniqlandi/",
+  "https://kun.uz/news/2026/11/30/toshkent-viloyati-toglarida-adashib-qolgan-13-kishi-qutqarildi-62916",
+  "https://daryo.uz/2026/11/30/sudanning-ozbekistondagi-yangi-elchisi-tayinlandi/",
+  "https://qalampir.uz/uz/news/35-minglik-sir-fuk-aroning-videosini-tark-atish-bilan-k-urk-itganlar-ushlandi-video-147257",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady"
  ],
  "seeded": [
   "Kun.uz",
@@ -3341,6 +3341,12 @@
    "title": "Bo‘ston tumani hokimligida fuqarolarga baxila sotilayotgani yuzasidan xizmat tekshiruvi tayinlandi",
    "link": "https://daryo.uz/2026/11/30/boston-tumani-hokimligida-fuqarolarga-baxila-sotilayotgani-yuzasidan-xizmat-tekshiruvi-tayinlandi/",
    "at": "2026-11-30T20:03:25+05:00"
+  },
+  {
+   "message_id": 5064,
+   "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
+   "at": "2026-11-30T20:43:36+05:00"
   }
  ],
  "maxid": {
