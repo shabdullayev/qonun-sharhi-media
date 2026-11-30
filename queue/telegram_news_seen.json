@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/21/general-omonillaxon-hojiakbarov-15-yilga-qamaldi-61714",
-  "https://daryo.uz/2026/11/21/navoiy-namangan-va-qoqonda-umraga-yuborish-vadasi-bilan-pul-olgan-uch-kishi-ushlandi/",
   "https://daryo.uz/2026/11/21/realda-hech-kimga-tarkibdan-joy-kafolatlanmagan-joze-mourinyo/",
   "https://daryo.uz/2026/11/21/aqshlik-olimlar-piyoda-yurganda-kamroq-charchashga-yordam-beradigan-paypoqlar-yaratdi/",
   "https://daryo.uz/2026/11/21/eron-hormuzni-ochish-uchun-aqshga-yana-shart-qoydi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/11/30/barselona-va-real-madrid-borussiya-dortmundning-19-yoshli-futbolchisiga-qiziqmoqda/",
   "https://daryo.uz/2026/11/30/2026-yil-dekabr-oyining-eng-uzoq-kutilgan-dorama-va-animelari/",
   "https://daryo.uz/2026/11/30/bokudan-tel-avivga-uchayotgan-samolyot-ekipaj-tarkibida-tunis-fuqarosi-bolgani-sababli-ortga-qaytarildi/",
-  "https://qalampir.uz/uz/news/shri-lankaning-uzbekistondagi-yangi-elchisi-tayinlandi-147230"
+  "https://qalampir.uz/uz/news/shri-lankaning-uzbekistondagi-yangi-elchisi-tayinlandi-147230",
+  "https://daryo.uz/2026/11/30/toshkentda-yuk-mashinasi-piyodani-urib-yubordi/",
+  "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -3305,6 +3305,12 @@
    "title": "Квоты на экспорт и импорт: новые правила их распределения",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kvoty_na_eksport_i_import_novye_pravila_ih_raspredeleniya",
    "at": "2026-11-30T09:00:51+05:00"
+  },
+  {
+   "message_id": 5057,
+   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
+   "at": "2026-11-30T15:12:13+05:00"
   }
  ],
  "maxid": {
