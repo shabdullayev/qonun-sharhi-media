@@ -55,7 +55,7 @@ VIDEOS = [
         "key": "hayot_20261201_topilma",
         "date": "2026-12-01", "slot": "1300",
         "palette": "lavender",
-        "hook": "Telefon topib oldingizmi?",
+        "hook": "Telefon topib\noldingizmi?",
         "topic": "TOPILMA",
         "law": "Fuqarolik kodeksi, 192 va 194-moddalar",
         "law_short": "Fuqarolik kodeksi 192, 194-moddalar",
