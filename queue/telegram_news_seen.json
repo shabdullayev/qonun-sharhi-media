@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/nujdayushchimsya_semyam_vyplatyat_po_1_mln_sumov",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_ceny_na_sjijennyy_gaz_dlya_naseleniya",
-  "https://daryo.uz/2026/11/22/qarshidagi-uyda-gaz-portlab-ikki-kishi-jarohatlandi/",
   "https://daryo.uz/2026/11/22/rafael-nadal-realda-ish-boshladi/",
   "https://daryo.uz/2026/11/22/zelenskiy-oleshki-misolida-15-ta-aholi-punktini-evakuatsiya-qilishni-taklif-etdi/",
   "https://kun.uz/news/2026/11/22/qarshida-uyda-gaz-portlashi-oqibatida-2-kishi-jarohatlandi-61753",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/11/30/ozbekistonlik-bokschi-qozogistondagi-turnirda-sharhlovchiga-hujum-qildi/",
   "https://qalampir.uz/uz/news/isroilda-yangi-k-onun-falastinlik-ma%D2%B3bus-ulimga-%D2%B3ukm-k-ilinishi-mumkin-147260",
   "https://kun.uz/news/2026/11/30/istanbulning-sobiq-meri-imomogli-turkiya-prezidenti-saylovida-ishtirok-etishi-mumkin-62920",
-  "https://qalampir.uz/uz/news/sobik-futbolchi-marat-miftakhutdinov-vafot-etdi-147261"
+  "https://qalampir.uz/uz/news/sobik-futbolchi-marat-miftakhutdinov-vafot-etdi-147261",
+  "https://daryo.uz/2026/11/30/ozbekistonda-tortinchi-educationusa-markazi-ochildi-uni-ilk-bor-el-yurt-umidi-jamgarmasi-moliyalashtiradi/",
+  "https://qalampir.uz/uz/news/toshkent-viloyatidagi-toglarda-13-kishi-adashib-k-oldi-147263",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -3347,6 +3347,12 @@
    "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
    "at": "2026-11-30T20:43:36+05:00"
+  },
+  {
+   "message_id": 5066,
+   "title": "Расширяются механизмы поддержки сферы культуры и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva",
+   "at": "2026-11-30T21:53:53+05:00"
   }
  ],
  "maxid": {
