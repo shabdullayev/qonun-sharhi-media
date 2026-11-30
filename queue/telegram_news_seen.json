@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/21/yangilangan-alifboga-otish-tartibi-belgilanmoqda-pasport-darsliklar-va-boshqa-hujjatlarda-qanday-ozgarishlar-boladi-61742",
   "https://qalampir.uz/uz/news/isroilning-gazoga-%D2%B3uzhumi-ok-ibatida-uch-falastinlik-%D2%B3alok-buldi-146752",
   "https://qalampir.uz/uz/news/iman-invest-da-20-million-dollar-kamomad-bormi-auditorlar-dastlabki-khulosalarni-e-lon-k-ildi-146744",
   "https://daryo.uz/2026/11/21/polsha-rossiyani-havo-hududini-uch-marta-buzishda-aybladi-va-buni-provokatsiya-deb-atadi/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/11/30/shveysariyada-referendum-otkazilib-mushakbozlikni-taqiqlash-maqullandi/",
   "https://kun.uz/news/2026/11/30/rafinyada-het-trik-italiyada-bokscha-zarba-kun-oyinlari-62906",
   "https://daryo.uz/2026/11/30/spacex-eron-oz-hujumlarida-starlinkdan-foydalangani-haqidagi-xabarni-rad-etdi/",
-  "https://qalampir.uz/uz/news/uzingiz-k-iling-bekobod-%D2%B3okimiga-arzini-aytgan-fuk-aro-baloga-k-oldi-video-147255"
+  "https://qalampir.uz/uz/news/uzingiz-k-iling-bekobod-%D2%B3okimiga-arzini-aytgan-fuk-aro-baloga-k-oldi-video-147255",
+  "https://daryo.uz/2026/11/30/andijondagi-gamxorlik-markazida-tarbiyalanuvchilarga-qopol-munosabatda-bolingani-ortidan-jinoyat-ishi-ochildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3329,6 +3329,12 @@
    "title": "Himoya orderini berish va uning amal qilish tartibi",
    "link": "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi",
    "at": "2026-11-30T18:33:15+05:00"
+  },
+  {
+   "message_id": 5062,
+   "title": "Andijondagi “G‘amxo‘rlik” markazida tarbiyalanuvchilarga qo‘pol munosabatda bo‘lingani ortidan jinoyat ishi ochildi",
+   "link": "https://daryo.uz/2026/11/30/andijondagi-gamxorlik-markazida-tarbiyalanuvchilarga-qopol-munosabatda-bolingani-ortidan-jinoyat-ishi-ochildi/",
+   "at": "2026-11-30T19:53:15+05:00"
   }
  ],
  "maxid": {
