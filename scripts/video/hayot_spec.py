@@ -125,4 +125,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #ishhaqi #mehnatkodeksi #maosh"
         ),
     },
+    {
+        "key": "hayot_20261202_jarima",
+        "date": "2026-12-02", "slot": "0800",
+        "palette": "sky",
+        "hook": "Jarimani yarim\nnarxda to‘lang!",
+        "topic": "JARIMA",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 332¹-modda",
+        "law_short": "MJtK 332¹-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Sizga jarima yozishdimi? Uni yarim narxda to‘lash mumkinligini bilasizmi?",
+             "sub": "Sizga jarima yozishdimi? Uni yarim narxda to‘lash mumkinligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning uch yuz o‘ttiz ikki prim moddasiga ko‘ra, qaror topshirilgan kundan boshlab o‘n besh kun ichida jarimaning ellik foizini to‘lasangiz, qolganidan ozod bo‘lasiz. O‘ttiz kun ichida esa yetmish foizini to‘lash kifoya.",
+             "sub": "MJtK 332¹-modda: qaror topshirilgan kundan 15 kun ichida jarimaning 50 foizini to‘lasangiz, qolganidan ozod bo‘lasiz. 30 kun ichida — 70 foizi kifoya.",
+             "card": {"pill": "MJtK · 332¹-modda", "rows": [["15 kun ichida", "50%"], ["30 kun ichida", "70%"]], "note": "to‘lasangiz — qolganidan ozodsiz"}},
+            {"who": "qiz",
+             "tts": "Bu har doim ham amal qiladimi?",
+             "sub": "Bu har doim ham amal qiladimi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Qaror ustidan shikoyat qilinsa yoki xuddi shunday qoidabuzarlik bir yil ichida takrorlansa, chegirma qo‘llanilmaydi. Ayrim moddalar ham bundan mustasno. Muddatni o‘tkazib yubormang.",
+             "sub": "Yo‘q. Qaror ustidan shikoyat qilinsa yoki xuddi shunday qoidabuzarlik 1 yil ichida takrorlansa — chegirma yo‘q. Ayrim moddalar ham mustasno. Muddatni o‘tkazib yubormang.",
+             "card": {"pill": "Chegirma qachon yo‘q?", "steps": ["Qaror ustidan shikoyat qilinsa", "1 yil ichida takrorlansa", "Ayrim moddalar bo‘yicha"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Jarimani yarim narxda to‘lash mumkinligini bilasizmi? 🚗\n\n"
+            "Jarima solish to‘g‘risidagi qaror topshirilgan kundan boshlab 15 kun ichida jarimaning 50 foizini yoki 30 kun ichida 70 foizini "
+            "ixtiyoriy to‘lasangiz, qolgan qismidan ozod qilinasiz.\n"
+            "Chegirma qo‘llanilmaydi: qaror ustidan shikoyat qilinsa, xuddi shunday huquqbuzarlik 1 yil ichida takrorlansa, shuningdek "
+            "kodeksning 131, 132, 136, 140-moddalari va 211-moddasi 3-qismi bo‘yicha.\n"
+            "✅ Muddatni o‘tkazib yubormang — qaror topshirilgan kundan sanang.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 332¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz jarimani chegirma bilan to‘laganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #jarima #haydovchi #chegirma"
+        ),
+    },
+    {
+        "key": "hayot_20261202_nosoztovar",
+        "date": "2026-12-02", "slot": "1300",
+        "palette": "mint",
+        "hook": "Tovar buzuq\nchiqdimi?",
+        "topic": "NOSOZ TOVAR",
+        "law": "“Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun, 13-modda",
+        "law_short": "Isteʼmolchilar huquqlari qonuni 13-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yangi olgan telefoningiz buzuq chiqdimi? Sotuvchi esa qaytarib olmayaptimi?",
+             "sub": "Yangi olgan telefoningiz buzuq chiqdimi? Sotuvchi esa qaytarib olmayaptimi?"},
+            {"who": "yigit",
+             "tts": "Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunning o‘n uchinchi moddasiga ko‘ra, tanlov sizda: tovarni almashtirish, bepul tuzatish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplashni talab qilishingiz mumkin.",
+             "sub": "Isteʼmolchilar huquqlari qonuni, 13-modda — tanlov sizda: almashtirish, bepul tuzatish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplash.",
+             "card": {"pill": "Isteʼmolchilar qonuni · 13-modda", "steps": ["Tovarni almashtirish", "Bepul tuzatish", "Narxini kamaytirish", "Shartnomani bekor qilish"]}},
+            {"who": "qiz",
+             "tts": "Chekni yo‘qotib qo‘ygan bo‘lsam-chi?",
+             "sub": "Chekni yo‘qotib qo‘ygan bo‘lsam-chi?"},
+            {"who": "yigit",
+             "tts": "Talabingiz chek yoki xaridni tasdiqlovchi boshqa hujjat va dalillar asosida ko‘rib chiqiladi. Sotuvchiga yozma talabnoma bering.",
+             "sub": "Talabingiz chek yoki xaridni tasdiqlovchi boshqa hujjat va dalillar asosida ko‘rib chiqiladi. Sotuvchiga yozma talabnoma bering.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Chek yoki boshqa dalilni saqlang", "Sotuvchiga yozma talabnoma bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Yangi olgan tovaringiz buzuq chiqdimi? 📱\n\n"
+            "Nuqsonli tovar sotilgan bo‘lsa (nuqson xarid paytida aytilmagan bo‘lsa), o‘z xohishingizga ko‘ra birini talab qilishga haqlisiz: "
+            "tovarni almashtirish, nuqsonni bepul bartaraf etish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplash.\n"
+            "Talab kassa yoki tovar cheki yoxud xaridni tasdiqlovchi boshqa hujjat (dalil) asosida ko‘rib chiqiladi.\n"
+            "✅ Sotuvchiga yozma talabnoma bering.\n\n"
+            "📚 Manba: “Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun, 13-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizga ham nosoz tovar sotishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #istemolchi #nosoztovar #xaridor"
+        ),
+    },
+    {
+        "key": "hayot_20261202_meros",
+        "date": "2026-12-02", "slot": "2100",
+        "palette": "teal",
+        "hook": "Meros qachon\nrasmiylashadi?",
+        "topic": "MEROS",
+        "law": "Fuqarolik kodeksi, 1146 va 1147-moddalar",
+        "law_short": "Fuqarolik kodeksi 1146, 1147-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yaqiningizdan uy meros qoldimi? Uni qachon o‘z nomingizga rasmiylashtira olasiz?",
+             "sub": "Yaqiningizdan uy meros qoldimi? Uni qachon o‘z nomingizga rasmiylashtira olasiz?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining bir ming bir yuz qirq oltinchi moddasiga ko‘ra, merosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan olti oy o‘tgach beriladi.",
+             "sub": "FK 1146-modda: merosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan 6 oy o‘tgach beriladi.",
+             "card": {"pill": "Fuqarolik kodeksi · 1146-modda", "big": "6 oy", "note": "meros ochilgan kundan keyin — guvohnoma beriladi"}},
+            {"who": "qiz",
+             "tts": "Merosni olishni istamasam-chi?",
+             "sub": "Merosni olishni istamasam-chi?"},
+            {"who": "yigit",
+             "tts": "Bir ming bir yuz qirq yettinchi moddaga ko‘ra, istalgan vaqtda voz kechishingiz mumkin. Buning uchun meros ochilgan joydagi notariusga ariza beriladi. Lekin voz kechishni keyin qaytarib bo‘lmaydi, shoshilmang.",
+             "sub": "FK 1147-modda: istalgan vaqtda voz kechish mumkin — meros ochilgan joydagi notariusga ariza beriladi. Lekin keyin qaytarib bo‘lmaydi, shoshilmang.",
+             "card": {"pill": "Fuqarolik kodeksi · 1147-modda", "steps": ["Istalgan vaqtda voz kechish mumkin", "Notariusga ariza beriladi", "Keyin qaytarib bo‘lmaydi"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Meros qachon rasmiylashadi? 🏠\n\n"
+            "Merosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan 6 oy o‘tgach beriladi.\n"
+            "Merosni olishni istamasangiz — istalgan vaqtda voz kechish mumkin: meros ochilgan joydagi notariusga ariza beriladi. "
+            "Lekin voz kechishni keyin bekor qilib yoki qaytarib olib bo‘lmaydi.\n"
+            "✅ Hujjatlarni tayyorlab, notariusga murojaat qiling.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 1146 va 1147-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Meros bo‘yicha savolingiz bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #meros #notarius #fuqarolikkodeksi"
+        ),
+    },
 ]

@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Yaqiningizdan uy meros qoldimi? Uni qachon o‘z nomingizga rasmiylashtira olasiz?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Fuqarolik kodeksining bir ming bir yuz qirq oltinchi moddasiga ko‘ra, merosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan olti oy o‘tgach beriladi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Merosni olishni istamasam-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Bir ming bir yuz qirq yettinchi moddaga ko‘ra, istalgan vaqtda voz kechishingiz mumkin. Buning uchun meros ochilgan joydagi notariusga ariza beriladi. Lekin voz kechishni keyin qaytarib bo‘lmaydi, shoshilmang.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
