@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/22/la-liga-barselona-kambek-evaziga-vilyarrealni-maglub-etdi/",
-  "https://kun.uz/news/2026/11/22/ipoteka-bankning-qolgan-davlat-ulushini-otp-bankka-sotish-boyicha-kelishuvga-erishildi-61793",
-  "https://daryo.uz/2026/11/22/chempion-hikoyalari-mikel-merino-ogir-jarohati-olimdan-qutulib-qolgani-va-chempionlik-onlari-haqida/",
-  "https://kun.uz/news/2026/11/22/23-noyabrga-otar-kechasi-toshkentda-havo-sifati-yomonlashishi-mumkin-61795",
-  "https://kun.uz/news/2026/11/22/ozbekistonda-13-milliondan-ortiq-kochmas-mulkka-bolgan-huquq-davlat-royxatidan-otkazildi-61797",
-  "https://daryo.uz/2026/11/22/ekologiya-qomitasi-toshkentda-havo-sifati-yomonlashishidan-ogohlantirdi/",
   "https://daryo.uz/2026/11/22/javobsiz-xatlar-va-qongiroqlar-kim-chen-in-nega-tramp-bilan-gaplashishni-istamayapti/",
   "https://kun.uz/news/2026/11/22/soliq-qomitasi-keshbek-foydalanuvchilariga-ogohlantirish-bilan-chiqdi-61799",
   "https://daryo.uz/2026/11/22/bellingem-realda-oziga-xos-natija-qayd-etdi/",
@@ -1999,7 +1993,13 @@
   "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
   "https://kun.uz/news/2026/12/01/xitoy-boronlarni-kuzatish-uchun-410-metrli-minora-qurmoqda-62970",
   "https://daryo.uz/2026/12/01/roxa-laqabi-bilan-tanilgan-shaxs-aqshda-ushlanib-ozbekistonga-olib-kelindi/",
-  "https://daryo.uz/2026/12/01/villarreal-klubi-ozbekiston-u-17-jamoasi-azosiga-taklif-bilan-chiqdi-manba/"
+  "https://daryo.uz/2026/12/01/villarreal-klubi-ozbekiston-u-17-jamoasi-azosiga-taklif-bilan-chiqdi-manba/",
+  "https://kun.uz/news/2026/12/01/uch-oygacha-ish-haqi-tolanmaydigan-stajyorlik-tizimini-joriy-etish-taklif-qilinmoqda-62958",
+  "https://kun.uz/news/2026/12/01/ozgidromet-ozbekistonda-ob-havo-keskin-ozgarishidan-ogohlantirdi-62990",
+  "https://daryo.uz/2026/12/01/kim-chen-in-rafiqasi-bilan-maxsus-poyezdda-xitoyga-yol-oldi/",
+  "https://qalampir.uz/uz/news/andizhonda-bolalarga-zuravonlik-k-ilgan-markaz-mansabdorlariga-zhinoyat-ishi-ochildi-147289",
+  "https://qalampir.uz/uz/news/germaniyaga-sokhta-prava-bilan-kirmok-chi-bulgan-uzbekistonlik-ortga-k-aytarildi-147287",
+  "https://qalampir.uz/uz/news/k-or-yegadi-uzgidromet-tezkor-ogo%D2%B3lantirish-bilan-chik-di-147288"
  ],
  "seeded": [
   "Kun.uz",
@@ -3407,6 +3407,12 @@
    "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
    "at": "2026-12-01T11:16:49+05:00"
+  },
+  {
+   "message_id": 5076,
+   "title": "Uch oygacha ish haqi to‘lanmaydigan stajyorlik tizimini joriy etish taklif qilinmoqda",
+   "link": "https://kun.uz/news/2026/12/01/uch-oygacha-ish-haqi-tolanmaydigan-stajyorlik-tizimini-joriy-etish-taklif-qilinmoqda-62958",
+   "at": "2026-12-01T11:36:32+05:00"
   }
  ],
  "maxid": {
