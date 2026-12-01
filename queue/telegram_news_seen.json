@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/22/fide-magnus-karlsenning-total-chess-world-championship-turniridagi-xatti-harakatlarini-tekshiradi/",
-  "https://daryo.uz/2026/11/22/birinchi-sinflar-2027-2028-oquv-yilidan-yangi-alifboda-oqishi-kutilmoqda/",
   "https://qalampir.uz/uz/news/uzbekistonda-odamlarni-katta-pulga-ukhlatib-turkiyaga-k-ochgan-shakhs-k-ulga-tushdi-146763",
   "https://kun.uz/news/2026/11/22/ayrim-hududlarda-shamol-kuchayib-chang-tozon-kuzatilishi-mumkin-61764",
   "https://qalampir.uz/uz/news/koreya-ta-lim-vaziri-imti%D2%B3ondagi-mozharo-ortidan-iste-foga-chik-di-146764",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/ak-sh-karib-dengizida-narkotik-tashuvchi-k-ayik-ni-portlatib-yubordi-k-urbonlar-bor-147271",
   "https://kun.uz/news/2026/12/01/rossiya-kemasi-misr-sohillarida-dronlar-hujumidan-song-chokkan-bolishi-mumkin-62932",
   "https://daryo.uz/2026/12/01/mobiuz-12-yoshda-millionlab-abonentlar-mamlakatdagi-dastlabki-texnologiyalar-va-taraqqiyotning-yangi-bosqichi/",
-  "https://daryo.uz/2026/12/01/estoniya-rossiya-bilan-quruqlikdagi-chegaralarini-yopdi/"
+  "https://daryo.uz/2026/12/01/estoniya-rossiya-bilan-quruqlikdagi-chegaralarini-yopdi/",
+  "https://kun.uz/news/2026/12/01/shavkat-mirziyoev-qibraydagi-ikkita-muhim-ijtimoiy-loyiha-bilan-tanishdi-62938",
+  "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3371,6 +3371,12 @@
    "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayrim-fuqarolarga-pensiya-ikki-yil-oldin-tayinlanadi",
    "at": "2026-11-30T22:34:11+05:00"
+  },
+  {
+   "message_id": 5070,
+   "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
+   "at": "2026-12-01T09:16:20+05:00"
   }
  ],
  "maxid": {
