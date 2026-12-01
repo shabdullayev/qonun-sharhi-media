@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/22/liviyada-rossiyaning-merkuriy-harbiy-kemasi-portlatildi-video/",
-  "https://daryo.uz/2026/11/22/aqsh-emas-semizlik-eng-keng-tarqalgan-davlatlar-malum-boldi/",
-  "https://qalampir.uz/uz/news/dunedagi-katta-uyinlar-va-kichiklar-tak-diri-tramp-putin-va-si-szinpin-uchrashuvi-kiyevga-%D2%B3uzhum-%D2%B3amda-gazodagi-bolalar-146770",
   "https://kun.uz/news/2026/11/22/liviyada-rossiya-kemasi-portladi-61789",
   "https://kun.uz/news/2026/11/22/saida-mirziyoeva-aqshning-yirik-aviatashuvchi-kemasiga-chiqdi-suratlar-61791",
   "https://daryo.uz/2026/11/22/namanganda-aholi-uchun-moljallangan-suyultirilgan-gazni-noqonuniy-sotish-holatlari-aniqlandi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/01/suv-ayiqchasi-oqsili-opka-hujayralarining-dnksini-asradi-62962",
   "https://kun.uz/news/2026/12/01/qongirogingiz-biz-uchun-juda-muhim-uztelecom-qollab-quvvatlash-xizmatining-birinchi-liniyasini-ovozli-suniy-intellektga-topshirdi-62976",
   "https://daryo.uz/2026/12/01/32-yoshida-vafot-etgan-afsona-bryus-lining-olimi-nima-uchun-hanuz-bahslarga-sabab-bolmoqda/",
-  "https://qalampir.uz/uz/news/ak-shdagi-musobak-adan-keyin-25-yeshli-marafonchi-vafot-etdi-147285"
+  "https://qalampir.uz/uz/news/ak-shdagi-musobak-adan-keyin-25-yeshli-marafonchi-vafot-etdi-147285",
+  "https://kun.uz/news/2026/12/01/xalqaro-qidiruvdagi-roxa-aqshdan-ozbekistonga-olib-kelindi-62983",
+  "https://qalampir.uz/uz/news/rokha-lak-abli-khalk-aro-k-idiruvdagi-uzbekistonlik-ak-shda-ushlandi-147286",
+  "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -3395,6 +3395,18 @@
    "title": "Migrantning o‘zi kerak, oilasi kerakmasmi?",
    "link": "https://daryo.uz/2026/12/01/migrantning-ozi-kerak-oilasi-kerakmasmi/",
    "at": "2026-12-01T10:56:24+05:00"
+  },
+  {
+   "message_id": 5074,
+   "title": "Xalqaro qidiruvdagi «Roxa» AQShdan O‘zbekistonga olib kelindi",
+   "link": "https://kun.uz/news/2026/12/01/xalqaro-qidiruvdagi-roxa-aqshdan-ozbekistonga-olib-kelindi-62983",
+   "at": "2026-12-01T11:16:32+05:00"
+  },
+  {
+   "message_id": 5075,
+   "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
+   "at": "2026-12-01T11:16:49+05:00"
   }
  ],
  "maxid": {
