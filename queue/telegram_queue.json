@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-11-30T16:42:11+05:00",
+ "last_sent": "2026-12-01T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1226,10 +1226,13 @@
    "due": "2026-12-01T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6a3212b0d3580c0f50a485bae346c028c91c2ae3/videos/2026-12-01/1300_hayot_20261201_topilma_tg.mp4",
    "caption": "Telefon topib oldingizmi? 📱 O‘zingizga olib qolsangiz bo‘ladimi?\n\nYo‘q. Topilgan buyum egasiga darhol xabar berilib, qaytarilishi shart. Egasi noma’lum bo‘lsa — ichki ishlar organi, tegishli davlat organi yoki mahallaga xabar beriladi.\n✅ Qaytarsangiz — buyum qiymatining 20 foizigacha mukofot talab qilishga haqlisiz. Topilmani yashirsangiz, bu huquq yo‘qoladi.\n\n📚 Manba: Fuqarolik kodeksi, 192 va 194-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz topilmani qaytarganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #topilma #telefon #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-01T13:00:02+05:00",
+   "message_id": 5079,
+   "signed": true
   },
   {
    "id": "2026-12-01_hayot_20261201_ishhaqi",
