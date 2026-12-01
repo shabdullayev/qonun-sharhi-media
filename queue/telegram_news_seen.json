@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/nishon-tumaniga-yangi-%D2%B3okim-tayinlandi-146784",
-  "https://kun.uz/news/2026/11/23/har-qanday-vazifa-uchun-yangi-zavod-kabeli-ozbekiston-sanoati-uchun-flexicore-issiqqa-moyga-chidamli-va-galogensiz-echimlar-61843",
-  "https://kun.uz/news/2026/11/23/vengriya-ozbekistonlik-tibbiyot-xodimlarini-ishga-olmoqchi-61828",
-  "https://kun.uz/news/2026/11/23/kundalik-ichimliklarda-qancha-kofein-yashiringan-61832",
   "https://kun.uz/news/2026/11/23/meksika-kuchlari-eng-xavfli-narkobaronlardan-birini-qolga-oldi-operatsiya-qanday-otdi-61839",
   "https://daryo.uz/2026/11/23/ozbekistonlik-oila-deportatsiya-xavfi-sabab-niderlandiyadagi-cherkovda-ikki-yil-yashadi/",
   "https://kun.uz/news/2026/11/23/ozbekistonda-70-yoshdan-oshgan-218-nafar-erkak-uylandi-61834",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/162-bogchadagi-zuravonlik-%D2%B3olati-yuzasidan-sud-tibbiy-ekspertizasi-tayinlandi-147304",
   "https://daryo.uz/2026/12/01/gazetalarda-obid-asomov-menga-uylanganini-yozishgan-majburlikdan-oila-qurgan-va-mashhurlikni-18-yil-kutgan-huvaydo-jumayeva-43-yoshda/",
   "https://qalampir.uz/uz/news/gukesh-musobak-aga-butunlay-boshk-acha-%D2%B3olatda-k-aytadi-sindorov-147306",
-  "https://qalampir.uz/uz/news/25-yeshli-gandbolchi-avto%D2%B3alokatda-vafot-etdi-147305"
+  "https://qalampir.uz/uz/news/25-yeshli-gandbolchi-avto%D2%B3alokatda-vafot-etdi-147305",
+  "https://kun.uz/news/2026/12/01/suniy-intellekt-davrida-biznes-xavfsizligi-63015",
+  "https://kun.uz/news/2026/12/01/elektr-poezdidan-metro-va-avtobusga-bepul-otish-mumkin-boldi-63012",
+  "https://daryo.uz/2026/12/01/apex-insurance-polislari-endi-apple-wallet-va-google-walletda-aksiyada-byd-yuan-up-elektromobili-oynaladi/",
+  "https://daryo.uz/2026/12/01/aqshda-1945-yildan-beri-birinchi-marta-otish-orqali-qatl-etish-kechiktirildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3425,6 +3425,12 @@
    "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin",
    "at": "2026-12-01T12:27:19+05:00"
+  },
+  {
+   "message_id": 5080,
+   "title": "Elektr poyezdidan metro va avtobusga bepul o‘tish mumkin bo‘ldi",
+   "link": "https://kun.uz/news/2026/12/01/elektr-poezdidan-metro-va-avtobusga-bepul-otish-mumkin-boldi-63012",
+   "at": "2026-12-01T15:07:14+05:00"
   }
  ],
  "maxid": {
