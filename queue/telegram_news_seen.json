@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/23/tarixdagi-eng-yomon-sammit-turkiyadagi-iqlim-konferensiyasi-janjal-bilan-yakunlandi/",
-  "https://qalampir.uz/uz/news/yuk-ori-tezlikda-peshekhod-da-tukhtagan-damas-agdarilib-ketdi-video-146813",
-  "https://daryo.uz/2026/11/23/ukraina-rossiyaning-15-mln-dollarlik-pansir-s1-zenit-raketa-tizimini-yoqib-yubordi-video/",
   "https://daryo.uz/2026/11/23/namanganda-ishga-olish-uchun-pul-talab-qilgan-bogcha-direktori-ushlandi/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-iordaniyaga-zhunab-ketdi-146814",
   "https://daryo.uz/2026/11/23/turonbank-boshqaruv-raisi-bilan-bogliq-xabarlar-yuzasidan-rasmiy-bayonot-berdi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/toshkentda-77-davlat-vakillari-ishtirokida-khalk-aro-forum-utkazilmok-da-147319",
   "https://kun.uz/news/2026/12/01/estoniya-rossiya-bilan-chegarasini-yopdi-fotolar-63076",
   "https://qalampir.uz/uz/news/rossiya-ukrainaliklarning-56-mingdan-ortik-uyini-egasiz-deb-e-lon-k-ildi-147329",
-  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin"
+  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
+  "https://daryo.uz/2026/12/01/boks-boyicha-jahon-kubogida-barcha-finalchilar-aniq-boldi/",
+  "https://qalampir.uz/uz/news/balkhda-ayellarga-uz-ismlaridan-foydalanish-tak-ik-landi-147330",
+  "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3437,6 +3437,12 @@
    "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-01T19:48:24+05:00"
+  },
+  {
+   "message_id": 5082,
+   "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
+   "at": "2026-12-01T19:58:25+05:00"
   }
  ],
  "maxid": {
