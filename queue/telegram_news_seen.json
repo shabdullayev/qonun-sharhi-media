@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/mukhlislar-tashrifi-buyicha-dunening-eng-yetakchi-klublari-e-lon-k-ilindi-146812",
-  "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
-  "https://daryo.uz/2026/11/23/ozbekistonda-bu-hafta-havo-harorati-keskin-ozgarishi-mumkin/",
   "https://daryo.uz/2026/11/23/tarixdagi-eng-yomon-sammit-turkiyadagi-iqlim-konferensiyasi-janjal-bilan-yakunlandi/",
   "https://qalampir.uz/uz/news/yuk-ori-tezlikda-peshekhod-da-tukhtagan-damas-agdarilib-ketdi-video-146813",
   "https://daryo.uz/2026/11/23/ukraina-rossiyaning-15-mln-dollarlik-pansir-s1-zenit-raketa-tizimini-yoqib-yubordi-video/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/01/bmt-isroilni-livanda-tinch-aholini-qasddan-oldirganlikda-aybladi/",
   "https://daryo.uz/2026/12/01/ozbekistonda-iyul-oyidan-buyon-bolalarga-nisbatan-zoravonlik-boyicha-ishonch-telefoniga-1-2-mingdan-ortiq-murojaat-kelib-tushdi/",
   "https://daryo.uz/2026/12/01/byd-financedan-maxsus-taklif-sealion-7-atto-8-va-seal-6-modellarini-foizsiz-bolib-tolab-oling/",
-  "https://qalampir.uz/uz/news/toshkentda-77-davlat-vakillari-ishtirokida-khalk-aro-forum-utkazilmok-da-147319"
+  "https://qalampir.uz/uz/news/toshkentda-77-davlat-vakillari-ishtirokida-khalk-aro-forum-utkazilmok-da-147319",
+  "https://kun.uz/news/2026/12/01/estoniya-rossiya-bilan-chegarasini-yopdi-fotolar-63076",
+  "https://qalampir.uz/uz/news/rossiya-ukrainaliklarning-56-mingdan-ortik-uyini-egasiz-deb-e-lon-k-ildi-147329",
+  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -3431,6 +3431,12 @@
    "title": "Elektr poyezdidan metro va avtobusga bepul o‘tish mumkin bo‘ldi",
    "link": "https://kun.uz/news/2026/12/01/elektr-poezdidan-metro-va-avtobusga-bepul-otish-mumkin-boldi-63012",
    "at": "2026-12-01T15:07:14+05:00"
+  },
+  {
+   "message_id": 5081,
+   "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
+   "at": "2026-12-01T19:48:24+05:00"
   }
  ],
  "maxid": {
