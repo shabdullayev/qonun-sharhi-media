@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/23/pashinyan-armanistonning-yangi-konstitutsiya-loyihasidan-qorabogga-oid-havolani-olib-tashladi/",
-  "https://qalampir.uz/uz/news/isroil-armiyasida-uz-zhoniga-k-asd-k-ilish-%D2%B3olatlari-keskin-kupaydi-oav-146820",
   "https://kun.uz/news/2026/11/23/juda-issiq-hafta-61915",
   "https://qalampir.uz/uz/news/duening-uyiga-ugri-tushdi-146821",
   "https://qalampir.uz/uz/news/korruptsiya-uchun-sudlangan-shakhslarga-cheklovlar-zhoriy-etiladi-146822",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/k-ushtepa-deyarli-tayyer-markaziy-osiyeni-nima-kutmok-da-147253",
   "https://kun.uz/news/2026/12/01/nato-ukrainada-kamida-yana-yarim-yil-urush-bolishini-taxmin-qilmoqda-63091",
   "https://daryo.uz/2026/12/01/yer-ustiga-yarashgan-edik-ostiga-ham-yarashsak-kerak-usmon-azimning-songgi-suhbati-achchiq-haqiqatlari-va-umr-boyi-yozilgan-bitta-kitob/",
-  "https://qalampir.uz/uz/news/prezident-usmon-azimning-vafoti-munosabati-bilan-%D2%B3amdardlik-bildirdi-147335"
+  "https://qalampir.uz/uz/news/prezident-usmon-azimning-vafoti-munosabati-bilan-%D2%B3amdardlik-bildirdi-147335",
+  "https://daryo.uz/2026/12/01/prezident-usmon-azim-vafoti-munosabati-bilan-hamdardlik-bildirdi/",
+  "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3443,6 +3443,12 @@
    "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
    "at": "2026-12-01T19:58:25+05:00"
+  },
+  {
+   "message_id": 5084,
+   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
+   "at": "2026-12-01T22:29:10+05:00"
   }
  ],
  "maxid": {
