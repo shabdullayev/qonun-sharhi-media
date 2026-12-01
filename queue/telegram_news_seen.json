@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/22/al-qoida-va-ishidning-afrikadagi-yashirin-urushi-uning-oqibati-millionlab-odamlarga-tasir-qilishi-mumkin/",
-  "https://qalampir.uz/uz/news/tramp-yalta-konferentsiyasini-te%D2%B3ron-konferentsiyasi-bilan-adashtirib-yubordi-146771",
-  "https://qalampir.uz/uz/news/toshkentga-k-ozogistondan-chang-massalari-kirib-kelmok-da-146772",
-  "https://daryo.uz/2026/11/22/qozogistondan-toshkentga-chang-massalari-kirib-kelayotgani-kuzatilmoqda-ozgidromet/",
   "https://daryo.uz/2026/11/22/keshbek-bahonasida-firibgarlik-soliq-qomitasi-nomidan-ochilgan-50-ga-yaqin-soxta-telegram-kanal-va-botlar-aniqlandi/",
   "https://kun.uz/news/2026/11/22/firibgarlikda-gumonlanib-qidiruvda-bolgan-shaxs-turkiyada-qolga-olindi-61785",
   "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/dik-k-at-uzgidromet-9-ta-viloyat-a%D2%B3olisini-ogo%D2%B3lantirdi-2-147282",
   "https://qalampir.uz/uz/news/meksikada-kuchli-zilzila-sodir-buldi-147281",
   "https://qalampir.uz/uz/news/andizhonda-isuzu-4-ta-avtomobil-bilan-da%D2%B3shatli-yt%D2%B3-sodir-etdi-147280",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
+  "https://kun.uz/news/2026/12/01/ozbekistonning-9-viloyatida-sel-xavfi-elon-qilindi-62972",
+  "https://daryo.uz/2026/12/01/migrantning-ozi-kerak-oilasi-kerakmasmi/",
+  "https://qalampir.uz/uz/news/prezident-bugun-yangi-toshkentga-boradi-147284",
+  "https://qalampir.uz/uz/news/uzbekistonda-k-imorni-reklama-k-ilgan-80-ga-yak-in-sayt-bloklandi-147283"
  ],
  "seeded": [
   "Kun.uz",
@@ -3389,6 +3389,12 @@
    "title": "Утверждены новые тарифы на централизованное теплоснабжение",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
    "at": "2026-12-01T10:46:36+05:00"
+  },
+  {
+   "message_id": 5073,
+   "title": "Migrantning o‘zi kerak, oilasi kerakmasmi?",
+   "link": "https://daryo.uz/2026/12/01/migrantning-ozi-kerak-oilasi-kerakmasmi/",
+   "at": "2026-12-01T10:56:24+05:00"
   }
  ],
  "maxid": {
