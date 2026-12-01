@@ -2,7 +2,7 @@
  "rate": "+12%",
  "segments": [
   {
-   "text": "Jarima yozishdimi? Uni yarim narxda to‘lash mumkin, bilasizmi?",
+   "text": "Jarima yozishdimi? Uni yarim narxda to‘lash mumkin!",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Yo‘q. Qaror ustidan shikoyat qilinsa yoki xuddi shunday qoidabuzarlik bir yil ichida takrorlansa, chegirma yo‘q. Ayrim moddalar ham mustasno.",
+   "text": "Yo‘q. Qaror ustidan shikoyat qilinsa yoki xuddi shunday qoidabuzarlik bir yil ichida takrorlansa, chegirma yo‘q.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
