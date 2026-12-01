@@ -2,7 +2,7 @@
  "rate": "+12%",
  "segments": [
   {
-   "text": "Yaqiningizdan uy meros qoldimi? Uni qachon o‘z nomingizga rasmiylashtira olasiz?",
+   "text": "Yaqiningizdan uy meros qoldimi? Uni qachon rasmiylashtira olasiz?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bir ming bir yuz qirq yettinchi moddaga ko‘ra, istalgan vaqtda voz kechishingiz mumkin. Buning uchun meros ochilgan joydagi notariusga ariza beriladi. Lekin voz kechishni keyin qaytarib bo‘lmaydi, shoshilmang.",
+   "text": "Bir ming bir yuz qirq yettinchi moddaga ko‘ra, istalgan vaqtda voz kechish mumkin: meros ochilgan joydagi notariusga ariza beriladi. Lekin keyin qaytarib bo‘lmaydi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {

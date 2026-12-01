@@ -2,11 +2,11 @@
  "rate": "+12%",
  "segments": [
   {
-   "text": "Yangi olgan telefoningiz buzuq chiqdimi? Sotuvchi esa qaytarib olmayaptimi?",
+   "text": "Yangi telefoningiz buzuq chiqdimi? Sotuvchi qaytarib olmayaptimi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunning o‘n uchinchi moddasiga ko‘ra, tanlov sizda: tovarni almashtirish, bepul tuzatish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplashni talab qilishingiz mumkin.",
+   "text": "Iste’molchilar huquqlarini himoya qilish qonunining o‘n uchinchi moddasiga ko‘ra, tanlov sizda: tovarni almashtirish, bepul tuzatish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplash.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
