@@ -1,13 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-ertaga-iordaniyaga-boradi-146769",
-  "https://daryo.uz/2026/11/22/mashhur-filmlardagi-tomoshabin-etibor-qaratmagan-ammo-muhim-ahamiyatga-ega-qiziqarli-detallar/",
-  "https://daryo.uz/2026/11/22/britaniyalik-erkak-urush-tasirini-korsatish-uchun-hormuz-bogozida-suzdi/",
-  "https://kun.uz/news/2026/11/22/yangi-banknotlardagi-yozuvlar-lotin-yozuviga-asoslangan-ozbek-alifbosida-boladi-61771",
-  "https://daryo.uz/2026/11/22/pochettino-ikki-nafar-sobiq-shogirdini-manchester-yunaytedga-olib-kelmoqchi/",
-  "https://kun.uz/news/2026/11/22/toshkentda-yirik-miqdordagi-kriptoaktivlarni-ozlashtirgan-koll-markaz-fosh-etildi-61773",
-  "https://daryo.uz/2026/11/22/ozbekistonda-tadbirkorlarni-anonim-murojaatlar-asosida-tekshirish-taqiqlanadi/",
-  "https://daryo.uz/2026/11/22/olma-sirkasi-chindan-ham-ozishga-yordam-beradimi/",
   "https://daryo.uz/2026/11/22/bmt-iqlim-sammitida-yangi-kelishuv-loyihasi-elon-qilindi-unda-neft-gaz-va-komir-tilga-olinmagan/",
   "https://daryo.uz/2026/11/22/real-aplning-besh-nafar-futbolchisiga-qiziqish-bildirmoqda-mourinyoning-royxatidan-kimlar-joy-oldi/",
   "https://daryo.uz/2026/11/22/fargonada-qariyb-15-kilo-narkotik-bilan-qolga-olingan-shaxs-11-yilga-qamaldi/",
@@ -1999,7 +1991,15 @@
   "https://daryo.uz/2026/12/01/farengeyt-9-11-shakar-fri-solo-ekran-qarshisiga-mixlab-qoyadigan-7-ta-hujjatli-film/",
   "https://qalampir.uz/uz/news/dezire-due-operatsiya-k-ilindi-147275",
   "https://qalampir.uz/uz/news/mobiuz-12-yeshda-millionlab-abonentlar-dastlabki-tekhnologiyalar-va-yangi-bosk-ich-147269",
-  "https://kun.uz/news/2026/12/01/toshkentda-yuk-mashinasi-piyodani-urib-yubordi-62965"
+  "https://kun.uz/news/2026/12/01/toshkentda-yuk-mashinasi-piyodani-urib-yubordi-62965",
+  "https://kun.uz/news/2026/12/01/estoniya-rossiya-bilan-quruqlikdagi-barcha-chegara-otish-punktlarini-yopdi-62950",
+  "https://kun.uz/news/2026/12/01/amerikaliklar-juma-kuni-daqiqasiga-9-million-dollar-sarflashdi-62967",
+  "https://daryo.uz/2026/12/01/ozgidromet-3-kun-sel-xavfi-borligidan-ogohlantirdi/",
+  "https://daryo.uz/2026/12/01/germaniya-chegarasida-ozbekistonlik-erkak-soxta-prava-bilan-ushlandi/",
+  "https://qalampir.uz/uz/news/estoniya-rossiya-bilan-k-uruk-likdagi-chegaralarini-yepdi-147278",
+  "https://qalampir.uz/uz/news/meyvezer-sobik-menezherini-tayek-bilan-kaltaklaganlikda-ayblanmok-da-147277",
+  "https://qalampir.uz/uz/news/toshkentdagi-bogchada-bolaga-nisbatan-zuravonlik-sodir-etilgani-aytildi-video-147276",
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3377,6 +3377,12 @@
    "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
    "at": "2026-12-01T09:16:20+05:00"
+  },
+  {
+   "message_id": 5071,
+   "title": "Dekret puli qachon to‘lab beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
+   "at": "2026-12-01T10:26:36+05:00"
   }
  ],
  "maxid": {
