@@ -1240,6 +1240,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-02_hayot_20261202_jarima",
+   "due": "2026-12-02T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6707634e08ee5b460e7513c8b0f5ddf35cd2079b/videos/2026-12-02/0800_hayot_20261202_jarima_tg.mp4",
+   "caption": "Jarimani yarim narxda to‘lash mumkinligini bilasizmi? 🚗\n\nJarima solish to‘g‘risidagi qaror topshirilgan kundan boshlab 15 kun ichida jarimaning 50 foizini yoki 30 kun ichida 70 foizini ixtiyoriy to‘lasangiz, qolgan qismidan ozod qilinasiz.\nChegirma qo‘llanilmaydi: qaror ustidan shikoyat qilinsa, xuddi shunday huquqbuzarlik 1 yil ichida takrorlansa, shuningdek kodeksning 131, 132, 136, 140-moddalari va 211-moddasi 3-qismi bo‘yicha.\n✅ Muddatni o‘tkazib yubormang — qaror topshirilgan kundan sanang.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 332¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz jarimani chegirma bilan to‘laganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #jarima #haydovchi #chegirma",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-02_hayot_20261202_nosoztovar",
+   "due": "2026-12-02T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6707634e08ee5b460e7513c8b0f5ddf35cd2079b/videos/2026-12-02/1300_hayot_20261202_nosoztovar_tg.mp4",
+   "caption": "Yangi olgan tovaringiz buzuq chiqdimi? 📱\n\nNuqsonli tovar sotilgan bo‘lsa (nuqson xarid paytida aytilmagan bo‘lsa), o‘z xohishingizga ko‘ra birini talab qilishga haqlisiz: tovarni almashtirish, nuqsonni bepul bartaraf etish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplash.\nTalab kassa yoki tovar cheki yoxud xaridni tasdiqlovchi boshqa hujjat (dalil) asosida ko‘rib chiqiladi.\n✅ Sotuvchiga yozma talabnoma bering.\n\n📚 Manba: “Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun, 13-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga ham nosoz tovar sotishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #nosoztovar #xaridor",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-02_hayot_20261202_meros",
+   "due": "2026-12-02T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6707634e08ee5b460e7513c8b0f5ddf35cd2079b/videos/2026-12-02/2100_hayot_20261202_meros_tg.mp4",
+   "caption": "Meros qachon rasmiylashadi? 🏠\n\nMerosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan 6 oy o‘tgach beriladi.\nMerosni olishni istamasangiz — istalgan vaqtda voz kechish mumkin: meros ochilgan joydagi notariusga ariza beriladi. Lekin voz kechishni keyin bekor qilib yoki qaytarib olib bo‘lmaydi.\n✅ Hujjatlarni tayyorlab, notariusga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 1146 va 1147-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMeros bo‘yicha savolingiz bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #meros #notarius #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
