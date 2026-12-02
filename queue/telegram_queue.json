@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-02T13:00:02+05:00",
+ "last_sent": "2026-12-02T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1278,10 +1278,13 @@
    "due": "2026-12-02T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6707634e08ee5b460e7513c8b0f5ddf35cd2079b/videos/2026-12-02/2100_hayot_20261202_meros_tg.mp4",
    "caption": "Meros qachon rasmiylashadi? 🏠\n\nMerosga bo‘lgan huquq to‘g‘risidagi guvohnoma meros ochilgan kundan 6 oy o‘tgach beriladi.\nMerosni olishni istamasangiz — istalgan vaqtda voz kechish mumkin: meros ochilgan joydagi notariusga ariza beriladi. Lekin voz kechishni keyin bekor qilib yoki qaytarib olib bo‘lmaydi.\n✅ Hujjatlarni tayyorlab, notariusga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 1146 va 1147-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMeros bo‘yicha savolingiz bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #meros #notarius #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-02T21:00:02+05:00",
+   "message_id": 5104,
+   "signed": true
   },
   {
    "id": "2026-12-03_hayot_20261203_qarz",
