@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/23/bolaligida-shifokor-bolishni-orzu-qilgan-9-yoshida-kinoga-kirib-kelgan-dunyodagi-eng-kassabop-aktrisa-skarlett-yoxansson-42-yoshda/",
-  "https://daryo.uz/2026/11/23/estoniyada-haqiqiy-yakkashox-topildi/",
-  "https://qalampir.uz/uz/news/uzbekiston-zhchdagi-ilk-galabasini-k-ulga-kiritdi-146832",
-  "https://daryo.uz/2026/11/23/ozbekistonda-tadbirkorlar-uchun-elektr-va-gazga-15-foizlik-tolov-tartibiga-izoh-berildi/",
   "https://daryo.uz/2026/11/23/u-17-jahon-chempionati-ozbekiston-yamaykaga-hech-qanday-imkon-qoldirmadi/",
   "https://kun.uz/news/2026/11/23/ozbekistonning-millionlab-farzandlari-kelajagi-haqida-ham-oylashim-qaygurishim-kerak-prezident-nabirasiga-maktub-yolladi-61945",
   "https://daryo.uz/2026/11/23/fargonada-26-tup-daraxt-noqonuniy-kesilib-tabiatga-810-mln-somdan-ortiq-zarar-yetkazildi/",
@@ -1999,7 +1995,11 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
   "https://kun.uz/news/2026/12/02/samarqandda-imom-moturidiy-majmuasi-yangilanadi-63109",
   "https://qalampir.uz/uz/news/meksika-terma-zhamoasi-futbolchisi-zhch-doirasidagi-doping-testdan-uta-olmadi-147343",
-  "https://qalampir.uz/uz/news/aliyev-trampga-uning-surati-tushirilgan-gilam-sovga-k-ildi-video-147342"
+  "https://qalampir.uz/uz/news/aliyev-trampga-uning-surati-tushirilgan-gilam-sovga-k-ildi-video-147342",
+  "https://kun.uz/news/2026/12/02/marsdan-kelgan-uch-suratning-faqat-birida-meduza-korindi-63115",
+  "https://kun.uz/news/2026/12/02/ilhom-aliev-tramp-huzurida-eronni-tanqid-qildi-63131",
+  "https://daryo.uz/2026/12/02/bizni-qiyin-oyin-kutmoqda-lempard-manchester-yunaytedga-qarshi-oyin-oldidan-fikr-bildirdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta"
  ],
  "seeded": [
   "Kun.uz",
@@ -3455,6 +3455,12 @@
    "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
    "at": "2026-12-02T09:31:21+05:00"
+  },
+  {
+   "message_id": 5087,
+   "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
+   "at": "2026-12-02T09:51:31+05:00"
   }
  ],
  "maxid": {
