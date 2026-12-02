@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-02T08:00:01+05:00",
+ "last_sent": "2026-12-02T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1265,10 +1265,13 @@
    "due": "2026-12-02T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6707634e08ee5b460e7513c8b0f5ddf35cd2079b/videos/2026-12-02/1300_hayot_20261202_nosoztovar_tg.mp4",
    "caption": "Yangi olgan tovaringiz buzuq chiqdimi? 📱\n\nNuqsonli tovar sotilgan bo‘lsa (nuqson xarid paytida aytilmagan bo‘lsa), o‘z xohishingizga ko‘ra birini talab qilishga haqlisiz: tovarni almashtirish, nuqsonni bepul bartaraf etish, narxini kamaytirish yoki shartnomani bekor qilib, zararni qoplash.\nTalab kassa yoki tovar cheki yoxud xaridni tasdiqlovchi boshqa hujjat (dalil) asosida ko‘rib chiqiladi.\n✅ Sotuvchiga yozma talabnoma bering.\n\n📚 Manba: “Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun, 13-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga ham nosoz tovar sotishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #nosoztovar #xaridor",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-02T13:00:02+05:00",
+   "message_id": 5091,
+   "signed": true
   },
   {
    "id": "2026-12-02_hayot_20261202_meros",
