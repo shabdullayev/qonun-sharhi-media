@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/zarbdor-tumaniga-yangi-%D2%B3okim-tayinlandi-146834",
-  "https://daryo.uz/2026/11/23/tramp-huangning-nvidia-rahbarligiga-qaytishini-olqishladi-kompaniya-aksiyalari-esa-keskin-oshdi/",
-  "https://qalampir.uz/uz/news/yevropa-k-ishga-gaz-zakhiralarisiz-kirmok-da-narkhlar-keskin-oshdi-146835",
-  "https://kun.uz/news/2026/11/23/elit-ochl-neftchi-yulduzlarga-boy-al-hiloldan-ochko-oldi-61948",
-  "https://daryo.uz/2026/11/23/elit-ochl-neftchi-fargonada-al-hilol-bilan-durang-oynadi/",
-  "https://qalampir.uz/uz/news/neftchi-al-%D2%B3ilol-bilan-durang-uynadi-146836",
   "https://daryo.uz/2026/11/23/bel-ogrigi-oyoqlargacha-tarqalsa-uvishish-va-kuchsizlik-kuzatilsa-bu-grija-belgisi-bolishi-mumkin-vertebrolog-rasuljon-rahimov-bilan-suhbat-video/",
   "https://daryo.uz/2026/11/23/aqsh-ormon-xizmati-qor-odamiga-oid-arxiv-hujjatlarini-elon-qildi/",
   "https://daryo.uz/2026/11/23/dunyoda-eng-kop-oltin-valyuta-zaxirasiga-ega-davlatlar-reytingi-elon-qilindi/",
@@ -1999,7 +1993,13 @@
   "https://daryo.uz/2026/12/02/yevrokomissiya-yana-bir-davlatni-shengen-hududiga-qabul-qilishni-tavsiya-etdi/",
   "https://daryo.uz/2026/12/02/metroga-28-ta-yangi-vagon-keltiriladi-yerustidagi-bekatlarga-qoshimcha-liftlar-ornatiladi/",
   "https://qalampir.uz/uz/news/sirdareda-cobalt-yuk-mashinasiga-borib-urildi-k-ubron-bor-147344",
-  "https://qalampir.uz/uz/news/kia-sonet-dekabr-oyining-okhirigacha-makhsus-yangi-yil-narkhida-147317"
+  "https://qalampir.uz/uz/news/kia-sonet-dekabr-oyining-okhirigacha-makhsus-yangi-yil-narkhida-147317",
+  "https://kun.uz/news/2026/12/02/aqsh-ukrainadagi-urushning-boshqa-mintaqalarga-yoyilishidan-xavotirda-63140",
+  "https://qalampir.uz/uz/news/flik-chempionlik-bonusini-barselona-khodimlariga-ulashdi-147347",
+  "https://qalampir.uz/uz/news/zha%D2%B3on-kubogida-uzbekistonning-13-nafar-bokschisi-finalga-yul-oldi-147346",
+  "https://qalampir.uz/uz/news/nok-onuniy-kino-kurganlar-zhazolanishi-mumkin-k-ozogistonda-147348",
+  "https://qalampir.uz/uz/news/andizhonda-khonadonida-k-imorkhona-tashkil-etgan-shakhs-ushlandi-video-147345",
+  "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3461,6 +3461,12 @@
    "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
    "at": "2026-12-02T09:51:31+05:00"
+  },
+  {
+   "message_id": 5088,
+   "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
+   "at": "2026-12-02T10:11:34+05:00"
   }
  ],
  "maxid": {
