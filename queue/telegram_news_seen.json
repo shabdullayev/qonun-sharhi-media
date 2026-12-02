@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/gollivud-yulduzi-uill-smitning-kaliforniyadagi-hashamatli-uyida-yongin-sodir-boldi/",
-  "https://qalampir.uz/uz/news/sindorov-eng-kup-daromad-topgan-shakhmatchilar-uchligiga-kirdi-146881",
-  "https://kun.uz/news/2026/11/24/toshkent-istanbul-reysi-ob-havo-tufayli-anqaraga-qondi-62051",
-  "https://daryo.uz/2026/11/24/fayzullayev-qachon-maydonga-qaytishi-malum-boldi/",
   "https://qalampir.uz/uz/news/mastercard-smartfon-ork-ali-tulash-uchun-iphone-18-pro-va-macbook-air-uynaydi-146828",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
   "https://daryo.uz/2026/11/24/rossiya-oav-ukraina-merkuriy-kemasini-choktirganini-yoritmadi/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/02/nvidia-rahbari-kongressda-elis-huang-bilan-munosabatlari-yuzasidan-tushuntirish-berdi-63236",
   "https://kun.uz/news/2026/12/02/radarga-tushuvchilarning-kamayishi-va-sirdaryo-viloyatiga-yangi-nom-mahalliy-dayjest-63234",
   "https://daryo.uz/2026/12/02/toshkent-viloyatidagi-37-ta-issiqxonadan-faqat-bittasida-filtr-ishlayotgani-malum-boldi/",
-  "https://qalampir.uz/uz/news/toshkentda-%D2%B3avoni-ifloslantirgan-35-nafar-%D2%B3uk-uk-buzar-zhazolandi-bitta-issik-khona-yepildi-147393"
+  "https://qalampir.uz/uz/news/toshkentda-%D2%B3avoni-ifloslantirgan-35-nafar-%D2%B3uk-uk-buzar-zhazolandi-bitta-issik-khona-yepildi-147393",
+  "https://daryo.uz/2026/12/02/kundalik-xaridlardan-dunyo-boylab-sayohatlargacha-humo-ozining-keng-kolamli-humo-bilan-qishki-poyga-nomli-aksiyasini-boshladi/",
+  "https://daryo.uz/2026/12/02/ozbekiston-47-orinda-cies-kelajakdagi-eng-yaxshi-terma-jamoalar-reytingini-tuzdi/",
+  "https://daryo.uz/2026/12/02/ohangaronda-240-mln-dollarlik-chiqindilarni-qayta-ishlash-zavodi-qurilmoqda/",
+  "https://daryo.uz/2026/12/02/12-dollarlik-aksiyani-850-ming-dollarga-aylantirgan-odam-uorren-baffett-qanday-qilib-milliarderga-aylangan/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3527,6 +3527,12 @@
    "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dela_o_neplatejesposobnosti_uhodyat_v_onlayn_chto_izmenitsya_s_1_dekabrya",
    "at": "2026-12-02T19:03:46+05:00"
+  },
+  {
+   "message_id": 5100,
+   "title": "Ohangaronda 240 mln dollarlik chiqindilarni qayta ishlash zavodi qurilmoqda",
+   "link": "https://daryo.uz/2026/12/02/ohangaronda-240-mln-dollarlik-chiqindilarni-qayta-ishlash-zavodi-qurilmoqda/",
+   "at": "2026-12-02T19:33:26+05:00"
   }
  ],
  "maxid": {
