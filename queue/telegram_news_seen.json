@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/prezident-bortini-iordaniyada-k-iruvchi-samoletlar-k-urik-lab-bordi-146842",
-  "https://daryo.uz/2026/11/23/dunyo-boylab-yoshlar-oilali-bolishni-istaydi-lekin-qurbi-yetmaydi-bmt/",
-  "https://daryo.uz/2026/11/23/maosh-2500-yevrogacha-ozbekistonlik-hamshiralarga-germaniyada-ish-taklif-etildi/",
-  "https://daryo.uz/2026/11/23/psj-xulian-alvaresni-sotib-olishi-mumkin-oav/",
-  "https://daryo.uz/2026/11/23/daniya-maktablarida-mobil-telefonlardan-foydalanish-taqiqlanadi/",
   "https://daryo.uz/2026/11/23/yevropa-ittifoqi-rossiyaga-qarshi-yangi-sanksiyalar-tayyorladi-asosiy-cheklovlar/",
   "https://daryo.uz/2026/11/23/istanbulda-galatasaroy-aston-villa-bahsi-otadigan-arena-yaqinida-sher-aniqlangan-daily-mail/",
   "https://daryo.uz/2026/11/23/namangandagi-maktabda-janjal-oqituvchi-oyligining-30-foizi-miqdorida-jarimaga-tortildi/",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/02/ozbekiston-importi-eksportdan-154-mlrd-dollarga-oshdi-63142",
   "https://kun.uz/news/2026/12/02/ozbekistonda-reit-fondi-tashkil-etilib-ipoga-chiqariladi-63152",
   "https://qalampir.uz/uz/news/toshkentda-%D2%B3avo-sifati-k-achon-yakhshilanishi-aytildi-147354",
-  "https://qalampir.uz/uz/news/khitoyning-kosmik-k-urol-sinovi-ak-shda-zhiddiy-khavotir-uygotdi-147353"
+  "https://qalampir.uz/uz/news/khitoyning-kosmik-k-urol-sinovi-ak-shda-zhiddiy-khavotir-uygotdi-147353",
+  "https://kun.uz/news/2026/12/02/xitoy-raketasi-ilk-bor-dengizdan-fazoga-kotarildi-63145",
+  "https://kun.uz/news/2026/12/02/kia-sonet-dekabr-oyining-oxirigacha-maxsus-yangi-yil-narxida-63127",
+  "https://daryo.uz/2026/12/02/suv-ichsam-ham-qusardim-aktrisa-nigina-jabborova-ozdiruvchi-kokteyl-sabab-sogligida-jiddiy-muammolar-yuzaga-kelgani-haqida-video/",
+  "https://daryo.uz/2026/12/02/ozbekistonda-loyihadan-ortiqcha-qavat-qurish-muammosi-senatda-kotarildi/",
+  "https://qalampir.uz/uz/news/rasman-keldiyerova-uta-ab-e-bilan-bir-turnirida-k-atnashadi-147355"
  ],
  "seeded": [
   "Kun.uz",
@@ -3467,6 +3467,12 @@
    "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
    "at": "2026-12-02T10:11:34+05:00"
+  },
+  {
+   "message_id": 5089,
+   "title": "O‘zbekistonda loyihadan ortiqcha qavat qurish muammosi Senatda ko‘tarildi",
+   "link": "https://daryo.uz/2026/12/02/ozbekistonda-loyihadan-ortiqcha-qavat-qurish-muammosi-senatda-kotarildi/",
+   "at": "2026-12-02T11:11:31+05:00"
   }
  ],
  "maxid": {
