@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/ramzan-qodirovning-ogli-serbiya-fuqaroligini-olish-uchun-familiyasini-ozgartirdi/",
-  "https://daryo.uz/2026/11/24/birinchi-qismidanoq-ekran-qarshisiga-mixlab-qoyadigan-turk-komediyalari/",
   "https://qalampir.uz/uz/news/duneda-nechta-yadroviy-kallak-bor-146889",
   "https://daryo.uz/2026/11/24/aqsh-rahbari-va-vitse-prezidenti-jensen-huangni-nvidiaga-qaytarish-uchun-48-soat-kurashdi/",
   "https://kun.uz/news/2026/11/24/biznes-hurmatdan-boshlanadi-farrux-zokirov-tbc-bank-podkastida-avlodlarni-birlashtiruvchi-qadriyatlar-haqida-62053",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/02/superkompyuter-manchester-yunaytedning-apldan-tushib-ketish-ehtimolini-baholadi/",
   "https://daryo.uz/2026/12/02/baxila-boyicha-xizmat-tekshiruvidan-song-boston-tumani-hokimiga-hayfsan-berildi/",
   "https://qalampir.uz/uz/news/andizhonda-buvi-va-nabiraning-ulimiga-sabab-bulgan-%D2%B3aydovchiga-%D2%B3ukm-uk-ildi-147404",
-  "https://qalampir.uz/uz/news/162-bogchadagi-zuravonlik-ortidan-4-kishi-ishdan-%D2%B3aydaldi-147405"
+  "https://qalampir.uz/uz/news/162-bogchadagi-zuravonlik-ortidan-4-kishi-ishdan-%D2%B3aydaldi-147405",
+  "https://daryo.uz/2026/12/02/ozbekistonda-qiymati-50-mln-dollardan-ortiq-bolgan-har-bir-investitsiya-loyihasiga-yagona-masul-biriktiriladi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry"
  ],
  "seeded": [
   "Kun.uz",
@@ -3563,6 +3563,12 @@
    "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
    "at": "2026-12-02T21:24:10+05:00"
+  },
+  {
+   "message_id": 5107,
+   "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
+   "at": "2026-12-02T22:04:08+05:00"
   }
  ],
  "maxid": {
