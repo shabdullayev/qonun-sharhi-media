@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uill-smitning-42-mln-dollarlik-uyida-yengin-sodir-buldi-146847",
-  "https://kun.uz/news/2026/11/24/britaniya-ozbekistondan-yangi-mavsumiy-ishchilarni-saralashga-tayyorlanmoqda-61966",
-  "https://qalampir.uz/uz/news/andizhonda-tabletka-savdogari-k-ulga-tushdi-146848",
-  "https://kun.uz/news/2026/11/24/chexiyada-ozbekistonlik-tinchlik-volontyorlari-guruhi-tuzildi-61970",
-  "https://kun.uz/news/2026/11/24/sabah-mojizasi-muallifi-teleoyin-golibligidan-echl-guruh-bosqichigacha-yol-61977",
-  "https://kun.uz/news/2026/11/24/germaniya-ukraina-dronlarini-ishlab-chiqarishni-boshlaydi-61968",
   "https://qalampir.uz/uz/news/fargonada-uy-izharasi-ba%D2%B3onasida-fuk-arolardan-pul-undirgan-uchlik-ushlandi-146850",
   "https://qalampir.uz/uz/news/pakhtakor-zhiddada-al-itti%D2%B3od-ga-maglub-buldi-146849",
   "https://daryo.uz/2026/11/24/xitoylik-amaldor-150-ming-dollar-evaziga-davlat-sirlarini-xorijga-sotdi/",
@@ -1999,7 +1993,13 @@
   "https://qalampir.uz/uz/news/%D2%B3isoblagichga-mu%D2%B3r-k-uymaslik-uchun-400-olgan-elektrik-ushlandi-147360",
   "https://qalampir.uz/uz/news/ertaga-uzbekistonning-k-aysi-%D2%B3ududlarida-k-or-yegishi-aytildi-4-147359",
   "https://kun.uz/news/2026/12/02/asteroiddagi-quyosh-tutilishi-yaqindan-tasvirga-olindi-63163",
-  "https://daryo.uz/2026/12/02/toshkentda-fuqarolik-jamiyati-haftaligi-start-oldi/"
+  "https://daryo.uz/2026/12/02/toshkentda-fuqarolik-jamiyati-haftaligi-start-oldi/",
+  "https://kun.uz/news/2026/12/02/xitoy-qiruvchisining-ikkinchi-uchuvchisi-dronlar-harakatini-muvofiqlashtirishi-mumkin-63165",
+  "https://daryo.uz/2026/12/02/timur-alixonov-rafiqasi-farida-marimova-bilan-ajrashayotgani-haqidagi-mish-mishlarga-munosabat-bildirdi/",
+  "https://daryo.uz/2026/12/02/uefa-barselonani-jarimaga-tortdi-3/",
+  "https://qalampir.uz/uz/news/byd-bilan-tuk-nashgan-avtobus-yul-chetidagi-uyga-borib-urildi-video-147362",
+  "https://qalampir.uz/uz/news/senatda-loyi%D2%B3adan-ortik-cha-k-avat-k-urish-masalasi-kutarildi-147363",
+  "https://qalampir.uz/uz/news/neymar-pszhdan-ketishiga-sabab-bulgan-omillarni-ochik-ladi-147361"
  ],
  "seeded": [
   "Kun.uz",
@@ -3473,6 +3473,12 @@
    "title": "O‘zbekistonda loyihadan ortiqcha qavat qurish muammosi Senatda ko‘tarildi",
    "link": "https://daryo.uz/2026/12/02/ozbekistonda-loyihadan-ortiqcha-qavat-qurish-muammosi-senatda-kotarildi/",
    "at": "2026-12-02T11:11:31+05:00"
+  },
+  {
+   "message_id": 5090,
+   "title": "Senatda loyihadan ortiqcha qavat qurish masalasi ko‘tarildi",
+   "link": "https://qalampir.uz/uz/news/senatda-loyi%D2%B3adan-ortik-cha-k-avat-k-urish-masalasi-kutarildi-147363",
+   "at": "2026-12-02T12:11:59+05:00"
   }
  ],
  "maxid": {
