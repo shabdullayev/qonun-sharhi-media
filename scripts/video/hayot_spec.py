@@ -240,4 +240,116 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #meros #notarius #fuqarolikkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261203_qarz",
+        "date": "2026-12-03", "slot": "0800",
+        "palette": "lavender",
+        "hook": "Qarzingizni\nqaytarmayaptimi?",
+        "topic": "QARZ",
+        "law": "Fuqarolik kodeksi, 733 va 735-moddalar",
+        "law_short": "Fuqarolik kodeksi 733, 735-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Tanishingizga qarz berdingiz, endi qaytarmayaptimi? Tilxat olganmisiz?",
+             "sub": "Tanishingizga qarz berdingiz, endi qaytarmayaptimi? Tilxat olganmisiz?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining yetti yuz o‘ttiz uchinchi moddasiga ko‘ra, qarz bazaviy hisoblash miqdorining o‘n baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. Qarz oluvchining tilxati ham yozma shartnoma hisoblanadi.",
+             "sub": "FK 733-modda: qarz BHMning 10 baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. Qarz oluvchining tilxati ham yozma shartnoma hisoblanadi.",
+             "card": {"pill": "Fuqarolik kodeksi · 733-modda", "steps": ["Qarz 10 BHMdan oshsa — yozma shakl shart", "Tilxat ham yozma shartnoma hisoblanadi"]}},
+            {"who": "qiz",
+             "tts": "Muddat kelishilmagan bo‘lsa-chi?",
+             "sub": "Muddat kelishilmagan bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Yetti yuz o‘ttiz beshinchi moddaga ko‘ra, siz talab qilgan kundan boshlab o‘ttiz kun ichida qaytarishi kerak. Qaytarmasa, tilxat bilan sudga murojaat qiling.",
+             "sub": "FK 735-modda: siz talab qilgan kundan boshlab 30 kun ichida qaytarishi kerak. Qaytarmasa — tilxat bilan sudga murojaat qiling.",
+             "card": {"pill": "Fuqarolik kodeksi · 735-modda", "big": "30 kun", "note": "talab qilingan kundan boshlab — muddat belgilanmagan bo‘lsa"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qarz beradigan do‘stingizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va qarz beradigan do‘stingizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Qarz berdingiz, endi qaytarmayaptimi? 💰\n\n"
+            "Fuqarolar o‘rtasidagi qarz summasi bazaviy hisoblash miqdorining 10 baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. "
+            "Qarz oluvchining tilxati bo‘lsa, shartnoma yozma shaklda tuzilgan hisoblanadi.\n"
+            "Qaytarish muddati belgilanmagan bo‘lsa — qarz siz talab qilgan kundan boshlab 30 kun ichida qaytarilishi kerak.\n"
+            "✅ Qarz berganda tilxat oling; qaytarilmasa — tilxat bilan sudga murojaat qiling.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 733 va 735-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz qarz berganda tilxat olasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #qarz #tilxat #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261203_haqorat",
+        "date": "2026-12-03", "slot": "1300",
+        "palette": "peach",
+        "hook": "Sizni haqorat\nqilishdimi?",
+        "topic": "HAQORAT",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 40 va 41-moddalar",
+        "law_short": "MJtK 40, 41-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kimdir sizni ko‘pchilik oldida haqorat qildimi? Buning uchun jarima borligini bilasizmi?",
+             "sub": "Kimdir sizni ko‘pchilik oldida haqorat qildimi? Buning uchun jarima borligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning qirq birinchi moddasiga ko‘ra, haqorat, ya’ni shaxsning sha’ni va qadr-qimmatini qasddan kamsitish uchun bazaviy hisoblash miqdorining yigirma baravaridan qirq baravarigacha jarima solinadi.",
+             "sub": "MJtK 41-modda: haqorat, ya’ni shaxsning sha’ni va qadr-qimmatini qasddan kamsitish uchun — BHMning 20 baravaridan 40 baravarigacha jarima.",
+             "card": {"pill": "MJtK · 41-modda · Haqorat", "big": "20–40", "note": "BHM baravarida jarima"}},
+            {"who": "qiz",
+             "tts": "Bila turib yolg‘on gap tarqatsa-chi?",
+             "sub": "Bila turib yolg‘on gap tarqatsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bu tuhmat. Qirqinchi moddaga ko‘ra, jarima yigirma baravardan oltmish baravargacha. Dalillarni, masalan guvohlar yoki yozishmalarni saqlab, ichki ishlar organiga murojaat qiling.",
+             "sub": "Bu — tuhmat. MJtK 40-modda: jarima 20 baravardan 60 baravargacha. Dalillarni (guvohlar, yozishmalar) saqlab, ichki ishlar organiga murojaat qiling.",
+             "card": {"pill": "MJtK · 40 va 41-moddalar", "rows": [["Haqorat", "20–40"], ["Tuhmat", "20–60"]], "note": "BHM baravarida jarima"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Sizni haqorat qilishdimi? 😠 Buning uchun jarima bor!\n\n"
+            "Haqorat — shaxsning sha’ni va qadr-qimmatini qasddan kamsitish: bazaviy hisoblash miqdorining 20 baravaridan 40 baravarigacha jarima.\n"
+            "Tuhmat — bila turib yolg‘on, sharmanda qiluvchi uydirmalarni tarqatish: 20 baravardan 60 baravargacha jarima.\n"
+            "✅ Dalillarni (guvohlar, yozishmalar) saqlang va ichki ishlar organiga murojaat qiling.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 40 va 41-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #haqorat #tuhmat #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261203_ajrashish",
+        "date": "2026-12-03", "slot": "2100",
+        "palette": "mint",
+        "hook": "Xotin homilador —\ner ajrasha oladimi?",
+        "topic": "AJRASHISH",
+        "law": "Oila kodeksi, 39 va 40-moddalar",
+        "law_short": "Oila kodeksi 39, 40-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Xotini homilador yoki bolasi endi tug‘ilgan. Er ajrashish uchun sudga ariza bera oladimi?",
+             "sub": "Xotini homilador yoki bolasi endi tug‘ilgan. Er ajrashish uchun sudga ariza bera oladimi?"},
+            {"who": "yigit",
+             "tts": "Oila kodeksining o‘ttiz to‘qqizinchi moddasiga ko‘ra, xotinining homiladorlik vaqtida va bola tug‘ilganidan keyin bir yil mobaynida er xotinining roziligisiz nikohdan ajratish to‘g‘risida ish qo‘zg‘atishga haqli emas.",
+             "sub": "Oila kodeksi 39-modda: xotinining homiladorlik vaqtida va bola tug‘ilganidan keyin 1 yil mobaynida er xotinining roziligisiz ajrashish to‘g‘risida ish qo‘zg‘atishga haqli emas.",
+             "card": {"pill": "Oila kodeksi · 39-modda", "steps": ["Homiladorlik vaqtida", "Bola tug‘ilgach — 1 yil mobaynida", "Xotinning roziligisiz — mumkin emas"]}},
+            {"who": "qiz",
+             "tts": "Xotin o‘zi ariza bersa-chi?",
+             "sub": "Xotin o‘zi ariza bersa-chi?"},
+            {"who": "yigit",
+             "tts": "Bu cheklov faqat erga tegishli. Qirqinchi moddaga ko‘ra esa sud er-xotinga yarashish uchun olti oygacha muhlat berishi mumkin. Ariza berishdan oldin shu muddatlarni hisobga oling.",
+             "sub": "Bu cheklov faqat erga tegishli. 40-modda: sud er-xotinga yarashish uchun 6 oygacha muhlat berishi mumkin. Ariza berishdan oldin shu muddatlarni hisobga oling.",
+             "card": {"pill": "Oila kodeksi · 40-modda", "big": "6 oy", "note": "gacha — yarashish uchun muhlat (sud tayinlashi mumkin)"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Xotin homilador — er ajrasha oladimi? 🤰\n\n"
+            "Xotinining homiladorlik vaqtida va bola tug‘ilganidan keyin 1 yil mobaynida er xotinining roziligisiz nikohdan ajratish to‘g‘risida ish qo‘zg‘atishga haqli emas.\n"
+            "Bu cheklov faqat erga tegishli. Sud er-xotinga yarashish uchun 6 oygacha muhlat tayinlashi mumkin.\n"
+            "✅ Ariza berishdan oldin shu muddatlarni hisobga oling.\n\n"
+            "📚 Manba: Oila kodeksi, 39 va 40-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Bu qoida haqida bilarmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #ajrashish #oilakodeksi #oila"
+        ),
+    },
 ]
