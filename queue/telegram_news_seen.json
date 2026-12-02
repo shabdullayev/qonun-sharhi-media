@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
-  "https://daryo.uz/2026/11/24/sen-ilk-bor-gapirganingda-yoningda-emasdim-daryo-xodimlari-farzandlariga-maktub-yozdi/",
   "https://qalampir.uz/uz/news/iordaniyada-shavkat-mirziyeevni-tantanali-kutib-olish-marosimi-utkazildi-146886",
   "https://kun.uz/news/2026/11/24/kreml-yashirgan-raqam-ukrainadagi-urushda-yarim-million-rossiyalik-askar-halok-bolgan-62057",
   "https://kun.uz/news/2026/11/24/sindarov-katta-kurashga-kirishdi-uning-nomi-kasparov-karpov-va-karlson-bilan-bir-qatorda-tilga-olinishi-mumkin-62058",
@@ -1999,7 +1997,9 @@
   "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
   "https://daryo.uz/2026/12/02/toshkentdagi-bogchada-uch-yoshli-qizchaga-zoravonlik-qilingani-ortidan-tort-nafar-xodim-ishdan-boshatildi/",
   "https://qalampir.uz/uz/news/bustonda-ba%D2%B3ila-ishi-%D2%B3okima-opaga-%D2%B3ayfsan-berildi-147402",
-  "https://daryo.uz/2026/12/02/ozbekistonda-chet-el-fuqarolari-va-fuqaroligi-bolmagan-shaxslarni-turgan-joyi-boyicha-royxatdan-otkazish-tartibi-belgilandi/"
+  "https://daryo.uz/2026/12/02/ozbekistonda-chet-el-fuqarolari-va-fuqaroligi-bolmagan-shaxslarni-turgan-joyi-boyicha-royxatdan-otkazish-tartibi-belgilandi/",
+  "https://kun.uz/news/2026/12/02/rossiya-kiev-markaziga-dronlar-bilan-zarba-berdi-63240",
+  "https://daryo.uz/2026/12/02/ozbekiston-respublikasi-prezidenti-shavkat-mirziyoyevning-iordaniyaga-davlat-tashrifi-arafasida-oz-nabirasiga-yollagan-maktubini-oqib/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3551,6 +3551,12 @@
    "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
    "at": "2026-12-02T20:43:58+05:00"
+  },
+  {
+   "message_id": 5105,
+   "title": "“Farzandlarimiz baxti uchun faqat ezgu niyat bildirish yetarli emas” — senatorlar prezidentning nabirasiga yozgan maktub",
+   "link": "https://daryo.uz/2026/12/02/ozbekiston-respublikasi-prezidenti-shavkat-mirziyoyevning-iordaniyaga-davlat-tashrifi-arafasida-oz-nabirasiga-yollagan-maktubini-oqib/",
+   "at": "2026-12-02T21:13:46+05:00"
   }
  ],
  "maxid": {
