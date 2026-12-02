@@ -1,12 +1,12 @@
 {
- "rate": "+12%",
+ "rate": "+15%",
  "segments": [
   {
-   "text": "Tanishingizga qarz berdingiz, endi qaytarmayaptimi? Tilxat olganmisiz?",
+   "text": "Qarz berdingiz, endi qaytarmayaptimi? Tilxat olganmisiz?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Fuqarolik kodeksining yetti yuz o‘ttiz uchinchi moddasiga ko‘ra, qarz bazaviy hisoblash miqdorining o‘n baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. Qarz oluvchining tilxati ham yozma shartnoma hisoblanadi.",
+   "text": "Fuqarolik kodeksining yetti yuz o‘ttiz uchinchi moddasiga ko‘ra, qarz bazaviy hisoblash miqdorining o‘n baravaridan oshsa, yozma shartnoma shart. Tilxat ham yozma shartnoma hisoblanadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -18,7 +18,7 @@
    "voice": "uz-UZ-SardorNeural"
   },
   {
-   "text": "Saqlab qo‘ying va qarz beradigan do‘stingizga yuboring. Qonun sharhi.",
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
    "voice": "uz-UZ-MadinaNeural"
   }
  ]

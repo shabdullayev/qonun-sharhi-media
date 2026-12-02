@@ -1,8 +1,8 @@
 {
- "rate": "+12%",
+ "rate": "+15%",
  "segments": [
   {
-   "text": "Xotini homilador yoki bolasi endi tug‘ilgan. Er ajrashish uchun sudga ariza bera oladimi?",
+   "text": "Xotini homilador. Er ajrashish uchun sudga ariza bera oladimi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bu cheklov faqat erga tegishli. Qirqinchi moddaga ko‘ra esa sud er-xotinga yarashish uchun olti oygacha muhlat berishi mumkin. Ariza berishdan oldin shu muddatlarni hisobga oling.",
+   "text": "Bu cheklov faqat erga tegishli. Qirqinchi moddaga ko‘ra, sud yarashish uchun olti oygacha muhlat berishi mumkin. Ariza berishdan oldin shuni hisobga oling.",
    "voice": "uz-UZ-SardorNeural"
   },
   {

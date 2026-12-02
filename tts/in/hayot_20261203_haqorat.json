@@ -1,12 +1,12 @@
 {
- "rate": "+12%",
+ "rate": "+15%",
  "segments": [
   {
-   "text": "Kimdir sizni ko‘pchilik oldida haqorat qildimi? Buning uchun jarima borligini bilasizmi?",
+   "text": "Sizni ko‘pchilik oldida haqorat qilishdimi? Buning uchun jarima bor.",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning qirq birinchi moddasiga ko‘ra, haqorat, ya’ni shaxsning sha’ni va qadr-qimmatini qasddan kamsitish uchun bazaviy hisoblash miqdorining yigirma baravaridan qirq baravarigacha jarima solinadi.",
+   "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning qirq birinchi moddasiga ko‘ra, haqorat uchun bazaviy hisoblash miqdorining yigirma baravaridan qirq baravarigacha jarima solinadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bu tuhmat. Qirqinchi moddaga ko‘ra, jarima yigirma baravardan oltmish baravargacha. Dalillarni, masalan guvohlar yoki yozishmalarni saqlab, ichki ishlar organiga murojaat qiling.",
+   "text": "Bu tuhmat. Qirqinchi moddaga ko‘ra, jarima yigirma baravardan oltmish baravargacha. Dalillarni saqlab, ichki ishlar organiga murojaat qiling.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
