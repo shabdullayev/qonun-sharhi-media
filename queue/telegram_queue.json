@@ -1279,6 +1279,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-03_hayot_20261203_qarz",
+   "due": "2026-12-03T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/53e86651c98c32dfe7ab9ffa5e50c81d992b349f/videos/2026-12-03/0800_hayot_20261203_qarz_tg.mp4",
+   "caption": "Qarz berdingiz, endi qaytarmayaptimi? 💰\n\nFuqarolar o‘rtasidagi qarz summasi bazaviy hisoblash miqdorining 10 baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. Qarz oluvchining tilxati bo‘lsa, shartnoma yozma shaklda tuzilgan hisoblanadi.\nQaytarish muddati belgilanmagan bo‘lsa — qarz siz talab qilgan kundan boshlab 30 kun ichida qaytarilishi kerak.\n✅ Qarz berganda tilxat oling; qaytarilmasa — tilxat bilan sudga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 733 va 735-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz qarz berganda tilxat olasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qarz #tilxat #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-03_hayot_20261203_haqorat",
+   "due": "2026-12-03T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/53e86651c98c32dfe7ab9ffa5e50c81d992b349f/videos/2026-12-03/1300_hayot_20261203_haqorat_tg.mp4",
+   "caption": "Sizni haqorat qilishdimi? 😠 Buning uchun jarima bor!\n\nHaqorat — shaxsning sha’ni va qadr-qimmatini qasddan kamsitish: bazaviy hisoblash miqdorining 20 baravaridan 40 baravarigacha jarima.\nTuhmat — bila turib yolg‘on, sharmanda qiluvchi uydirmalarni tarqatish: 20 baravardan 60 baravargacha jarima.\n✅ Dalillarni (guvohlar, yozishmalar) saqlang va ichki ishlar organiga murojaat qiling.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 40 va 41-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #haqorat #tuhmat #jarima",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-03_hayot_20261203_ajrashish",
+   "due": "2026-12-03T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/53e86651c98c32dfe7ab9ffa5e50c81d992b349f/videos/2026-12-03/2100_hayot_20261203_ajrashish_tg.mp4",
+   "caption": "Xotin homilador — er ajrasha oladimi? 🤰\n\nXotinining homiladorlik vaqtida va bola tug‘ilganidan keyin 1 yil mobaynida er xotinining roziligisiz nikohdan ajratish to‘g‘risida ish qo‘zg‘atishga haqli emas.\nBu cheklov faqat erga tegishli. Sud er-xotinga yarashish uchun 6 oygacha muhlat tayinlashi mumkin.\n✅ Ariza berishdan oldin shu muddatlarni hisobga oling.\n\n📚 Manba: Oila kodeksi, 39 va 40-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu qoida haqida bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #ajrashish #oilakodeksi #oila",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
