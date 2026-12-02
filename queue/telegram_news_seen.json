@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/aka-uka-nurmagomedovlar-qamoqda-qolishi-kerak-edi-aljameyn-sterling/",
-  "https://daryo.uz/2026/11/24/gaz-zapravkalarda-maishiy-gaz-ballonlarini-xavfsiz-toldirish-uchun-maxsus-postlar-tashkil-etilishi-mumkin/",
-  "https://kun.uz/news/2026/11/24/gta-vidagi-sirli-uydan-bu-simulyatsiya-degan-yozuv-topildi-62001",
-  "https://daryo.uz/2026/11/24/urganch-shahriga-yangi-hokim-tayinlandi/",
-  "https://qalampir.uz/uz/news/urganch-sha%D2%B3riga-yangi-%D2%B3okim-tayinlandi-2-146864",
   "https://kun.uz/news/2026/11/24/xitoy-13-ming-tonnagacha-marmar-tashiydigan-elektr-kemasini-qurdi-62006",
   "https://kun.uz/news/2026/11/24/xitoyning-elektr-konvertoplani-vertolyot-rejimidan-samolyot-rejimiga-otdi-62003",
   "https://daryo.uz/2026/11/24/hakerlar-rosstat-saytiga-buzib-kirdi-rossiyaning-urushdagi-yoqotishlari-700-ming-kishidan-oshgani-aniqlandi/",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/",
   "https://daryo.uz/2026/12/02/ozbekistonda-100-mingga-yaqin-soxta-kambagal-oila-nafaqadan-mahrum-qilindi/",
   "https://daryo.uz/2026/12/02/ilmiy-darajalar-berish-tizimida-plagiat-va-boshqaga-yozdirilgan-dissertatsiyalar-uchun-javobgarlik-belgilanishi-mumkin/",
-  "https://qalampir.uz/uz/news/adabiyet-muzeyining-%D2%B3ozirgi-binosi-uzbek-tili-va-yezuvi-tarikhi-muzeyiga-aylantiriladi-147377"
+  "https://qalampir.uz/uz/news/adabiyet-muzeyining-%D2%B3ozirgi-binosi-uzbek-tili-va-yezuvi-tarikhi-muzeyiga-aylantiriladi-147377",
+  "https://kun.uz/news/2026/12/02/sirdaryo-viloyatiga-turon-nomini-berish-taklif-qilindi-63199",
+  "https://kun.uz/news/2026/12/02/adabiyot-muzeyining-eski-binosida-ozbek-tili-va-yozuvi-tarixi-muzeyi-tashkil-etiladi-63197",
+  "https://daryo.uz/2026/12/02/prezident-sirdaryo-viloyatiga-turon-nomini-berish-tashabbusini-ilgari-surdi/",
+  "https://qalampir.uz/uz/news/sirdare-viloyatining-nomi-uzgarishi-mumkin-147378",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom"
  ],
  "seeded": [
   "Kun.uz",
@@ -3479,6 +3479,30 @@
    "title": "Senatda loyihadan ortiqcha qavat qurish masalasi ko‘tarildi",
    "link": "https://qalampir.uz/uz/news/senatda-loyi%D2%B3adan-ortik-cha-k-avat-k-urish-masalasi-kutarildi-147363",
    "at": "2026-12-02T12:11:59+05:00"
+  },
+  {
+   "message_id": 5092,
+   "title": "Sirdaryo viloyatiga Turon nomini berish taklif qilindi",
+   "link": "https://kun.uz/news/2026/12/02/sirdaryo-viloyatiga-turon-nomini-berish-taklif-qilindi-63199",
+   "at": "2026-12-02T15:42:31+05:00"
+  },
+  {
+   "message_id": 5093,
+   "title": "Adabiyot muzeyining eski binosida O‘zbek tili va yozuvi tarixi muzeyi tashkil etiladi",
+   "link": "https://kun.uz/news/2026/12/02/adabiyot-muzeyining-eski-binosida-ozbek-tili-va-yozuvi-tarixi-muzeyi-tashkil-etiladi-63197",
+   "at": "2026-12-02T15:42:34+05:00"
+  },
+  {
+   "message_id": 5094,
+   "title": "Prezident Sirdaryo viloyatiga Turon nomini berish tashabbusini ilgari surdi",
+   "link": "https://daryo.uz/2026/12/02/prezident-sirdaryo-viloyatiga-turon-nomini-berish-tashabbusini-ilgari-surdi/",
+   "at": "2026-12-02T15:42:37+05:00"
+  },
+  {
+   "message_id": 5095,
+   "title": "Реформируется система управления кинематографом",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom",
+   "at": "2026-12-02T15:42:49+05:00"
   }
  ],
  "maxid": {
