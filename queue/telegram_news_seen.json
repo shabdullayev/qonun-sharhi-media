@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/23/shavkat-mirziyoyev-nabirasiga-maktub-yozdi/",
-  "https://kun.uz/news/2026/11/23/jensen-huang-nvidia-rahbarligiga-qaytarildi-61937",
-  "https://kun.uz/news/2026/11/23/yolga-chizilmaydigan-zebra-va-70-yoshli-kuyovlar-mahalliy-dayjest-61938",
-  "https://daryo.uz/2026/11/23/ozbekiston-va-rossiya-terma-jamoalari-ortasida-javob-uchrashuvi-otkazilishi-mumkin/",
-  "https://daryo.uz/2026/11/23/jensen-huang-nvidia-rahbarligiga-qaytdi/",
   "https://qalampir.uz/uz/news/gta-vi-dune-ik-tisodiyetini-%D2%B3am-uynatgan-uyin-146830",
   "https://qalampir.uz/uz/news/el-koriga-yaramok-k-a-intil-shavkat-mirziyeev-nabirasiga-maktub-yezdi-146831",
   "https://kun.uz/news/2026/11/23/ozbekiston-osmirlari-yamaykani-maglub-etib-guruhdan-chiqish-imkoniyatini-saqlab-qoldi-61943",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/02/andijonda-5-ta-avtomobil-ishtirokida-yth-yuz-berdi/",
   "https://qalampir.uz/uz/news/paragvay-sobik-birinchi-khonimi-pul-yuvishda-gumonlanib-%D2%B3ibsga-olindi-147340",
   "https://kun.uz/news/2026/12/02/toshkentda-havo-sifati-qachon-yaxshilanishi-aytildi-63113",
-  "https://kun.uz/news/2026/12/02/sirdaryoda-yuk-mashinasiga-urilgan-cobalt-yonib-ketdi-63118"
+  "https://kun.uz/news/2026/12/02/sirdaryoda-yuk-mashinasiga-urilgan-cobalt-yonib-ketdi-63118",
+  "https://kun.uz/news/2026/12/02/nato-rossiya-armiyasi-yoqotishlar-ornini-toldirishga-ulgurmayapti-63111",
+  "https://daryo.uz/2026/12/02/britaniyalik-aktyor-maykl-keyn-93-yoshda-vafot-etdi/",
+  "https://daryo.uz/2026/12/02/26-ta-somsani-musodara-qilishdan-to-yoymachilarni-dopposlashgacha-soliqchilarni-memga-aylantirgan-voqealar/",
+  "https://qalampir.uz/uz/news/uzbekiston-zhch-saralashida-ganaga-yirik-%D2%B3isobda-maglub-buldi-147341",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let"
  ],
  "seeded": [
   "Kun.uz",
@@ -3449,6 +3449,12 @@
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
    "at": "2026-12-01T22:29:10+05:00"
+  },
+  {
+   "message_id": 5086,
+   "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
+   "at": "2026-12-02T09:31:21+05:00"
   }
  ],
  "maxid": {
