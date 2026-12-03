@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/chempionlar-ligasi-golibligiga-asosiy-davogarlar-reytingini-yangilandi-espn/",
-  "https://daryo.uz/2026/11/24/muhtasham-yuz-yil-seriali-yulduzi-mehmet-gunsur-ilk-bor-voyaga-yetgan-ogli-bilan-korinish-berdi/",
-  "https://daryo.uz/2026/11/24/qadimda-mavjud-bolgan-ammo-siri-hanuz-ochilmagan-7-ixtiro/",
-  "https://kun.uz/news/2026/11/24/shavkat-mirziyoev-iordaniya-podshohi-abdulla-ii-bilan-muzokara-otkazdi-62082",
-  "https://daryo.uz/2026/11/24/rossiyada-qiyin-vaziyatga-tushib-qolgan-ozbekistonliklar-vatanga-qaytarildi/",
   "https://daryo.uz/2026/11/24/rossiya-raketa-va-dronlaridan-yevropaning-butlovchi-qismlari-topildi/",
   "https://qalampir.uz/uz/news/andizhondagi-kup-k-avatli-uyda-yengin-chik-di-146899",
   "https://kun.uz/news/2026/11/24/chilonzordagi-anhor-kanali-boyida-yangi-sayilgoh-tashkil-etilmoqda-62084",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/03/ozbekistonda-dekabrda-necha-kun-qoshimcha-dam-olinadi/",
   "https://qalampir.uz/uz/news/indoneziyada-mustak-illik-namoyishlari-ortidan-17-kishi-%D2%B3alok-buldi-147409",
   "https://kun.uz/news/2026/12/03/merkel-evropani-putin-bilan-muzokaralarga-chaqirdi-63258",
-  "https://kun.uz/news/2026/12/03/ozbekistonliklar-uchun-evropada-ishlash-imkoniyatlari-kengaytiriladi-63260"
+  "https://kun.uz/news/2026/12/03/ozbekistonliklar-uchun-evropada-ishlash-imkoniyatlari-kengaytiriladi-63260",
+  "https://kun.uz/news/2026/12/03/rossiya-va-ukraina-liviyada-yashirin-urush-olib-bormoqda-ft-63253",
+  "https://daryo.uz/2026/12/03/manchester-yunayted-angliya-premyer-ligasining-96-yillik-antirekordini-takrorladi/",
+  "https://daryo.uz/2026/12/03/andijonda-buvi-va-nabira-olimiga-sababchi-bolgan-malibu-haydovchisi-8-yilga-qamaldi/",
+  "https://qalampir.uz/uz/news/k-irolicha-kamilla-portreti-ilk-bor-britaniya-tangasida-aks-etadi-147410",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan"
  ],
  "seeded": [
   "Kun.uz",
@@ -3569,6 +3569,12 @@
    "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
    "at": "2026-12-02T22:04:08+05:00"
+  },
+  {
+   "message_id": 5109,
+   "title": "Упрощаются процессы регистрации иностранных граждан",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
+   "at": "2026-12-03T09:26:30+05:00"
   }
  ],
  "maxid": {
