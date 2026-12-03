@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-bolalar-orasida-koksaki-virusi-tark-aldimi-146934",
-  "https://kun.uz/news/2026/11/25/175-talabadan-74-nafari-foydali-mashgulotni-odatga-aylantirdi-62160",
   "https://kun.uz/news/2026/11/25/ozbekiston-milliy-elektr-tarmoqlariga-yangi-rahbar-tayinlandi-62170",
   "https://daryo.uz/2026/11/25/ozbekistonda-suniy-intellekt-texnologiyalari-asosida-filmlar-yaratiladi/",
   "https://daryo.uz/2026/11/25/ikkinchi-imkoniyat-50-yoshdan-keyin-hayotini-ozgartirgan-qahramonlar-haqidagi-5-ta-film/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/03/buyuk-turon-ziyoli-ona-orol-jonkuyari-yana-qator-ordenlarni-tasis-etish-boyicha-qonun-loyihalari-qabul-qilindi/",
   "https://qalampir.uz/uz/news/sindorov-dunening-birinchi-rak-amli-shakhmatchisi-kabi-uynayapti-anish-giri-147445",
   "https://qalampir.uz/uz/news/970-mingdan-ortik-oilaga-bir-martalik-moddiy-yerdam-beriladi-147446",
-  "https://qalampir.uz/uz/news/bomba-ta%D2%B3didi-bakuga-ketayetgan-samolet-favk-ulodda-k-undi-147447"
+  "https://qalampir.uz/uz/news/bomba-ta%D2%B3didi-bakuga-ketayetgan-samolet-favk-ulodda-k-undi-147447",
+  "https://qalampir.uz/uz/news/surkhondareda-noyeb-%D2%B3ayvonlarni-ovlaganlar-k-amaldi-video-147448",
+  "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud"
  ],
  "seeded": [
   "Kun.uz",
@@ -3617,6 +3617,12 @@
    "title": "“Buyuk Turon”, “Ziyoli ona”, “Orol jonkuyari” yana qator ordenlarni ta’sis etish bo‘yicha qonun loyihalari qabul qilindi",
    "link": "https://daryo.uz/2026/12/03/buyuk-turon-ziyoli-ona-orol-jonkuyari-yana-qator-ordenlarni-tasis-etish-boyicha-qonun-loyihalari-qabul-qilindi/",
    "at": "2026-12-03T15:57:37+05:00"
+  },
+  {
+   "message_id": 5118,
+   "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
+   "at": "2026-12-03T16:17:45+05:00"
   }
  ],
  "maxid": {
