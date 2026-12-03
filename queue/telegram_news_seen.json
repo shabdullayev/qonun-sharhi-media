@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/khitoyda-ronalduning-7-metrlik-%D2%B3aykali-urnatilgan-muzey-ochildi-146937",
-  "https://kun.uz/news/2026/11/25/makedoniyalik-aleksandrning-yurishlariga-otasi-egallagan-konlar-yol-ochgan-62169",
-  "https://kun.uz/news/2026/11/25/misrda-chiqindi-uyumidan-3400-yillik-lanat-bitiklari-topildi-62176",
   "https://daryo.uz/2026/11/25/hakerlar-aqsh-razvedka-idoralarining-tizimiga-buzib-kirdi-nyt/",
   "https://daryo.uz/2026/11/25/jahon-toji-uchun-bahsda-intriga-yoq-sindorov-favorit-sergey-karyakin/",
   "https://qalampir.uz/uz/news/ukraina-samara-viloyatiga-%D2%B3uzhum-k-ildi-k-urbon-bor-146938",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/03/1-million-som-pensiya-va-bozordagi-tarozi-nurgul-opa-qanday-kun-koryapti/",
   "https://daryo.uz/2026/12/03/yangi-nasos-stansiyasi-okmkni-sanoat-suvi-bilan-barqaror-taminlaydi/",
   "https://qalampir.uz/uz/news/braziliya-terma-zhamoasining-sobik-futbolchisi-avto%D2%B3alokatda-vafot-etdi-147449",
-  "https://daryo.uz/2026/12/03/sahnalashtirilgan-toy-chinakam-rashk-va-yurakni-hapqirtiruvchi-tuygular-soxta-nikoh-haqidagi-5-ta-dorama-treyler/"
+  "https://daryo.uz/2026/12/03/sahnalashtirilgan-toy-chinakam-rashk-va-yurakni-hapqirtiruvchi-tuygular-soxta-nikoh-haqidagi-5-ta-dorama-treyler/",
+  "https://kun.uz/news/2026/12/03/uy-joy-reklamasiga-yangi-talab-xaridorlar-aldanishdan-qanday-himoya-qilinadi-63354",
+  "https://daryo.uz/2026/12/03/pro-ref-arsenal-manchester-siti-uchrashuvidagi-bahsli-vaziyatga-izoh-berdi/",
+  "https://daryo.uz/2026/12/03/ozbekistonda-uchuvchilikka-oqiyotgan-kursantlar-kamida-15-yil-harbiy-xizmat-otashi-shart-bolishi-mumkin/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3623,6 +3623,18 @@
    "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
    "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
    "at": "2026-12-03T16:17:45+05:00"
+  },
+  {
+   "message_id": 5119,
+   "title": "Uy-joy reklamasiga yangi talab: xaridorlar aldanishdan qanday himoya qilinadi?",
+   "link": "https://kun.uz/news/2026/12/03/uy-joy-reklamasiga-yangi-talab-xaridorlar-aldanishdan-qanday-himoya-qilinadi-63354",
+   "at": "2026-12-03T16:57:40+05:00"
+  },
+  {
+   "message_id": 5120,
+   "title": "O‘zbekistonda uchuvchilikka o‘qiyotgan kursantlar kamida 15 yil harbiy xizmat o‘tashi majburiy bo‘lishi mumkin",
+   "link": "https://daryo.uz/2026/12/03/ozbekistonda-uchuvchilikka-oqiyotgan-kursantlar-kamida-15-yil-harbiy-xizmat-otashi-shart-bolishi-mumkin/",
+   "at": "2026-12-03T16:57:43+05:00"
   }
  ],
  "maxid": {
