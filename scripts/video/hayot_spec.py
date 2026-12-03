@@ -352,4 +352,121 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #ajrashish #oilakodeksi #oila"
         ),
     },
+    {
+        "key": "hayot_20261204_firibgar",
+        "date": "2026-12-04", "slot": "0800",
+        "palette": "sky",
+        "hook": "Karta kodingizni\nso‘rashyaptimi?",
+        "topic": "FIRIBGARLIK",
+        "law": "Jinoyat kodeksi, 168-modda",
+        "law_short": "Jinoyat kodeksi 168-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Bank xodimiman, deb qo‘ng‘iroq qilib, karta kodingizni so‘rashyaptimi? Bu firibgarlik!",
+             "sub": "«Bank xodimiman», deb qo‘ng‘iroq qilib, karta kodingizni so‘rashyaptimi? Bu — firibgarlik!"},
+            {"who": "yigit",
+             "tts": "Jinoyat kodeksining bir yuz oltmish sakkizinchi moddasiga ko‘ra, firibgarlik, bu aldash yo‘li bilan o‘zganing mulkini qo‘lga kiritish. Axborot texnologiyalaridan foydalanib sodir etilsa, besh yildan sakkiz yilgacha ozodlikdan mahrum qilishgacha jazo bor.",
+             "sub": "JK 168-modda: firibgarlik — aldash yo‘li bilan o‘zganing mulkini qo‘lga kiritish. Axborot texnologiyalaridan foydalanib sodir etilsa — 5 yildan 8 yilgacha ozodlikdan mahrum qilishgacha jazo bor.",
+             "card": {"pill": "Jinoyat kodeksi · 168-modda", "big": "5–8 yil", "note": "ozodlikdan mahrum qilishgacha — axborot texnologiyalaridan foydalanilsa"}},
+            {"who": "qiz",
+             "tts": "Kodni aytib qo‘ygan bo‘lsam-chi?",
+             "sub": "Kodni aytib qo‘ygan bo‘lsam-chi?"},
+            {"who": "yigit",
+             "tts": "Darhol bankka qo‘ng‘iroq qilib, kartani bloklang va ichki ishlar organiga ariza bering. Tasdiqlash kodini hech kimga aytmang.",
+             "sub": "Darhol bankka qo‘ng‘iroq qilib, kartani bloklang va ichki ishlar organiga ariza bering. Tasdiqlash kodini hech kimga aytmang!",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Bankka qo‘ng‘iroq qilib, kartani bloklang", "Ichki ishlar organiga ariza bering", "Kodni hech kimga aytmang"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onangizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va ota-onangizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "«Bank xodimiman», deb karta kodingizni so‘rashyaptimi? 📞 Bu — firibgarlik!\n\n"
+            "Firibgarlik — aldash yoki ishonchni suiisteʼmol qilish yo‘li bilan o‘zganing mulkini qo‘lga kiritish. "
+            "U axborot tizimidan, shu jumladan axborot texnologiyalaridan foydalanib sodir etilsa, jazo og‘irroq: "
+            "bazaviy hisoblash miqdorining 300 baravaridan 400 baravarigacha jarima yoki 2 yildan 3 yilgacha axloq tuzatish ishlari "
+            "yoxud 5 yildan 8 yilgacha ozodlikdan mahrum qilish (3-qism).\n"
+            "✅ Kodni aytib qo‘ygan bo‘lsangiz — darhol bankka qo‘ng‘iroq qilib, kartani bloklang va ichki ishlar organiga ariza bering. "
+            "Tasdiqlash kodini hech kimga aytmang.\n\n"
+            "📚 Manba: Jinoyat kodeksi, 168-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizga ham shunday qo‘ng‘iroq qilishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #firibgarlik #plastikkarta #ehtiyotboling"
+        ),
+    },
+    {
+        "key": "hayot_20261204_ishgatiklash",
+        "date": "2026-12-04", "slot": "1300",
+        "palette": "teal",
+        "hook": "Noqonuniy ishdan\nbo‘shatishdimi?",
+        "topic": "ISHGA TIKLASH",
+        "law": "Mehnat kodeksi, 560, 561 va 562-moddalar",
+        "law_short": "Mehnat kodeksi 560, 561, 562-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Sizni noqonuniy ishdan bo‘shatishdimi? Ishga qaytish mumkin!",
+             "sub": "Sizni noqonuniy ishdan bo‘shatishdimi? Ishga qaytish mumkin!"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining besh yuz oltmishinchi moddasiga ko‘ra, ishga tiklash to‘g‘risida sudga uch oy ichida murojaat qilish mumkin. Muddat buyruq nusxasi sizga topshirilgan kundan hisoblanadi.",
+             "sub": "Mehnat kodeksi 560-modda: ishga tiklash to‘g‘risida sudga 3 oy ichida murojaat qilish mumkin. Muddat buyruq nusxasi sizga topshirilgan kundan hisoblanadi.",
+             "card": {"pill": "Mehnat kodeksi · 560-modda", "big": "3 oy", "note": "buyruq nusxasi topshirilgan kundan — sudga murojaat muddati"}},
+            {"who": "qiz",
+             "tts": "Sud nimani hal qiladi?",
+             "sub": "Sud nimani hal qiladi?"},
+            {"who": "yigit",
+             "tts": "Besh yuz oltmish birinchi moddaga ko‘ra, bo‘shatish g‘ayriqonuniy bo‘lsa, avvalgi ishingizga tiklanasiz va majburiy progulning butun vaqti uchun o‘rtacha ish haqi undiriladi. Buyruq nusxasini oling va muddatni o‘tkazib yubormang.",
+             "sub": "561-modda: bo‘shatish g‘ayriqonuniy bo‘lsa, avvalgi ishingizga tiklanasiz va majburiy progulning butun vaqti uchun o‘rtacha ish haqi undiriladi. Buyruq nusxasini oling, muddatni o‘tkazib yubormang.",
+             "card": {"pill": "Mehnat kodeksi · 561, 562-moddalar", "steps": ["Avvalgi ishga tiklash", "Majburiy progul uchun o‘rtacha ish haqi", "Xodim sud xarajatlaridan ozod"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Sizni noqonuniy ishdan bo‘shatishdimi? 💼\n\n"
+            "Ishga tiklash to‘g‘risidagi nizo bo‘yicha sudga 3 oy ichida murojaat qilish mumkin — muddat ish beruvchi buyrug‘ining nusxasi "
+            "sizga topshirilgan kundan hisoblanadi.\n"
+            "Mehnat shartnomasi g‘ayriqonuniy bekor qilingan bo‘lsa, xodim avvalgi ishiga tiklanadi va majburiy progulning butun vaqti uchun "
+            "o‘rtacha ish haqi undiriladi. Xodimlar bunday daʼvolar bo‘yicha sud xarajatlaridan ozod qilinadi.\n"
+            "✅ Buyruq nusxasini oling va muddatni o‘tkazib yubormang.\n\n"
+            "📚 Manba: Mehnat kodeksi, 560, 561 va 562-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizni yoki tanishingizni asossiz bo‘shatishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshatish #ishgatiklash"
+        ),
+    },
+    {
+        "key": "hayot_20261204_rulda",
+        "date": "2026-12-04", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Rulda telefonda\ngaplashasizmi?",
+        "topic": "RULDA TELEFON",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 125 va 128¹-moddalar",
+        "law_short": "MJtK 125, 128¹-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Rulda telefonda gaplashasizmi? Buning uchun jarima bor!",
+             "sub": "Rulda telefonda gaplashasizmi? Buning uchun jarima bor!"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz yigirma sakkiz prim moddasiga ko‘ra, haydash vaqtida telefondan foydalanganlik uchun ogohlantirish yoki bazaviy hisoblash miqdorining uch baravari miqdorida jarima solinadi.",
+             "sub": "MJtK 128¹-modda: haydash vaqtida telefondan foydalanganlik uchun — ogohlantirish yoki BHMning 3 baravari miqdorida jarima.",
+             "card": {"pill": "MJtK · 128¹-modda", "big": "3 BHM", "note": "jarima yoki ogohlantirish — rulda telefon uchun"}},
+            {"who": "qiz",
+             "tts": "Quloqchin bilan gaplashsam-chi?",
+             "sub": "Quloqchin bilan gaplashsam-chi?"},
+            {"who": "yigit",
+             "tts": "Quloqchin orqali gaplashish bundan mustasno. Xavfsizlik kamarini taqmaslik uchun esa bir yuz yigirma beshinchi moddaga ko‘ra, ogohlantirish yoki bazaviy hisoblash miqdorining yarmi miqdorida jarima bor. Yo‘lga chiqishdan oldin quloqchinni ulang.",
+             "sub": "Quloqchin orqali gaplashish bundan mustasno. Xavfsizlik kamarini taqmaslik uchun esa 125-modda: ogohlantirish yoki BHMning yarmi miqdorida jarima. Yo‘lga chiqishdan oldin quloqchinni ulang.",
+             "card": {"pill": "MJtK · 125 va 128¹-moddalar", "rows": [["Rulda telefon", "3 BHM"], ["Kamarsiz", "½ BHM"]], "note": "jarima yoki ogohlantirish"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchilarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va haydovchilarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Rulda telefonda gaplashasizmi? 📵 Buning uchun jarima bor!\n\n"
+            "Transport vositasini boshqarish vaqtida telefondan foydalanganlik uchun — maʼmuriy ogohlantirish yoki bazaviy hisoblash "
+            "miqdorining 3 baravari miqdorida jarima. Telefondan quloqchinlar orqali foydalanish bundan mustasno.\n"
+            "Xavfsizlik kamaridan foydalanish qoidalariga rioya etmaslik uchun — ogohlantirish yoki bazaviy hisoblash miqdorining yarmi miqdorida jarima.\n"
+            "✅ Yo‘lga chiqishdan oldin quloqchinni ulang va kamarni taqing.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 125 va 128¹-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz rulda quloqchindan foydalanasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #haydovchi #jarima #yolharakati"
+        ),
+    },
 ]

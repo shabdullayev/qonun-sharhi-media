@@ -1,0 +1,25 @@
+{
+ "rate": "+15%",
+ "segments": [
+  {
+   "text": "Rulda telefonda gaplashasizmi? Buning uchun jarima bor!",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz yigirma sakkiz prim moddasiga ko‘ra, haydash vaqtida telefondan foydalanganlik uchun ogohlantirish yoki bazaviy hisoblash miqdorining uch baravari miqdorida jarima solinadi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Quloqchin bilan gaplashsam-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Quloqchin orqali gaplashish bundan mustasno. Xavfsizlik kamarini taqmaslik uchun esa bir yuz yigirma beshinchi moddaga ko‘ra, ogohlantirish yoki bazaviy hisoblash miqdorining yarmi miqdorida jarima bor. Yo‘lga chiqishdan oldin quloqchinni ulang.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va haydovchilarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
