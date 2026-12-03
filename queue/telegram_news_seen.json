@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekiston-va-iordaniya-300-khil-tovar-uchun-bozhlarni-pasaytiradi-146915",
-  "https://daryo.uz/2026/11/24/shavkat-mirziyoyev-iordaniyaga-davlat-tashrifini-yakunlab-toshkentga-jonab-ketdi/",
-  "https://daryo.uz/2026/11/24/zelenskiy-fin-korfazidagi-rossiya-kemasiga-ukraina-hujum-qilganini-tasdiqladi/",
-  "https://daryo.uz/2026/11/24/ozbekiston-kubogi-lokomotiv-qoshimcha-bolimlarda-andijonni-maglub-etib-ikkinchi-finalchiga-aylandi/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeevning-iordaniyaga-tashrifi-yakunlandi-146916",
   "https://kun.uz/news/2026/11/24/shavkat-mirziyoev-ozbekiston-iordaniya-biznes-forumida-ishtirok-etdi-62112",
   "https://daryo.uz/2026/11/24/ingliz-tilini-bilish-boyicha-jahon-reytingi-yangilandi-ozbekiston-101-orinda/",
   "https://daryo.uz/2026/11/24/ozbekistonda-koksaki-virusi-bilan-bogliq-epidemiologik-vaziyat-barqaror-sanepidqomita/",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/03/rossiya-estoniyaga-hujum-qilsa-nato-qanday-javob-qaytaradi-harbiy-simulyatsiya-natijalari-elon-qilindi/",
   "https://kun.uz/news/2026/12/03/ozbekistonga-kochib-keluvchilar-soni-qariyb-ikki-baravar-oshdi-63292",
   "https://kun.uz/news/2026/12/03/xitoy-uchuvchisiz-vertolyotni-korsatdi-63290",
-  "https://daryo.uz/2026/12/03/toshkentdagi-13-ta-kochada-transport-harakati-vaqtincha-cheklanishi-mumkin/"
+  "https://daryo.uz/2026/12/03/toshkentdagi-13-ta-kochada-transport-harakati-vaqtincha-cheklanishi-mumkin/",
+  "https://kun.uz/news/2026/12/03/eida-elektromobillar-benzinli-mashinalardan-koproq-sotildi-63295",
+  "https://kun.uz/news/2026/12/03/mubinloloni-restorandan-chiqarib-yuborib-holat-videosini-tarqatgan-shaxs-15-sutkaga-qamaldi-63311",
+  "https://daryo.uz/2026/12/03/abduqodir-husanovning-lidsga-qarshi-oyini-qanday-baholandi/",
+  "https://qalampir.uz/uz/news/%D2%B3akimi-afrikaning-eng-yakhshi-futbolchisi-deb-topildi-147424",
+  "https://qalampir.uz/uz/news/toshkentdagi-ayrim-kuchalar-vak-tinchalik-yepiladi-4-147423"
  ],
  "seeded": [
   "Kun.uz",
@@ -3587,6 +3587,12 @@
    "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
    "at": "2026-12-03T10:56:51+05:00"
+  },
+  {
+   "message_id": 5112,
+   "title": "Qo‘shiqchini restorandan chiqarib yuborib, holat videosini tarqatgan shaxs 15 sutkaga qamaldi",
+   "link": "https://kun.uz/news/2026/12/03/mubinloloni-restorandan-chiqarib-yuborib-holat-videosini-tarqatgan-shaxs-15-sutkaga-qamaldi-63311",
+   "at": "2026-12-03T11:26:39+05:00"
   }
  ],
  "maxid": {
