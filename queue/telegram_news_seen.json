@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/25/mikromoliya-bozorida-banklarning-ulushi-sezilarli-kamaydi-62226",
   "https://qalampir.uz/uz/news/koloniyada-narkobaron-ga-yerdam-bergan-mulozim-11-yilga-k-amaldi-146958",
   "https://daryo.uz/2026/11/25/ozbekistonda-bir-yillik-maktabga-tayyorlov-kurslari-yagona-dastur-asosida-olib-boriladi/",
   "https://daryo.uz/2026/11/25/bitta-yurish-uchun-qirq-daqiqa-sarflash-bu-haqiqatan-ham-juda-kop-javohir-sindorov/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/03/toshkent-viloyatida-25-kg-pregabalinning-noqonuniy-olib-kirilishiga-chek-qoyildi/",
   "https://kun.uz/news/2026/12/03/kongressmenlar-trampdan-uitkoffni-rossiya-ukraina-muzokaralaridan-chetlatishni-talab-qildi-63401",
   "https://kun.uz/news/2026/12/03/saida-mirziyoeva-bolshoy-teatrida-oqqush-koli-baletini-tomosha-qildi-63399",
-  "https://daryo.uz/2026/12/03/nepalda-avgustdagi-toshqinda-bedarak-yoqolgan-qariyb-tort-ming-kishi-halok-bolgan-deb-elon-qilindi/"
+  "https://daryo.uz/2026/12/03/nepalda-avgustdagi-toshqinda-bedarak-yoqolgan-qariyb-tort-ming-kishi-halok-bolgan-deb-elon-qilindi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv"
  ],
  "seeded": [
   "Kun.uz",
@@ -3647,6 +3647,12 @@
    "title": "Turon nomini olayotgan Sirdaryo, yangi davlat mukofotlari va kutubxonalar islohoti — senatorlar prezident taklifini olqi",
    "link": "https://daryo.uz/2026/12/03/turon-nomini-olayotgan-sidaryo-yangi-davlat-mukofotlari-va-kutubxonalar-islohoti-senatorlar-prezident-taklifini-olqishladi/",
    "at": "2026-12-03T18:28:02+05:00"
+  },
+  {
+   "message_id": 5123,
+   "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv",
+   "at": "2026-12-03T20:58:43+05:00"
   }
  ],
  "maxid": {
