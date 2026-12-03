@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/ozbekiston-kubogi-navbahor-ilk-finalchiga-aylandi/",
-  "https://qalampir.uz/uz/news/rossiyada-k-iyin-vaziyatga-tushib-k-olgan-uzbekistonliklar-mamlakatga-k-aytarildi-146912",
-  "https://qalampir.uz/uz/news/cas-senegalga-afrika-chempionligini-k-aytarib-berdi-146911",
-  "https://daryo.uz/2026/11/24/ozbekiston-va-iordaniya-ortasida-300-turdagi-tovar-uchun-bojxona-bojlari-pasaytiriladi/",
   "https://kun.uz/news/2026/11/24/navbahor-va-lokomotiv-ozbekiston-kubogi-finaliga-chiqdi-62107",
   "https://qalampir.uz/uz/news/uzbekiston-kubogi-finalchilari-anik-landi-146914",
   "https://qalampir.uz/uz/news/ukraina-urushida-mingdan-ortik-rossiyalik-%D2%B3arbiy-uz-zhoniga-k-asd-k-ilgani-ma-lum-buldi-146913",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/03/murojaatlar-soni-oshishi-ortiqcha-subsidiya-va-kechikayotgan-rejalar-veolia-rahbari-izohlari-63203",
   "https://daryo.uz/2026/12/03/yamal-bizning-safimizda-ozgina-oynaganida-yaxshi-bolardi-diego-simeone/",
   "https://qalampir.uz/uz/news/tansok-chiga-suik-asdni-birinchi-prezidentning-k-izi-uyushtirganmi-147421",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
+  "https://kun.uz/news/2026/12/03/ozbekistonliklar-norvegiyada-ishlash-imkoniyatiga-ega-bolishi-mumkin-63287",
+  "https://daryo.uz/2026/12/03/netflixning-8-qismli-yangi-qorqinchli-seriali-platformada-eng-kop-tomosha-qilingan-loyihaga-aylandi/",
+  "https://qalampir.uz/uz/news/10-yil-oldin-yuk-olgan-turt-ayelning-zhasadlari-bir-uydan-topildi-147422",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka"
  ],
  "seeded": [
   "Kun.uz",
@@ -3581,6 +3581,12 @@
    "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
    "at": "2026-12-03T10:46:50+05:00"
+  },
+  {
+   "message_id": 5111,
+   "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
+   "at": "2026-12-03T10:56:51+05:00"
   }
  ],
  "maxid": {
