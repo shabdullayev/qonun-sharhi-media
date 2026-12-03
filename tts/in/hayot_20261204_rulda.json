@@ -1,8 +1,8 @@
 {
- "rate": "+15%",
+ "rate": "+18%",
  "segments": [
   {
-   "text": "Rulda telefonda gaplashasizmi? Buning uchun jarima bor!",
+   "text": "Rulda telefonda gaplashasizmi? Jarima bor!",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Quloqchin orqali gaplashish mustasno. Kamar taqmaslik uchun esa bir yuz yigirma beshinchi moddaga ko‘ra, ogohlantirish yoki bazaviy miqdorning yarmi miqdorida jarima bor. Yo‘lga chiqishdan oldin quloqchinni ulang.",
+   "text": "Quloqchin orqali gaplashish mustasno, shuning uchun quloqchin ulang. Kamar taqmaslik uchun esa bir yuz yigirma beshinchi moddaga ko‘ra, bazaviy miqdorning yarmi miqdorida jarima solinishi mumkin.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
