@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-03T08:00:03+05:00",
+ "last_sent": "2026-12-03T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1304,10 +1304,13 @@
    "due": "2026-12-03T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/53e86651c98c32dfe7ab9ffa5e50c81d992b349f/videos/2026-12-03/1300_hayot_20261203_haqorat_tg.mp4",
    "caption": "Sizni haqorat qilishdimi? 😠 Buning uchun jarima bor!\n\nHaqorat — shaxsning sha’ni va qadr-qimmatini qasddan kamsitish: bazaviy hisoblash miqdorining 20 baravaridan 40 baravarigacha jarima.\nTuhmat — bila turib yolg‘on, sharmanda qiluvchi uydirmalarni tarqatish: 20 baravardan 60 baravargacha jarima.\n✅ Dalillarni (guvohlar, yozishmalar) saqlang va ichki ishlar organiga murojaat qiling.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 40 va 41-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #haqorat #tuhmat #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-03T13:00:02+05:00",
+   "message_id": 5114,
+   "signed": true
   },
   {
    "id": "2026-12-03_hayot_20261203_ajrashish",
