@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-02T21:00:02+05:00",
+ "last_sent": "2026-12-03T08:00:03+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1291,10 +1291,13 @@
    "due": "2026-12-03T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/53e86651c98c32dfe7ab9ffa5e50c81d992b349f/videos/2026-12-03/0800_hayot_20261203_qarz_tg.mp4",
    "caption": "Qarz berdingiz, endi qaytarmayaptimi? 💰\n\nFuqarolar o‘rtasidagi qarz summasi bazaviy hisoblash miqdorining 10 baravaridan oshsa, shartnoma yozma shaklda tuzilishi shart. Qarz oluvchining tilxati bo‘lsa, shartnoma yozma shaklda tuzilgan hisoblanadi.\nQaytarish muddati belgilanmagan bo‘lsa — qarz siz talab qilgan kundan boshlab 30 kun ichida qaytarilishi kerak.\n✅ Qarz berganda tilxat oling; qaytarilmasa — tilxat bilan sudga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 733 va 735-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz qarz berganda tilxat olasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qarz #tilxat #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-03T08:00:03+05:00",
+   "message_id": 5108,
+   "signed": true
   },
   {
    "id": "2026-12-03_hayot_20261203_haqorat",
