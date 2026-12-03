@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/24/vinisius-psjga-otadimi/",
-  "https://daryo.uz/2026/11/24/shveysariya-gulnora-karimovaning-aktivlaridan-yana-252-mln-dollarini-ozbekistonga-qaytaradi/",
-  "https://daryo.uz/2026/11/24/indoneziya-xitoyga-suniy-intellekt-sohasida-hamkorlikni-kengaytirishni-taklif-qildi/",
-  "https://qalampir.uz/uz/news/marsda-barmok-izi-kurinishidagi-sirli-toshlar-anik-landi-146917",
-  "https://daryo.uz/2026/11/24/yevrokomissiya-ortiqcha-byudjet-xarajatlari-uchun-bolgariyani-jarimaga-tortmoqchi/",
   "https://daryo.uz/2026/11/24/ozbekiston-eng-kop-mol-goshtini-hindistondan-import-qilmoqda/",
   "https://qalampir.uz/uz/news/gulnora-karimovaning-aktivlaridan-yana-252-mln-dollar-uzbekistonga-k-aytariladi-146918",
   "https://kun.uz/news/2026/11/24/jahon-shaxmat-toji-uchun-ilk-partiya-durang-bilan-tugadi-gukesh-sindarov-0505-62116",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/nasa-saratonning-32-turini-ta%D2%B3lil-k-iladigan-si-modelini-ishlab-chik-di-147425",
   "https://kun.uz/news/2026/12/03/isroil-ballistik-raketalarga-qarshi-yangi-tutuvchi-raketani-sinadi-63303",
   "https://qalampir.uz/uz/news/uzbekistonga-eng-kup-k-ayerliklar-kuchib-kelayetgani-ma-lum-buldi-147427",
-  "https://qalampir.uz/uz/news/amazon-minglab-khodimlarini-kuchaga-k-uvyapti-147426"
+  "https://qalampir.uz/uz/news/amazon-minglab-khodimlarini-kuchaga-k-uvyapti-147426",
+  "https://kun.uz/news/2026/12/03/spacex-nega-mingga-yaqin-starlink-yoldoshini-orbitadan-tushirmoqchi-63305",
+  "https://daryo.uz/2026/12/03/ozgidromet-4-dekabrda-qor-yogishi-kutilayotgan-hududlarni-elon-qildi/",
+  "https://qalampir.uz/uz/news/putin-bilan-orasi-soviyetgan-pashinyan-uning-%D2%B3uzuriga-bordi-147429",
+  "https://qalampir.uz/uz/news/ertaga-uzbekistonning-ayrim-%D2%B3ududlarida-k-or-yegadi-2-147428",
+  "https://yuridikmaslahat.uz/maqolalar/nikoh-shartnomasi-tuzmoqchi-bolganlar-uchun-5-ta-muhim-qoida"
  ],
  "seeded": [
   "Kun.uz",
@@ -3593,6 +3593,12 @@
    "title": "Qo‘shiqchini restorandan chiqarib yuborib, holat videosini tarqatgan shaxs 15 sutkaga qamaldi",
    "link": "https://kun.uz/news/2026/12/03/mubinloloni-restorandan-chiqarib-yuborib-holat-videosini-tarqatgan-shaxs-15-sutkaga-qamaldi-63311",
    "at": "2026-12-03T11:26:39+05:00"
+  },
+  {
+   "message_id": 5113,
+   "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
+   "link": "https://yuridikmaslahat.uz/maqolalar/nikoh-shartnomasi-tuzmoqchi-bolganlar-uchun-5-ta-muhim-qoida",
+   "at": "2026-12-03T11:57:01+05:00"
   }
  ],
  "maxid": {
