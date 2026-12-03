@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/25/kreml-700-mingdan-ortiq-rossiyalik-harbiy-halok-bolgani-haqidagi-xabarga-munosabat-bildirdi/",
   "https://daryo.uz/2026/11/25/toshkentdagi-vebster-universiteti-madaniyati-uchun-yangi-standartlarni-ornatmoqda/",
   "https://qalampir.uz/uz/news/barselona-ning-bakudagi-uyiniga-chipta-narkhi-k-anday-146964",
   "https://qalampir.uz/uz/news/k-arshida-k-ariyb-25-mlrd-sumlik-kripto-aktivlarni-aylantirgan-shakhs-ushlandi-146963",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/03/ozbekiston-savdo-sanoat-palatasi-xalqaro-savdo-palatasiga-azo-boldi/",
   "https://kun.uz/news/2026/12/03/makron-va-byornem-ortasidagi-suhbat-stenogrammasi-tarqaldi-63407",
   "https://qalampir.uz/uz/news/internetda-toshkentliklarni-sukkan-yigit-10-sutkaga-k-amaldi-147473",
-  "https://daryo.uz/2026/12/03/janubiy-koreyada-chatbotga-tahdid-qilgan-erkakning-uyiga-maxsus-kuchlar-yuborildi/"
+  "https://daryo.uz/2026/12/03/janubiy-koreyada-chatbotga-tahdid-qilgan-erkakning-uyiga-maxsus-kuchlar-yuborildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -3653,6 +3653,12 @@
    "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv",
    "at": "2026-12-03T20:58:43+05:00"
+  },
+  {
+   "message_id": 5125,
+   "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
+   "at": "2026-12-03T23:19:15+05:00"
   }
  ],
  "maxid": {
