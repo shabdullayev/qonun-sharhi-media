@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/turkiyada-ikki-%D2%B3afta-ichida-ikkinchi-%D2%B3arbiy-vertolet-k-uladi-besh-kishi-%D2%B3alok-buldi-146932",
-  "https://kun.uz/news/2026/11/25/yaponiyada-akkumulyatorli-topdan-ketma-ket-10-marta-oq-uzildi-62156",
-  "https://kun.uz/news/2026/11/25/bir-piyola-mayiz-kaloriya-jihatidan-qariyb-tort-piyola-uzumga-teng-62158",
   "https://daryo.uz/2026/11/25/aqshda-ozdiruvchi-shokolad-ishlab-chiqarildi/",
   "https://qalampir.uz/uz/news/bugun-nasaf-ba%D2%B3rayn-klubi-bilan-uynaydi-146935",
   "https://qalampir.uz/uz/news/uzbekistonda-bolalar-orasida-koksaki-virusi-tark-aldimi-146934",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/03/ronaldu-va-messi-bir-jamoada-oynashi-mumkin-2/",
   "https://daryo.uz/2026/12/03/trampga-mukofot-bermagan-nobel-qomitasi-rahbari-lavozimidan-chetlatiladi/",
   "https://qalampir.uz/uz/news/mud%D2%B3ish-fozhia-toshkentda-leapmotor-va-damas-tuk-nashdi-k-urbonlar-bor-147443",
-  "https://qalampir.uz/uz/news/rossiya-2029-yilda-estoniyaga-%D2%B3uzhum-k-ilishi-mumkin-iiss-147444"
+  "https://qalampir.uz/uz/news/rossiya-2029-yilda-estoniyaga-%D2%B3uzhum-k-ilishi-mumkin-iiss-147444",
+  "https://kun.uz/news/2026/12/03/ilm-fanda-endi-natija-gapiradi-senatorlar-prezidentning-ziyolilar-bilan-uchrashuvdagi-tashabbuslari-haqida-63339",
+  "https://daryo.uz/2026/12/03/buyuk-turon-ziyoli-ona-orol-jonkuyari-yana-qator-ordenlarni-tasis-etish-boyicha-qonun-loyihalari-qabul-qilindi/",
+  "https://qalampir.uz/uz/news/sindorov-dunening-birinchi-rak-amli-shakhmatchisi-kabi-uynayapti-anish-giri-147445"
  ],
  "seeded": [
   "Kun.uz",
@@ -3605,6 +3605,18 @@
    "title": "“Men hech kimning oilasini buzmadim”. Sitora Farmonova turmush o‘rtog‘ining sobiq ayoli va uch marta homilasi nobud bo‘l",
    "link": "https://daryo.uz/2026/12/03/men-hech-kimning-oilasini-buzmadim-sitora-farmonova-turmush-ortogining-sobiq-ayoli-va-uch-marta-homilasi-nobud-bolgani-haqida-gapirdi/",
    "at": "2026-12-03T14:47:17+05:00"
+  },
+  {
+   "message_id": 5116,
+   "title": "«Ilm-fanda endi natija gapiradi» – senatorlar prezidentning ziyolilar bilan uchrashuvdagi tashabbuslari haqida",
+   "link": "https://kun.uz/news/2026/12/03/ilm-fanda-endi-natija-gapiradi-senatorlar-prezidentning-ziyolilar-bilan-uchrashuvdagi-tashabbuslari-haqida-63339",
+   "at": "2026-12-03T15:57:33+05:00"
+  },
+  {
+   "message_id": 5117,
+   "title": "“Buyuk Turon”, “Ziyoli ona”, “Orol jonkuyari” yana qator ordenlarni ta’sis etish bo‘yicha qonun loyihalari qabul qilindi",
+   "link": "https://daryo.uz/2026/12/03/buyuk-turon-ziyoli-ona-orol-jonkuyari-yana-qator-ordenlarni-tasis-etish-boyicha-qonun-loyihalari-qabul-qilindi/",
+   "at": "2026-12-03T15:57:37+05:00"
   }
  ],
  "maxid": {
