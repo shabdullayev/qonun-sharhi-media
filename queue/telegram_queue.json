@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-03T21:00:06+05:00",
+ "last_sent": "2026-12-04T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1330,10 +1330,13 @@
    "due": "2026-12-04T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3429702ea6dcad17fb23dc5373feda6e1efd5115/videos/2026-12-04/0800_hayot_20261204_firibgar_tg.mp4",
    "caption": "«Bank xodimiman», deb karta kodingizni so‘rashyaptimi? 📞 Bu — firibgarlik!\n\nFiribgarlik — aldash yoki ishonchni suiisteʼmol qilish yo‘li bilan o‘zganing mulkini qo‘lga kiritish. U axborot tizimidan, shu jumladan axborot texnologiyalaridan foydalanib sodir etilsa, jazo og‘irroq: bazaviy hisoblash miqdorining 300 baravaridan 400 baravarigacha jarima yoki 2 yildan 3 yilgacha axloq tuzatish ishlari yoxud 5 yildan 8 yilgacha ozodlikdan mahrum qilish (3-qism).\n✅ Kodni aytib qo‘ygan bo‘lsangiz — darhol bankka qo‘ng‘iroq qilib, kartani bloklang va ichki ishlar organiga ariza bering. Tasdiqlash kodini hech kimga aytmang.\n\n📚 Manba: Jinoyat kodeksi, 168-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga ham shunday qo‘ng‘iroq qilishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #firibgarlik #plastikkarta #ehtiyotboling",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-04T08:00:02+05:00",
+   "message_id": 5126,
+   "signed": true
   },
   {
    "id": "2026-12-04_hayot_20261204_ishgatiklash",
