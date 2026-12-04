@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/25/toshkent-viloyatida-bozsuv-kanaliga-zararli-oqova-suvlar-tashlanayotgani-aniqlandi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-%D2%B3okim-yerdamchilari-faoliyatini-ba%D2%B3olash-uzgaradi-146976",
-  "https://kun.uz/news/2026/11/25/prezident-tadbirkorlikni-rivojlantirish-va-aholi-daromadlarini-oshirishning-ustuvor-vazifalarini-belgiladi-62261",
   "https://daryo.uz/2026/11/25/ozbekistonda-tadbirkorlar-bir-ariza-orqali-bir-nechta-bankdan-kredit-takliflarini-olishi-mumkin-boladi/",
   "https://daryo.uz/2026/11/25/islom-maxachev-navbatdagi-jangini-kimga-qarshi-otkazishini-malum-qildi/",
   "https://daryo.uz/2026/11/25/ozbekistonda-foydalanilmayotgan-yer-maydonlari-yashil-hududlarga-aylantirilmoqda/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/pochettino-manchester-yunayted-tarikhidagi-105-yillik-antirekordni-yangiladi-147479",
   "https://kun.uz/news/2026/12/04/rossiyaning-orbitadagi-faol-yoldoshlari-soni-400-taga-yaqinlashdi-63431",
   "https://daryo.uz/2026/12/04/london-chess-classic-masters-nodirbek-abdusattorov-yakka-peshqadamga-aylandi/",
-  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin"
+  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
+  "https://kun.uz/news/2026/12/04/kolizeydagi-2-ming-yillik-sharpa-yozuvni-lazer-bilan-qayta-oqishdi-63433",
+  "https://daryo.uz/2026/12/04/davlat-xaridlarida-manfaatlar-toqnashuvini-aniqlashning-yangi-mexanizmlari-tasdiqlandi/",
+  "https://qalampir.uz/uz/news/rasman-messi-va-ronaldu-birga-uynamaydigan-buldi-147480"
  ],
  "seeded": [
   "Kun.uz",
@@ -3665,6 +3665,12 @@
    "title": "MIB qarzdorligini qanday tekshirish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
    "at": "2026-12-04T09:52:01+05:00"
+  },
+  {
+   "message_id": 5128,
+   "title": "Davlat xaridlarida manfaatlar to‘qnashuvini aniqlashning yangi mexanizmlari tasdiqlandi",
+   "link": "https://daryo.uz/2026/12/04/davlat-xaridlarida-manfaatlar-toqnashuvini-aniqlashning-yangi-mexanizmlari-tasdiqlandi/",
+   "at": "2026-12-04T10:01:49+05:00"
   }
  ],
  "maxid": {
