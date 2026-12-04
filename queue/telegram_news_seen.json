@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/4-ming-evaziga-iioga-ishga-kiritishni-va-da-k-ilgan-shakhs-ushlandi-147031",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-misr-prezidentiga-ta-ziya-yulladi-147029",
   "https://qalampir.uz/uz/news/nvidia-chiplari-va-si-uchun-100-mln-sherzod-shermatov-so%D2%B3aga-oid-rezhalarni-ochik-ladi-147030",
   "https://kun.uz/news/2026/11/26/ozbekistonda-tansoqchilik-xizmatlarini-korsatish-yolga-qoyiladi-62401",
   "https://daryo.uz/2026/11/26/manchester-yunayted-ketma-ket-7-oyindan-beri-chempionlar-ligasi-safar-oyinida-galaba-qozona-olmayapti/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/myu-chempionshipga-tushib-ket-sa-k-ancha-daromad-yuk-otadi-147536",
   "https://daryo.uz/2026/12/04/eskalator-tarixi-ilk-yolovchilarga-nega-konyak-ichirishgan/",
   "https://daryo.uz/2026/12/04/prezident-jahon-banki-rahbariyatini-qabul-qildi/",
-  "https://qalampir.uz/uz/news/k-ashk-adareda-ota-uz-k-izini-shafk-at-sizlarcha-kaltakladi-2-147537"
+  "https://qalampir.uz/uz/news/k-ashk-adareda-ota-uz-k-izini-shafk-at-sizlarcha-kaltakladi-2-147537",
+  "https://qalampir.uz/uz/news/uzbekiston-mma-assotsiatsiyasi-tugatildi-147538",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey"
  ],
  "seeded": [
   "Kun.uz",
@@ -3731,6 +3731,12 @@
    "title": "O‘zbekistonda qiymati 15 mln dollargacha bo‘lgan loyihalarni Vazirlar Mahkamasi qarori bilan tasdiqlash talab etilmaydi",
    "link": "https://daryo.uz/2026/12/04/ozbekistonda-qiymati-15-mln-dollargacha-bolgan-loyihalarni-vazirlar-mahkamasi-qarori-bilan-tasdiqlash-talab-etilmaydi/",
    "at": "2026-12-04T19:53:56+05:00"
+  },
+  {
+   "message_id": 5141,
+   "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
+   "at": "2026-12-04T21:34:28+05:00"
   }
  ],
  "maxid": {
