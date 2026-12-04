@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/25/ozbekistonda-2017-yildan-buyon-11-mln-nafar-aholi-kambagallikdan-chiqarildi/",
-  "https://qalampir.uz/uz/news/sun-iy-intellektdan-foydalanaman-va-bu-menga-yek-adi-zelenskiy-146972",
-  "https://daryo.uz/2026/11/25/jensen-huang-nvidiaga-trampning-yordami-bilan-qaytganini-rad-etdi/",
   "https://daryo.uz/2026/11/25/toshkent-viloyatida-bozsuv-kanaliga-zararli-oqova-suvlar-tashlanayotgani-aniqlandi/",
   "https://qalampir.uz/uz/news/uzbekistonda-%D2%B3okim-yerdamchilari-faoliyatini-ba%D2%B3olash-uzgaradi-146976",
   "https://kun.uz/news/2026/11/25/prezident-tadbirkorlikni-rivojlantirish-va-aholi-daromadlarini-oshirishning-ustuvor-vazifalarini-belgiladi-62261",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/kuchli-yemgir-ok-ibatida-chorvachilik-khuzhaligida-260-dan-ortik-%D2%B3ayvon-nobud-buldi-147477",
   "https://kun.uz/news/2026/12/04/indoneziyalik-talabalar-samarqandda-tahsil-oladi-63429",
   "https://daryo.uz/2026/12/04/sirdaryoda-texnikum-talabasi-ogir-jarohatlangani-ortidan-texnikum-direktori-va-orinbosari-ishdan-olindi/",
-  "https://qalampir.uz/uz/news/pochettino-manchester-yunayted-tarikhidagi-105-yillik-antirekordni-yangiladi-147479"
+  "https://qalampir.uz/uz/news/pochettino-manchester-yunayted-tarikhidagi-105-yillik-antirekordni-yangiladi-147479",
+  "https://kun.uz/news/2026/12/04/rossiyaning-orbitadagi-faol-yoldoshlari-soni-400-taga-yaqinlashdi-63431",
+  "https://daryo.uz/2026/12/04/london-chess-classic-masters-nodirbek-abdusattorov-yakka-peshqadamga-aylandi/",
+  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -3659,6 +3659,12 @@
    "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
    "at": "2026-12-03T23:19:15+05:00"
+  },
+  {
+   "message_id": 5127,
+   "title": "MIB qarzdorligini qanday tekshirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
+   "at": "2026-12-04T09:52:01+05:00"
   }
  ],
  "maxid": {
