@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/25/ozbekistonda-tadbirkorlar-bir-ariza-orqali-bir-nechta-bankdan-kredit-takliflarini-olishi-mumkin-boladi/",
-  "https://daryo.uz/2026/11/25/islom-maxachev-navbatdagi-jangini-kimga-qarshi-otkazishini-malum-qildi/",
-  "https://daryo.uz/2026/11/25/ozbekistonda-foydalanilmayotgan-yer-maydonlari-yashil-hududlarga-aylantirilmoqda/",
-  "https://qalampir.uz/uz/news/buzsuv-inshootida-ekologik-talablar-k-upol-ravishda-buzilgani-anik-landi-146975",
-  "https://kun.uz/news/2026/11/25/gulnora-karimovaning-252-mln-dollari-va-yangi-uy-xaridorlariga-qulaylik-mahalliy-dayjest-62268",
-  "https://daryo.uz/2026/11/25/kim-koproq-qahva-ichadi-kofe-istemoli-boyicha-mamlakatlar-reytingi-elon-qilindi/",
   "https://kun.uz/news/2026/11/25/aqsh-xitoy-va-ei-davlatlari-uchun-yangi-bojlar-joriy-etishni-rejalashtirmoqda-62266",
   "https://daryo.uz/2026/11/25/ozbekistonda-qoshimcha-400-ming-tonna-gosht-yetishtirish-imkoniyati-yaratiladi/",
   "https://qalampir.uz/uz/news/da%D2%B3shatli-khatolarga-yul-k-uydim-nvidia-ra%D2%B3bari-khodimlaridan-uzr-suradi-146978",
@@ -1999,7 +1993,13 @@
   "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
   "https://kun.uz/news/2026/12/04/kolizeydagi-2-ming-yillik-sharpa-yozuvni-lazer-bilan-qayta-oqishdi-63433",
   "https://daryo.uz/2026/12/04/davlat-xaridlarida-manfaatlar-toqnashuvini-aniqlashning-yangi-mexanizmlari-tasdiqlandi/",
-  "https://qalampir.uz/uz/news/rasman-messi-va-ronaldu-birga-uynamaydigan-buldi-147480"
+  "https://qalampir.uz/uz/news/rasman-messi-va-ronaldu-birga-uynamaydigan-buldi-147480",
+  "https://kun.uz/news/2026/12/04/xitoy-zirhli-odamsimon-robot-askarini-ilk-bor-korsatdi-63435",
+  "https://daryo.uz/2026/12/04/andijonda-suv-quvuri-orqali-oqizib-yuborilgan-9-5-kilo-narkotik-topildi/",
+  "https://daryo.uz/2026/12/04/gazoga-60-kun-ichida-500-nafargacha-xorijlik-harbiy-kiritiladi/",
+  "https://qalampir.uz/uz/news/kiber%D2%B3uzhumlarda-gumonlangan-8-sinf-uk-uvchisi-k-ulga-olindi-147482",
+  "https://qalampir.uz/uz/news/mudofaa-vaziri-yangi-lavozimga-saylandi-147481",
+  "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3671,6 +3671,12 @@
    "title": "Davlat xaridlarida manfaatlar to‘qnashuvini aniqlashning yangi mexanizmlari tasdiqlandi",
    "link": "https://daryo.uz/2026/12/04/davlat-xaridlarida-manfaatlar-toqnashuvini-aniqlashning-yangi-mexanizmlari-tasdiqlandi/",
    "at": "2026-12-04T10:01:49+05:00"
+  },
+  {
+   "message_id": 5129,
+   "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
+   "at": "2026-12-04T10:12:12+05:00"
   }
  ],
  "maxid": {
