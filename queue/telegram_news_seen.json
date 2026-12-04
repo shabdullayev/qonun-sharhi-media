@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/25/ozbekiston-2027-yilda-sayohat-qilish-uchun-eng-xavfsiz-mamlakatlar-royxatiga-kirdi-62260",
-  "https://daryo.uz/2026/11/25/ochl-2-nasaf-qiyin-galabani-qolga-kiritdi/",
-  "https://daryo.uz/2026/11/25/aqshda-noqonuniy-migrant-lotereyada-1-mln-dollar-yutgach-qolga-tushdi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-k-ushimcha-400-ming-tonna-gusht-yetishtirish-imkoniyati-yaratiladi-146979",
   "https://kun.uz/news/2026/11/25/yashil-belbog-mikroormon-kuzgi-kochat-ekish-ishlari-davom-etmoqda-62272",
   "https://daryo.uz/2026/11/25/qashqadaryoda-aholining-chorva-uchun-ozuqa-xarid-qilish-xarajatlarining-10-foizi-qoplab-berilishi-mumkin/",
   "https://qalampir.uz/uz/news/tozh-uchun-kurash-sindorov-ikkinchi-partiyada-%D2%B3am-durang-uynadi-146980",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/04/rossiya-endi-bmtga-harbiy-yoldoshlari-haqida-malumot-bermaydi-63442",
   "https://daryo.uz/2026/12/04/partiyalarni-bu-tarzda-boy-bermasligim-kerak-gukesh-va-sindorov-jahon-chempionatining-8-partiyasi-haqida/",
   "https://qalampir.uz/uz/news/toshkent-va-andizhonda-k-ariyb-65-kg-narkotik-musodara-k-ilindi-video-147483",
-  "https://qalampir.uz/uz/news/derazalar-chil-chil-buldi-rossiya-ukrainani-bombaladi-video-147484"
+  "https://qalampir.uz/uz/news/derazalar-chil-chil-buldi-rossiya-ukrainani-bombaladi-video-147484",
+  "https://kun.uz/news/2026/12/04/prezident-tort-nafar-ozbekistonlikni-orden-va-medallar-bilan-taqdirladi-63450",
+  "https://kun.uz/news/2026/12/04/forishda-qorli-tunda-ikki-qizaloq-togda-adashib-qoldi-63453",
+  "https://kun.uz/news/2026/12/04/aqshda-yovvoyi-hayvonlar-uchun-114-million-dollarlik-koprik-ochildi-63445",
+  "https://qalampir.uz/uz/news/siti-%D2%B3imoyachisi-barselona-ga-utishi-mumkin-147485"
  ],
  "seeded": [
   "Kun.uz",
@@ -3677,6 +3677,12 @@
    "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
    "at": "2026-12-04T10:12:12+05:00"
+  },
+  {
+   "message_id": 5130,
+   "title": "Prezident to‘rt nafar o‘zbekistonlikni orden va medallar bilan taqdirladi",
+   "link": "https://kun.uz/news/2026/12/04/prezident-tort-nafar-ozbekistonlikni-orden-va-medallar-bilan-taqdirladi-63450",
+   "at": "2026-12-04T10:32:00+05:00"
   }
  ],
  "maxid": {
