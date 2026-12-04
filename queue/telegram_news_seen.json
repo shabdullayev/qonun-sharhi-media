@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/ak-sh-%D2%B3arbiylari-ayovada-4-5-tonna-za%D2%B3arli-moddani-portlatib-yubordi-146982",
-  "https://qalampir.uz/uz/news/sarlav%D2%B3a-uchun-zhoy-2-146977",
   "https://kun.uz/news/2026/11/25/rossiya-faqat-ukraina-bilan-cheklanmoqchi-emas-merts-62278",
   "https://daryo.uz/2026/11/25/ummon-iordaniya-va-turkiya-bilan-kelishuvlar-ijrosi-uchun-yol-xaritalari-shakllantiriladi/",
   "https://daryo.uz/2026/11/25/kopchilik-tepma-deb-baqirayotgandi-eldor-shomurodov-chorum-darvozasiga-urgan-goli-haqida-gapirdi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/04/yaponiyalik-mutaxassislar-sovun-bilan-yuvish-mumkin-bolgan-smartfonni-taqdim-etdi-foto/",
   "https://daryo.uz/2026/12/04/ijtimoiy-himoya-sohasida-ornak-korsatayotgan-tort-nafar-fuqaro-mukofotlandi/",
   "https://kun.uz/news/2026/12/04/yanvar-oyida-20-darajagacha-sovuq-kutilmoqda-63464",
-  "https://daryo.uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/"
+  "https://daryo.uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/",
+  "https://kun.uz/news/2026/12/04/qashqadaryoda-qiziga-qol-kotargan-ota-jarimaga-tortildi-63461",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo"
  ],
  "seeded": [
   "Kun.uz",
@@ -3695,6 +3695,12 @@
    "title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
    "link": "https://daryo.uz/2026/12/04/ijtimoiy-himoya-sohasida-ornak-korsatayotgan-tort-nafar-fuqaro-mukofotlandi/",
    "at": "2026-12-04T11:02:09+05:00"
+  },
+  {
+   "message_id": 5133,
+   "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
+   "at": "2026-12-04T11:22:22+05:00"
   }
  ],
  "maxid": {
