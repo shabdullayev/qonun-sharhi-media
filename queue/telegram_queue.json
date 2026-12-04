@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-04T08:00:02+05:00",
+ "last_sent": "2026-12-04T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1343,10 +1343,13 @@
    "due": "2026-12-04T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3429702ea6dcad17fb23dc5373feda6e1efd5115/videos/2026-12-04/1300_hayot_20261204_ishgatiklash_tg.mp4",
    "caption": "Sizni noqonuniy ishdan bo‘shatishdimi? 💼\n\nIshga tiklash to‘g‘risidagi nizo bo‘yicha sudga 3 oy ichida murojaat qilish mumkin — muddat ish beruvchi buyrug‘ining nusxasi sizga topshirilgan kundan hisoblanadi.\nMehnat shartnomasi g‘ayriqonuniy bekor qilingan bo‘lsa, xodim avvalgi ishiga tiklanadi va majburiy progulning butun vaqti uchun o‘rtacha ish haqi undiriladi. Xodimlar bunday daʼvolar bo‘yicha sud xarajatlaridan ozod qilinadi.\n✅ Buyruq nusxasini oling va muddatni o‘tkazib yubormang.\n\n📚 Manba: Mehnat kodeksi, 560, 561 va 562-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni yoki tanishingizni asossiz bo‘shatishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshatish #ishgatiklash",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-04T13:00:02+05:00",
+   "message_id": 5137,
+   "signed": true
   },
   {
    "id": "2026-12-04_hayot_20261204_rulda",
