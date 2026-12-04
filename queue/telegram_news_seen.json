@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/26/namangan-va-andijonda-giyohvandlik-vositalari-savdosi-bilan-shugullangan-guruh-faoliyatiga-chek-qoyildi/",
-  "https://qalampir.uz/uz/news/irok-dagi-savdo-markazida-yengin-chik-di-k-urbon-bor-147010",
-  "https://daryo.uz/2026/11/26/opta-superkompyuteri-chempionlar-ligasining-asosiy-favoritini-malum-qildi/",
   "https://daryo.uz/2026/11/26/rossiya-dushman-mamlakatlar-delikateslariga-15-foiz-boj-joriy-etishi-mumkin/",
   "https://qalampir.uz/uz/news/sindorov-gukesh-uylayetgan-paytda-dam-olish-khonasida-nima-k-ilishini-aytdi-147012",
   "https://qalampir.uz/uz/news/ak-shda-lotereyadan-1-mln-yutgan-nok-onuniy-migrant-k-ulga-tushdi-147011",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/04/mashgulotlarda-husanovdan-biroz-qorqaman-erling-holand/",
   "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/",
   "https://qalampir.uz/uz/news/chorsudagi-yerosti-kollektorida-yengin-chik-di-147520",
-  "https://qalampir.uz/uz/news/shovinistlar-makron-va-bern-em-atrofidagi-sokhta-stenogramma-ortida-kim-turibdi-147519"
+  "https://qalampir.uz/uz/news/shovinistlar-makron-va-bern-em-atrofidagi-sokhta-stenogramma-ortida-kim-turibdi-147519",
+  "https://qalampir.uz/uz/news/dengizda-chumilayetgan-sayye%D2%B3ga-timso%D2%B3-%D2%B3uzhum-k-ildi-147521",
+  "https://qalampir.uz/uz/news/ramos-faoliyatini-italiyada-davom-ettirishi-mumkin-2-147522",
+  "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3719,6 +3719,12 @@
    "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
    "at": "2026-12-04T12:52:40+05:00"
+  },
+  {
+   "message_id": 5138,
+   "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
+   "at": "2026-12-04T17:23:29+05:00"
   }
  ],
  "maxid": {
