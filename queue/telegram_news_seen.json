@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/26/london-tizimini-kutmagandim-lekin-bu-variantni-oldindan-kop-tekshirganman-javohir-sindarov/",
-  "https://qalampir.uz/uz/news/bavariya-zhoriy-yechldagi-ilk-maglubiyatini-k-abul-k-ildi-146988",
   "https://qalampir.uz/uz/news/vulk-on-otilishi-natizhasida-yaponiya-%D2%B3ududiga-50-gektar-yer-k-ushildi-146987",
   "https://kun.uz/news/2026/11/26/quyoshdagi-ozgarish-geliosfera-dumida-uch-yil-otib-sezildi-62305",
   "https://kun.uz/news/2026/11/26/spacex-suniy-intellekt-uchun-millionta-yoldosh-uchirishga-ruxsat-oldi-62303",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/buklanadigan-iphone-da-zhiddiy-nuk-sonlar-anik-landi-147496",
   "https://kun.uz/news/2026/12/04/samimiyat-va-qadriyatlar-uygunligi-soxda-nahorgi-osh-63178",
   "https://daryo.uz/2026/12/04/omonatlar-daromadidan-soliq-olish-taklifi-byudjetnomadan-chiqarildi/",
-  "https://daryo.uz/2026/12/04/ozbekistonda-dam-olish-kunlari-ham-yomgir-qor-yogadi/"
+  "https://daryo.uz/2026/12/04/ozbekistonda-dam-olish-kunlari-ham-yomgir-qor-yogadi/",
+  "https://kun.uz/news/2026/12/04/22-soniyalik-auktsion-manfaatlar-toqnashuvi-aksilkorruptsiya-hamda-prokuratura-uchun-har-xil-manoni-anglatadimi-63322",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah"
  ],
  "seeded": [
   "Kun.uz",
@@ -3701,6 +3701,18 @@
    "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
    "at": "2026-12-04T11:22:22+05:00"
+  },
+  {
+   "message_id": 5134,
+   "title": "22 soniyalik auksion: manfaatlar to‘qnashuvi Aksilkorrupsiya hamda prokuratura uchun har xil ma’noni anglatadimi?",
+   "link": "https://kun.uz/news/2026/12/04/22-soniyalik-auktsion-manfaatlar-toqnashuvi-aksilkorruptsiya-hamda-prokuratura-uchun-har-xil-manoni-anglatadimi-63322",
+   "at": "2026-12-04T12:32:20+05:00"
+  },
+  {
+   "message_id": 5135,
+   "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah",
+   "at": "2026-12-04T12:32:35+05:00"
   }
  ],
  "maxid": {
