@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/25/prezident-huzurida-2027-yilda-bolib-otadigan-yirik-xalqaro-tadbirlarga-tayyorgarlik-korish-masalalari-muhokama-qilindi-62276",
-  "https://daryo.uz/2026/11/25/rossiya-abxaziya-va-janubiy-osetiyani-anneksiya-qilishga-tayyorlanyapti-gruziya-dxx/",
-  "https://qalampir.uz/uz/news/kkhdr-pkhen-yandagi-shveytsariya-diplomatik-vakolatkhonasini-yepishni-talab-k-ildi-146981",
   "https://daryo.uz/2026/11/25/germaniya-kansleri-aholini-davlat-xarajatlari-qisqarishidan-ogohlantirdi/",
   "https://daryo.uz/2026/11/25/uxlaganim-yoq-keyingi-yurishlar-haqida-oylayapman-javohir-sindorov/",
   "https://qalampir.uz/uz/news/ak-sh-%D2%B3arbiylari-ayovada-4-5-tonna-za%D2%B3arli-moddani-portlatib-yubordi-146982",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/04/rossiya-urushda-foydalanish-uchun-orbitaga-yangi-suniy-yoldoshlar-joylashtirdi/",
   "https://qalampir.uz/uz/news/davlat-kharidlarida-manfaatlar-tuk-nashuvi-va-kelishuvlar-avtomatik-anik-lanadi-147489",
   "https://qalampir.uz/uz/news/prezident-izhtimoiy-%D2%B3imoya-so%D2%B3asida-alo%D2%B3ida-urnak-kursatayetganlarni-mukofotladi-147488",
-  "https://qalampir.uz/uz/news/italiyada-50-ta-mashina-ishtirokida-yt%D2%B3-yuz-berdi-video-147487"
+  "https://qalampir.uz/uz/news/italiyada-50-ta-mashina-ishtirokida-yt%D2%B3-yuz-berdi-video-147487",
+  "https://kun.uz/news/2026/12/04/okmkda-yangi-transport-tamirlash-zavodi-foydalanishga-topshirildi-63459",
+  "https://daryo.uz/2026/12/04/yaponiyalik-mutaxassislar-sovun-bilan-yuvish-mumkin-bolgan-smartfonni-taqdim-etdi-foto/",
+  "https://daryo.uz/2026/12/04/ijtimoiy-himoya-sohasida-ornak-korsatayotgan-tort-nafar-fuqaro-mukofotlandi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -3689,6 +3689,12 @@
    "title": "Ibn Sinoning qariyb 900-yillik qo‘lyozmasi nusxasi O‘zbekistonga keltiriladi",
    "link": "https://kun.uz/news/2026/12/04/ibn-sinoning-qariyb-900-yillik-qolyozmasi-nusxasi-ozbekistonga-keltiriladi-63448",
    "at": "2026-12-04T10:52:01+05:00"
+  },
+  {
+   "message_id": 5132,
+   "title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
+   "link": "https://daryo.uz/2026/12/04/ijtimoiy-himoya-sohasida-ornak-korsatayotgan-tort-nafar-fuqaro-mukofotlandi/",
+   "at": "2026-12-04T11:02:09+05:00"
   }
  ],
  "maxid": {
