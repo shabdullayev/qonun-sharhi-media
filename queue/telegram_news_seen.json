@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/tozh-uchun-kurash-sindorov-ikkinchi-partiyada-%D2%B3am-durang-uynadi-146980",
-  "https://kun.uz/news/2026/11/25/gukesh-sindarov-ikkinchi-partiya-ham-durang-bilan-yakunlandi-hisob-11-62274",
-  "https://daryo.uz/2026/11/25/qozogistonda-nazarboyevning-jiyaniga-tegishli-neft-kompaniyasidan-6-5-mln-dollarlik-jarima-undirilmoqda/",
-  "https://kun.uz/news/2026/11/25/chet-el-avtomobillarining-ozbekistonda-bolish-muddati-uzaytirilishi-mumkin-62264",
-  "https://daryo.uz/2026/11/25/kelajakni-bashorat-qiluvchi-si-yaratiladi/",
-  "https://daryo.uz/2026/11/25/javohir-sindorov-va-gukesh-dommaraju-ortasida-ikkinchi-partiya-ham-durang-bila-tugadi/",
-  "https://qalampir.uz/uz/news/uzbekiston-prezidenti-birinchi-marta-iordaniyaga-bordi-146973",
   "https://kun.uz/news/2026/11/25/prezident-huzurida-2027-yilda-bolib-otadigan-yirik-xalqaro-tadbirlarga-tayyorgarlik-korish-masalalari-muhokama-qilindi-62276",
   "https://daryo.uz/2026/11/25/rossiya-abxaziya-va-janubiy-osetiyani-anneksiya-qilishga-tayyorlanyapti-gruziya-dxx/",
   "https://qalampir.uz/uz/news/kkhdr-pkhen-yandagi-shveytsariya-diplomatik-vakolatkhonasini-yepishni-talab-k-ildi-146981",
@@ -1999,7 +1992,14 @@
   "https://kun.uz/news/2026/12/04/aqshda-yovvoyi-hayvonlar-uchun-114-million-dollarlik-koprik-ochildi-63445",
   "https://qalampir.uz/uz/news/siti-%D2%B3imoyachisi-barselona-ga-utishi-mumkin-147485",
   "https://daryo.uz/2026/12/04/okmkda-yangi-transport-tamirlash-zavodi-foydalanishga-topshirildi/",
-  "https://qalampir.uz/uz/news/%D2%B3abib-mma-dagi-faoliyati-uchun-kup-narsadan-voz-kechganini-aytdi-147486"
+  "https://qalampir.uz/uz/news/%D2%B3abib-mma-dagi-faoliyati-uchun-kup-narsadan-voz-kechganini-aytdi-147486",
+  "https://kun.uz/news/2026/12/04/xitoy-uchar-qanot-shaklidagi-ulkan-dronini-korsatadi-63455",
+  "https://kun.uz/news/2026/12/04/ibn-sinoning-qariyb-900-yillik-qolyozmasi-nusxasi-ozbekistonga-keltiriladi-63448",
+  "https://daryo.uz/2026/12/04/rayan-sherki-kelasi-yil-yozda-barselonaga-otishi-mumkin/",
+  "https://daryo.uz/2026/12/04/rossiya-urushda-foydalanish-uchun-orbitaga-yangi-suniy-yoldoshlar-joylashtirdi/",
+  "https://qalampir.uz/uz/news/davlat-kharidlarida-manfaatlar-tuk-nashuvi-va-kelishuvlar-avtomatik-anik-lanadi-147489",
+  "https://qalampir.uz/uz/news/prezident-izhtimoiy-%D2%B3imoya-so%D2%B3asida-alo%D2%B3ida-urnak-kursatayetganlarni-mukofotladi-147488",
+  "https://qalampir.uz/uz/news/italiyada-50-ta-mashina-ishtirokida-yt%D2%B3-yuz-berdi-video-147487"
  ],
  "seeded": [
   "Kun.uz",
@@ -3683,6 +3683,12 @@
    "title": "Prezident to‘rt nafar o‘zbekistonlikni orden va medallar bilan taqdirladi",
    "link": "https://kun.uz/news/2026/12/04/prezident-tort-nafar-ozbekistonlikni-orden-va-medallar-bilan-taqdirladi-63450",
    "at": "2026-12-04T10:32:00+05:00"
+  },
+  {
+   "message_id": 5131,
+   "title": "Ibn Sinoning qariyb 900-yillik qo‘lyozmasi nusxasi O‘zbekistonga keltiriladi",
+   "link": "https://kun.uz/news/2026/12/04/ibn-sinoning-qariyb-900-yillik-qolyozmasi-nusxasi-ozbekistonga-keltiriladi-63448",
+   "at": "2026-12-04T10:52:01+05:00"
   }
  ],
  "maxid": {
