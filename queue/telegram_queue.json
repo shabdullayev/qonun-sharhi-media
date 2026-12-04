@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-04T13:00:02+05:00",
+ "last_sent": "2026-12-04T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1356,10 +1356,13 @@
    "due": "2026-12-04T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3429702ea6dcad17fb23dc5373feda6e1efd5115/videos/2026-12-04/2100_hayot_20261204_rulda_tg.mp4",
    "caption": "Rulda telefonda gaplashasizmi? 📵 Buning uchun jarima bor!\n\nTransport vositasini boshqarish vaqtida telefondan foydalanganlik uchun — maʼmuriy ogohlantirish yoki bazaviy hisoblash miqdorining 3 baravari miqdorida jarima. Telefondan quloqchinlar orqali foydalanish bundan mustasno.\nXavfsizlik kamaridan foydalanish qoidalariga rioya etmaslik uchun — ogohlantirish yoki bazaviy hisoblash miqdorining yarmi miqdorida jarima.\n✅ Yo‘lga chiqishdan oldin quloqchinni ulang va kamarni taqing.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 125 va 128¹-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz rulda quloqchindan foydalanasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #haydovchi #jarima #yolharakati",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-04T21:00:02+05:00",
+   "message_id": 5140,
+   "signed": true
   }
  ]
 }
