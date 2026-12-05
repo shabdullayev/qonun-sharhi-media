@@ -469,4 +469,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #haydovchi #jarima #yolharakati"
         ),
     },
+    {
+        "key": "hayot_20261206_tahdid",
+        "date": "2026-12-06", "slot": "0800",
+        "palette": "peach",
+        "hook": "Telegramda tahdid\nqilishyaptimi?",
+        "topic": "TAHDID",
+        "law": "Jinoyat kodeksi, 112-modda",
+        "law_short": "Jinoyat kodeksi 112-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Telegramda sizga o‘ldiraman, deb tahdid qilishyaptimi? Bu jinoyat!",
+             "sub": "Telegramda sizga «o‘ldiraman», deb tahdid qilishyaptimi? Bu — jinoyat!"},
+            {"who": "yigit",
+             "tts": "Jinoyat kodeksining bir yuz o‘n ikkinchi moddasiga ko‘ra, o‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish uchun, agar xavfsirashga yetarli asos bo‘lsa, bazaviy hisoblash miqdorining yigirma besh baravarigacha jarima, majburiy jamoat ishlari yoki bir yilgacha axloq tuzatish ishlari tayinlanadi.",
+             "sub": "JK 112-modda: o‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish uchun, agar xavfsirashga yetarli asos bo‘lsa — BHMning 25 baravarigacha jarima, majburiy jamoat ishlari yoki 1 yilgacha axloq tuzatish ishlari.",
+             "card": {"pill": "Jinoyat kodeksi · 112-modda", "steps": ["BHMning 25 baravarigacha jarima", "240 soatgacha majburiy jamoat ishlari", "1 yilgacha axloq tuzatish ishlari"]}},
+            {"who": "qiz",
+             "tts": "Nima qilishim kerak?",
+             "sub": "Nima qilishim kerak?"},
+            {"who": "yigit",
+             "tts": "Xabarlarni o‘chirmang, skrinshot olib qo‘ying va ichki ishlar organiga ariza bering. Javoban tahdid qilmang.",
+             "sub": "Xabarlarni o‘chirmang, skrinshot olib qo‘ying va ichki ishlar organiga ariza bering. Javoban tahdid qilmang!",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Xabarlarni o‘chirmang, skrinshot oling", "Ichki ishlar organiga ariza bering", "Javoban tahdid qilmang"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Telegramda sizga «o‘ldiraman», deb tahdid qilishyaptimi? 📱 Bu — jinoyat!\n\n"
+            "O‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish, agar bu tahdid amalga oshirilishidan xavfsirash uchun yetarli asoslar mavjud bo‘lsa, "
+            "jinoyat hisoblanadi: bazaviy hisoblash miqdorining 25 baravarigacha jarima yoki 240 soatgacha majburiy jamoat ishlari "
+            "yoxud 1 yilgacha axloq tuzatish ishlari (1-qism).\n"
+            "✅ Xabarlarni o‘chirmang, skrinshot olib qo‘ying va ichki ishlar organiga ariza bering. Javoban tahdid qilmang.\n\n"
+            "📚 Manba: Jinoyat kodeksi, 112-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizga internetda tahdid qilishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #tahdid #telegram #jinoyatkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261206_kafil",
+        "date": "2026-12-06", "slot": "1300",
+        "palette": "mint",
+        "hook": "Kreditga kafil\nbo‘ldingizmi?",
+        "topic": "KAFILLIK",
+        "law": "Fuqarolik kodeksi, 292, 293 va 295-moddalar",
+        "law_short": "Fuqarolik kodeksi 292, 293, 295-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Do‘stingizning kreditiga kafil bo‘ldingizmi? Qarzni siz to‘lashingiz mumkin!",
+             "sub": "Do‘stingizning kreditiga kafil bo‘ldingizmi? Qarzni siz to‘lashingiz mumkin!"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining ikki yuz to‘qson uchinchi moddasiga ko‘ra, qarzdor to‘lamasa, shartnomada boshqacha belgilanmagan bo‘lsa, kafil u bilan birga solidar javob beradi: asosiy qarz, foizlar va undirish xarajatlari uchun ham.",
+             "sub": "Fuqarolik kodeksi 293-modda: qarzdor to‘lamasa, shartnomada boshqacha belgilanmagan bo‘lsa, kafil u bilan birga solidar javob beradi: asosiy qarz, foizlar va undirish xarajatlari uchun ham.",
+             "card": {"pill": "Fuqarolik kodeksi · 293-modda", "steps": ["Asosiy qarz", "Foizlar", "Undirish xarajatlari va zararlar"]}},
+            {"who": "qiz",
+             "tts": "To‘lagan pulim qaytadimi?",
+             "sub": "To‘lagan pulim qaytadimi?"},
+            {"who": "yigit",
+             "tts": "Ikki yuz to‘qson beshinchi moddaga ko‘ra, qarzni to‘lagan kafil o‘sha pulni qarzdordan talab qilishga haqli. Kafil bo‘lishdan oldin shartnomani diqqat bilan o‘qing.",
+             "sub": "295-modda: qarzni to‘lagan kafil o‘sha pulni qarzdordan talab qilishga haqli. Kafil bo‘lishdan oldin shartnomani diqqat bilan o‘qing.",
+             "card": {"pill": "Fuqarolik kodeksi · 295-modda", "steps": ["To‘lagan pulingizni qarzdordan talab qilasiz", "Kreditordan hujjatlarni oling", "Imzolashdan oldin shartnomani o‘qing"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Do‘stingizning kreditiga kafil bo‘ldingizmi? 🤝 Qarzni siz to‘lashingiz mumkin!\n\n"
+            "Kafillik shartnomasi yozma shaklda tuziladi. Qarzdor majburiyatini bajarmasa, qonunda yoki shartnomada boshqacha belgilanmagan bo‘lsa, "
+            "kafil u bilan birga solidar javob beradi — asosiy qarz, foizlar, undirish xarajatlari va boshqa zararlar uchun ham.\n"
+            "Qarzni to‘lagan kafilga kreditorning huquqlari o‘tadi: to‘lagan pulini qarzdordan talab qilishga haqli.\n"
+            "✅ Kafil bo‘lishdan oldin shartnomani diqqat bilan o‘qing; to‘lasangiz — kreditordan hujjatlarni oling.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 292, 293 va 295-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz birovga kafil bo‘lganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #kafil #kredit #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261206_boshash",
+        "date": "2026-12-06", "slot": "2100",
+        "palette": "sky",
+        "hook": "Ishdan bo‘shashga\nqo‘yishmayaptimi?",
+        "topic": "ISHDAN BO‘SHASH",
+        "law": "Mehnat kodeksi, 160-modda",
+        "law_short": "Mehnat kodeksi 160-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishdan bo‘shamoqchisiz, lekin rahbar qo‘yib yubormayaptimi?",
+             "sub": "Ishdan bo‘shamoqchisiz, lekin rahbar qo‘yib yubormayaptimi?"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining bir yuz oltmishinchi moddasiga ko‘ra, xodim ish beruvchini o‘n to‘rt kalendar kun oldin yozma ogohlantirib, mehnat shartnomasini bekor qilishga haqli. Muddat tugagach, ishni tugatishingiz mumkin.",
+             "sub": "Mehnat kodeksi 160-modda: xodim ish beruvchini 14 kalendar kun oldin yozma ogohlantirib, mehnat shartnomasini bekor qilishga haqli. Muddat tugagach, ishni tugatishingiz mumkin.",
+             "card": {"pill": "Mehnat kodeksi · 160-modda", "big": "14 kun", "note": "kalendar kun oldin — yozma ogohlantirish"}},
+            {"who": "qiz",
+             "tts": "Fikrimdan qaytsam-chi?",
+             "sub": "Fikrimdan qaytsam-chi?"},
+            {"who": "yigit",
+             "tts": "Ogohlantirish muddati ichida arizani qaytarib olish mumkin. Arizani yozma bering va qabul qilingani haqida belgi qo‘ydirib oling.",
+             "sub": "Ogohlantirish muddati ichida arizani qaytarib olish mumkin. Arizani yozma bering va qabul qilingani haqida belgi qo‘ydirib oling.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Arizani yozma bering, belgi qo‘ydiring", "14 kalendar kun — ogohlantirish muddati", "Muddat ichida arizani qaytarib olish mumkin"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Ishdan bo‘shamoqchisiz, lekin rahbar qo‘yib yubormayaptimi? 🚪\n\n"
+            "Xodim ish beruvchini 14 kalendar kun oldin yozma ravishda ogohlantirib, mehnat shartnomasini bekor qilishga haqli. "
+            "Muddat ariza ish beruvchi tomonidan olingan kundan keyingi kundan boshlanadi; muddat tugagach, xodim ishni tugatishga haqli, "
+            "ish beruvchi esa hujjatlarni berishi va hisob-kitob qilishi shart.\n"
+            "Ogohlantirish muddati ichida arizani qaytarib olish mumkin. Ayrim toifalar (masalan, tashkilot rahbari) uchun boshqa muddatlar belgilangan.\n"
+            "✅ Arizani yozma bering va qabul qilingani haqida belgi qo‘ydirib oling.\n\n"
+            "📚 Manba: Mehnat kodeksi, 160-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizni ishdan bo‘shashga qo‘yishmaganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshash #xodim"
+        ),
+    },
 ]
