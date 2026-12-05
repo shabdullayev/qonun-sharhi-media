@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/27/reklama-ovozi-teledasturnikidan-baland-bolishi-mumkin-emas-raqobat-qomitasi-62523",
   "https://kun.uz/news/2026/11/27/hamas-isroilga-javob-qaytarmoqchi-tramp-putinni-kutyapti-kun-dayjesti-62520",
   "https://kun.uz/news/2026/11/27/ozbekistonda-aviayoqilgi-narxi-jahondagi-ortacha-narxga-boglanadi-62519",
   "https://daryo.uz/2026/11/27/har-doim-ham-foydali-emas-kok-choyning-kopchilik-bilmaydigan-nojoya-tasirlari-haqida/",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/05/poytaxtda-25-ming-tonna-kartoshkadan-iborat-oziq-ovqat-zaxirasi-shakllantiriladi-63690",
   "https://daryo.uz/2026/12/05/amerikalik-yoshlarning-yarmi-isroilni-dushman-deb-biladi-sorovnoma/",
   "https://kun.uz/news/2026/12/06/saida-mirziyoeva-mehribon-alievaga-minnatdorlik-bildirdi-63692",
-  "https://kun.uz/news/2026/12/06/oltin-olma-duo-ol-harakatda-barakat-dunyoga-mashhur-bloger-toshkentga-keldi-63694"
+  "https://kun.uz/news/2026/12/06/oltin-olma-duo-ol-harakatda-barakat-dunyoga-mashhur-bloger-toshkentga-keldi-63694",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti"
  ],
  "seeded": [
   "Kun.uz",
@@ -3791,6 +3791,12 @@
    "title": "Uy-joyga majburiy kiritish tartibi",
    "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
    "at": "2026-12-05T21:09:09+05:00"
+  },
+  {
+   "message_id": 5151,
+   "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
+   "at": "2026-12-06T00:49:56+05:00"
   }
  ],
  "maxid": {
