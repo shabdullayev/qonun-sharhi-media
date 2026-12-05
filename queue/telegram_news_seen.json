@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/26/ozbekiston-osmirlari-italiyaga-yutqazdi-biroq-guruhdan-chiqish-imkoniyatini-saqlab-qoldi-62425",
-  "https://daryo.uz/2026/11/26/bir-qarorning-bahosi-toshkentda-yuk-54-kriminal-dramasining-premyerasi-bolib-otdi/",
-  "https://daryo.uz/2026/11/26/u-17-jahon-chempionati-ozbekiston-italiyaga-maglub-boldi/",
-  "https://daryo.uz/2026/11/26/serbiya-sobiq-prezidenti-hibsga-olinsa-ochlik-elon-qilish-bilan-tahdid-qildi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-2030-yilgacha-turizmga-3-1-trln-sum-yunaltiriladi-147043",
   "https://daryo.uz/2026/11/26/buxoroda-tarixiy-obidalarni-birlashtiruvchi-2-3-kilometrlik-madaniy-sayr-yonalishi-tashkil-etiladi/",
   "https://qalampir.uz/uz/news/uzbekiston-usmirlari-italiyaga-maglub-buldi-147044",
   "https://kun.uz/news/2026/11/26/termizda-kuchli-chang-boroni-kuzatildi-62427",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/ak-sh-k-iruvchisi-%D2%B3ormuz-yak-inida-%D2%B3alokatga-uchradi-147553",
   "https://qalampir.uz/uz/news/trampning-sobik-masla%D2%B3atchisi-k-amaldi-147554",
   "https://qalampir.uz/uz/news/ilk-bor-butunzha%D2%B3on-vatandoshlar-k-urultoyi-bulib-utdi-147556",
-  "https://qalampir.uz/uz/news/rasman-uzbekistonning-osiye-uyinlaridagi-medali-olib-k-uyildi-147555"
+  "https://qalampir.uz/uz/news/rasman-uzbekistonning-osiye-uyinlaridagi-medali-olib-k-uyildi-147555",
+  "https://kun.uz/news/2026/12/05/qadamdan-nam-havogacha-tok-olishning-10-ta-gayrioddiy-usuli-63618",
+  "https://kun.uz/news/2026/12/05/yoshlar-uchun-germaniyada-ishlash-va-oqish-imkoniyatlari-kengayadi-63605",
+  "https://daryo.uz/2026/12/05/hasanboy-dosmatov-istanbulda-ikki-chempionlik-kamarini-qolga-kiritdi/",
+  "https://daryo.uz/2026/12/05/yevropa-nato-aqsh-va-ukraina-rossiyani-tinchlik-muzokaralarini-tezroq-boshlashga-chaqirdi/",
+  "https://qalampir.uz/uz/news/bu-uyin-bilan-fakhrlanmayman-sindorov-147557"
  ],
  "seeded": [
   "Kun.uz",
@@ -3737,6 +3737,12 @@
    "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
    "at": "2026-12-04T21:34:28+05:00"
+  },
+  {
+   "message_id": 5142,
+   "title": "Yoshlar uchun Germaniyada ishlash va o‘qish imkoniyatlari kengayadi",
+   "link": "https://kun.uz/news/2026/12/05/yoshlar-uchun-germaniyada-ishlash-va-oqish-imkoniyatlari-kengayadi-63605",
+   "at": "2026-12-05T10:36:57+05:00"
   }
  ],
  "maxid": {
