@@ -1363,6 +1363,36 @@
    "sent_at": "2026-12-04T21:00:02+05:00",
    "message_id": 5140,
    "signed": true
+  },
+  {
+   "id": "2026-12-06_hayot_20261206_tahdid",
+   "due": "2026-12-06T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/0800_hayot_20261206_tahdid_tg.mp4",
+   "caption": "Telegramda sizga «o‘ldiraman», deb tahdid qilishyaptimi? 📱 Bu — jinoyat!\n\nO‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish, agar bu tahdid amalga oshirilishidan xavfsirash uchun yetarli asoslar mavjud bo‘lsa, jinoyat hisoblanadi: bazaviy hisoblash miqdorining 25 baravarigacha jarima yoki 240 soatgacha majburiy jamoat ishlari yoxud 1 yilgacha axloq tuzatish ishlari (1-qism).\n✅ Xabarlarni o‘chirmang, skrinshot olib qo‘ying va ichki ishlar organiga ariza bering. Javoban tahdid qilmang.\n\n📚 Manba: Jinoyat kodeksi, 112-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga internetda tahdid qilishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #tahdid #telegram #jinoyatkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-06_hayot_20261206_kafil",
+   "due": "2026-12-06T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/1300_hayot_20261206_kafil_tg.mp4",
+   "caption": "Do‘stingizning kreditiga kafil bo‘ldingizmi? 🤝 Qarzni siz to‘lashingiz mumkin!\n\nKafillik shartnomasi yozma shaklda tuziladi. Qarzdor majburiyatini bajarmasa, qonunda yoki shartnomada boshqacha belgilanmagan bo‘lsa, kafil u bilan birga solidar javob beradi — asosiy qarz, foizlar, undirish xarajatlari va boshqa zararlar uchun ham.\nQarzni to‘lagan kafilga kreditorning huquqlari o‘tadi: to‘lagan pulini qarzdordan talab qilishga haqli.\n✅ Kafil bo‘lishdan oldin shartnomani diqqat bilan o‘qing; to‘lasangiz — kreditordan hujjatlarni oling.\n\n📚 Manba: Fuqarolik kodeksi, 292, 293 va 295-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz birovga kafil bo‘lganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #kafil #kredit #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-06_hayot_20261206_boshash",
+   "due": "2026-12-06T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/2100_hayot_20261206_boshash_tg.mp4",
+   "caption": "Ishdan bo‘shamoqchisiz, lekin rahbar qo‘yib yubormayaptimi? 🚪\n\nXodim ish beruvchini 14 kalendar kun oldin yozma ravishda ogohlantirib, mehnat shartnomasini bekor qilishga haqli. Muddat ariza ish beruvchi tomonidan olingan kundan keyingi kundan boshlanadi; muddat tugagach, xodim ishni tugatishga haqli, ish beruvchi esa hujjatlarni berishi va hisob-kitob qilishi shart.\nOgohlantirish muddati ichida arizani qaytarib olish mumkin. Ayrim toifalar (masalan, tashkilot rahbari) uchun boshqa muddatlar belgilangan.\n✅ Arizani yozma bering va qabul qilingani haqida belgi qo‘ydirib oling.\n\n📚 Manba: Mehnat kodeksi, 160-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni ishdan bo‘shashga qo‘yishmaganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshash #xodim",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
