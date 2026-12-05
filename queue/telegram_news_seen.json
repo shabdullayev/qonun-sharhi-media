@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/27/ikki-chip-gigantining-jami-qiymati-ham-nvidianikiga-etmadi-62476",
   "https://daryo.uz/2026/11/27/javohir-sindorovning-jamoasi-jenevaga-ikki-nafar-ozbek-oshpazini-taklif-qildi/",
   "https://qalampir.uz/uz/news/bizga-arzon-emas-uzok-yil-khizmat-k-iladigan-sifatli-yul-kerak-prezident-147064",
   "https://kun.uz/news/2026/11/27/yol-qurilishi-standartlari-ozgartiriladi-62495",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/05/nasiya-savdo-bozorini-tartibga-soluvchi-alohida-qonun-qabul-qilinadi-63661",
   "https://daryo.uz/2026/12/05/buyuk-britaniya-polshaning-ukraina-ustidan-raketalarni-urib-tushirish-rejasini-qollab-quvvatladi/",
   "https://qalampir.uz/uz/news/vaziyat-k-iyin-lekin-bu-sinov-gukesh-147588",
-  "https://qalampir.uz/uz/news/rossiya-kiyevni-ballistik-raketalar-bilan-bombaladi-147587"
+  "https://qalampir.uz/uz/news/rossiya-kiyevni-ballistik-raketalar-bilan-bombaladi-147587",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/usilivaetsya_kontrol_za_bezopasnostyu_attrakcionov"
  ],
  "seeded": [
   "Kun.uz",
@@ -3767,6 +3767,12 @@
    "title": "Nasiya savdo bozorini tartibga soluvchi alohida qonun qabul qilinadi",
    "link": "https://kun.uz/news/2026/12/05/nasiya-savdo-bozorini-tartibga-soluvchi-alohida-qonun-qabul-qilinadi-63661",
    "at": "2026-12-05T17:08:14+05:00"
+  },
+  {
+   "message_id": 5147,
+   "title": "Усиливается контроль за безопасностью аттракционов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/usilivaetsya_kontrol_za_bezopasnostyu_attrakcionov",
+   "at": "2026-12-05T17:18:27+05:00"
   }
  ],
  "maxid": {
