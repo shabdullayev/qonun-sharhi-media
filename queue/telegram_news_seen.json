@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/batumida-turkiya-va-isroil-klublari-uyinida-zhanzhal-sodir-buldi-video-147076",
-  "https://daryo.uz/2026/11/27/toshkent-metrosi-uchun-28-ta-besh-vagonli-poyezd-olib-kelinadi/",
   "https://daryo.uz/2026/11/27/smartfon-akkumulyatorining-xizmat-muddatini-qisqartiradigan-odatlar-malum-qilindi/",
   "https://qalampir.uz/uz/news/toshkent-metrosida-poyezdlar-besh-vagonli-buladi-147077",
   "https://kun.uz/news/2026/11/27/toshkent-metrosiga-28-ta-yangi-besh-vagonli-poezd-olib-kelinadi-62510",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/sovuk-k-ishda-urush-yana-k-izidi-rossiya-va-ukraina-bir-birini-ayamayapti-147597",
   "https://kun.uz/news/2026/12/05/har-bir-tuman-va-shahardagi-bittadan-maktabda-gimnastika-klubi-tashkil-etiladi-63680",
   "https://daryo.uz/2026/12/05/pensionerlar-uchun-mol-mulk-soligi-imtiyozini-kengaytirish-taklif-qilindi/",
-  "https://daryo.uz/2026/12/05/avstraliyada-vayronalar-ostidan-odamlarni-qutqaruvchi-suvaraklar-sinovdan-otkazildi/"
+  "https://daryo.uz/2026/12/05/avstraliyada-vayronalar-ostidan-odamlarni-qutqaruvchi-suvaraklar-sinovdan-otkazildi/",
+  "https://kun.uz/news/2026/12/05/prezident-qishloq-xojaligi-sohasi-vakillaridan-bir-guruhini-mukofotladi-63682",
+  "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3779,6 +3779,18 @@
    "title": "“Fuqarolik jamiyati haftaligi” bo‘lib o‘tdi",
    "link": "https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671",
    "at": "2026-12-05T19:18:35+05:00"
+  },
+  {
+   "message_id": 5149,
+   "title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
+   "link": "https://kun.uz/news/2026/12/05/prezident-qishloq-xojaligi-sohasi-vakillaridan-bir-guruhini-mukofotladi-63682",
+   "at": "2026-12-05T21:08:54+05:00"
+  },
+  {
+   "message_id": 5150,
+   "title": "Uy-joyga majburiy kiritish tartibi",
+   "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
+   "at": "2026-12-05T21:09:09+05:00"
   }
  ],
  "maxid": {
