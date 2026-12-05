@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/27/nasaning-yadroviy-buksiri-marsga-quyosh-quvvatida-uchadi-62456",
   "https://kun.uz/news/2026/11/27/ozbekistonda-aholi-sezgan-inflyatsiya-yana-oshdi-62459",
   "https://daryo.uz/2026/11/27/ozbekistonda-poyabzallar-ham-majburiy-markirovkalanadi/",
   "https://qalampir.uz/uz/news/k-ayrat-yevropa-kuboklaridagi-birinchi-galabasini-k-ulga-kiritdi-147056",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/05/bu-oyin-bilan-faxrlanmayman-lekin-yutqazmaganimdan-xursandman-javohir-sindorov/",
   "https://daryo.uz/2026/12/05/toshkent-shahridan-viloyatga-qatnovchi-avtobus-yonalishlarini-poytaxt-chegarasidan-20-km-gacha-uzaytirish-taklif-etilmoqda/",
   "https://daryo.uz/2026/12/05/manchester-yunaytedga-nima-bolyapti/",
-  "https://qalampir.uz/uz/news/putin-ak-shdagi-g20-sammitiga-bormaydi-147574"
+  "https://qalampir.uz/uz/news/putin-ak-shdagi-g20-sammitiga-bormaydi-147574",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah"
  ],
  "seeded": [
   "Kun.uz",
@@ -3749,6 +3749,12 @@
    "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
    "at": "2026-12-05T12:37:28+05:00"
+  },
+  {
+   "message_id": 5144,
+   "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
+   "at": "2026-12-05T14:17:45+05:00"
   }
  ],
  "maxid": {
