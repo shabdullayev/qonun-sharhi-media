@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/27/aqshda-kuchli-boron-qariyb-900-ming-abonentni-elektrsiz-qoldirdi-62465",
-  "https://daryo.uz/2026/11/27/biznesni-rivojlantirish-banki-investitsion-loyihalarni-moliyalashtirish-kolami-kengaymoqda/",
   "https://daryo.uz/2026/11/27/lukashenko-2022-yil-rossiyaning-ukrainaga-hujum-qilish-rejasidan-bexabar-bolganini-aytdi/",
   "https://qalampir.uz/uz/news/beshiktosh-ning-isroil-klubiga-k-arshi-uyini-mukhlislar-urtasidagi-tartibsizliklar-sabab-tukhtatildi-147060",
   "https://kun.uz/news/2026/11/27/toshkentda-rossiyaning-kurchatov-instituti-filiali-ochiladi-62467",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/zhuda-khursandman-keldiyerova-ab-e-bilan-ba%D2%B3s-%D2%B3ak-ida-gapirdi-147580",
   "https://qalampir.uz/uz/news/toshkent-aeroportida-k-adimiy-oltin-tangalarni-yashirgan-uddaburonlar-k-ulga-tushdi-147581",
   "https://qalampir.uz/uz/news/umar-kremlev-iba-prezidenti-etib-k-ayta-saylandi-147579",
-  "https://qalampir.uz/uz/news/bmt-tarikhida-ilk-bor-ayel-bosh-kotib-bulishi-mumkin-147578"
+  "https://qalampir.uz/uz/news/bmt-tarikhida-ilk-bor-ayel-bosh-kotib-bulishi-mumkin-147578",
+  "https://daryo.uz/2026/12/05/krishtianu-ronaldu-faoliyatidagi-988-golni-urdi/",
+  "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -3755,6 +3755,12 @@
    "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
    "at": "2026-12-05T14:17:45+05:00"
+  },
+  {
+   "message_id": 5145,
+   "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi",
+   "at": "2026-12-05T15:17:58+05:00"
   }
  ],
  "maxid": {
