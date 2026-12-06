@@ -677,7 +677,7 @@ VIDEOS = [
             {"who": "yigit",
              "tts": "Mehnat kodeksining ikki yuz o‘n yettinchi moddasiga ko‘ra, har yilgi asosiy ta’til kamida yigirma bir kalendar kun. Birinchi ish yilida ta’til huquqi olti oy uzluksiz ishlagandan keyin yuzaga keladi.",
              "sub": "Mehnat kodeksi 217-modda: har yilgi asosiy ta’til kamida 21 kalendar kun. Birinchi ish yilida ta’til huquqi 6 oy uzluksiz ishlagandan keyin yuzaga keladi.",
-             "card": {"pill": "Mehnat kodeksi · 217, 227-moddalar", "rows": [["Eng kam ta’til", "21 kun"], ["Birinchi yil", "6 oydan so‘ng"]], "note": "kalendar kun hisobida"}},
+             "card": {"pill": "Mehnat kodeksi · 217, 227-moddalar", "rows": [["Eng kam", "21 kun"], ["1-yilda", "6 oy"]], "note": "kalendar kun · 1-yilda 6 oy ishlagach"}},
             {"who": "qiz",
              "tts": "Ta’til puli qachon beriladi?",
              "sub": "Ta’til puli qachon beriladi?"},
