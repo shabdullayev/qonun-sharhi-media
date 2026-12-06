@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Kvartira egasi ijara haqini birdan oshirib yubordimi? Bunga haqqi bormi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Fuqarolik kodeksining olti yuz o‘n birinchi moddasiga ko‘ra, uy-joy uchun to‘lanadigan haqni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi. Qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Shartnoma og‘zaki bo‘lsa-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Olti yuz uchinchi moddaga ko‘ra, uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi. Shuning uchun yozma shartnoma tuzing va ijara haqini unda aniq yozing.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va ijarada turadiganlarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

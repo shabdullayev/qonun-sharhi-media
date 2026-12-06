@@ -584,4 +584,121 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshash #xodim"
         ),
     },
+    {
+        "key": "hayot_20261207_mulk",
+        "date": "2026-12-07", "slot": "0800",
+        "palette": "lavender",
+        "hook": "Ajrashsangiz, uy\nkimga qoladi?",
+        "topic": "UMUMIY MULK",
+        "law": "Oila kodeksi, 23, 27 va 28-moddalar",
+        "law_short": "Oila kodeksi 23, 27, 28-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Uy erning nomida, ajrashsangiz sizga hech narsa tegmaydimi? Bunday emas!",
+             "sub": "Uy erning nomida, ajrashsangiz sizga hech narsa tegmaydimi? Bunday emas!"},
+            {"who": "yigit",
+             "tts": "Oila kodeksining yigirma uchinchi moddasiga ko‘ra, nikoh davomida orttirilgan mol-mulk, kimning nomiga rasmiylashtirilganidan qat’i nazar, er va xotinning umumiy mulki hisoblanadi.",
+             "sub": "Oila kodeksi 23-modda: nikoh davomida orttirilgan mol-mulk, kimning nomiga rasmiylashtirilganidan qat’i nazar, er va xotinning umumiy mulki hisoblanadi.",
+             "card": {"pill": "Oila kodeksi · 23-modda", "steps": ["Nikoh davomida orttirilgan mol-mulk — umumiy", "Kimning nomida ekani muhim emas", "Uy ishlari bilan band bo‘lgan ham teng huquqli"]}},
+            {"who": "qiz",
+             "tts": "Ulushlar qanday bo‘linadi?",
+             "sub": "Ulushlar qanday bo‘linadi?"},
+            {"who": "yigit",
+             "tts": "Yigirma sakkizinchi moddaga ko‘ra, nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, ulushlar teng. Ajrashgandan keyin mulkni bo‘lish uchun sudga uch yil ichida murojaat qiling.",
+             "sub": "28-modda: nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, ulushlar teng. Ajrashgandan keyin mulkni bo‘lish uchun sudga 3 yil ichida murojaat qiling.",
+             "card": {"pill": "Oila kodeksi · 27, 28-moddalar", "rows": [["Er", "1/2"], ["Xotin", "1/2"], ["Da’vo muddati", "3 yil"]], "note": "nikoh shartnomasida boshqacha bo‘lmasa"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Uy erning nomida — ajrashsangiz sizga hech narsa tegmaydimi? 🏠 Bunday emas!\n\n"
+            "Nikoh davomida orttirilgan mol-mulk, qonunda yoki nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, kimning nomiga "
+            "rasmiylashtirilganidan qatʼi nazar, er va xotinning umumiy mulki hisoblanadi. Uy ishlari yoki bola parvarishi bilan band bo‘lib, "
+            "daromadi bo‘lmagan er yoki xotin ham teng huquqqa ega.\n"
+            "Bo‘lishda ulushlar teng deb hisoblanadi (nikoh shartnomasida boshqacha bo‘lmasa); sud ayrim hollarda, masalan, bolalar manfaatini "
+            "hisobga olib, bundan chekinishi mumkin. Nikohgacha bo‘lgan mulk, hadya va meros umumiy mulkka kirmaydi.\n"
+            "✅ Kelisha olmasangiz — sudga murojaat qiling: ajrashgandan keyin bo‘lish talabi uchun da’vo muddati 3 yil.\n\n"
+            "📚 Manba: Oila kodeksi, 23, 27 va 28-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, mulk teng bo‘linishi to‘g‘rimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #umumiymulk #ajrashish"
+        ),
+    },
+    {
+        "key": "hayot_20261207_ijara",
+        "date": "2026-12-07", "slot": "1300",
+        "palette": "teal",
+        "hook": "Ijara haqini birdan\noshirishdimi?",
+        "topic": "IJARA",
+        "law": "Fuqarolik kodeksi, 603 va 611-moddalar",
+        "law_short": "Fuqarolik kodeksi 603, 611-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kvartira egasi ijara haqini birdan oshirib yubordimi? Bunga haqqi bormi?",
+             "sub": "Kvartira egasi ijara haqini birdan oshirib yubordimi? Bunga haqqi bormi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining olti yuz o‘n birinchi moddasiga ko‘ra, uy-joy uchun to‘lanadigan haqni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi. Qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.",
+             "sub": "Fuqarolik kodeksi 611-modda: uy-joy uchun to‘lanadigan haqni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi. Qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.",
+             "card": {"pill": "Fuqarolik kodeksi · 611-modda", "steps": ["Ijara haqi kelishuv bilan belgilanadi", "Bir tomonlama o‘zgartirish mumkin emas", "Istisno: qonun yoki shartnomada bo‘lsa"]}},
+            {"who": "qiz",
+             "tts": "Shartnoma og‘zaki bo‘lsa-chi?",
+             "sub": "Shartnoma og‘zaki bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Olti yuz uchinchi moddaga ko‘ra, uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi. Shuning uchun yozma shartnoma tuzing va ijara haqini unda aniq yozing.",
+             "sub": "603-modda: uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi. Shuning uchun yozma shartnoma tuzing va ijara haqini unda aniq yozing.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Yozma shartnoma tuzing (603-modda)", "Ijara haqi va muddatni aniq yozing", "Soliq organida hisobga qo‘ydiring"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ijarada turadiganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va ijarada turadiganlarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Kvartira egasi ijara haqini birdan oshirib yubordimi? 🔑 Bunga haqqi bormi?\n\n"
+            "Uy-joy uchun to‘lanadigan haq miqdori taraflarning kelishuvi bilan belgilanadi va uni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi — "
+            "qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.\n"
+            "Uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi; fuqarolar o‘rtasidagi shartnoma davlat soliq organlarida hisobga qo‘yilishi lozim.\n"
+            "✅ Yozma shartnoma tuzing, ijara haqi va muddatni unda aniq yozing.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 603 va 611-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz ijarada shartnoma bilan turasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #ijara #kvartira #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261207_tatil",
+        "date": "2026-12-07", "slot": "2100",
+        "palette": "peach",
+        "hook": "Ta’tilga\nchiqarishmayaptimi?",
+        "topic": "MEHNAT TA’TILI",
+        "law": "Mehnat kodeksi, 217, 227 va 233-moddalar",
+        "law_short": "Mehnat kodeksi 217, 227, 233-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Bir yildan beri ishlaysiz, lekin ta’tilga chiqarishmayaptimi?",
+             "sub": "Bir yildan beri ishlaysiz, lekin ta’tilga chiqarishmayaptimi?"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining ikki yuz o‘n yettinchi moddasiga ko‘ra, har yilgi asosiy ta’til kamida yigirma bir kalendar kun. Birinchi ish yilida ta’til huquqi olti oy uzluksiz ishlagandan keyin yuzaga keladi.",
+             "sub": "Mehnat kodeksi 217-modda: har yilgi asosiy ta’til kamida 21 kalendar kun. Birinchi ish yilida ta’til huquqi 6 oy uzluksiz ishlagandan keyin yuzaga keladi.",
+             "card": {"pill": "Mehnat kodeksi · 217, 227-moddalar", "rows": [["Eng kam ta’til", "21 kun"], ["Birinchi yil", "6 oydan so‘ng"]], "note": "kalendar kun hisobida"}},
+            {"who": "qiz",
+             "tts": "Ta’til puli qachon beriladi?",
+             "sub": "Ta’til puli qachon beriladi?"},
+            {"who": "yigit",
+             "tts": "Ikki yuz o‘ttiz uchinchi moddaga ko‘ra, ta’til puli ta’til boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Ta’til so‘rab, yozma ariza bering.",
+             "sub": "233-modda: ta’til puli ta’til boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Ta’til so‘rab, yozma ariza bering.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Ta’til so‘rab, yozma ariza bering", "Ta’til puli — ta’tildan oldingi oxirgi ish kunigacha", "Olinmagan ta’til uchun bo‘shashda kompensatsiya"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Bir yildan beri ishlaysiz, lekin taʼtilga chiqarishmayaptimi? 🏖\n\n"
+            "Har yilgi asosiy eng kam mehnat taʼtilining davomiyligi — 21 kalendar kun. Birinchi ish yili uchun taʼtildan foydalanish huquqi "
+            "shu ish beruvchida 6 oy uzluksiz ishlagandan keyin yuzaga keladi (kelishuv bilan undan oldin ham berilishi mumkin).\n"
+            "Taʼtil vaqti uchun haq taʼtil boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Mehnat shartnomasi bekor qilinganda "
+            "foydalanilmagan taʼtillar uchun pulli kompensatsiya to‘lanadi (234-modda).\n"
+            "✅ Taʼtil so‘rab, yozma ariza bering.\n\n"
+            "📚 Manba: Mehnat kodeksi, 217, 227 va 233-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz bu yil taʼtilga chiqdingizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #tatil #xodim"
+        ),
+    },
 ]

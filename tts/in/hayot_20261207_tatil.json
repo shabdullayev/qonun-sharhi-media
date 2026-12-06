@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Bir yildan beri ishlaysiz, lekin ta’tilga chiqarishmayaptimi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Mehnat kodeksining ikki yuz o‘n yettinchi moddasiga ko‘ra, har yilgi asosiy ta’til kamida yigirma bir kalendar kun. Birinchi ish yilida ta’til huquqi olti oy uzluksiz ishlagandan keyin yuzaga keladi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Ta’til puli qachon beriladi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Ikki yuz o‘ttiz uchinchi moddaga ko‘ra, ta’til puli ta’til boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Ta’til so‘rab, yozma ariza bering.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
