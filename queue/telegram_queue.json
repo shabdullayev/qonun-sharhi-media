@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-04T21:00:02+05:00",
+ "last_sent": "2026-12-06T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1369,10 +1369,13 @@
    "due": "2026-12-06T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/0800_hayot_20261206_tahdid_tg.mp4",
    "caption": "Telegramda sizga «o‘ldiraman», deb tahdid qilishyaptimi? 📱 Bu — jinoyat!\n\nO‘ldirish yoki zo‘rlik ishlatish bilan qo‘rqitish, agar bu tahdid amalga oshirilishidan xavfsirash uchun yetarli asoslar mavjud bo‘lsa, jinoyat hisoblanadi: bazaviy hisoblash miqdorining 25 baravarigacha jarima yoki 240 soatgacha majburiy jamoat ishlari yoxud 1 yilgacha axloq tuzatish ishlari (1-qism).\n✅ Xabarlarni o‘chirmang, skrinshot olib qo‘ying va ichki ishlar organiga ariza bering. Javoban tahdid qilmang.\n\n📚 Manba: Jinoyat kodeksi, 112-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga internetda tahdid qilishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #tahdid #telegram #jinoyatkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-06T08:00:01+05:00",
+   "message_id": 5152,
+   "signed": true
   },
   {
    "id": "2026-12-06_hayot_20261206_kafil",
