@@ -1396,6 +1396,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-07_hayot_20261207_mulk",
+   "due": "2026-12-07T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/0800_hayot_20261207_mulk_tg.mp4",
+   "caption": "Uy erning nomida — ajrashsangiz sizga hech narsa tegmaydimi? 🏠 Bunday emas!\n\nNikoh davomida orttirilgan mol-mulk, qonunda yoki nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, kimning nomiga rasmiylashtirilganidan qatʼi nazar, er va xotinning umumiy mulki hisoblanadi. Uy ishlari yoki bola parvarishi bilan band bo‘lib, daromadi bo‘lmagan er yoki xotin ham teng huquqqa ega.\nBo‘lishda ulushlar teng deb hisoblanadi (nikoh shartnomasida boshqacha bo‘lmasa); sud ayrim hollarda, masalan, bolalar manfaatini hisobga olib, bundan chekinishi mumkin. Nikohgacha bo‘lgan mulk, hadya va meros umumiy mulkka kirmaydi.\n✅ Kelisha olmasangiz — sudga murojaat qiling: ajrashgandan keyin bo‘lish talabi uchun da’vo muddati 3 yil.\n\n📚 Manba: Oila kodeksi, 23, 27 va 28-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, mulk teng bo‘linishi to‘g‘rimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #umumiymulk #ajrashish",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-07_hayot_20261207_ijara",
+   "due": "2026-12-07T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/1300_hayot_20261207_ijara_tg.mp4",
+   "caption": "Kvartira egasi ijara haqini birdan oshirib yubordimi? 🔑 Bunga haqqi bormi?\n\nUy-joy uchun to‘lanadigan haq miqdori taraflarning kelishuvi bilan belgilanadi va uni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi — qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.\nUy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi; fuqarolar o‘rtasidagi shartnoma davlat soliq organlarida hisobga qo‘yilishi lozim.\n✅ Yozma shartnoma tuzing, ijara haqi va muddatni unda aniq yozing.\n\n📚 Manba: Fuqarolik kodeksi, 603 va 611-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz ijarada shartnoma bilan turasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #ijara #kvartira #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-07_hayot_20261207_tatil",
+   "due": "2026-12-07T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/2100_hayot_20261207_tatil_tg.mp4",
+   "caption": "Bir yildan beri ishlaysiz, lekin taʼtilga chiqarishmayaptimi? 🏖\n\nHar yilgi asosiy eng kam mehnat taʼtilining davomiyligi — 21 kalendar kun. Birinchi ish yili uchun taʼtildan foydalanish huquqi shu ish beruvchida 6 oy uzluksiz ishlagandan keyin yuzaga keladi (kelishuv bilan undan oldin ham berilishi mumkin).\nTaʼtil vaqti uchun haq taʼtil boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Mehnat shartnomasi bekor qilinganda foydalanilmagan taʼtillar uchun pulli kompensatsiya to‘lanadi (234-modda).\n✅ Taʼtil so‘rab, yozma ariza bering.\n\n📚 Manba: Mehnat kodeksi, 217, 227 va 233-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz bu yil taʼtilga chiqdingizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #tatil #xodim",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
