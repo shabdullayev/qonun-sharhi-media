@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-06T08:00:01+05:00",
+ "last_sent": "2026-12-06T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1382,10 +1382,13 @@
    "due": "2026-12-06T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/1300_hayot_20261206_kafil_tg.mp4",
    "caption": "Do‘stingizning kreditiga kafil bo‘ldingizmi? 🤝 Qarzni siz to‘lashingiz mumkin!\n\nKafillik shartnomasi yozma shaklda tuziladi. Qarzdor majburiyatini bajarmasa, qonunda yoki shartnomada boshqacha belgilanmagan bo‘lsa, kafil u bilan birga solidar javob beradi — asosiy qarz, foizlar, undirish xarajatlari va boshqa zararlar uchun ham.\nQarzni to‘lagan kafilga kreditorning huquqlari o‘tadi: to‘lagan pulini qarzdordan talab qilishga haqli.\n✅ Kafil bo‘lishdan oldin shartnomani diqqat bilan o‘qing; to‘lasangiz — kreditordan hujjatlarni oling.\n\n📚 Manba: Fuqarolik kodeksi, 292, 293 va 295-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz birovga kafil bo‘lganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #kafil #kredit #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-06T13:00:02+05:00",
+   "message_id": 5153,
+   "signed": true
   },
   {
    "id": "2026-12-06_hayot_20261206_boshash",
