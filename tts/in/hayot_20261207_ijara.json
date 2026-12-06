@@ -1,5 +1,5 @@
 {
- "rate": "+12%",
+ "rate": "+18%",
  "segments": [
   {
    "text": "Kvartira egasi ijara haqini birdan oshirib yubordimi? Bunga haqqi bormi?",
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Olti yuz uchinchi moddaga ko‘ra, uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi. Shuning uchun yozma shartnoma tuzing va ijara haqini unda aniq yozing.",
+   "text": "Olti yuz uchinchi moddaga ko‘ra, uy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi. Yozma shartnoma tuzing va ijara haqini aniq yozing.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
