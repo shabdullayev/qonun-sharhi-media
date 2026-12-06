@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-06T13:00:02+05:00",
+ "last_sent": "2026-12-06T21:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1395,10 +1395,13 @@
    "due": "2026-12-06T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/1f9ab5aae27f276225be705f798d73ebe85d9003/videos/2026-12-06/2100_hayot_20261206_boshash_tg.mp4",
    "caption": "Ishdan bo‘shamoqchisiz, lekin rahbar qo‘yib yubormayaptimi? 🚪\n\nXodim ish beruvchini 14 kalendar kun oldin yozma ravishda ogohlantirib, mehnat shartnomasini bekor qilishga haqli. Muddat ariza ish beruvchi tomonidan olingan kundan keyingi kundan boshlanadi; muddat tugagach, xodim ishni tugatishga haqli, ish beruvchi esa hujjatlarni berishi va hisob-kitob qilishi shart.\nOgohlantirish muddati ichida arizani qaytarib olish mumkin. Ayrim toifalar (masalan, tashkilot rahbari) uchun boshqa muddatlar belgilangan.\n✅ Arizani yozma bering va qabul qilingani haqida belgi qo‘ydirib oling.\n\n📚 Manba: Mehnat kodeksi, 160-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni ishdan bo‘shashga qo‘yishmaganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishdanboshash #xodim",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-06T21:00:01+05:00",
+   "message_id": 5155,
+   "signed": true
   },
   {
    "id": "2026-12-07_hayot_20261207_mulk",
