@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/28/gukesh-sindarov-bahsida-yana-durang-qayd-etildi-62712",
-  "https://kun.uz/news/2026/11/28/cargolux-navoiy-xalqaro-aeroportidan-muntazam-qatnovlarni-yolga-qoyadi-62714",
-  "https://daryo.uz/2026/11/28/ispaniyada-bolalar-maydonchasi-ostidan-ulkan-yerosti-marixuana-plantatsiyasi-topildi-video/",
-  "https://qalampir.uz/uz/news/mubashshir-a%D2%B3mad-ishi-kassatsiya-tartibida-kuriladi-147181",
   "https://daryo.uz/2026/11/28/toshkentda-uchta-noqonuniy-koll-markaz-fosh-etildi/",
   "https://kun.uz/news/2026/11/28/andijonda-22-mingdan-ortiq-pirotexnika-vositalarining-noqonuniy-muomalasiga-chek-qoyildi-62716",
   "https://daryo.uz/2026/11/28/apple-2027-yilda-oltita-yangi-iphone-taqdim-etishi-mumkin/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/07/surxondaryoda-giyohvandlik-vositalari-savdosida-gumonlangan-shaxslar-aniqlandi/",
   "https://qalampir.uz/uz/news/uzbekiston-superligasi-kuz-ba%D2%B3or-tizimiga-utishi-mumkin-147692",
   "https://daryo.uz/2026/12/07/aqsh-karib-dengizidagi-yana-bir-qayiqqa-zarba-berdi-bunday-hujumlarda-qariyb-250-kishi-halok-bolgan/",
-  "https://daryo.uz/2026/12/07/ozbekistonda-issiqxona-xojaliklari-uch-yilga-aylanmadan-olinadigan-soliqdan-ozod-qilinishi-mumkin/"
+  "https://daryo.uz/2026/12/07/ozbekistonda-issiqxona-xojaliklari-uch-yilga-aylanmadan-olinadigan-soliqdan-ozod-qilinishi-mumkin/",
+  "https://kun.uz/news/2026/12/07/ukraina-bosh-qomondoni-rossiya-bilan-muzokara-otkazishdan-mano-yoqligini-aytdi-63865",
+  "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
+  "https://daryo.uz/2026/12/07/bu-butun-markaziy-osiyo-uchun-tarixiy-galaba-boladi-assaubayevaning-onasi-sindorov-haqida-gapirdi/",
+  "https://qalampir.uz/uz/news/ertaga-k-anday-ob-%D2%B3avo-bulishi-aytildi-97-147694"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4751,
-   "title": "6 yoshli bolalar bir yillik maktabga tayyorlov bilan to‘liq qamrab olinadi",
-   "link": "https://kun.uz/news/2026/11/12/6-yoshli-bolalar-bir-yillik-maktabga-tayyorlov-bilan-toliq-qamrab-olinadi-60360",
-   "at": "2026-11-12T15:10:44+05:00"
-  },
   {
    "message_id": 4752,
    "title": "O‘zbekistonda 6 yoshli bolalar uchun bir yillik tayyorlov majburiy bo‘ladi",
@@ -3809,6 +3803,12 @@
    "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
    "at": "2026-12-07T18:57:43+05:00"
+  },
+  {
+   "message_id": 5173,
+   "title": "Konstitutsiya kuni munosabati bilan jazo muddatini o‘tayotgan 768 nafar mahkum afv etildi",
+   "link": "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
+   "at": "2026-12-07T20:07:38+05:00"
   }
  ],
  "maxid": {
