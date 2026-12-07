@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-06T21:00:01+05:00",
+ "last_sent": "2026-12-07T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1408,10 +1408,13 @@
    "due": "2026-12-07T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/0800_hayot_20261207_mulk_tg.mp4",
    "caption": "Uy erning nomida — ajrashsangiz sizga hech narsa tegmaydimi? 🏠 Bunday emas!\n\nNikoh davomida orttirilgan mol-mulk, qonunda yoki nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, kimning nomiga rasmiylashtirilganidan qatʼi nazar, er va xotinning umumiy mulki hisoblanadi. Uy ishlari yoki bola parvarishi bilan band bo‘lib, daromadi bo‘lmagan er yoki xotin ham teng huquqqa ega.\nBo‘lishda ulushlar teng deb hisoblanadi (nikoh shartnomasida boshqacha bo‘lmasa); sud ayrim hollarda, masalan, bolalar manfaatini hisobga olib, bundan chekinishi mumkin. Nikohgacha bo‘lgan mulk, hadya va meros umumiy mulkka kirmaydi.\n✅ Kelisha olmasangiz — sudga murojaat qiling: ajrashgandan keyin bo‘lish talabi uchun da’vo muddati 3 yil.\n\n📚 Manba: Oila kodeksi, 23, 27 va 28-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, mulk teng bo‘linishi to‘g‘rimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #umumiymulk #ajrashish",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-07T08:00:02+05:00",
+   "message_id": 5157,
+   "signed": true
   },
   {
    "id": "2026-12-07_hayot_20261207_ijara",
