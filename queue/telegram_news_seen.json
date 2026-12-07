@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/28/2027-yil-turkiy-dunyoda-cholpon-yili-deb-elon-qilindi-62698",
-  "https://daryo.uz/2026/11/28/an-nassr-futbolda-noyob-jahon-rekordini-ornatdi/",
-  "https://daryo.uz/2026/11/28/liviya-bengazi-portidagi-hujum-uchun-ukrainadan-tovon-puli-talab-qiladi/",
-  "https://kun.uz/news/2026/11/28/engil-sanoat-korxonalarining-ayrim-xarajatlari-qoplab-beriladi-62702",
-  "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
   "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
   "https://daryo.uz/2026/11/28/singil-sotdi-opa-qaytarib-oldi-xaridor-esa-85-ming-dollarga-tushdi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-turtinchi-kun-kutarildi-5-147683",
   "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-konstitutsiyaviy-sud-faoliyatiga-oid-axborot-bilan-tanishdi/",
   "https://daryo.uz/2026/12/07/ozbekiston-superligasi-2027-yildan-kuz-bahor-tizimiga-otishi-mumkin-manba/",
-  "https://qalampir.uz/uz/news/eron-aliyevning-bayenotlari-uchun-ozarbayzhonga-nota-bildirdi-147684"
+  "https://qalampir.uz/uz/news/eron-aliyevning-bayenotlari-uchun-ozarbayzhonga-nota-bildirdi-147684",
+  "https://kun.uz/news/2026/12/07/shavkat-mirziyoev-konstitutsiyaviy-sud-raisi-bilan-qonuniylikni-mustahkamlash-masalalarini-muhokama-qildi-63851",
+  "https://kun.uz/news/2026/12/07/turkiyada-ozbekistonliklar-uchun-alohida-pasport-nazorati-nimalar-malum-63848",
+  "https://daryo.uz/2026/12/07/muqaddas-sadullayeva-36-yoshda-ikkinchi-turmushidan-baxtini-topgan-va-tortinchi-farzandini-kutayotgan-aktrisa-haqida/",
+  "https://daryo.uz/2026/12/07/nato-ofitserining-maxfiy-noutbuki-ogirlandi-bunda-rossiyaning-qoli-borligi-aytilmoqda/",
+  "https://qalampir.uz/uz/news/odam-uldirgan-yulbars-%D2%B3ayvonot-bogidan-k-ochib-ketdi-147685"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4736,
-   "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
-   "at": "2026-11-11T22:39:25+05:00"
-  },
   {
    "message_id": 4737,
    "title": "Вводится цифровой контроль криминогенной ситуации",
@@ -3809,6 +3803,12 @@
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
    "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-konstitutsiyaviy-sud-faoliyatiga-oid-axborot-bilan-tanishdi/",
    "at": "2026-12-07T17:57:08+05:00"
+  },
+  {
+   "message_id": 5165,
+   "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisi bilan qonuniylikni mustahkamlash masalalarini muhokama qildi",
+   "link": "https://kun.uz/news/2026/12/07/shavkat-mirziyoev-konstitutsiyaviy-sud-raisi-bilan-qonuniylikni-mustahkamlash-masalalarini-muhokama-qildi-63851",
+   "at": "2026-12-07T18:07:07+05:00"
   }
  ],
  "maxid": {
