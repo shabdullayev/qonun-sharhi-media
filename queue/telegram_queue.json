@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-07T13:00:03+05:00",
+ "last_sent": "2026-12-07T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1434,10 +1434,13 @@
    "due": "2026-12-07T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/2100_hayot_20261207_tatil_tg.mp4",
    "caption": "Bir yildan beri ishlaysiz, lekin taʼtilga chiqarishmayaptimi? 🏖\n\nHar yilgi asosiy eng kam mehnat taʼtilining davomiyligi — 21 kalendar kun. Birinchi ish yili uchun taʼtildan foydalanish huquqi shu ish beruvchida 6 oy uzluksiz ishlagandan keyin yuzaga keladi (kelishuv bilan undan oldin ham berilishi mumkin).\nTaʼtil vaqti uchun haq taʼtil boshlanguniga qadar oxirgi ish kunidan kechiktirmay to‘lanadi. Mehnat shartnomasi bekor qilinganda foydalanilmagan taʼtillar uchun pulli kompensatsiya to‘lanadi (234-modda).\n✅ Taʼtil so‘rab, yozma ariza bering.\n\n📚 Manba: Mehnat kodeksi, 217, 227 va 233-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz bu yil taʼtilga chiqdingizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #tatil #xodim",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-07T21:00:02+05:00",
+   "message_id": 5177,
+   "signed": true
   },
   {
    "id": "2026-12-08_hayot_20261208_sinov",
