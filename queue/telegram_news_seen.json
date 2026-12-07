@@ -1,14 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/28/amerikaliklar-yilning-eng-katta-xarid-mavsumiga-shongidi-62672",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
-  "https://kun.uz/news/2026/11/28/andijonda-19-tup-tut-daraxti-qoporib-tashlanishi-natijasida-tabiatga-15-mlrd-somdan-ortiq-zarar-etkazildi-62704",
-  "https://daryo.uz/2026/11/28/tuman-torlaridan-filtrlargacha-qurgoqchil-hududlarda-odamlarni-suv-bilan-taminlashga-yordam-beradigan-yetti-texnologiya/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
-  "https://kun.uz/news/2026/11/28/gapirilmaydigan-tarix-evropada-islom-dunyosi-subyektiv-62706",
-  "https://daryo.uz/2026/11/28/ikkinchi-raqamli-tennischi-aus-open-turnirini-otkazib-yuboradi/",
-  "https://daryo.uz/2026/11/28/bostonliqda-bir-martalik-plastik-paket-va-idishlardan-foydalanish-cheklanishi-mumkin/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
   "https://kun.uz/news/2026/11/28/yangi-toshkentdagi-yirik-investitsiya-loyihalari-uchun-bojxona-imtiyozlari-beriladi-62708",
@@ -1999,7 +1990,16 @@
   "https://kun.uz/news/2026/12/07/aqsh-sarovdagi-hodisadan-song-radiatsiya-razvedkasi-samolyotini-evropaga-jonatdi-63854",
   "https://qalampir.uz/uz/news/navoiyda-nok-onuniy-oltin-k-azib-olayetgan-zhinoiy-guru%D2%B3-ushlandi-147687",
   "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
-  "https://daryo.uz/2026/12/07/ozbekistonda-2026-yilning-noyabr-oyi-kuzatuvlar-tarixidagi-eng-iliq-uchta-noyabrdan-biri-boldi/"
+  "https://daryo.uz/2026/12/07/ozbekistonda-2026-yilning-noyabr-oyi-kuzatuvlar-tarixidagi-eng-iliq-uchta-noyabrdan-biri-boldi/",
+  "https://kun.uz/news/2026/12/07/qishloq-xojaligi-erlarining-xususiylashtirilishi-va-metanga-navbatda-turgan-haydovchilarga-tavsiya-mahalliy-dayjest-63860",
+  "https://kun.uz/news/2026/12/07/vitkov-va-zyatkov-rossiyaliklar-trampning-vakillari-ustidan-kulmoqda-63849",
+  "https://kun.uz/news/2026/12/07/konstitutsiyaga-sozsiz-amal-qilishga-yanada-koproq-etibor-qaratishimiz-zarur-prezident-63858",
+  "https://daryo.uz/2026/12/07/aqsh-rossiya-yadro-markazidagi-portlashdan-song-yevropaga-radiatsiyani-aniqlovchi-samolyot-yubordi/",
+  "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-ozbekiston-xalqini-konstitutsiya-kuni-bilan-tabrikladi/",
+  "https://daryo.uz/2026/12/07/mourinyo-realdagi-uch-futbolchining-kelajagiga-oydinlik-kiritdi/",
+  "https://daryo.uz/2026/12/07/afrikadagi-olmos-vasvasasi-tarixdagi-eng-yirik-olmoslar-qanday-topilgan/",
+  "https://qalampir.uz/uz/news/otb-uzbekiston-moliya-sektorini-islo%D2%B3-k-ilish-uchun-300-mln-dollar-azhratadi-147689",
+  "https://qalampir.uz/uz/news/yevropa-rossiyaga-k-arshi-sanktsiyalarni-bekor-k-ilmok-chi-147688"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4739,
-   "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
-   "at": "2026-11-12T10:40:30+05:00"
-  },
-  {
-   "message_id": 4740,
-   "title": "Usmon Nurmagomedov Dvalishviliga qilingan hujum uchun BAA qonunlariga ko‘ra qanday jazoga tortilishi mumkin?",
-   "link": "https://daryo.uz/2026/11/12/usmon-nurmagomedov-dvalishviliga-qilingan-hujum-uchun-baa-qonunlariga-kora-qanday-jazoga-tortilishi-mumkin/",
-   "at": "2026-11-12T11:09:55+05:00"
-  },
   {
    "message_id": 4741,
    "title": "Крупные градостроительные проекты получат дополнительные льготы",
@@ -3809,6 +3797,18 @@
    "title": "Haqorat uchun qanday javobgarlik bor?",
    "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
    "at": "2026-12-07T18:27:29+05:00"
+  },
+  {
+   "message_id": 5168,
+   "title": "Konstitutsiyaga so‘zsiz amal qilishga yanada ko‘proq e’tibor qaratishimiz zarur - prezident",
+   "link": "https://kun.uz/news/2026/12/07/konstitutsiyaga-sozsiz-amal-qilishga-yanada-koproq-etibor-qaratishimiz-zarur-prezident-63858",
+   "at": "2026-12-07T18:47:16+05:00"
+  },
+  {
+   "message_id": 5169,
+   "title": "Shavkat Mirziyoyev O‘zbekiston xalqini Konstitutsiya kuni bilan tabrikladi",
+   "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-ozbekiston-xalqini-konstitutsiya-kuni-bilan-tabrikladi/",
+   "at": "2026-12-07T18:47:20+05:00"
   }
  ],
  "maxid": {
