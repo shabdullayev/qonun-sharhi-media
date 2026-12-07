@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/28/toshkent-viloyatida-sifatsiz-benzin-sotgan-ayqsh-faoliyati-toxtatildi/",
-  "https://qalampir.uz/uz/news/k-urilishi-tugamagan-uylarga-a%D2%B3olini-kiritgan-mas-ullar-k-amalishi-mumkin-147177",
-  "https://kun.uz/news/2026/11/28/qatar-airways-ozbekiston-fuqarolarini-ishga-taklif-etmoqda-62700",
   "https://kun.uz/news/2026/11/28/2027-yil-turkiy-dunyoda-cholpon-yili-deb-elon-qilindi-62698",
   "https://daryo.uz/2026/11/28/an-nassr-futbolda-noyob-jahon-rekordini-ornatdi/",
   "https://daryo.uz/2026/11/28/liviya-bengazi-portidagi-hujum-uchun-ukrainadan-tovon-puli-talab-qiladi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/07/saida-mirziyoeva-toshkentda-samoviy-nafosat-xalqaro-turniriga-tashrif-buyurdi-63843",
   "https://daryo.uz/2026/12/07/ozbekistonda-11-oyda-qariyb-1-2-trln-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/",
   "https://daryo.uz/2026/12/07/ozbekistonda-dollar-kursi-ketma-ket-tortinchi-kun-kotarildi-3/",
-  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-turtinchi-kun-kutarildi-5-147683"
+  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-turtinchi-kun-kutarildi-5-147683",
+  "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-konstitutsiyaviy-sud-faoliyatiga-oid-axborot-bilan-tanishdi/",
+  "https://daryo.uz/2026/12/07/ozbekiston-superligasi-2027-yildan-kuz-bahor-tizimiga-otishi-mumkin-manba/",
+  "https://qalampir.uz/uz/news/eron-aliyevning-bayenotlari-uchun-ozarbayzhonga-nota-bildirdi-147684"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4735,
-   "title": "Harbiy xizmatga chaqiriluvchilar giyohvandlik vositalari bo‘yicha majburiy tekshiruvdan o‘tkaziladi",
-   "link": "https://www.advice.uz/oz/document/4801",
-   "at": "2026-11-11T22:38:23+05:00"
-  },
   {
    "message_id": 4736,
    "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
@@ -3809,6 +3803,12 @@
    "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
    "at": "2026-12-07T17:07:09+05:00"
+  },
+  {
+   "message_id": 5164,
+   "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
+   "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-konstitutsiyaviy-sud-faoliyatiga-oid-axborot-bilan-tanishdi/",
+   "at": "2026-12-07T17:57:08+05:00"
   }
  ],
  "maxid": {
