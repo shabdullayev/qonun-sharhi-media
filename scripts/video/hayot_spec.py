@@ -799,7 +799,7 @@ VIDEOS = [
             {"who": "yigit",
              "tts": "Bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima yoki o‘n besh sutkagacha ma’muriy qamoq. Bunday holatga duch kelsangiz, bir yuz ikki raqamiga qo‘ng‘iroq qiling.",
              "sub": "Bazaviy hisoblash miqdorining 3 baravaridan 5 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq. Bunday holatga duch kelsangiz, 102 raqamiga qo‘ng‘iroq qiling.",
-             "card": {"pill": "Jazo · 183-modda", "rows": [["Jarima", "3–5 BHM"], ["yoki qamoq", "15 sutka"]], "note": "qamoq — 15 sutkagacha · tartibbuzarlikda 102"}},
+             "card": {"pill": "Jazo · 183-modda", "rows": [["Jarima", "3–5 BHM"], ["Qamoq", "15 sutka"]], "note": "jarima yoki 15 sutkagacha qamoq"}},
             {"who": "qiz",
              "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
              "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
