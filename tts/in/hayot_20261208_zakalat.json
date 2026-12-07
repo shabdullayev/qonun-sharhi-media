@@ -2,11 +2,11 @@
  "rate": "+18%",
  "segments": [
   {
-   "text": "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?",
+   "text": "Uy uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Fuqarolik kodeksining uch yuz o‘n ikkinchi moddasiga ko‘ra, shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni ikki baravar qilib qaytarishi shart. Zakalat bergan taraf javobgar bo‘lsa, pul ikkinchi tarafda qoladi.",
+   "text": "Fuqarolik kodeksining uch yuz o‘n ikkinchi moddasiga ko‘ra, shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, uni ikki baravar qilib qaytarishi shart. Bergan taraf javobgar bo‘lsa, zakalat qaytmaydi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -18,7 +18,7 @@
    "voice": "uz-UZ-SardorNeural"
   },
   {
-   "text": "Saqlab qo‘ying va uy yoki mashina olayotganlarga yuboring. Qonun sharhi.",
+   "text": "Saqlab qo‘ying va uy olayotganlarga yuboring. Qonun sharhi.",
    "voice": "uz-UZ-MadinaNeural"
   }
  ]

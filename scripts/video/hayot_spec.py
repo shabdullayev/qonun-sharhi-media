@@ -749,11 +749,11 @@ VIDEOS = [
         "law_short": "Fuqarolik kodeksi 311, 312-moddalar",
         "lines": [
             {"who": "qiz",
-             "tts": "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?",
-             "sub": "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?"},
+             "tts": "Uy uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?",
+             "sub": "Uy uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?"},
             {"who": "yigit",
-             "tts": "Fuqarolik kodeksining uch yuz o‘n ikkinchi moddasiga ko‘ra, shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni ikki baravar qilib qaytarishi shart. Zakalat bergan taraf javobgar bo‘lsa, pul ikkinchi tarafda qoladi.",
-             "sub": "Fuqarolik kodeksi 312-modda: shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni 2 baravar qilib qaytarishi shart. Zakalat bergan taraf javobgar bo‘lsa, pul ikkinchi tarafda qoladi.",
+             "tts": "Fuqarolik kodeksining uch yuz o‘n ikkinchi moddasiga ko‘ra, shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, uni ikki baravar qilib qaytarishi shart. Bergan taraf javobgar bo‘lsa, zakalat qaytmaydi.",
+             "sub": "Fuqarolik kodeksi 312-modda: shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, uni 2 baravar qilib qaytarishi shart. Bergan taraf javobgar bo‘lsa, zakalat qaytmaydi.",
              "card": {"pill": "Fuqarolik kodeksi · 312-modda", "steps": ["Olgan taraf javobgar — 2 baravar qaytaradi", "Bergan taraf javobgar — zakalat qaytmaydi", "Kelishib bekor qilinsa — zakalat qaytariladi"]}},
             {"who": "qiz",
              "tts": "Og‘zaki kelishgan bo‘lsak-chi?",
@@ -763,8 +763,8 @@ VIDEOS = [
              "sub": "311-modda: zakalat kelishuvi summadan qat’i nazar yozma tuziladi. Shubha bo‘lsa, bu pul bo‘nak deb hisoblanadi. Tilxatda «zakalat» deb aniq yozdiring.",
              "card": {"pill": "Nima qilish kerak?", "steps": ["Kelishuvni yozma tuzing (311-modda)", "Hujjatda «zakalat» deb aniq yozdiring", "Shubha bo‘lsa — bo‘nak deb hisoblanadi"]}},
             {"who": "qiz",
-             "tts": "Saqlab qo‘ying va uy yoki mashina olayotganlarga yuboring. Qonun sharhi.",
-             "sub": "Saqlab qo‘ying va uy yoki mashina olayotganlarga yuboring!", "end": True},
+             "tts": "Saqlab qo‘ying va uy olayotganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va uy olayotganlarga yuboring!", "end": True},
         ],
         "caption": (
             "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi? 🏠\n\n"
