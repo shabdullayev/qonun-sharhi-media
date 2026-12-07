@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
-  "https://qalampir.uz/uz/news/mercedes-khodimlariga-ishdan-bushash-evaziga-422-ming-yevrogacha-pul-taklif-k-ildi-147178",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
   "https://kun.uz/news/2026/11/28/amerikaliklar-yilning-eng-katta-xarid-mavsumiga-shongidi-62672",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/07/nato-ofitserining-maxfiy-noutbuki-ogirlandi-bunda-rossiyaning-qoli-borligi-aytilmoqda/",
   "https://qalampir.uz/uz/news/odam-uldirgan-yulbars-%D2%B3ayvonot-bogidan-k-ochib-ketdi-147685",
   "https://daryo.uz/2026/12/07/qirgiziston-ozbekistondan-kelgan-23-tonna-qand-lavlagini-ortga-qaytarib-yubordi/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-konstitutsiyaviy-sud-raisini-k-abul-k-ildi-147686"
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-konstitutsiyaviy-sud-raisini-k-abul-k-ildi-147686",
+  "https://kun.uz/news/2026/12/07/aqsh-sarovdagi-hodisadan-song-radiatsiya-razvedkasi-samolyotini-evropaga-jonatdi-63854",
+  "https://qalampir.uz/uz/news/navoiyda-nok-onuniy-oltin-k-azib-olayetgan-zhinoiy-guru%D2%B3-ushlandi-147687",
+  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4738,
-   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
-   "at": "2026-11-11T22:41:29+05:00"
-  },
   {
    "message_id": 4739,
    "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
@@ -3809,6 +3803,12 @@
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisini qabul qildi",
    "link": "https://qalampir.uz/uz/news/shavkat-mirziyeev-konstitutsiyaviy-sud-raisini-k-abul-k-ildi-147686",
    "at": "2026-12-07T18:17:10+05:00"
+  },
+  {
+   "message_id": 5167,
+   "title": "Haqorat uchun qanday javobgarlik bor?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
+   "at": "2026-12-07T18:27:29+05:00"
   }
  ],
  "maxid": {
