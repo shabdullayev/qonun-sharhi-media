@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
-  "https://kun.uz/news/2026/11/28/mirzo-ulugbek-tumanida-uchta-koll-markaz-faoliyatiga-chek-qoyildi-62718",
   "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/",
   "https://daryo.uz/2026/11/28/diomande-u-haqda-mish-mish-tarqatayotganlarni-ogohlantirdi/",
   "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/07/primoreda-migrantlar-mehnatiga-qoyilgan-taqiq-yumshatildi-63867",
   "https://kun.uz/news/2026/12/07/prezident-768-nafar-mahkumni-afv-etdi-63869",
   "https://daryo.uz/2026/12/07/netanyahu-davriga-nuqta-qoyayotgan-gadi-ayzenkot-kim/",
-  "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696"
+  "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696",
+  "https://qalampir.uz/uz/news/isroilda-yangi-%D2%B3ukumat-falastinliklarga-munosabat-uzgaradimi-147695",
+  "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4755,
-   "title": "O‘zbekistondagi yaylovlarda o‘t o‘rish pullik qilinishi haqidagi xabarlar rad etildi",
-   "link": "https://daryo.uz/2026/11/12/ozbekistondagi-yaylovlarda-ot-orish-pullik-qilinishi-haqidagi-xabarlar-rad-etildi/",
-   "at": "2026-11-12T17:04:38+05:00"
-  },
   {
    "message_id": 4756,
    "title": "O‘zbekistonda uyni kechiktirib topshirgan quruvchilar har bir kun uchun 0,01 foiz jarima to‘lashi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Prezident Konstitutsiya kuni munosabati bilan 768 nafar mahkumni afv etdi",
    "link": "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696",
    "at": "2026-12-07T20:27:41+05:00"
+  },
+  {
+   "message_id": 5176,
+   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
+   "at": "2026-12-07T20:37:53+05:00"
   }
  ],
  "maxid": {
