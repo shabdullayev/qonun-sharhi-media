@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-07T08:00:02+05:00",
+ "last_sent": "2026-12-07T13:00:03+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1421,10 +1421,13 @@
    "due": "2026-12-07T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3f00640c3e1982bdbae627c18c0a954e1f1c4120/videos/2026-12-07/1300_hayot_20261207_ijara_tg.mp4",
    "caption": "Kvartira egasi ijara haqini birdan oshirib yubordimi? 🔑 Bunga haqqi bormi?\n\nUy-joy uchun to‘lanadigan haq miqdori taraflarning kelishuvi bilan belgilanadi va uni bir tomonlama o‘zgartirishga yo‘l qo‘yilmaydi — qonun yoki shartnomada nazarda tutilgan hollar bundan mustasno.\nUy-joyni ijaraga berish shartnomasi yozma shaklda tuziladi; fuqarolar o‘rtasidagi shartnoma davlat soliq organlarida hisobga qo‘yilishi lozim.\n✅ Yozma shartnoma tuzing, ijara haqi va muddatni unda aniq yozing.\n\n📚 Manba: Fuqarolik kodeksi, 603 va 611-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz ijarada shartnoma bilan turasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #ijara #kvartira #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-07T13:00:03+05:00",
+   "message_id": 5160,
+   "signed": true
   },
   {
    "id": "2026-12-07_hayot_20261207_tatil",
