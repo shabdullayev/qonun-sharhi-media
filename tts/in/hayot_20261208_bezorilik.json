@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Ko‘chada baland ovozda so‘kinganlar jazolanadimi? Ha, hatto qamoq ham bor!",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz sakson uchinchi moddasiga ko‘ra, jamoat joyida uyatli so‘zlar bilan so‘kinish yoki fuqarolarga haqoratomuz shilqimlik qilish mayda bezorilik hisoblanadi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Jazosi qanday?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima yoki o‘n besh sutkagacha ma’muriy qamoq. Bunday holatga duch kelsangiz, bir yuz ikki raqamiga qo‘ng‘iroq qiling.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

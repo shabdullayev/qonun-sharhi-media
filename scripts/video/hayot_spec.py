@@ -701,4 +701,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #tatil #xodim"
         ),
     },
+    {
+        "key": "hayot_20261208_sinov",
+        "date": "2026-12-08", "slot": "0800",
+        "palette": "sky",
+        "hook": "Sinov muddati\n6 oymi?",
+        "topic": "SINOV MUDDATI",
+        "law": "Mehnat kodeksi, 129, 130 va 132-moddalar",
+        "law_short": "Mehnat kodeksi 129, 130, 132-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishga kirdingiz, sinov muddati olti oy deyishdimi? Bu qonuniymi?",
+             "sub": "Ishga kirdingiz, sinov muddati 6 oy deyishdimi? Bu qonuniymi?"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining bir yuz o‘ttizinchi moddasiga ko‘ra, dastlabki sinov muddati uch oydan oshmasligi kerak. Faqat rahbarlar va bosh buxgalter uchun olti oygacha bo‘lishi mumkin.",
+             "sub": "Mehnat kodeksi 130-modda: dastlabki sinov muddati 3 oydan oshmasligi kerak. Faqat rahbarlar va bosh buxgalter uchun 6 oygacha bo‘lishi mumkin.",
+             "card": {"pill": "Mehnat kodeksi · 130-modda", "rows": [["Xodimlar", "3 oy"], ["Rahbarlar", "6 oy"]], "note": "sinov muddati — ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "Sinov davrida bo‘shatishsa-chi?",
+             "sub": "Sinov davrida bo‘shatishsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz o‘ttiz ikkinchi moddaga ko‘ra, ish beruvchi kamida uch kun oldin yozma ogohlantirishi va sababini ko‘rsatishi shart. Sinov sharti mehnat shartnomangizda yozilganini tekshiring.",
+             "sub": "132-modda: ish beruvchi kamida 3 kun oldin yozma ogohlantirishi va sababini ko‘rsatishi shart. Sinov sharti mehnat shartnomangizda yozilganini tekshiring.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Shartnomada sinov sharti bormi — tekshiring", "Yozilmagan bo‘lsa — sinovsiz qabul qilingansiz", "Bo‘shatishda: 3 kun oldin yozma ogohlantirish"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ish izlayotganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va ish izlayotganlarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Ishga kirdingiz, sinov muddati 6 oy deyishdimi? 🧐 Bu qonuniymi?\n\n"
+            "Dastlabki sinov muddati 3 oydan oshmasligi kerak; faqat tashkilot rahbari, uning o‘rinbosarlari, bosh buxgalter va "
+            "alohida bo‘linma rahbari uchun — 6 oygacha. Sinov mehnat shartnomasida shartlashilgan bo‘lishi kerak, aks holda xodim sinovsiz qabul qilingan hisoblanadi.\n"
+            "Sinov davrida shartnomani bekor qilish uchun ikkinchi taraf kamida 3 kun oldin yozma ogohlantiriladi; ish beruvchi sababini ko‘rsatishi shart.\n"
+            "✅ Mehnat shartnomangizda sinov sharti va muddati qanday yozilganini tekshiring.\n\n"
+            "📚 Manba: Mehnat kodeksi, 129, 130 va 132-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizga necha oy sinov muddati qo‘yishgan? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #sinovmuddati #ish"
+        ),
+    },
+    {
+        "key": "hayot_20261208_zakalat",
+        "date": "2026-12-08", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Zakalat berdingiz,\nsotuvchi aynidimi?",
+        "topic": "ZAKALAT",
+        "law": "Fuqarolik kodeksi, 311 va 312-moddalar",
+        "law_short": "Fuqarolik kodeksi 311, 312-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?",
+             "sub": "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining uch yuz o‘n ikkinchi moddasiga ko‘ra, shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni ikki baravar qilib qaytarishi shart. Zakalat bergan taraf javobgar bo‘lsa, pul ikkinchi tarafda qoladi.",
+             "sub": "Fuqarolik kodeksi 312-modda: shartnoma bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni 2 baravar qilib qaytarishi shart. Zakalat bergan taraf javobgar bo‘lsa, pul ikkinchi tarafda qoladi.",
+             "card": {"pill": "Fuqarolik kodeksi · 312-modda", "steps": ["Olgan taraf javobgar — 2 baravar qaytaradi", "Bergan taraf javobgar — zakalat qaytmaydi", "Kelishib bekor qilinsa — zakalat qaytariladi"]}},
+            {"who": "qiz",
+             "tts": "Og‘zaki kelishgan bo‘lsak-chi?",
+             "sub": "Og‘zaki kelishgan bo‘lsak-chi?"},
+            {"who": "yigit",
+             "tts": "Uch yuz o‘n birinchi moddaga ko‘ra, zakalat kelishuvi summadan qat’i nazar yozma tuziladi. Shubha bo‘lsa, bu pul bo‘nak deb hisoblanadi. Tilxatda zakalat deb aniq yozdiring.",
+             "sub": "311-modda: zakalat kelishuvi summadan qat’i nazar yozma tuziladi. Shubha bo‘lsa, bu pul bo‘nak deb hisoblanadi. Tilxatda «zakalat» deb aniq yozdiring.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Kelishuvni yozma tuzing (311-modda)", "Hujjatda «zakalat» deb aniq yozdiring", "Shubha bo‘lsa — bo‘nak deb hisoblanadi"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va uy yoki mashina olayotganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va uy yoki mashina olayotganlarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Uy yoki mashina uchun zakalat berdingiz, sotuvchi esa aynib qoldimi? 🏠\n\n"
+            "Shartnomaning bajarilmasligi uchun zakalat olgan taraf javobgar bo‘lsa, u zakalatni ikki baravar qilib qaytarishi shart "
+            "(qonunda boshqacha tartib nazarda tutilmagan bo‘lsa). Zakalat bergan taraf javobgar bo‘lsa — zakalat ikkinchi tarafda qoladi.\n"
+            "Zakalat to‘g‘risidagi kelishuv summasidan qatʼi nazar yozma tuzilishi kerak; shubha bo‘lsa, to‘langan pul bo‘nak deb hisoblanadi.\n"
+            "✅ Pul berayotganda yozma hujjat tuzing va unda «zakalat» deb aniq yozdiring.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 311 va 312-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz zakalatni qog‘oz bilan berasizmi yoki og‘zaki? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #zakalat #uysavdosi #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261208_bezorilik",
+        "date": "2026-12-08", "slot": "2100",
+        "palette": "mint",
+        "hook": "Ko‘chada so‘kinsa,\njazo bormi?",
+        "topic": "MAYDA BEZORILIK",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 183-modda",
+        "law_short": "MJtK 183-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ko‘chada baland ovozda so‘kinganlar jazolanadimi? Ha, hatto qamoq ham bor!",
+             "sub": "Ko‘chada baland ovozda so‘kinganlar jazolanadimi? Ha, hatto qamoq ham bor!"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz sakson uchinchi moddasiga ko‘ra, jamoat joyida uyatli so‘zlar bilan so‘kinish yoki fuqarolarga haqoratomuz shilqimlik qilish mayda bezorilik hisoblanadi.",
+             "sub": "MJtK 183-modda: jamoat joyida uyatli so‘zlar bilan so‘kinish yoki fuqarolarga haqoratomuz shilqimlik qilish mayda bezorilik hisoblanadi.",
+             "card": {"pill": "MJtK · 183-modda", "steps": ["Jamoat joyida uyatli so‘zlar bilan so‘kinish", "Fuqarolarga haqoratomuz shilqimlik qilish", "Jamoat tartibini buzuvchi shunga o‘xshash harakatlar"]}},
+            {"who": "qiz",
+             "tts": "Jazosi qanday?",
+             "sub": "Jazosi qanday?"},
+            {"who": "yigit",
+             "tts": "Bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima yoki o‘n besh sutkagacha ma’muriy qamoq. Bunday holatga duch kelsangiz, bir yuz ikki raqamiga qo‘ng‘iroq qiling.",
+             "sub": "Bazaviy hisoblash miqdorining 3 baravaridan 5 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq. Bunday holatga duch kelsangiz, 102 raqamiga qo‘ng‘iroq qiling.",
+             "card": {"pill": "Jazo · 183-modda", "rows": [["Jarima", "3–5 BHM"], ["yoki qamoq", "15 sutka"]], "note": "qamoq — 15 sutkagacha · tartibbuzarlikda 102"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Ko‘chada baland ovozda so‘kinganlar jazolanadimi? 🤬 Ha, hatto qamoq ham bor!\n\n"
+            "Jamoat joylarida uyatli so‘zlar bilan so‘kinish, fuqarolarga haqoratomuz shilqimlik qilish hamda jamoat tartibini va "
+            "fuqarolarning osoyishtaligini buzuvchi shunga o‘xshash harakatlar — mayda bezorilik.\n"
+            "Jazosi: bazaviy hisoblash miqdorining 3 baravaridan 5 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ Bunday holatga duch kelsangiz, janjalga aralashmang — 102 raqamiga qo‘ng‘iroq qiling.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 183-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Ko‘chada shunday holatga guvoh bo‘lganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #maydabezorilik #jamoattartibi #mjtk"
+        ),
+    },
 ]
