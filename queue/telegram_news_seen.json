@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/samark-anddagi-binolardan-birida-yengin-chik-di-video-147126",
-  "https://kun.uz/news/2026/11/28/tamirtalab-yollarimiz-20-foizgacha-avtomobil-yollari-qomitasi-raisi-62553",
-  "https://kun.uz/news/2026/11/28/ozbekiston-suvaysh-kanali-hududida-oz-sanoat-zonasini-ochishi-mumkin-62623",
-  "https://qalampir.uz/uz/news/uzbekistondagi-telekanallar-ogo%D2%B3lantirildi-147127",
-  "https://qalampir.uz/uz/news/chelsi-aplda-ketma-ket-uchinchi-maglubiyatini-k-abul-k-ildi-147128",
   "https://kun.uz/news/2026/11/28/olim-vodiysida-deraza-kattaligidagi-qurilma-havodan-suv-yigdi-62625",
   "https://qalampir.uz/uz/news/%D2%B3ukumatga-k-arshi-namoyishlarda-k-atnashgan-opa-singillarga-ogir-zhazo-berildi-147130",
   "https://qalampir.uz/uz/news/tuy-kortezhida-tomosha-kursatgan-%D2%B3aydovchilar-zhazolandi-video-147129",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/surkhondareda-k-izil-kitobga-kiritilgan-tog-echkilari-nok-onuniy-ovlandi-147640",
   "https://qalampir.uz/uz/news/omadim-keldi-sindorov-gukeshga-k-arshi-uninchi-partiyani-ba%D2%B3oladi-147639",
   "https://daryo.uz/2026/12/07/elektromobilga-otmasak-shunaqa-qiynalib-yuraveramiz-surxondaryo-viloyati-hokimi-metanga-navbatga-turganlar-bilan-gaplashdi/",
-  "https://qalampir.uz/uz/news/fargonada-tabletka-savdosi-bilan-shugullangan-shovvozlar-ushlandi-video-147641"
+  "https://qalampir.uz/uz/news/fargonada-tabletka-savdosi-bilan-shugullangan-shovvozlar-ushlandi-video-147641",
+  "https://kun.uz/news/2026/12/07/rossiya-armiyasi-xarkiv-va-kriviy-rixga-dronlar-bilan-zarba-berdi-63760",
+  "https://kun.uz/news/2026/12/07/ozbekiston-qirgiziston-va-tojikiston-chegaraoldi-savdosini-kengaytirmoqchi-63758",
+  "https://daryo.uz/2026/12/07/nodirbek-abdusattorov-london-super-rapid-turnirida-6-orinni-egalladi/",
+  "https://qalampir.uz/uz/news/nigeriyadagi-k-onli-%D2%B3uzhumlarda-60-kishi-%D2%B3alok-bulib-minglab-a%D2%B3oli-uysiz-k-oldi-147642",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov"
  ],
  "seeded": [
   "Kun.uz",
@@ -3797,6 +3797,12 @@
    "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
    "at": "2026-12-06T00:49:56+05:00"
+  },
+  {
+   "message_id": 5158,
+   "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
+   "at": "2026-12-07T10:15:59+05:00"
   }
  ],
  "maxid": {
