@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/28/milliy-bogda-gentra-va-uni-majaqlagan-daraxt-nega-olib-ketilmayapti-62653",
-  "https://kun.uz/news/2026/11/28/tomiga-9-ming-tomoshabin-sigadigan-bino-yilning-eng-yaxshisi-deb-topildi-62647",
-  "https://daryo.uz/2026/11/28/google-pay-octobank-mijozlari-uchun-visa-va-mastercard-kartalari-bilan-foydalanish-imkoniyatiga-ega-boldi/",
-  "https://daryo.uz/2026/11/28/muhtasham-yuz-yil-seriali-uchun-qancha-pul-sarflangan-va-suratga-olish-ishlari-qayerda-bolgan/",
   "https://qalampir.uz/uz/news/huawei-watch-gt-7-watch-d3-va-boshk-a-yangiliklar-toshkentda-huawei-tak-dimoti-bulib-utdi-147131",
   "https://kun.uz/news/2026/11/28/nasa-tovushdan-tez-uchuvchi-samolyotga-ega-boldi-62650",
   "https://daryo.uz/2026/11/28/hozirda-braziliya-futboli-yevropadan-ortda-qolmoqda-ronaldo/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-donald-trampning-taklifiga-binoan-g20-sammitida-ishtirok-etadi/",
   "https://kun.uz/news/2026/12/07/shanhaydagi-sirli-kema-ekipajsiz-suzuvchi-arsenal-bolib-chiqdi-63794",
   "https://daryo.uz/2026/12/07/superligaga-otish-oyinlari-kerakmi/",
-  "https://qalampir.uz/uz/news/22-yeshli-serfingchi-akula-%D2%B3uzhumiga-uchrab-%D2%B3alok-buldi-147649"
+  "https://qalampir.uz/uz/news/22-yeshli-serfingchi-akula-%D2%B3uzhumiga-uchrab-%D2%B3alok-buldi-147649",
+  "https://kun.uz/news/2026/12/07/yogsiz-ichimlikning-quyuqligi-miyani-chalgitdi-63797",
+  "https://daryo.uz/2026/12/07/amerikalik-ikki-ayol-oyinchoq-avtomobillarda-800-km-yolni-bosib-otib-ginnesning-rekordlar-kitobiga-kirdi-video/",
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-donal-d-trampning-taklifiga-binoan-g20-sammitida-ishtirok-etadi-147650",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya"
  ],
  "seeded": [
   "Kun.uz",
@@ -3803,6 +3803,12 @@
    "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
    "at": "2026-12-07T10:15:59+05:00"
+  },
+  {
+   "message_id": 5159,
+   "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
+   "at": "2026-12-07T12:06:17+05:00"
   }
  ],
  "maxid": {
