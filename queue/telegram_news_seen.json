@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
-  "https://daryo.uz/2026/11/28/singil-sotdi-opa-qaytarib-oldi-xaridor-esa-85-ming-dollarga-tushdi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
   "https://qalampir.uz/uz/news/mercedes-khodimlariga-ishdan-bushash-evaziga-422-ming-yevrogacha-pul-taklif-k-ildi-147178",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/07/turkiyada-ozbekistonliklar-uchun-alohida-pasport-nazorati-nimalar-malum-63848",
   "https://daryo.uz/2026/12/07/muqaddas-sadullayeva-36-yoshda-ikkinchi-turmushidan-baxtini-topgan-va-tortinchi-farzandini-kutayotgan-aktrisa-haqida/",
   "https://daryo.uz/2026/12/07/nato-ofitserining-maxfiy-noutbuki-ogirlandi-bunda-rossiyaning-qoli-borligi-aytilmoqda/",
-  "https://qalampir.uz/uz/news/odam-uldirgan-yulbars-%D2%B3ayvonot-bogidan-k-ochib-ketdi-147685"
+  "https://qalampir.uz/uz/news/odam-uldirgan-yulbars-%D2%B3ayvonot-bogidan-k-ochib-ketdi-147685",
+  "https://daryo.uz/2026/12/07/qirgiziston-ozbekistondan-kelgan-23-tonna-qand-lavlagini-ortga-qaytarib-yubordi/",
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-konstitutsiyaviy-sud-raisini-k-abul-k-ildi-147686"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4737,
-   "title": "Вводится цифровой контроль криминогенной ситуации",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
-   "at": "2026-11-11T22:40:26+05:00"
-  },
   {
    "message_id": 4738,
    "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisi bilan qonuniylikni mustahkamlash masalalarini muhokama qildi",
    "link": "https://kun.uz/news/2026/12/07/shavkat-mirziyoev-konstitutsiyaviy-sud-raisi-bilan-qonuniylikni-mustahkamlash-masalalarini-muhokama-qildi-63851",
    "at": "2026-12-07T18:07:07+05:00"
+  },
+  {
+   "message_id": 5166,
+   "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisini qabul qildi",
+   "link": "https://qalampir.uz/uz/news/shavkat-mirziyeev-konstitutsiyaviy-sud-raisini-k-abul-k-ildi-147686",
+   "at": "2026-12-07T18:17:10+05:00"
   }
  ],
  "maxid": {
