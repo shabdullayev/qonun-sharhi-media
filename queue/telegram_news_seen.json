@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/28/toshkentning-ayrim-kochalarida-10-yanvargacha-transport-harakati-cheklanadi/",
-  "https://qalampir.uz/uz/news/senat-safarbarlik-tayyergarligi-tugrisidagi-k-onunni-ma-k-ulladi-147173",
-  "https://kun.uz/news/2026/11/28/ozbekistonda-noqonuniy-mehnat-bilan-shugullangan-chet-el-fuqarolari-jarimaga-tortiladi-62691",
   "https://qalampir.uz/uz/news/kannavaro-uzbekistondagi-tak-diri-%D2%B3ak-ida-gapirdi-147174",
   "https://qalampir.uz/uz/news/sarlav%D2%B3a-uchun-zhoy-3-147169",
   "https://daryo.uz/2026/11/28/collider-reytingi-2026-yilning-eng-yaxshi-15-ta-trilleri-malum-qilindi/",
@@ -1999,7 +1996,10 @@
   "https://www.advice.uz/oz/document/4801",
   "https://www.advice.uz/oz/document/4802",
   "https://www.advice.uz/oz/document/4803",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
+  "https://kun.uz/news/2026/12/07/geely-finance-muddatli-tolov-dasturi-yangilandi-63838",
+  "https://daryo.uz/2026/12/07/har-qanday-odamni-mutolaaga-qiziqtirib-qoyadigan-5-ta-kitob/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4734,
-   "title": "Davlat organlarida ma’lumotlarni boshqarishning yagona tizimi joriy etiladi",
-   "link": "https://www.advice.uz/oz/document/4802",
-   "at": "2026-11-11T22:37:22+05:00"
-  },
   {
    "message_id": 4735,
    "title": "Harbiy xizmatga chaqiriluvchilar giyohvandlik vositalari bo‘yicha majburiy tekshiruvdan o‘tkaziladi",
@@ -3809,6 +3803,12 @@
    "title": "Как организуют тендеры для крупных проектов градостроительства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
    "at": "2026-12-07T16:57:09+05:00"
+  },
+  {
+   "message_id": 5163,
+   "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
+   "at": "2026-12-07T17:07:09+05:00"
   }
  ],
  "maxid": {
