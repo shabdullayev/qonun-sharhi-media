@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/bir-oylik-armiya-bepul-kimlar-pul-tolamasdan-armiyaga-bora-oladi",
-  "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish",
-  "https://kun.uz/news/2026/11/29/prezidentning-maktubi-tolibonning-raddiyasi-va-poyabzalga-tamga-hafta-dayjesti-62720",
   "https://daryo.uz/2026/11/29/zelenskiy-muhim-infratuzilmadagi-vayronagarchilik-haqida-yozishni-taqiqladi/",
   "https://kun.uz/news/2026/11/29/realda-kutilmagan-maglubiyat-myuga-oziga-kela-olmayapti-62725",
   "https://daryo.uz/2026/11/29/realning-10-oyinlik-galabali-seriyasi-yakunlandi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/07/antarktida-har-yili-qancha-muz-yoqotishi-malum-qilindi/",
   "https://qalampir.uz/uz/news/pakhtakor-chempionlar-ligasidagi-ilk-galabasini-k-ulga-kiritdi-147697",
   "https://kun.uz/news/2026/12/07/elit-ochl-paxtakor-oz-maydonida-traktorni-maglub-etdi-63874",
-  "https://qalampir.uz/uz/news/khalk-aro-anzhumanlar-saroyida-konstitutsiyaning-34-yilligi-nishonlandi-147698"
+  "https://qalampir.uz/uz/news/khalk-aro-anzhumanlar-saroyida-konstitutsiyaning-34-yilligi-nishonlandi-147698",
+  "https://kun.uz/news/2026/12/07/ozi-bir-sozi-bir-ishi-bir-tamoyili-temiryolchilar-uchun-ham-bosh-mezon-63876",
+  "https://daryo.uz/2026/12/07/messi-va-ronaldu-balki-shundaydir-uta-abe-diyora-keldiyorovaga-qarshi-final-va-diskvalifikatsiya-haqida-gapirdi/",
+  "https://qalampir.uz/uz/news/-2551-147691"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4757,
-   "title": "Foto: Ispaniyada ommaviy ish tashlash. Parlament noroziliklarga sabab bo‘lgan uy-joy haqidagi farmonni ma’qulladi",
-   "link": "https://daryo.uz/2026/11/12/foto-ispaniyada-ommaviy-ish-tashlash-parlament-noroziliklarga-sabab-bolgan-uy-joy-haqidagi-farmonni-maqulladi/",
-   "at": "2026-11-12T23:23:04+05:00"
-  },
   {
    "message_id": 4758,
    "title": "Himoya orderini berish va uning amal qilish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "Xalqaro anjumanlar saroyida Konstitutsiyaning 34 yilligi nishonlandi",
    "link": "https://qalampir.uz/uz/news/khalk-aro-anzhumanlar-saroyida-konstitutsiyaning-34-yilligi-nishonlandi-147698",
    "at": "2026-12-07T21:17:50+05:00"
+  },
+  {
+   "message_id": 5179,
+   "title": "«O‘zi bir, so‘zi bir, ishi bir» tamoyili temiryo‘lchilar uchun ham bosh mezon",
+   "link": "https://kun.uz/news/2026/12/07/ozi-bir-sozi-bir-ishi-bir-tamoyili-temiryolchilar-uchun-ham-bosh-mezon-63876",
+   "at": "2026-12-07T21:27:48+05:00"
   }
  ],
  "maxid": {
