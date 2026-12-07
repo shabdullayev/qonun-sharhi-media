@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/28/andijonda-22-mingdan-ortiq-pirotexnika-vositalarining-noqonuniy-muomalasiga-chek-qoyildi-62716",
-  "https://daryo.uz/2026/11/28/apple-2027-yilda-oltita-yangi-iphone-taqdim-etishi-mumkin/",
-  "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
   "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
   "https://kun.uz/news/2026/11/28/mirzo-ulugbek-tumanida-uchta-koll-markaz-faoliyatiga-chek-qoyildi-62718",
   "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
   "https://daryo.uz/2026/12/07/bu-butun-markaziy-osiyo-uchun-tarixiy-galaba-boladi-assaubayevaning-onasi-sindorov-haqida-gapirdi/",
   "https://qalampir.uz/uz/news/ertaga-k-anday-ob-%D2%B3avo-bulishi-aytildi-97-147694",
-  "https://kun.uz/news/2026/12/07/primoreda-migrantlar-mehnatiga-qoyilgan-taqiq-yumshatildi-63867"
+  "https://kun.uz/news/2026/12/07/primoreda-migrantlar-mehnatiga-qoyilgan-taqiq-yumshatildi-63867",
+  "https://kun.uz/news/2026/12/07/prezident-768-nafar-mahkumni-afv-etdi-63869",
+  "https://daryo.uz/2026/12/07/netanyahu-davriga-nuqta-qoyayotgan-gadi-ayzenkot-kim/",
+  "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4752,
-   "title": "O‘zbekistonda 6 yoshli bolalar uchun bir yillik tayyorlov majburiy bo‘ladi",
-   "link": "https://daryo.uz/2026/11/12/ozbekistonda-6-yoshli-bolalar-uchun-bir-yillik-tayyorlov-majburiy-boladi/",
-   "at": "2026-11-12T15:10:48+05:00"
-  },
-  {
-   "message_id": 4754,
-   "title": "Yaylov chiptasi: dalada mol boqish pulli bo‘ladimi?",
-   "link": "https://kun.uz/news/2026/11/12/yaylov-chiptasi-dalada-mol-boqish-pulli-boladimi-60374",
-   "at": "2026-11-12T17:04:35+05:00"
-  },
   {
    "message_id": 4755,
    "title": "O‘zbekistondagi yaylovlarda o‘t o‘rish pullik qilinishi haqidagi xabarlar rad etildi",
@@ -3809,6 +3797,18 @@
    "title": "Konstitutsiya kuni munosabati bilan jazo muddatini o‘tayotgan 768 nafar mahkum afv etildi",
    "link": "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
    "at": "2026-12-07T20:07:38+05:00"
+  },
+  {
+   "message_id": 5174,
+   "title": "Prezident 768 nafar mahkumni afv etdi",
+   "link": "https://kun.uz/news/2026/12/07/prezident-768-nafar-mahkumni-afv-etdi-63869",
+   "at": "2026-12-07T20:27:37+05:00"
+  },
+  {
+   "message_id": 5175,
+   "title": "Prezident Konstitutsiya kuni munosabati bilan 768 nafar mahkumni afv etdi",
+   "link": "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696",
+   "at": "2026-12-07T20:27:41+05:00"
   }
  ],
  "maxid": {
