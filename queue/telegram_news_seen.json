@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
-  "https://kun.uz/news/2026/11/28/yangi-toshkentdagi-yirik-investitsiya-loyihalari-uchun-bojxona-imtiyozlari-beriladi-62708",
-  "https://qalampir.uz/uz/news/erduganda-ayrilik-gazodagi-k-urbon-bolalar-va-azonni-cheklamagan-isroil-147179",
   "https://daryo.uz/2026/11/28/apl-manchester-yunayted-yana-yirik-hisobda-maglub-boldi/",
   "https://daryo.uz/2026/11/28/toshkent-ilk-bor-badiiy-gimnastika-boyicha-samoviy-nafosat-kubogi-nufuzli-xalqaro-musobaqasiga-mezbonlik-qiladi/",
   "https://daryo.uz/2026/11/28/myanmada-harbiylar-maktab-va-monastirga-227-kg-bomba-tashladi-30-kishi-halok-boldi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/07/mourinyo-realdagi-uch-futbolchining-kelajagiga-oydinlik-kiritdi/",
   "https://daryo.uz/2026/12/07/afrikadagi-olmos-vasvasasi-tarixdagi-eng-yirik-olmoslar-qanday-topilgan/",
   "https://qalampir.uz/uz/news/otb-uzbekiston-moliya-sektorini-islo%D2%B3-k-ilish-uchun-300-mln-dollar-azhratadi-147689",
-  "https://qalampir.uz/uz/news/yevropa-rossiyaga-k-arshi-sanktsiyalarni-bekor-k-ilmok-chi-147688"
+  "https://qalampir.uz/uz/news/yevropa-rossiyaga-k-arshi-sanktsiyalarni-bekor-k-ilmok-chi-147688",
+  "https://daryo.uz/2026/12/07/samarqandda-telegramdagi-narkodokon-bilan-bogliq-50-kishi-qolga-olindi/",
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-uzbekistonliklarni-konstitutsiyaning-34-yilligi-bilan-tabrikladi-147690",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,24 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4741,
-   "title": "Крупные градостроительные проекты получат дополнительные льготы",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
-   "at": "2026-11-12T11:10:09+05:00"
-  },
-  {
-   "message_id": 4742,
-   "title": "Квоты на экспорт и импорт: новые правила их распределения",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kvoty_na_eksport_i_import_novye_pravila_ih_raspredeleniya",
-   "at": "2026-11-12T11:51:10+05:00"
-  },
-  {
-   "message_id": 4745,
-   "title": "Demokrat.uz nashri rahbari va bloger uzoq muddatga qamaldi",
-   "link": "https://kun.uz/news/2026/11/12/demokratuz-nashri-rahbari-va-bloger-uzoq-muddatga-qamaldi-60337",
-   "at": "2026-11-12T12:30:46+05:00"
-  },
   {
    "message_id": 4751,
    "title": "6 yoshli bolalar bir yillik maktabga tayyorlov bilan to‘liq qamrab olinadi",
@@ -3809,6 +3791,24 @@
    "title": "Shavkat Mirziyoyev O‘zbekiston xalqini Konstitutsiya kuni bilan tabrikladi",
    "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-ozbekiston-xalqini-konstitutsiya-kuni-bilan-tabrikladi/",
    "at": "2026-12-07T18:47:20+05:00"
+  },
+  {
+   "message_id": 5170,
+   "title": "Shavkat Mirziyoyev o‘zbekistonliklarni Konstitutsiyaning 34 yilligi bilan tabrikladi",
+   "link": "https://qalampir.uz/uz/news/shavkat-mirziyeev-uzbekistonliklarni-konstitutsiyaning-34-yilligi-bilan-tabrikladi-147690",
+   "at": "2026-12-07T18:57:29+05:00"
+  },
+  {
+   "message_id": 5171,
+   "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
+   "at": "2026-12-07T18:57:41+05:00"
+  },
+  {
+   "message_id": 5172,
+   "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
+   "at": "2026-12-07T18:57:43+05:00"
   }
  ],
  "maxid": {
