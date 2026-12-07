@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/29/foydalanishga-topshirilmagan-uylarga-kochib-kirishga-yol-qoyganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
-  "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
   "https://yuridikmaslahat.uz/maqolalar/bir-oylik-armiya-bepul-kimlar-pul-tolamasdan-armiyaga-bora-oladi",
   "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish",
   "https://kun.uz/news/2026/11/29/prezidentning-maktubi-tolibonning-raddiyasi-va-poyabzalga-tamga-hafta-dayjesti-62720",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/07/elit-ochl-paxtakor-oz-maydonida-traktordan-ustun-keldi/",
   "https://daryo.uz/2026/12/07/balida-xitoyning-uchar-mashinasi-namoyish-etildi-video/",
   "https://daryo.uz/2026/12/07/antarktida-har-yili-qancha-muz-yoqotishi-malum-qilindi/",
-  "https://qalampir.uz/uz/news/pakhtakor-chempionlar-ligasidagi-ilk-galabasini-k-ulga-kiritdi-147697"
+  "https://qalampir.uz/uz/news/pakhtakor-chempionlar-ligasidagi-ilk-galabasini-k-ulga-kiritdi-147697",
+  "https://kun.uz/news/2026/12/07/elit-ochl-paxtakor-oz-maydonida-traktorni-maglub-etdi-63874",
+  "https://qalampir.uz/uz/news/khalk-aro-anzhumanlar-saroyida-konstitutsiyaning-34-yilligi-nishonlandi-147698"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4756,
-   "title": "O‘zbekistonda uyni kechiktirib topshirgan quruvchilar har bir kun uchun 0,01 foiz jarima to‘lashi mumkin",
-   "link": "https://daryo.uz/2026/11/12/ozbekistonda-uyni-kechiktirib-topshirgan-quruvchilar-har-bir-kun-uchun-0-01-foiz-jarima-tolashi-mumkin/",
-   "at": "2026-11-12T20:26:26+05:00"
-  },
   {
    "message_id": 4757,
    "title": "Foto: Ispaniyada ommaviy ish tashlash. Parlament noroziliklarga sabab bo‘lgan uy-joy haqidagi farmonni ma’qulladi",
@@ -3809,6 +3803,12 @@
    "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
    "at": "2026-12-07T20:37:53+05:00"
+  },
+  {
+   "message_id": 5178,
+   "title": "Xalqaro anjumanlar saroyida Konstitutsiyaning 34 yilligi nishonlandi",
+   "link": "https://qalampir.uz/uz/news/khalk-aro-anzhumanlar-saroyida-konstitutsiyaning-34-yilligi-nishonlandi-147698",
+   "at": "2026-12-07T21:17:50+05:00"
   }
  ],
  "maxid": {
