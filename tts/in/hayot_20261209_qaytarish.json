@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Kecha olgan kiyimingiz yoqmay qoldimi? Do‘kon uni almashtirib berishi shartmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Iste’molchilar huquqlarini himoya qilish qonunining o‘n sakkizinchi moddasiga ko‘ra, sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab o‘n kun ichida almashtirib olishingiz mumkin. Shunday tovar sotuvda bo‘lmasa, pulingiz qaytariladi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Buning sharti bormi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Ha. Tovardan foydalanilmagan, u shikastlanmagan va qadog‘i bilan bo‘lishi kerak. Shu do‘kondan olganingizni tasdiqlaydigan chek yoki boshqa dalilni saqlang. Ayrim tovarlar almashtirilmaydi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va xaridni yaxshi ko‘radiganlarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? Ta’mirni kim to‘laydi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Fuqarolik kodeksining to‘qqiz yuz sakson beshinchi moddasiga ko‘ra, g‘ayriqonuniy harakat yoki harakatsizlik tufayli mol-mulkka yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "U aybim yo‘q desa-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Zarar o‘z aybi bilan yetkazilmaganini uning o‘zi isbotlashi kerak. Siz esa zararni suratga oling, dalolatnoma tuzdiring va xarajatlarni hisoblating. Kelisha olmasangiz, sudga murojaat qiling.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
