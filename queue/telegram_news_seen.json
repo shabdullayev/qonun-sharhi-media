@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/29/shamol-barselona-foydasiga-esmoqda-real-telekanali-alavesga-qarshi-oyindagi-var-hakamlarini-keskin-tanqid-qildi/",
-  "https://daryo.uz/2026/11/29/istanbulda-ozbek-ayollarini-aldab-ishlatgan-guruh-azolariga-168-yilgacha-qamoq-soraldi/",
-  "https://qalampir.uz/uz/news/bir-oilaning-sirini-40-mingga-ba%D2%B3olagan-er-khotin-ushlandi-147190",
   "https://daryo.uz/2026/11/29/14-yoshida-mashhurlikka-erishgan-oilali-erkakka-turmushga-chiqqan-bollivud-yulduzi-jaya-pradaning-murakkab-taqdiri/",
   "https://daryo.uz/2026/11/29/toshkentda-bir-oilani-sharmanda-qilmaslik-evaziga-40-ming-dollar-olgan-er-xotin-ushlandi/",
   "https://daryo.uz/2026/11/29/superliga-lokomotiv-surxonni-maglub-etdi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/08/toshkentda-cobalt-maxsus-yolakda-avtobus-bilan-toqnashdi-63905",
   "https://kun.uz/news/2026/12/08/dunyoning-suv-va-ekin-erlariga-eng-boy-davlatlari-63908",
   "https://daryo.uz/2026/12/08/toshkentda-41-kg-giyohvandlik-moddasi-tarqalishining-oldi-olindi-qidiruvdagi-388-kishi-ushlandi/",
-  "https://qalampir.uz/uz/news/dustim-emas-zelenskiy-trampni-rossiyaga-yen-bosishda-aybladi-147709"
+  "https://qalampir.uz/uz/news/dustim-emas-zelenskiy-trampni-rossiyaga-yen-bosishda-aybladi-147709",
+  "https://kun.uz/news/2026/12/08/toshkentda-palov-tayyorlash-xarajati-134-ming-somga-yaqinlashdi-63910",
+  "https://daryo.uz/2026/12/08/mansabdorlar-konstitutsiyani-bilmasligi-fojia-akmal-saidov-bilan-intervyu/",
+  "https://qalampir.uz/uz/news/siti-ning-bir-nechta-amaldoriga-nisbatan-tergov-boshlandi-147710"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4760,
-   "title": "Toshkentda jarima maydonchasidan avtomobil olish tartibi o‘zgaradi",
-   "link": "https://kun.uz/news/2026/11/13/toshkentda-jarima-maydonchasidan-avtomobil-olish-tartibi-ozgaradi-60451",
-   "at": "2026-11-13T10:29:07+05:00"
-  },
   {
    "message_id": 4761,
    "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
@@ -3809,6 +3803,12 @@
    "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
    "at": "2026-12-08T10:20:32+05:00"
+  },
+  {
+   "message_id": 5183,
+   "title": "“Mansabdorlar konstitutsiyani bilmasligi fojia” — Akmal Saidov bilan intervyu",
+   "link": "https://daryo.uz/2026/12/08/mansabdorlar-konstitutsiyani-bilmasligi-fojia-akmal-saidov-bilan-intervyu/",
+   "at": "2026-12-08T10:50:22+05:00"
   }
  ],
  "maxid": {
