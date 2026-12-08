@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/29/an-nassr-yulduzi-yevropaga-qaytmoqchi/",
-  "https://daryo.uz/2026/11/29/janubiy-koreyada-saratonni-erta-aniqlamagan-shifokor-268-ming-dollar-tovon-tolaydi/",
-  "https://kun.uz/news/2026/11/29/aqshda-homilador-mahbus-qochib-ketdi-62734",
   "https://daryo.uz/2026/11/29/xayao-miyazaki-multfilmlaridan-qolishmaydigan-tasirli-animelar/",
   "https://qalampir.uz/uz/news/andizhonda-19-tup-darakht-k-uporib-tashlandi-video-147189",
   "https://kun.uz/news/2026/11/29/hunardan-baland-havasdan-chuqur-tuygu-otga-oshiq-odamlar-62199",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/neftchi-chempionlar-ligasida-durang-uynadi-147705",
   "https://kun.uz/news/2026/12/08/ozbekistonda-shorlangan-erlarni-tiklashning-yangi-usuli-sinalmoqda-63901",
   "https://qalampir.uz/uz/news/ni%D2%B3oyat-uni-sindira-olganimdan-khursandman-gukesh-147708",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
+  "https://kun.uz/news/2026/12/08/ukraina-bosh-qomondoni-rossiya-bilan-muzokaralarni-manosiz-deb-atadi-63903",
+  "https://daryo.uz/2026/12/08/elit-ochl-neftchi-songgi-daqiqadagi-gol-evaziga-maglubiyatdan-qutulib-qoldi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4759,
-   "title": "O‘zbekistonda aliment miqdorini belgilash tartibi o‘zgarishi mumkin",
-   "link": "https://kun.uz/news/2026/11/13/ozbekistonda-aliment-miqdorini-belgilash-tartibi-ozgarishi-mumkin-60430",
-   "at": "2026-11-13T09:27:16+05:00"
-  },
   {
    "message_id": 4760,
    "title": "Toshkentda jarima maydonchasidan avtomobil olish tartibi o‘zgaradi",
@@ -3809,6 +3803,12 @@
    "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
    "at": "2026-12-08T10:10:24+05:00"
+  },
+  {
+   "message_id": 5182,
+   "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
+   "at": "2026-12-08T10:20:32+05:00"
   }
  ],
  "maxid": {
