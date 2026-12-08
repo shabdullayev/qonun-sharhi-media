@@ -1,8 +1,8 @@
 {
- "rate": "+18%",
+ "rate": "+22%",
  "segments": [
   {
-   "text": "Keksa ota-onasiga yordam bermaydigan farzand qonun oldida javob beradimi?",
+   "text": "Keksa ota-onasiga yordam bermaydigan farzand javob beradimi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bir yuz o‘ninchi moddaga ko‘ra, ta’minot miqdorini sud belgilaydi. U mehnatga haq to‘lash eng kam miqdorining o‘n bir butun yuzdan yetmish besh foizidan kam bo‘lmaydi. Ota-ona sudga murojaat qilishi mumkin.",
+   "text": "Bir yuz o‘ninchi moddaga ko‘ra, miqdorni sud belgilaydi. U mehnatga haq to‘lash eng kam miqdorining o‘n bir butun yuzdan yetmish besh foizidan kam bo‘lmaydi. Ota-ona sudga murojaat qilishi mumkin.",
    "voice": "uz-UZ-SardorNeural"
   },
   {

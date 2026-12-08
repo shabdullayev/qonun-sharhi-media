@@ -1,5 +1,5 @@
 {
- "rate": "+18%",
+ "rate": "+22%",
  "segments": [
   {
    "text": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? Ta’mirni kim to‘laydi?",
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Zarar o‘z aybi bilan yetkazilmaganini uning o‘zi isbotlashi kerak. Siz esa zararni suratga oling, dalolatnoma tuzdiring va xarajatlarni hisoblating. Kelisha olmasangiz, sudga murojaat qiling.",
+   "text": "Zarar o‘z aybi bilan yetkazilmaganini uning o‘zi isbotlashi kerak. Siz esa zararni suratga oling, dalolatnoma tuzdiring va xarajatlarni hisoblating. Kelisha olmasangiz, sudga boring.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
