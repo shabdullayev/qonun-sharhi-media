@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-08T13:00:02+05:00",
+ "last_sent": "2026-12-08T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1473,10 +1473,13 @@
    "due": "2026-12-08T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/633a3f9f8d5368664a725261531e48c7b4e5743d/videos/2026-12-08/2100_hayot_20261208_bezorilik_tg.mp4",
    "caption": "Ko‘chada baland ovozda so‘kinganlar jazolanadimi? 🤬 Ha, hatto qamoq ham bor!\n\nJamoat joylarida uyatli so‘zlar bilan so‘kinish, fuqarolarga haqoratomuz shilqimlik qilish hamda jamoat tartibini va fuqarolarning osoyishtaligini buzuvchi shunga o‘xshash harakatlar — mayda bezorilik.\nJazosi: bazaviy hisoblash miqdorining 3 baravaridan 5 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n✅ Bunday holatga duch kelsangiz, janjalga aralashmang — 102 raqamiga qo‘ng‘iroq qiling.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 183-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nKo‘chada shunday holatga guvoh bo‘lganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #maydabezorilik #jamoattartibi #mjtk",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-08T21:00:02+05:00",
+   "message_id": 5186,
+   "signed": true
   },
   {
    "id": "2026-12-09_hayot_20261209_qaytarish",
