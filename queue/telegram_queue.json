@@ -1474,6 +1474,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-09_hayot_20261209_qaytarish",
+   "due": "2026-12-09T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/159499de0eb93658ecd832c770ce335f38d4a5aa/videos/2026-12-09/0800_hayot_20261209_qaytarish_tg.mp4",
+   "caption": "Kecha olgan kiyim yoki poyabzal yoqmay qoldimi? 👗 Do‘kon almashtirib berishi shartmi?\n\nMaqbul sifatli nooziq-ovqat tovarini xarid qilgan kuningizdan eʼtiboran 10 kun ichida o‘sha sotuvchidan ayni shunday tovarga almashtirib olishga, bunday tovar sotuvda bo‘lmasa — pulini qaytarib olishga haqlisiz.\nSharti: tovardan foydalanilmagan, u shikastlanmagan, qadog‘i bilan qaytarilgan, isteʼmol xususiyatlari saqlangan va shu sotuvchidan olinganini tasdiqlovchi asos bo‘lishi kerak.\nAlmashtirib berilmaydigan tovarlar ro‘yxatini Hukumat belgilaydi.\n✅ Chekni va qadoqni kamida 10 kun saqlang.\n\n📚 Manba: “Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun, 18-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nDo‘kon sizga tovarni almashtirib berganmi yoki rad etganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #xaridor #tovarniqaytarish",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-09_hayot_20261209_suvbosdi",
+   "due": "2026-12-09T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/159499de0eb93658ecd832c770ce335f38d4a5aa/videos/2026-12-09/1300_hayot_20261209_suvbosdi_tg.mp4",
+   "caption": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? 💧 Taʼmirni kim to‘laydi?\n\nG‘ayriqonuniy harakat (harakatsizlik) tufayli fuqaroning mol-mulkiga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim. Zarar yetkazgan shaxs zarar o‘z aybi bilan yetkazilmaganini isbotlasa, javobgarlikdan ozod bo‘ladi.\nZarar — buzilgan huquqni tiklash xarajatlari, mol-mulkning yo‘qolishi yoki shikastlanishi (haqiqiy zarar) va boy berilgan foyda.\n✅ Zararni suratga oling, dalolatnoma tuzdiring, xarajatlarni hisoblating; kelisha olmasangiz — sudga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 14 va 985-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni ham qo‘shni suv bostirganmi? Qanday hal bo‘ldi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qoshni #zararniqoplash #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-09_hayot_20261209_otaona",
+   "due": "2026-12-09T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/159499de0eb93658ecd832c770ce335f38d4a5aa/videos/2026-12-09/2100_hayot_20261209_otaona_tg.mp4",
+   "caption": "Keksa ota-onasiga yordam bermaydigan farzand qonun oldida javob beradimi? 👵\n\nVoyaga yetgan, mehnatga layoqatli bolalar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga taʼminot berishlari va ular to‘g‘risida g‘amxo‘rlik qilishlari shart.\nFarzandlar ixtiyoriy yordam berishdan bo‘yin tovlasa, taʼminot miqdorini sud bolalarning oilaviy va moddiy ahvolini hisobga olib belgilaydi; u mehnatga haq to‘lash eng kam miqdorining 11,75 foizidan kam bo‘lmasligi kerak. Sud barcha voyaga yetgan, mehnatga layoqatli farzandlarni hisobga oladi.\n✅ Kelishib bo‘lmasa, ota-ona sudga murojaat qilishi mumkin.\n\n📚 Manba: Oila kodeksi, 109 va 110-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nOta-onaga g‘amxo‘rlik haqida siz nima deysiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otaona #farzandburchi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
