@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-07T21:00:02+05:00",
+ "last_sent": "2026-12-08T08:00:24+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1447,10 +1447,13 @@
    "due": "2026-12-08T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/633a3f9f8d5368664a725261531e48c7b4e5743d/videos/2026-12-08/0800_hayot_20261208_sinov_tg.mp4",
    "caption": "Ishga kirdingiz, sinov muddati 6 oy deyishdimi? 🧐 Bu qonuniymi?\n\nDastlabki sinov muddati 3 oydan oshmasligi kerak; faqat tashkilot rahbari, uning o‘rinbosarlari, bosh buxgalter va alohida bo‘linma rahbari uchun — 6 oygacha. Sinov mehnat shartnomasida shartlashilgan bo‘lishi kerak, aks holda xodim sinovsiz qabul qilingan hisoblanadi.\nSinov davrida shartnomani bekor qilish uchun ikkinchi taraf kamida 3 kun oldin yozma ogohlantiriladi; ish beruvchi sababini ko‘rsatishi shart.\n✅ Mehnat shartnomangizda sinov sharti va muddati qanday yozilganini tekshiring.\n\n📚 Manba: Mehnat kodeksi, 129, 130 va 132-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga necha oy sinov muddati qo‘yishgan? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #sinovmuddati #ish",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-08T08:00:24+05:00",
+   "message_id": 5180,
+   "signed": true
   },
   {
    "id": "2026-12-08_hayot_20261208_zakalat",
