@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/kia-sonet-dekabr-oyining-oxirigacha-maxsus-yangi-yil-narxida/",
-  "https://qalampir.uz/uz/news/gukesh-sindorovdan-maglub-bulish-sababini-aytdi-147279",
   "https://kun.uz/news/2026/12/01/filippinning-sobiq-prezidenti-umrbod-qamoq-jazosiga-hukm-qilinishi-mumkin-62956",
   "https://daryo.uz/2026/12/01/fide-reytingi-yangilandi-javohir-sindorov-oz-ornida-nodirbek-abdusattorov-4-pogona-pastladi/",
   "https://qalampir.uz/uz/news/dik-k-at-uzgidromet-9-ta-viloyat-a%D2%B3olisini-ogo%D2%B3lantirdi-2-147282",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/09/ukraina-rossiyaning-taganrog-shahriga-zarba-berdi-qurbonlar-bor/",
   "https://kun.uz/news/2026/12/09/shahar-jamoat-transportida-bepul-yurish-tartibi-ozgaradi-64122",
   "https://daryo.uz/2026/12/09/ozbekiston-va-yaponiya-ortasida-haftalik-aviaqatnovlar-sonini-14-tagacha-oshirishga-kelishildi/",
-  "https://daryo.uz/2026/12/09/javohir-sindorov-11-partiyadagi-maglubiyatdan-keyin-ruhiy-tiklanishiga-assaubayeva-qanday-yordam-berganini-aytdi/"
+  "https://daryo.uz/2026/12/09/javohir-sindorov-11-partiyadagi-maglubiyatdan-keyin-ruhiy-tiklanishiga-assaubayeva-qanday-yordam-berganini-aytdi/",
+  "https://qalampir.uz/uz/news/ozarbayzhonda-mukholifat-yetakchisi-17-yilga-k-amaldi-147805",
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4801,
-   "title": "“OAVdan qo‘lingni tort!”: Pragada mustaqil OAVni qo‘llab-quvvatlash uchun 450 minggacha odam namoyishga chiqdi (video)",
-   "link": "https://daryo.uz/2026/11/16/oavdan-qolingni-tort-pragada-mustaqil-oavni-qollab-quvvatlash-uchun-450-minggacha-odam-namoyishga-chiqdi-video/",
-   "at": "2026-11-16T11:45:12+05:00"
-  },
   {
    "message_id": 4804,
    "title": "Jizzaxda tungi klublarning 500 ga yaqin reklama roligi qonunga zid deb topildi",
@@ -3809,6 +3803,12 @@
    "title": "Shahar jamoat transportida bepul yurish tartibi o‘zgaradi",
    "link": "https://kun.uz/news/2026/12/09/shahar-jamoat-transportida-bepul-yurish-tartibi-ozgaradi-64122",
    "at": "2026-12-09T20:37:19+05:00"
+  },
+  {
+   "message_id": 5207,
+   "title": "Dekret puli qachon to‘lab beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
+   "at": "2026-12-09T20:47:34+05:00"
   }
  ],
  "maxid": {
