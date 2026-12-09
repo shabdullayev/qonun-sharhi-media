@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/roxa-laqabi-bilan-tanilgan-shaxs-aqshda-ushlanib-ozbekistonga-olib-kelindi/",
-  "https://daryo.uz/2026/12/01/villarreal-klubi-ozbekiston-u-17-jamoasi-azosiga-taklif-bilan-chiqdi-manba/",
-  "https://kun.uz/news/2026/12/01/uch-oygacha-ish-haqi-tolanmaydigan-stajyorlik-tizimini-joriy-etish-taklif-qilinmoqda-62958",
   "https://kun.uz/news/2026/12/01/ozgidromet-ozbekistonda-ob-havo-keskin-ozgarishidan-ogohlantirdi-62990",
   "https://daryo.uz/2026/12/01/kim-chen-in-rafiqasi-bilan-maxsus-poyezdda-xitoyga-yol-oldi/",
   "https://qalampir.uz/uz/news/andizhonda-bolalarga-zuravonlik-k-ilgan-markaz-mansabdorlariga-zhinoyat-ishi-ochildi-147289",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-bilan-tanishdi-64135",
   "https://daryo.uz/2026/12/09/samarqandda-mahalliy-byudjetdan-dinamo-plyus-futbol-klubiga-5-mlrd-som-ajratildi/",
   "https://daryo.uz/2026/12/09/rossiyada-qolgan-garb-kompaniyalari-80-mlrd-dollar-soliq-tolagan-the-times/",
-  "https://qalampir.uz/uz/news/150-ta-bulinma-230-ming-askar-germaniya-armiyasi-keskin-kengaytiriladi-147809"
+  "https://qalampir.uz/uz/news/150-ta-bulinma-230-ming-askar-germaniya-armiyasi-keskin-kengaytiriladi-147809",
+  "https://kun.uz/news/2026/12/09/ozbekiston-ota-qashshoqlikka-barham-berdi-jahon-banki-64137",
+  "https://daryo.uz/2026/12/09/jamshid-qochqorov-ozbekistonda-kambagallik-umuman-yoqotilganini-aytdi/",
+  "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4812,
-   "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
-   "at": "2026-11-16T15:56:07+05:00"
-  },
   {
    "message_id": 4813,
    "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
@@ -3809,6 +3803,12 @@
    "title": "Утверждены новые тарифы на централизованное теплоснабжение",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
    "at": "2026-12-09T21:37:44+05:00"
+  },
+  {
+   "message_id": 5210,
+   "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
+   "at": "2026-12-09T22:38:12+05:00"
   }
  ],
  "maxid": {
