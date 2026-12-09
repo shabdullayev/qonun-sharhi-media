@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/01/amerikaliklar-juma-kuni-daqiqasiga-9-million-dollar-sarflashdi-62967",
   "https://daryo.uz/2026/12/01/ozgidromet-3-kun-sel-xavfi-borligidan-ogohlantirdi/",
   "https://daryo.uz/2026/12/01/germaniya-chegarasida-ozbekistonlik-erkak-soxta-prava-bilan-ushlandi/",
   "https://qalampir.uz/uz/news/estoniya-rossiya-bilan-k-uruk-likdagi-chegaralarini-yepdi-147278",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-faoliyati-bilan-tanishdi/",
   "https://daryo.uz/2026/12/09/toshkent-markazida-chagalaylar-fotoreportaj/",
   "https://qalampir.uz/uz/news/category/madaniyat-sanat",
-  "https://qalampir.uz/uz/news/k-uchk-orov-uzbekistonda-kambagallik-umuman-yuk-otilgani-ni-aytdi-147804"
+  "https://qalampir.uz/uz/news/k-uchk-orov-uzbekistonda-kambagallik-umuman-yuk-otilgani-ni-aytdi-147804",
+  "https://kun.uz/news/2026/12/09/endi-yangi-uyni-topshirish-muddati-3-oydan-kechiksa-quruvchi-javobgar-boladi-64118"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4799,
-   "title": "Jizzaxda tungi klublarning 500 ga yaqin reklamasi qonunga zid deb topildi",
-   "link": "https://qalampir.uz/uz/news/zhizzakhda-tungi-klublarning-500-ga-yak-in-reklamasi-k-onunga-zid-deb-topildi-146403",
-   "at": "2026-11-16T11:35:13+05:00"
-  },
   {
    "message_id": 4800,
    "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
@@ -3809,6 +3803,12 @@
    "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
    "at": "2026-12-09T19:37:15+05:00"
+  },
+  {
+   "message_id": 5205,
+   "title": "Endi yangi uyni topshirish muddati 3 oydan kechiksa, quruvchi javobgar bo‘ladi",
+   "link": "https://kun.uz/news/2026/12/09/endi-yangi-uyni-topshirish-muddati-3-oydan-kechiksa-quruvchi-javobgar-boladi-64118",
+   "at": "2026-12-09T20:07:10+05:00"
   }
  ],
  "maxid": {
