@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/manchester-yunayted-mukhlislardan-%D2%B3imoyalanish-uchun-politsiya-chak-irdi-147239",
-  "https://qalampir.uz/uz/news/peskov-yevropani-ukrainada-tinchlikka-tusk-inlik-k-ilishda-aybladi-147238",
-  "https://qalampir.uz/uz/news/gvatemala-%D2%B3am-uzbekistonga-yangi-elchi-tayinladi-147241",
-  "https://qalampir.uz/uz/news/kamilla-ra%D2%B3imova-olimpiadada-ishtirok-etmok-chi-147242",
   "https://kun.uz/news/2026/11/30/yoginlarga-boy-dekabr-boshi-62882",
   "https://daryo.uz/2026/11/30/ozbekistonda-10-dekabrdan-isitish-va-issiq-suv-narxi-oshadi/",
   "https://qalampir.uz/uz/news/uzbekistonda-k-ishning-ilk-%D2%B3aftasida-k-or-yegadi-147243",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/%D2%B3usanovning-barselona-ga-k-arshi-uyinni-k-anday-ba%D2%B3olandi-147762",
   "https://kun.uz/news/2026/12/09/lyuksemburg-tashqi-savdoga-bogliqlik-boyicha-dunyoda-birinchi-orinni-egalladi-64034",
   "https://daryo.uz/2026/12/09/andijonda-3-1-mlrd-somdan-ortiq-mablag-aylanmasiga-ega-noqonuniy-qimor-oyinlari-fosh-etildi/",
-  "https://daryo.uz/2026/12/09/ozbekiston-qayerda-joylashganini-bilib-oling-22-yil-avval-rustam-qosimjonovning-galabasi-haqida-xorij-matbuoti-nimalar-yozgan/"
+  "https://daryo.uz/2026/12/09/ozbekiston-qayerda-joylashganini-bilib-oling-22-yil-avval-rustam-qosimjonovning-galabasi-haqida-xorij-matbuoti-nimalar-yozgan/",
+  "https://kun.uz/news/2026/12/09/yangi-oy-va-tolin-oyda-odamlar-odatdagidan-20-30-daqiqa-kechroq-yotgan-64039",
+  "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-fraksiyasi-royxatga-olindi/",
+  "https://qalampir.uz/uz/news/2027-yil-uchun-davlat-byudzheti-loyi%D2%B3asi-e-lon-k-ilindi-147764",
+  "https://qalampir.uz/uz/news/ertaga-ayrim-zhoylarda-yemgir-va-k-or-yegadi-2-147765"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4774,
-   "title": "Mahkum ayollarning farzandlari uchun maxsus bog‘chalar tashkil etiladi",
-   "link": "https://kun.uz/news/2026/11/13/mahkum-ayollarning-farzandlari-uchun-maxsus-bogchalar-tashkil-etiladi-60541",
-   "at": "2026-11-13T20:33:53+05:00"
-  },
   {
    "message_id": 4775,
    "title": "O‘zbekistonda 26 ta arxeologik yodgorlikka zarar yetkazilgani aniqlandi",
@@ -3809,6 +3803,12 @@
    "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
    "at": "2026-12-09T11:15:35+05:00"
+  },
+  {
+   "message_id": 5192,
+   "title": "“Yangi O‘zbekiston” partiyasi fraksiyasi ro‘yxatga olindi",
+   "link": "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-fraksiyasi-royxatga-olindi/",
+   "at": "2026-12-09T11:55:33+05:00"
   }
  ],
  "maxid": {
