@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/30/ozbekistonliklar-banklarga-qaytarmayotgan-kreditlar-keskin-kopaydi/",
-  "https://daryo.uz/2026/11/30/jahon-kubogi-ummataliyev-va-meliqoziyev-finalga-yol-oldi/",
   "https://daryo.uz/2026/11/30/fransiyada-byudjet-taqchilligi-ortidan-iqtisodiy-inqiroz-boshlandi/",
   "https://qalampir.uz/uz/news/davlat-khizmatchilari-giye%D2%B3vandlikka-tekshiriladi-k-ozogistonda-147258",
   "https://kun.uz/news/2026/11/30/boston-hokimligida-fuqarolarga-baxila-kiydirilishi-yuzasidan-tekshiruv-boshlandi-62918",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/09/uy-joy-bozoridagi-asosiy-xavf-xatarlarga-barham-beradi-sherzod-kudbiyev-eskrou-tizimi-togrisidagi-qonun-haqida/",
   "https://qalampir.uz/uz/news/toshkent-elektr-tarmok-larini-yangilashga-4-trln-sum-azhratiladi-147780",
   "https://daryo.uz/2026/12/09/alkogol-tamaki-va-shirin-ichimliklar-aksizini-5-foizga-oshirish-rejalashtirilmoqda/",
-  "https://qalampir.uz/uz/news/uzbekiston-kubogi-finaliga-khorizhlik-%D2%B3akamlar-tayinlandi-147781"
+  "https://qalampir.uz/uz/news/uzbekiston-kubogi-finaliga-khorizhlik-%D2%B3akamlar-tayinlandi-147781",
+  "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4793,
-   "title": "2000-yildan buyon takrorlanayotgan xatolar | 5 daqiqa",
-   "link": "https://kun.uz/news/2026/11/15/2000-yildan-buyon-takrorlanayotgan-xatolar-5-daqiqa-60682",
-   "at": "2026-11-15T20:32:30+05:00"
-  },
   {
    "message_id": 4794,
    "title": "“Kamera orqali uch kunda topildim”. Farg‘onada soxta avtoraqam bilan yurgan haydovchilar ushlandi",
@@ -3809,6 +3803,12 @@
    "title": "Alkogol, tamaki va shirin ichimliklar aksizini 5 foizga oshirish rejalashtirilmoqda",
    "link": "https://daryo.uz/2026/12/09/alkogol-tamaki-va-shirin-ichimliklar-aksizini-5-foizga-oshirish-rejalashtirilmoqda/",
    "at": "2026-12-09T15:36:15+05:00"
+  },
+  {
+   "message_id": 5200,
+   "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
+   "at": "2026-12-09T15:46:28+05:00"
   }
  ],
  "maxid": {
