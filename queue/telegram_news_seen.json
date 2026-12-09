@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/30/ommaviy-qotilliklarda-ayblanayotgan-filippin-eks-prezidenti-duterte-ustidan-sud-boshlandi-62927",
-  "https://daryo.uz/2026/11/30/hindistonda-tortta-ayiq-qafasdan-qochib-hayvonot-bogi-xodimini-oldirdi/",
   "https://daryo.uz/2026/11/30/toshkentda-kuzatilmaydigan-iqtisodiyot-ulushi-15-foizgacha-qisqardi/",
   "https://daryo.uz/2026/11/30/fransiyalik-101-yoshli-ayol-butun-boyligini-otasining-qishlogiga-meros-qoldirdi/",
   "https://daryo.uz/2026/11/30/toshkentdagi-bogchada-tarbiyalanuvchiga-nisbatan-zoravonlik-sodir-etildi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/kristian-eriksen-faoliyatini-yakunladi-147791",
   "https://daryo.uz/2026/12/09/tramp-oilasining-boyligi-700-million-dollarga-kamaydi/",
   "https://daryo.uz/2026/12/09/toshkent-shahridagi-vebster-universiteti-va-toshkentdagi-amerika-xalqaro-maktabida-shukronalik-kuni-nishonlandi/",
-  "https://qalampir.uz/uz/news/toshkentda-15-5-ming-doza-narkotikni-tark-atmok-chi-bulganlar-ushlandi-video-147792"
+  "https://qalampir.uz/uz/news/toshkentda-15-5-ming-doza-narkotikni-tark-atmok-chi-bulganlar-ushlandi-video-147792",
+  "https://daryo.uz/2026/12/09/toshkentda-advokat-zebo-komilova-5-yil-8-oyga-ozodlikdan-mahrum-etildi/",
+  "https://yuridikmaslahat.uz/maqolalar/ayrim-fuqarolarga-pensiya-ikki-yil-oldin-tayinlanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4795,
-   "title": "Gulistonda “ZIL”da kortej uyushtirganlar jazolandi",
-   "link": "https://daryo.uz/2026/11/15/gulistonda-zilda-kortej-uyushtirganlar-jazolandi/",
-   "at": "2026-11-15T22:52:48+05:00"
-  },
   {
    "message_id": 4796,
    "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
@@ -3809,6 +3803,12 @@
    "title": "Senat prezident taklif etgan yangi mukofotlar to‘g‘risidagi qonunlarni ma’qulladi",
    "link": "https://daryo.uz/2026/12/09/senat-prezident-taklif-etgan-yangi-mukofotlar-togrisidagi-qonunlarni-maqulladi/",
    "at": "2026-12-09T16:26:27+05:00"
+  },
+  {
+   "message_id": 5202,
+   "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ayrim-fuqarolarga-pensiya-ikki-yil-oldin-tayinlanadi",
+   "at": "2026-12-09T18:16:57+05:00"
   }
  ],
  "maxid": {
