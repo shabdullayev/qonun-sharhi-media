@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/30/ozbekiston-va-tojikiston-ayrim-yuk-tashuvchilarni-yol-yigimlaridan-ozod-etadi/",
-  "https://qalampir.uz/uz/news/toshkentda-yuk-mashinasi-piyedani-bosib-ketdi-video-147236",
   "https://kun.uz/news/2026/11/30/prezident-taskin-palliativ-yordam-markazi-bilan-tanishdi-62875",
   "https://kun.uz/news/2026/11/30/parkentda-sayrga-chiqqan-13-kishi-togda-adashib-qoldi-62876",
   "https://daryo.uz/2026/11/30/real-erling-holandni-qachon-sotib-olmoqchi-ekani-malum-boldi-oav/",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/09/osmonopar-binolar-tomiga-dronlar-qonadigan-daraxt-ornatish-taklif-etildi-64023",
   "https://kun.uz/news/2026/12/09/1-kg-uzum-170-ming-som-qishda-ham-ishkomda-xonqizning-xirmona-uzumi-64006",
   "https://daryo.uz/2026/12/09/forbes-2026-yilning-eng-nufuzli-ayollari-royxatini-elon-qildi/",
-  "https://qalampir.uz/uz/news/khotinini-146-marta-k-aychi-bilan-urib-uldirgan-erkak-umrbod-k-amaldi-147761"
+  "https://qalampir.uz/uz/news/khotinini-146-marta-k-aychi-bilan-urib-uldirgan-erkak-umrbod-k-amaldi-147761",
+  "https://kun.uz/news/2026/12/09/xalq-bankida-korruptsiya-xavfi-qanday-nazorat-qilinadi-64014",
+  "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4773,
-   "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin",
-   "at": "2026-11-13T19:33:58+05:00"
-  },
   {
    "message_id": 4774,
    "title": "Mahkum ayollarning farzandlari uchun maxsus bog‘chalar tashkil etiladi",
@@ -3809,6 +3803,12 @@
    "title": "В Ташкенте создается филиал Курчатовского института",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
    "at": "2026-12-09T10:45:34+05:00"
+  },
+  {
+   "message_id": 5191,
+   "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
+   "at": "2026-12-09T11:15:35+05:00"
   }
  ],
  "maxid": {
