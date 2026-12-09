@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/30/shveysariyada-referendum-otkazilib-mushakbozlikni-taqiqlash-maqullandi/",
-  "https://kun.uz/news/2026/11/30/rafinyada-het-trik-italiyada-bokscha-zarba-kun-oyinlari-62906",
-  "https://daryo.uz/2026/11/30/spacex-eron-oz-hujumlarida-starlinkdan-foydalangani-haqidagi-xabarni-rad-etdi/",
   "https://qalampir.uz/uz/news/uzingiz-k-iling-bekobod-%D2%B3okimiga-arzini-aytgan-fuk-aro-baloga-k-oldi-video-147255",
   "https://daryo.uz/2026/11/30/andijondagi-gamxorlik-markazida-tarbiyalanuvchilarga-qopol-munosabatda-bolingani-ortidan-jinoyat-ishi-ochildi/",
   "https://daryo.uz/2026/11/30/boston-tumani-hokimligida-fuqarolarga-baxila-sotilayotgani-yuzasidan-xizmat-tekshiruvi-tayinlandi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/real-avtobusi-londonda-yt%D2%B3ga-uchradi-video-147776",
   "https://kun.uz/news/2026/12/09/kiberfiribgarlar-erkinjon-turdimov-va-uning-orinbosari-nomidan-soxta-xabarlar-tarqatayotgani-aniqlandi-64059",
   "https://daryo.uz/2026/12/09/hayotda-tulki-bolsangiz-yutar-ekansiz-surayyo-qosimova-buzilgan-oilasi-saraton-tashxisi-va-hayotdan-olgan-saboqlari-haqida/",
-  "https://qalampir.uz/uz/news/turkiyada-uzbekistonlik-yerkakni-k-aynogasi-pichok-lab-uldirdi-147777"
+  "https://qalampir.uz/uz/news/turkiyada-uzbekistonlik-yerkakni-k-aynogasi-pichok-lab-uldirdi-147777",
+  "https://daryo.uz/2026/12/09/oliy-sud-raisi-sobiq-birinchi-orinbosari-alisher-usmonovning-ogli-qamoqqa-olindi/",
+  "https://daryo.uz/2026/12/09/xitoyda-odamlar-robotlarni-sevib-qolmasligi-uchun-qoidalar-ishlab-chiqildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4786,
-   "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
-   "at": "2026-11-14T13:27:03+05:00"
-  },
   {
    "message_id": 4787,
    "title": "Eskrou qonuni, IMEI mojarosi va 6 yillik xatoning tuzatilishi - hafta dayjesti",
@@ -3809,6 +3803,12 @@
    "title": "Qonunchilik palatasida O‘zbekistonning 2027-yilgi davlat byudjeti loyihasi qabul qilindi",
    "link": "https://daryo.uz/2026/12/09/qonunchilik-palatasida-ozbekistonning-2027-yilgi-davlat-byudjeti-loyihasi-qabul-qilindi/",
    "at": "2026-12-09T13:45:49+05:00"
+  },
+  {
+   "message_id": 5196,
+   "title": "Создаются фонды для развития общественных зеленых зон",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon",
+   "at": "2026-12-09T14:16:21+05:00"
   }
  ],
  "maxid": {
