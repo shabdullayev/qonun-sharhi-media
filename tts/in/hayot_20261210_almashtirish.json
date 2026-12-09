@@ -2,11 +2,11 @@
  "rate": "+18%",
  "segments": [
   {
-   "text": "Kecha olgan kiyimingiz yoqmay qoldimi? Uni do‘konga qaytarish mumkinmi?",
+   "text": "Kecha olgan kiyimingiz yoqmay qoldimi? Qaytarish mumkinmi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Iste’molchilar huquqlari to‘g‘risidagi qonunning o‘n sakkizinchi moddasiga ko‘ra, sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab o‘n kun ichida sotuvchidan almashtirib olish mumkin. Almashtirishga tovar bo‘lmasa, pulingizni qaytarib olasiz.",
+   "text": "Iste’molchilar huquqlari to‘g‘risidagi qonunning o‘n sakkizinchi moddasiga ko‘ra, sifatli nooziq-ovqat tovarini o‘n kun ichida sotuvchidan almashtirib olish mumkin. Bunday tovar bo‘lmasa, pulingiz qaytariladi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,11 +14,11 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Yo‘q. Tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan bo‘lishi va uni shu sotuvchidan olganingizni isbotlashingiz kerak. Ayrim tovarlar almashtirilmaydi, ro‘yxatini hukumat belgilaydi. Shuning uchun chekni saqlab qo‘ying.",
+   "text": "Yo‘q. Tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan bo‘lishi va xaridingizni isbotlashingiz kerak. Ayrim tovarlar almashtirilmaydi. Shuning uchun chekni saqlang.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
-   "text": "Saqlab qo‘ying va xaridni yaxshi ko‘radiganlarga yuboring. Qonun sharhi.",
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
    "voice": "uz-UZ-MadinaNeural"
   }
  ]

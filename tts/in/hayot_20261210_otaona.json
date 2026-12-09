@@ -2,11 +2,11 @@
  "rate": "+18%",
  "segments": [
   {
-   "text": "Keksa ota-onangizga yordam bermasangiz, sud sizdan aliment undirishi mumkinligini bilasizmi?",
+   "text": "Keksa ota-onaga yordam bermagan farzanddan aliment undirilishini bilasizmi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Oila kodeksining bir yuz to‘qqizinchi moddasiga ko‘ra, voyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga ta’minot berishi va g‘amxo‘rlik qilishi shart.",
+   "text": "Oila kodeksining bir yuz to‘qqizinchi moddasiga ko‘ra, voyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga ta’minot berishi shart.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bir yuz o‘ninchi moddaga ko‘ra, miqdorni sud farzandlarning oilaviy va moddiy ahvoliga qarab belgilaydi. U eng kam ish haqining o‘n bir butun yuzdan yetmish besh foizidan kam bo‘lmasligi kerak. Kelisha olmasangiz, sudga murojaat qiling.",
+   "text": "Bir yuz o‘ninchi moddaga ko‘ra, miqdorni sud farzandlarning oilaviy va moddiy ahvoliga qarab belgilaydi. U eng kam ish haqining o‘n bir butun yuzdan yetmish besh foizidan kam bo‘lmasligi kerak. Kelishilmasa, sudga murojaat qilinadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
