@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/migrantning-ozi-kerak-oilasi-kerakmasmi/",
-  "https://qalampir.uz/uz/news/prezident-bugun-yangi-toshkentga-boradi-147284",
   "https://qalampir.uz/uz/news/uzbekistonda-k-imorni-reklama-k-ilgan-80-ga-yak-in-sayt-bloklandi-147283",
   "https://kun.uz/news/2026/12/01/suv-ayiqchasi-oqsili-opka-hujayralarining-dnksini-asradi-62962",
   "https://kun.uz/news/2026/12/01/qongirogingiz-biz-uchun-juda-muhim-uztelecom-qollab-quvvatlash-xizmatining-birinchi-liniyasini-ovozli-suniy-intellektga-topshirdi-62976",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/sss-3-147803",
   "https://kun.uz/news/2026/12/09/mental-salomatlik-milliy-tibbiyot-markazi-tashkil-etiladi-64129",
   "https://daryo.uz/2026/12/09/openai-oz-modellari-puankarening-murakkab-matematik-gipotezasini-rad-etganini-malum-qildi/",
-  "https://qalampir.uz/uz/news/ayrim-shifokorlarga-50-mln-sum-bir-martalik-tulov-va-ustama-beriladi-147807"
+  "https://qalampir.uz/uz/news/ayrim-shifokorlarga-50-mln-sum-bir-martalik-tulov-va-ustama-beriladi-147807",
+  "https://daryo.uz/2026/12/09/ozbekistonda-har-yili-1-5-ming-tibbiyot-xodimining-ipoteka-boyicha-boshlangich-badalini-qisman-qoplash-taklif-etildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4804,
-   "title": "Jizzaxda tungi klublarning 500 ga yaqin reklama roligi qonunga zid deb topildi",
-   "link": "https://daryo.uz/2026/11/16/jizzaxda-tungi-klublarning-500-ga-yaqin-reklama-roligi-qonunga-zid-deb-topildi/",
-   "at": "2026-11-16T13:35:29+05:00"
-  },
   {
    "message_id": 4812,
    "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
@@ -3809,6 +3803,12 @@
    "title": "Dekret puli qachon to‘lab beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
    "at": "2026-12-09T20:47:34+05:00"
+  },
+  {
+   "message_id": 5209,
+   "title": "Утверждены новые тарифы на централизованное теплоснабжение",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
+   "at": "2026-12-09T21:37:44+05:00"
   }
  ],
  "maxid": {
