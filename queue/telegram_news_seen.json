@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/ozbekistonda-bukmekerlik-xizmatlarini-reklama-qiluvchi-80-ga-yaqin-sayt-bloklandi/",
   "https://kun.uz/news/2026/12/01/misr-cholidan-8-500-yillik-ulkan-manzilgoh-topildi-62980",
   "https://daryo.uz/2026/12/01/har-kuni-avokado-istemol-qilish-inson-miyasiga-qanday-tasir-korsatadi/",
   "https://qalampir.uz/uz/news/yangi-toshkentdagi-investorlar-yer-va-mol-mulk-soligidan-20-yilga-ozod-k-ilindi-147290",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/09/ukrainaning-taganrogga-hujumida-8-kishi-halok-bolgani-malum-qilindi/",
   "https://kun.uz/news/2026/12/09/ochl-2-nasaf-safarda-al-vahdaga-yutqazdi-va-guruhda-qolib-ketdi-64140",
   "https://daryo.uz/2026/12/09/ochl-2-nasaf-safarda-al-vahdaga-imkoniyatni-boy-berib-musobaqa-bilan-xayrlashdi/",
-  "https://daryo.uz/2026/12/09/nyu-yorkda-tramp-va-epshteyn-dostligi-aks-etgan-shar-ornatildi-video/"
+  "https://daryo.uz/2026/12/09/nyu-yorkda-tramp-va-epshteyn-dostligi-aks-etgan-shar-ornatildi-video/",
+  "https://daryo.uz/2026/12/09/ozarbayjon-muxolifati-yetakchisi-ali-karimli-17-yilga-qamaldi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4813,
-   "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
-   "link": "https://yuridikmaslahat.uz/maqolalar/nikoh-shartnomasi-tuzmoqchi-bolganlar-uchun-5-ta-muhim-qoida",
-   "at": "2026-11-16T17:36:20+05:00"
-  },
   {
    "message_id": 4817,
    "title": "O‘zbekistondagi maktablarda kamida bittadan sport to‘garagi tashkil etiladi",
@@ -3809,6 +3803,12 @@
    "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
    "at": "2026-12-09T22:38:12+05:00"
+  },
+  {
+   "message_id": 5211,
+   "title": "Ozarbayjon muxolifati yetakchisi Ali Karimli 17 yilga qamaldi",
+   "link": "https://daryo.uz/2026/12/09/ozarbayjon-muxolifati-yetakchisi-ali-karimli-17-yilga-qamaldi/",
+   "at": "2026-12-09T23:38:12+05:00"
   }
  ],
  "maxid": {
