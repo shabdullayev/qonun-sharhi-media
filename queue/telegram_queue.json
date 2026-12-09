@@ -1513,6 +1513,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-10_hayot_20261210_otaona",
+   "due": "2026-12-10T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5f44d147591dbad970c105d275046295c6ecd2d2/videos/2026-12-10/0800_hayot_20261210_otaona_tg.mp4",
+   "caption": "Keksa ota-onaga yordam bermagan farzanddan aliment undiriladimi? 👵 Ha!\n\nVoyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga taʼminot berishi va ular to‘g‘risida g‘amxo‘rlik qilishi shart.\nIxtiyoriy yordam berilmasa, miqdorni sud farzandlarning oilaviy va moddiy ahvolini hisobga olib belgilaydi; u mehnatga haq to‘lash eng kam miqdorining 11,75 foizidan kam bo‘lmasligi kerak. Sud barcha voyaga yetgan, mehnatga layoqatli farzandlarni hisobga oladi.\n✅ Avval o‘zaro kelishing; kelisha olmasangiz — sudga murojaat qilinadi.\n\n📚 Manba: Oila kodeksi, 109 va 110-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nOta-onaga g‘amxo‘rlik — qarzmi yoki burchmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #otaona #aliment #oilakodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-10_hayot_20261210_almashtirish",
+   "due": "2026-12-10T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5f44d147591dbad970c105d275046295c6ecd2d2/videos/2026-12-10/1300_hayot_20261210_almashtirish_tg.mp4",
+   "caption": "Olgan kiyimingiz yoqmay qoldimi? 🛍 Uni almashtirishga 10 kuningiz bor!\n\nMaqbul sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab 10 kun ichida o‘sha sotuvchidan almashtirib olish mumkin; almashtirish uchun kerakli tovar sotuvda bo‘lmasa — pul qaytariladi.\nShartlari: tovar foydalanilmagan, shikastlanmagan, qadog‘i bilan, isteʼmol xususiyatlari saqlangan bo‘lishi va shu sotuvchidan olingani isbotlanishi kerak. Almashtirilmaydigan tovarlar ro‘yxatini hukumat belgilaydi.\n✅ Chekni va qadoqni saqlang, 10 kun ichida sotuvchiga murojaat qiling.\n\n📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 18-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nDo‘kon tovarni qaytarib olishdan bosh tortganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #xarid #tovarqaytarish",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-10_hayot_20261210_suvbosdi",
+   "due": "2026-12-10T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5f44d147591dbad970c105d275046295c6ecd2d2/videos/2026-12-10/2100_hayot_20261210_suvbosdi_tg.mp4",
+   "caption": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? 💧 Taʼmir pulini kim to‘laydi?\n\nG‘ayriqonuniy harakat (harakatsizlik) tufayli fuqaroning shaxsiga yoki mol-mulkiga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim.\nZarar yetkazgan shaxs zarar o‘z aybi bilan yetkazilmaganini isbotlasagina to‘lashdan ozod qilinadi.\n✅ Zararni suratga oling, dalolatnoma tuzdiring, xarajatni hisoblating; kelisha olmasangiz — sudga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 985-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nQo‘shningiz bilan shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qoshni #zarar #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
