@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-korruptsiyaga-k-arshi-yangi-strategiya-k-abul-k-ilinishi-mumkin-147231",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
-  "https://kun.uz/news/2026/11/30/hafta-davomida-ayrim-hududlarda-qor-va-yomgir-yogishi-kutilmoqda-62863",
-  "https://kun.uz/news/2026/11/30/hokimiyatni-qoldan-chiqargan-sanches-va-starlinkdan-foydalangan-eron-kun-dayjesti-62864",
   "https://daryo.uz/2026/11/30/yevropa-ukrainada-tinchlik-ornatishga-tosqinlik-qilmoqda-peskov/",
   "https://kun.uz/news/2026/11/30/nega-evropa-davlatlari-natoga-intiladi-62679",
   "https://daryo.uz/2026/11/30/har-kuni-olma-istemol-qilish-uchun-6-sabab/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/09/5-ming-dollargacha-tovarni-deklaratsiyasiz-olib-chiqish-mumkin-bolishi-kutilmoqda-64009",
   "https://kun.uz/news/2026/12/09/aqsh-suniy-yoldoshlari-xitoyning-maxfiy-kosmoplani-ichiga-ilk-bor-moraladi-64007",
   "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-davlat-royxatidan-otkazildi/",
-  "https://daryo.uz/2026/12/09/ozbekiston-kubogi-finalini-xitoylik-hakamlar-boshqarib-boradi/"
+  "https://daryo.uz/2026/12/09/ozbekiston-kubogi-finalini-xitoylik-hakamlar-boshqarib-boradi/",
+  "https://kun.uz/news/2026/12/09/qutb-yogdusi-avstraliya-osmonini-pushti-rangga-boyadi-64016",
+  "https://daryo.uz/2026/12/09/ishdan-tashqari-hayot-nega-har-bir-insonning-sevimli-mashguloti-bolishi-kerak/",
+  "https://daryo.uz/2026/12/09/asterium-va-solana-superteam-hamkorlik-shartnomasini-imzoladi/",
+  "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4762,
-   "title": "Расширяются механизмы поддержки сферы культуры и искусства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva",
-   "at": "2026-11-13T11:30:59+05:00"
-  },
   {
    "message_id": 4764,
    "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
@@ -3809,6 +3803,12 @@
    "title": "Квоты на экспорт и импорт: новые правила их распределения",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kvoty_na_eksport_i_import_novye_pravila_ih_raspredeleniya",
    "at": "2026-12-08T16:41:43+05:00"
+  },
+  {
+   "message_id": 5188,
+   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
+   "at": "2026-12-09T10:35:34+05:00"
   }
  ],
  "maxid": {
