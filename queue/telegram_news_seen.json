@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/prezident-taskin-palliativ-yerdam-markazini-borib-kurdi-147252",
-  "https://kun.uz/news/2026/11/30/frantsiyaning-sobiq-prezidenti-nikolya-sarkozi-jinoiy-til-biriktirishda-aybdor-deb-topildi-62902",
-  "https://daryo.uz/2026/11/30/ozimizniki-yangi-zirhli-texnikalar-dronlar-va-ularga-qarshi-tizimlar-toshkentdagi-korgazmada-qanday-harbiy-texnikalar-namoyish-etildi/",
   "https://qalampir.uz/uz/news/bitta-skuterga-birgalashib-mingan-uchovlon-zhazolandi-video-147254",
   "https://kun.uz/news/2026/11/30/gaz-va-neft-ishlab-chiqarish-qisqarishda-davom-etyapti-elektr-ishlab-chiqarishda-ozish-kuzatilgan-62900",
   "https://daryo.uz/2026/11/30/ozbekistonda-10-oyda-korsatilgan-bozor-xizmatlari-hajmi-1-1-kvadrillion-somdan-oshdi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/09/janubiy-koreyada-jinoiy-javobgarlik-yoshi-13-ga-tushiriladi/",
   "https://qalampir.uz/uz/news/afgoniston-pokistondagi-razvedka-ob-yektini-bombaladi-k-urbonlar-bor-147774",
   "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi",
-  "https://daryo.uz/2026/12/09/javobgarlar-orasida-bizning-xodimlar-ham-bor-fvv-masuli-aviatordagi-yongin-tergovi-haqida/"
+  "https://daryo.uz/2026/12/09/javobgarlar-orasida-bizning-xodimlar-ham-bor-fvv-masuli-aviatordagi-yongin-tergovi-haqida/",
+  "https://daryo.uz/2026/12/09/eronda-gaz-tanqisligi-sabab-umumxalq-dam-olish-kuni-elon-qilindi/",
+  "https://daryo.uz/2026/12/09/qonunchilik-palatasida-ozbekistonning-2027-yilgi-davlat-byudjeti-loyihasi-qabul-qilindi/",
+  "https://qalampir.uz/uz/news/2027-yilgi-davlat-byudzheti-kim-k-ancha-pul-oladi-147775"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4781,
-   "title": "O‘zbekistonda ish beruvchilar zimmasiga yangi majburiyat yuklatildi",
-   "link": "https://kun.uz/news/2026/11/14/ozbekistonda-ish-beruvchilar-zimmasiga-yangi-majburiyat-yuklatildi-60589",
-   "at": "2026-11-14T09:56:13+05:00"
-  },
   {
    "message_id": 4786,
    "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Himoya orderini berish va uning amal qilish tartibi",
    "link": "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi",
    "at": "2026-12-09T13:26:09+05:00"
+  },
+  {
+   "message_id": 5195,
+   "title": "Qonunchilik palatasida O‘zbekistonning 2027-yilgi davlat byudjeti loyihasi qabul qilindi",
+   "link": "https://daryo.uz/2026/12/09/qonunchilik-palatasida-ozbekistonning-2027-yilgi-davlat-byudjeti-loyihasi-qabul-qilindi/",
+   "at": "2026-12-09T13:45:49+05:00"
   }
  ],
  "maxid": {
