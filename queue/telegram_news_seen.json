@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/11/30/hindistonda-siyosatchi-qizining-toyiga-400-mingga-yaqin-mehmon-yigildi-62894",
-  "https://daryo.uz/2026/11/30/isroilda-yangi-qonun-asosida-ilk-bor-falastinlik-mahbusga-olim-jazosi-talab-qilindi/",
-  "https://qalampir.uz/uz/news/noyyer-mavsum-yakunida-faoliyatini-yakunlashini-aytdi-147251",
   "https://kun.uz/news/2026/11/30/nissan-bozorga-yangi-nx7-krossoverini-chiqardi-62898",
   "https://qalampir.uz/uz/news/prezident-taskin-palliativ-yerdam-markazini-borib-kurdi-147252",
   "https://kun.uz/news/2026/11/30/frantsiyaning-sobiq-prezidenti-nikolya-sarkozi-jinoiy-til-biriktirishda-aybdor-deb-topildi-62902",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/09/isroil-qamoqxonalarida-837-nafar-falastinlikda-qotir-kasalligi-aniqlandi/",
   "https://daryo.uz/2026/12/09/sovuqda-bosh-kiyimsiz-yursa-meningitga-chalinish-mumkinmi-yoki-bu-shunchaki-mifmi/",
   "https://qalampir.uz/uz/news/yak-in-shark-dagi-keskinlik-uzbekistonga-1-5-mlrd-dollarga-tushishi-mumkin-147771",
-  "https://daryo.uz/2026/12/09/ramzan-qodirov-umra-amallarini-bajardi/"
+  "https://daryo.uz/2026/12/09/ramzan-qodirov-umra-amallarini-bajardi/",
+  "https://daryo.uz/2026/12/09/janubiy-koreyada-jinoiy-javobgarlik-yoshi-13-ga-tushiriladi/",
+  "https://qalampir.uz/uz/news/afgoniston-pokistondagi-razvedka-ob-yektini-bombaladi-k-urbonlar-bor-147774",
+  "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4775,
-   "title": "O‘zbekistonda 26 ta arxeologik yodgorlikka zarar yetkazilgani aniqlandi",
-   "link": "https://daryo.uz/2026/11/13/ozbekistonda-26-ta-arxeologik-yodgorlikka-zarar-yetkazilgani-aniqlandi/",
-   "at": "2026-11-13T21:44:12+05:00"
-  },
   {
    "message_id": 4781,
    "title": "O‘zbekistonda ish beruvchilar zimmasiga yangi majburiyat yuklatildi",
@@ -3809,6 +3803,12 @@
    "title": "“Yangi O‘zbekiston” partiyasi fraksiyasi ro‘yxatga olindi",
    "link": "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-fraksiyasi-royxatga-olindi/",
    "at": "2026-12-09T11:55:33+05:00"
+  },
+  {
+   "message_id": 5194,
+   "title": "Himoya orderini berish va uning amal qilish tartibi",
+   "link": "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi",
+   "at": "2026-12-09T13:26:09+05:00"
   }
  ],
  "maxid": {
