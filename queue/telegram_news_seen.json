@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/toshkentdagi-bogchada-bolaga-nisbatan-zuravonlik-sodir-etilgani-aytildi-video-147276",
-  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
-  "https://kun.uz/news/2026/12/01/yomgirlar-tufayli-havo-sifati-yaxshilanishi-kutilmoqda-62942",
   "https://daryo.uz/2026/12/01/kia-sonet-dekabr-oyining-oxirigacha-maxsus-yangi-yil-narxida/",
   "https://qalampir.uz/uz/news/gukesh-sindorovdan-maglub-bulish-sababini-aytdi-147279",
   "https://kun.uz/news/2026/12/01/filippinning-sobiq-prezidenti-umrbod-qamoq-jazosiga-hukm-qilinishi-mumkin-62956",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/09/isroilda-netanyahu-tashabbusi-bilan-qabul-qilingan-bahsli-qonun-bekor-qilindi/",
   "https://kun.uz/news/2026/12/09/respublikachilardan-aqsh-prezidentligiga-20-nafar-ehtimoliy-nomzod-malum-qilindi-64120",
   "https://daryo.uz/2026/12/09/toshkentda-avtobusda-yolovchi-ayolga-shilqimlik-qilgan-66-yoshli-erkak-5-sutkaga-qamaldi/",
-  "https://daryo.uz/2026/12/09/ukraina-rossiyaning-taganrog-shahriga-zarba-berdi-qurbonlar-bor/"
+  "https://daryo.uz/2026/12/09/ukraina-rossiyaning-taganrog-shahriga-zarba-berdi-qurbonlar-bor/",
+  "https://kun.uz/news/2026/12/09/shahar-jamoat-transportida-bepul-yurish-tartibi-ozgaradi-64122",
+  "https://daryo.uz/2026/12/09/ozbekiston-va-yaponiya-ortasida-haftalik-aviaqatnovlar-sonini-14-tagacha-oshirishga-kelishildi/",
+  "https://daryo.uz/2026/12/09/javohir-sindorov-11-partiyadagi-maglubiyatdan-keyin-ruhiy-tiklanishiga-assaubayeva-qanday-yordam-berganini-aytdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4800,
-   "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
-   "at": "2026-11-16T11:35:30+05:00"
-  },
   {
    "message_id": 4801,
    "title": "“OAVdan qo‘lingni tort!”: Pragada mustaqil OAVni qo‘llab-quvvatlash uchun 450 minggacha odam namoyishga chiqdi (video)",
@@ -3809,6 +3803,12 @@
    "title": "Endi yangi uyni topshirish muddati 3 oydan kechiksa, quruvchi javobgar bo‘ladi",
    "link": "https://kun.uz/news/2026/12/09/endi-yangi-uyni-topshirish-muddati-3-oydan-kechiksa-quruvchi-javobgar-boladi-64118",
    "at": "2026-12-09T20:07:10+05:00"
+  },
+  {
+   "message_id": 5206,
+   "title": "Shahar jamoat transportida bepul yurish tartibi o‘zgaradi",
+   "link": "https://kun.uz/news/2026/12/09/shahar-jamoat-transportida-bepul-yurish-tartibi-ozgaradi-64122",
+   "at": "2026-12-09T20:37:19+05:00"
   }
  ],
  "maxid": {
