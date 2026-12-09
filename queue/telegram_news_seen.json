@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/01/germaniyaning-yirik-kontserni-ozbekistonlik-yoshlarni-ishga-jalb-etadi-62948",
-  "https://daryo.uz/2026/12/01/ozbekistonda-haftaning-ikkinchi-yarmida-qor-yogishi-mumkin/",
   "https://kun.uz/news/2026/12/01/rayan-gosling-ishtirokidagi-yangi-yulduzlar-jangining-ilk-treyleri-chiqdi-62986",
   "https://daryo.uz/2026/12/01/ozbekistonda-vatandoshlar-iftixori-mukofoti-joriy-etiladi/",
   "https://qalampir.uz/uz/news/khorizhdagi-uzbekistonliklar-uchun-vatandosh-id-kartasi-zhoriy-k-ilinadi-147291",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/09/ozarbayjon-muxolifati-yetakchisi-ali-karimli-17-yilga-qamaldi/",
   "https://kun.uz/news/2026/12/09/zelenskiy-aqshda-bizning-galabamizni-xohlashmaydi-64142",
   "https://daryo.uz/2026/12/09/bu-holat-koplab-bayram-tortlarini-bezab-turadi-kasparov-sindorovning-galabasiga-munosabat-bildirdi/",
-  "https://daryo.uz/2026/12/09/surxondaryoda-ondan-ziyod-yangi-turizm-markazi-tashkil-etilishi-mumkin/"
+  "https://daryo.uz/2026/12/09/surxondaryoda-ondan-ziyod-yangi-turizm-markazi-tashkil-etilishi-mumkin/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4817,
-   "title": "O‘zbekistondagi maktablarda kamida bittadan sport to‘garagi tashkil etiladi",
-   "link": "https://daryo.uz/2026/11/16/ozbekistondagi-maktablarda-kamida-bittadan-sport-togaragi-tashkil-etiladi/",
-   "at": "2026-11-16T19:36:53+05:00"
-  },
-  {
-   "message_id": 4818,
-   "title": "Iordaniya ortidan Iroq ham Telegram bloklanishini e’lon qildi",
-   "link": "https://daryo.uz/2026/11/16/iordaniya-ortidan-iroq-ham-telegram-bloklanishini-elon-qildi/",
-   "at": "2026-11-16T19:46:45+05:00"
-  },
   {
    "message_id": 4826,
    "title": "Habib Nurmagomedov Usmon va uning sheriklarini ozod qilish bo‘yicha BAA hukumati bilan kelishib oldi — manba",
@@ -3809,6 +3797,18 @@
    "title": "Ozarbayjon muxolifati yetakchisi Ali Karimli 17 yilga qamaldi",
    "link": "https://daryo.uz/2026/12/09/ozarbayjon-muxolifati-yetakchisi-ali-karimli-17-yilga-qamaldi/",
    "at": "2026-12-09T23:38:12+05:00"
+  },
+  {
+   "message_id": 5212,
+   "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
+   "at": "2026-12-10T00:08:32+05:00"
+  },
+  {
+   "message_id": 5213,
+   "title": "Расширяются механизмы поддержки сферы культуры и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva",
+   "at": "2026-12-10T00:08:35+05:00"
   }
  ],
  "maxid": {
