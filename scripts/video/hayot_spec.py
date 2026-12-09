@@ -930,4 +930,115 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otaona #farzandburchi"
         ),
     },
+    {
+        "key": "hayot_20261210_otaona",
+        "date": "2026-12-10", "slot": "0800",
+        "palette": "peach",
+        "hook": "Ota-onaga ham\naliment bormi?",
+        "topic": "OTA-ONA TA’MINOTI",
+        "law": "Oila kodeksi, 109 va 110-moddalar",
+        "law_short": "Oila kodeksi 109, 110-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Keksa ota-onangizga yordam bermasangiz, sud sizdan aliment undirishi mumkinligini bilasizmi?",
+             "sub": "Keksa ota-onangizga yordam bermasangiz, sud sizdan aliment undirishi mumkinligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Oila kodeksining bir yuz to‘qqizinchi moddasiga ko‘ra, voyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga ta’minot berishi va g‘amxo‘rlik qilishi shart.",
+             "sub": "Oila kodeksi 109-modda: voyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga ta’minot berishi va g‘amxo‘rlik qilishi shart.",
+             "card": {"pill": "Oila kodeksi · 109-modda", "steps": ["Farzand: voyaga yetgan, mehnatga layoqatli", "Ota-ona: mehnatga layoqatsiz, yordamga muhtoj", "Ta’minot berish va g‘amxo‘rlik qilish — shart"]}},
+            {"who": "qiz",
+             "tts": "Miqdori qancha bo‘ladi?",
+             "sub": "Miqdori qancha bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz o‘ninchi moddaga ko‘ra, miqdorni sud farzandlarning oilaviy va moddiy ahvoliga qarab belgilaydi. U eng kam ish haqining o‘n bir butun yuzdan yetmish besh foizidan kam bo‘lmasligi kerak. Kelisha olmasangiz, sudga murojaat qiling.",
+             "sub": "110-modda: miqdorni sud farzandlarning oilaviy va moddiy ahvoliga qarab belgilaydi. U eng kam ish haqining 11,75 foizidan kam bo‘lmasligi kerak. Kelisha olmasangiz, sudga murojaat qiling.",
+             "card": {"pill": "Eng kam miqdor · 110-modda", "big": "11,75%", "note": "eng kam ish haqidan kam bo‘lmasligi kerak"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va aka-ukalaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va aka-ukalaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Keksa ota-onaga yordam bermagan farzanddan aliment undiriladimi? 👵 Ha!\n\n"
+            "Voyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga taʼminot berishi va ular to‘g‘risida g‘amxo‘rlik qilishi shart.\n"
+            "Ixtiyoriy yordam berilmasa, miqdorni sud farzandlarning oilaviy va moddiy ahvolini hisobga olib belgilaydi; u mehnatga haq to‘lash eng kam miqdorining 11,75 foizidan kam bo‘lmasligi kerak. Sud barcha voyaga yetgan, mehnatga layoqatli farzandlarni hisobga oladi.\n"
+            "✅ Avval o‘zaro kelishing; kelisha olmasangiz — sudga murojaat qilinadi.\n\n"
+            "📚 Manba: Oila kodeksi, 109 va 110-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Ota-onaga g‘amxo‘rlik — qarzmi yoki burchmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #otaona #aliment #oilakodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261210_almashtirish",
+        "date": "2026-12-10", "slot": "1300",
+        "palette": "teal",
+        "hook": "Xarid yoqmadimi?\n10 kun bor!",
+        "topic": "TOVARNI ALMASHTIRISH",
+        "law": "Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 18-modda",
+        "law_short": "Isteʼmolchilar huquqlari qonuni 18-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kecha olgan kiyimingiz yoqmay qoldimi? Uni do‘konga qaytarish mumkinmi?",
+             "sub": "Kecha olgan kiyimingiz yoqmay qoldimi? Uni do‘konga qaytarish mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Iste’molchilar huquqlari to‘g‘risidagi qonunning o‘n sakkizinchi moddasiga ko‘ra, sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab o‘n kun ichida sotuvchidan almashtirib olish mumkin. Almashtirishga tovar bo‘lmasa, pulingizni qaytarib olasiz.",
+             "sub": "Isteʼmolchilar huquqlari qonuni 18-modda: sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab 10 kun ichida sotuvchidan almashtirib olish mumkin. Almashtirishga tovar bo‘lmasa, pulingizni qaytarib olasiz.",
+             "card": {"pill": "Isteʼmolchilar qonuni · 18-modda", "big": "10 kun", "note": "xarid kunidan — nooziq-ovqat tovari uchun"}},
+            {"who": "qiz",
+             "tts": "Har qanday holatdami?",
+             "sub": "Har qanday holatdami?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan bo‘lishi va uni shu sotuvchidan olganingizni isbotlashingiz kerak. Ayrim tovarlar almashtirilmaydi, ro‘yxatini hukumat belgilaydi. Shuning uchun chekni saqlab qo‘ying.",
+             "sub": "Yo‘q. Tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan bo‘lishi va uni shu sotuvchidan olganingizni isbotlashingiz kerak. Ayrim tovarlar almashtirilmaydi, ro‘yxatini hukumat belgilaydi. Shuning uchun chekni saqlab qo‘ying.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Tovarni ishlatmang, qadog‘ini saqlang", "Chekni saqlang — xaridni isbotlaydi", "10 kun ichida sotuvchiga murojaat qiling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va xaridni yaxshi ko‘radiganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va xaridni yaxshi ko‘radiganlarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Olgan kiyimingiz yoqmay qoldimi? 🛍 Uni almashtirishga 10 kuningiz bor!\n\n"
+            "Maqbul sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab 10 kun ichida o‘sha sotuvchidan almashtirib olish mumkin; almashtirish uchun kerakli tovar sotuvda bo‘lmasa — pul qaytariladi.\n"
+            "Shartlari: tovar foydalanilmagan, shikastlanmagan, qadog‘i bilan, isteʼmol xususiyatlari saqlangan bo‘lishi va shu sotuvchidan olingani isbotlanishi kerak. Almashtirilmaydigan tovarlar ro‘yxatini hukumat belgilaydi.\n"
+            "✅ Chekni va qadoqni saqlang, 10 kun ichida sotuvchiga murojaat qiling.\n\n"
+            "📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 18-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Do‘kon tovarni qaytarib olishdan bosh tortganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #istemolchi #xarid #tovarqaytarish"
+        ),
+    },
+    {
+        "key": "hayot_20261210_suvbosdi",
+        "date": "2026-12-10", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Qo‘shni uyingizni\nsuv bostirdimi?",
+        "topic": "ZARARNI QOPLASH",
+        "law": "Fuqarolik kodeksi, 985-modda",
+        "law_short": "Fuqarolik kodeksi 985-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? Ta’mir pulini kim to‘laydi?",
+             "sub": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? Ta’mir pulini kim to‘laydi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining to‘qqiz yuz sakson beshinchi moddasiga ko‘ra, g‘ayriqonuniy harakat yoki harakatsizlik tufayli mol-mulkingizga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim.",
+             "sub": "Fuqarolik kodeksi 985-modda: g‘ayriqonuniy harakat yoki harakatsizlik tufayli mol-mulkingizga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim.",
+             "card": {"pill": "Fuqarolik kodeksi · 985-modda", "big": "100%", "note": "zarar to‘liq hajmda qoplanadi"}},
+            {"who": "qiz",
+             "tts": "Qo‘shni aybim yo‘q desa-chi?",
+             "sub": "Qo‘shni «aybim yo‘q» desa-chi?"},
+            {"who": "yigit",
+             "tts": "Aybi yo‘qligini uning o‘zi isbotlashi kerak, shundagina to‘lovdan ozod bo‘ladi. Siz esa zararni suratga oling, dalolatnoma tuzdiring va xarajatni hisoblating. Kelisha olmasangiz, sudga murojaat qiling.",
+             "sub": "Aybi yo‘qligini uning o‘zi isbotlashi kerak, shundagina to‘lovdan ozod bo‘ladi. Siz esa zararni suratga oling, dalolatnoma tuzdiring va xarajatni hisoblating. Kelisha olmasangiz, sudga murojaat qiling.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Zararni suratga va videoga oling", "Dalolatnoma tuzdiring, xarajatni hisoblating", "Kelisha olmasangiz — sudga murojaat qiling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va qo‘shnilaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? 💧 Taʼmir pulini kim to‘laydi?\n\n"
+            "G‘ayriqonuniy harakat (harakatsizlik) tufayli fuqaroning shaxsiga yoki mol-mulkiga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim.\n"
+            "Zarar yetkazgan shaxs zarar o‘z aybi bilan yetkazilmaganini isbotlasagina to‘lashdan ozod qilinadi.\n"
+            "✅ Zararni suratga oling, dalolatnoma tuzdiring, xarajatni hisoblating; kelisha olmasangiz — sudga murojaat qiling.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 985-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Qo‘shningiz bilan shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #qoshni #zarar #fuqarolikkodeksi"
+        ),
+    },
 ]

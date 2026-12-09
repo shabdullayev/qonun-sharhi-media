@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Kecha olgan kiyimingiz yoqmay qoldimi? Uni do‘konga qaytarish mumkinmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Iste’molchilar huquqlari to‘g‘risidagi qonunning o‘n sakkizinchi moddasiga ko‘ra, sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab o‘n kun ichida sotuvchidan almashtirib olish mumkin. Almashtirishga tovar bo‘lmasa, pulingizni qaytarib olasiz.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Har qanday holatdami?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Yo‘q. Tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan bo‘lishi va uni shu sotuvchidan olganingizni isbotlashingiz kerak. Ayrim tovarlar almashtirilmaydi, ro‘yxatini hukumat belgilaydi. Shuning uchun chekni saqlab qo‘ying.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va xaridni yaxshi ko‘radiganlarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
