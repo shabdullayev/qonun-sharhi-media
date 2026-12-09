@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/11/30/turkiya-hududidagi-qadimiy-shaharda-podshohning-tugilgan-kuni-har-oy-nishonlangani-aniqlandi/",
-  "https://kun.uz/news/2026/11/30/toshkent-viloyati-toglarida-adashib-qolgan-13-kishi-qutqarildi-62916",
-  "https://daryo.uz/2026/11/30/sudanning-ozbekistondagi-yangi-elchisi-tayinlandi/",
   "https://qalampir.uz/uz/news/35-minglik-sir-fuk-aroning-videosini-tark-atish-bilan-k-urk-itganlar-ushlandi-video-147257",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
   "https://daryo.uz/2026/11/30/ozbekistonliklar-banklarga-qaytarmayotgan-kreditlar-keskin-kopaydi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/09/fawcar-brendi-ozbekiston-bozoriga-kirdi-64070",
   "https://daryo.uz/2026/12/09/sadir-japarov-xalqni-yana-ikki-yil-elektr-uzilishlariga-chidashga-chaqirdi/",
   "https://daryo.uz/2026/12/09/yoqotilgan-tuygu-sindorovning-ajoyib-partiyasi-haqida/",
-  "https://qalampir.uz/uz/news/bu-k-arorga-salbiy-k-arayman-guskov-mma-assotsiatsiyasi-tugatilishiga-munosabat-bildirdi-147779"
+  "https://qalampir.uz/uz/news/bu-k-arorga-salbiy-k-arayman-guskov-mma-assotsiatsiyasi-tugatilishiga-munosabat-bildirdi-147779",
+  "https://daryo.uz/2026/12/09/moskvadan-tojikistonga-uchayotgan-samolyot-favqulodda-signal-berdi/",
+  "https://daryo.uz/2026/12/09/uy-joy-bozoridagi-asosiy-xavf-xatarlarga-barham-beradi-sherzod-kudbiyev-eskrou-tizimi-togrisidagi-qonun-haqida/",
+  "https://qalampir.uz/uz/news/toshkent-elektr-tarmok-larini-yangilashga-4-trln-sum-azhratiladi-147780"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4788,
-   "title": "Ish joylarida shahvoniy shilqimlikka yo‘l qo‘yilmasligiga oid norma kuchga kirdi",
-   "link": "https://daryo.uz/2026/11/15/ish-joylarida-shahvoniy-shilqimlikka-yol-qoyilmasligiga-oid-norma-kuchga-kirdi/",
-   "at": "2026-11-15T09:30:24+05:00"
-  },
   {
    "message_id": 4791,
    "title": "O‘zbekistonda ta’lim va tibbiyot muassasalarida joylashgan yerlar xususiylashtirilishi taqiqlanadi",
@@ -3809,6 +3803,12 @@
    "title": "Millionlab muxlislari bo‘lsa-da, hanuzgacha tortinchoq bo‘lgan Bollivud yulduzlari",
    "link": "https://daryo.uz/2026/12/09/millionlab-muxlislari-bolsa-da-hanuzgacha-tortinchoq-bolgan-bollivud-yulduzlari/",
    "at": "2026-12-09T14:35:59+05:00"
+  },
+  {
+   "message_id": 5198,
+   "title": "“Uy-joy bozoridagi asosiy xavf-xatarlarga barham beradi” — Sherzod Kudbiyev eskrou tizimi to‘g‘risidagi qonun haqida",
+   "link": "https://daryo.uz/2026/12/09/uy-joy-bozoridagi-asosiy-xavf-xatarlarga-barham-beradi-sherzod-kudbiyev-eskrou-tizimi-togrisidagi-qonun-haqida/",
+   "at": "2026-12-09T15:26:06+05:00"
   }
  ],
  "maxid": {
