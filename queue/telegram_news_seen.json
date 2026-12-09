@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/35-minglik-sir-fuk-aroning-videosini-tark-atish-bilan-k-urk-itganlar-ushlandi-video-147257",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
   "https://daryo.uz/2026/11/30/ozbekistonliklar-banklarga-qaytarmayotgan-kreditlar-keskin-kopaydi/",
   "https://daryo.uz/2026/11/30/jahon-kubogi-ummataliyev-va-meliqoziyev-finalga-yol-oldi/",
   "https://daryo.uz/2026/11/30/fransiyada-byudjet-taqchilligi-ortidan-iqtisodiy-inqiroz-boshlandi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/bu-k-arorga-salbiy-k-arayman-guskov-mma-assotsiatsiyasi-tugatilishiga-munosabat-bildirdi-147779",
   "https://daryo.uz/2026/12/09/moskvadan-tojikistonga-uchayotgan-samolyot-favqulodda-signal-berdi/",
   "https://daryo.uz/2026/12/09/uy-joy-bozoridagi-asosiy-xavf-xatarlarga-barham-beradi-sherzod-kudbiyev-eskrou-tizimi-togrisidagi-qonun-haqida/",
-  "https://qalampir.uz/uz/news/toshkent-elektr-tarmok-larini-yangilashga-4-trln-sum-azhratiladi-147780"
+  "https://qalampir.uz/uz/news/toshkent-elektr-tarmok-larini-yangilashga-4-trln-sum-azhratiladi-147780",
+  "https://daryo.uz/2026/12/09/alkogol-tamaki-va-shirin-ichimliklar-aksizini-5-foizga-oshirish-rejalashtirilmoqda/",
+  "https://qalampir.uz/uz/news/uzbekiston-kubogi-finaliga-khorizhlik-%D2%B3akamlar-tayinlandi-147781"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4791,
-   "title": "O‘zbekistonda ta’lim va tibbiyot muassasalarida joylashgan yerlar xususiylashtirilishi taqiqlanadi",
-   "link": "https://daryo.uz/2026/11/15/ozbekistonda-talim-va-tibbiyot-muassasalarida-joylashgan-yerlar-xususiylashtirilishi-taqiqlanadi/",
-   "at": "2026-11-15T16:21:46+05:00"
-  },
   {
    "message_id": 4793,
    "title": "2000-yildan buyon takrorlanayotgan xatolar | 5 daqiqa",
@@ -3809,6 +3803,12 @@
    "title": "“Uy-joy bozoridagi asosiy xavf-xatarlarga barham beradi” — Sherzod Kudbiyev eskrou tizimi to‘g‘risidagi qonun haqida",
    "link": "https://daryo.uz/2026/12/09/uy-joy-bozoridagi-asosiy-xavf-xatarlarga-barham-beradi-sherzod-kudbiyev-eskrou-tizimi-togrisidagi-qonun-haqida/",
    "at": "2026-12-09T15:26:06+05:00"
+  },
+  {
+   "message_id": 5199,
+   "title": "Alkogol, tamaki va shirin ichimliklar aksizini 5 foizga oshirish rejalashtirilmoqda",
+   "link": "https://daryo.uz/2026/12/09/alkogol-tamaki-va-shirin-ichimliklar-aksizini-5-foizga-oshirish-rejalashtirilmoqda/",
+   "at": "2026-12-09T15:36:15+05:00"
   }
  ],
  "maxid": {
