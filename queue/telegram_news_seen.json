@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/01/toshkentda-yashirin-koll-markazlarda-ishlagan-68-kishi-qolga-olindi-62934",
-  "https://qalampir.uz/uz/news/liverpul-9-nafar-futbolchisi-bilan-khayrlashmok-chi-oav-147274",
-  "https://kun.uz/news/2026/12/01/sankt-peterburg-yaqinida-37-ta-dron-urib-tushirildi-62940",
-  "https://daryo.uz/2026/12/01/men-bugun-undan-yaxshiroq-edim-sindorov-gukeshga-qarshi-oyindagi-ikkinchi-galabasi-haqida/",
-  "https://daryo.uz/2026/12/01/toshkentda-yuk-mashinasi-urib-yuborgan-piyodaning-ahvoli-qandayligi-malum-qilindi/",
   "https://kun.uz/news/2026/12/01/toshkentdagi-bogchada-bolaga-zoravonlik-qilingani-aytilmoqda-62952",
   "https://qalampir.uz/uz/news/category/madaniyat-sanat",
   "https://kun.uz/news/2026/12/01/rossiya-ukrainaning-56-mingdan-ortiq-uy-joyini-musodara-qilishi-mumkin-62944",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/09/qoy-terisini-yopingan-bori-germaniyadagi-eng-xavfli-odam-haqida-64109",
   "https://daryo.uz/2026/12/09/xitoyda-sobiq-amaldor-330-million-dollarlik-korrupsiya-uchun-qatl-etildi/",
   "https://daryo.uz/2026/12/09/asror-mahmudov-prezidentning-yoqilgi-energetika-masalalari-boyicha-maslahatchisining-birinchi-orinbosari-boldi/",
-  "https://qalampir.uz/uz/news/nega-venerada-yashab-bulmaydi-147802"
+  "https://qalampir.uz/uz/news/nega-venerada-yashab-bulmaydi-147802",
+  "https://kun.uz/news/2026/12/09/er-sotishdan-olingan-daromadga-soliq-va-apk-ilovasi-nakrutkasi-mahalliy-dayjest-64113",
+  "https://kun.uz/news/2026/12/09/prezidentning-yoqilgi-energetika-masalalari-boyicha-maslahatchisiga-birinchi-orinbosar-tayinlandi-64112",
+  "https://daryo.uz/2026/12/09/ozbekistonda-favqulodda-vaziyatlar-soni-28-foizga-yonginlar-soni-9-8-foizga-kamaydi/",
+  "https://daryo.uz/2026/12/09/fargona-va-toshkentda-ikkita-narkolaboratoriya-fosh-etildi/",
+  "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4798,
-   "title": "Создаются специальные детские сады для детей осужденных женщин",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
-   "at": "2026-11-16T10:25:04+05:00"
-  },
   {
    "message_id": 4799,
    "title": "Jizzaxda tungi klublarning 500 ga yaqin reklamasi qonunga zid deb topildi",
@@ -3809,6 +3803,12 @@
    "title": "Toshkent - Termiz avtomobil yo‘lining Zangiotadan o‘tgan qismida harakat cheklandi",
    "link": "https://kun.uz/news/2026/12/09/toshkent-termiz-avtomobil-yolining-zangiotadan-otgan-qismida-harakat-cheklandi-64106",
    "at": "2026-12-09T18:56:59+05:00"
+  },
+  {
+   "message_id": 5204,
+   "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
+   "at": "2026-12-09T19:37:15+05:00"
   }
  ],
  "maxid": {
