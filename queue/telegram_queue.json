@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-09T08:00:02+05:00",
+ "last_sent": "2026-12-09T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1499,10 +1499,13 @@
    "due": "2026-12-09T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/159499de0eb93658ecd832c770ce335f38d4a5aa/videos/2026-12-09/1300_hayot_20261209_suvbosdi_tg.mp4",
    "caption": "Yuqori qavatdagi qo‘shni uyingizni suv bostirdimi? 💧 Taʼmirni kim to‘laydi?\n\nG‘ayriqonuniy harakat (harakatsizlik) tufayli fuqaroning mol-mulkiga yetkazilgan zarar uni yetkazgan shaxs tomonidan to‘liq hajmda qoplanishi lozim. Zarar yetkazgan shaxs zarar o‘z aybi bilan yetkazilmaganini isbotlasa, javobgarlikdan ozod bo‘ladi.\nZarar — buzilgan huquqni tiklash xarajatlari, mol-mulkning yo‘qolishi yoki shikastlanishi (haqiqiy zarar) va boy berilgan foyda.\n✅ Zararni suratga oling, dalolatnoma tuzdiring, xarajatlarni hisoblating; kelisha olmasangiz — sudga murojaat qiling.\n\n📚 Manba: Fuqarolik kodeksi, 14 va 985-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni ham qo‘shni suv bostirganmi? Qanday hal bo‘ldi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qoshni #zararniqoplash #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-09T13:00:02+05:00",
+   "message_id": 5193,
+   "signed": true
   },
   {
    "id": "2026-12-09_hayot_20261209_otaona",
