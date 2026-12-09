@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/sidneyda-bir-oilaning-turt-a-zosi-garoyib-tarzda-%D2%B3alok-buldi-147270",
-  "https://kun.uz/news/2026/12/01/prezident-administratsiyasida-yangi-tayinlovlar-amalga-oshirildi-62930",
-  "https://qalampir.uz/uz/news/ak-sh-karib-dengizida-narkotik-tashuvchi-k-ayik-ni-portlatib-yubordi-k-urbonlar-bor-147271",
-  "https://kun.uz/news/2026/12/01/rossiya-kemasi-misr-sohillarida-dronlar-hujumidan-song-chokkan-bolishi-mumkin-62932",
   "https://daryo.uz/2026/12/01/mobiuz-12-yoshda-millionlab-abonentlar-mamlakatdagi-dastlabki-texnologiyalar-va-taraqqiyotning-yangi-bosqichi/",
   "https://daryo.uz/2026/12/01/estoniya-rossiya-bilan-quruqlikdagi-chegaralarini-yopdi/",
   "https://kun.uz/news/2026/12/01/shavkat-mirziyoev-qibraydagi-ikkita-muhim-ijtimoiy-loyiha-bilan-tanishdi-62938",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/09/kapitalbank-sobiq-mansabdorlariga-hukm-oqildi/",
   "https://daryo.uz/2026/12/09/k-pop-diplomatiyasi-yaponiya-va-janubiy-koreya-munosabatlari-qanday-ozgardi/",
   "https://daryo.uz/2026/12/09/ozbekistonda-shahar-jamoat-transportida-bepul-yurish-tartibi-ozgaradi/",
-  "https://qalampir.uz/uz/news/asror-ma%D2%B3mudov-prezident-masla%D2%B3atchisiga-birinchi-urinbosar-buldi-147796"
+  "https://qalampir.uz/uz/news/asror-ma%D2%B3mudov-prezident-masla%D2%B3atchisiga-birinchi-urinbosar-buldi-147796",
+  "https://kun.uz/news/2026/12/09/toshkent-termiz-avtomobil-yolining-zangiotadan-otgan-qismida-harakat-cheklandi-64106",
+  "https://kun.uz/news/2026/12/09/jamshid-qochqorov-ozbekistonda-kambagallik-umuman-yoqotilganini-aytdi-64089",
+  "https://daryo.uz/2026/12/09/roma-eldor-shomurodovni-nega-ijaraga-berib-yuborgandi/",
+  "https://qalampir.uz/uz/news/uzbekistonda-dollar-kursi-14-ming-sumga-chik-ishi-mumkin-147797"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4796,
-   "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dela_o_neplatejesposobnosti_uhodyat_v_onlayn_chto_izmenitsya_s_1_dekabrya",
-   "at": "2026-11-16T09:44:58+05:00"
-  },
   {
    "message_id": 4798,
    "title": "Создаются специальные детские сады для детей осужденных женщин",
@@ -3809,6 +3803,12 @@
    "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayrim-fuqarolarga-pensiya-ikki-yil-oldin-tayinlanadi",
    "at": "2026-12-09T18:16:57+05:00"
+  },
+  {
+   "message_id": 5203,
+   "title": "Toshkent - Termiz avtomobil yo‘lining Zangiotadan o‘tgan qismida harakat cheklandi",
+   "link": "https://kun.uz/news/2026/12/09/toshkent-termiz-avtomobil-yolining-zangiotadan-otgan-qismida-harakat-cheklandi-64106",
+   "at": "2026-12-09T18:56:59+05:00"
   }
  ],
  "maxid": {
