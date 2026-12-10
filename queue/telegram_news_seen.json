@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/01/ozbekistonning-eng-yaxshi-musiqasini-dunyoga-tanitishga-yordam-bermoqchiman-uolter-afanaseff-63023",
-  "https://daryo.uz/2026/12/01/qadimgi-dehqonlar-qabrda-achitilgan-sut-qoldirgan-bu-nimani-anglatadi/",
-  "https://daryo.uz/2026/12/01/ipoteka-bank-otp-group-uzcard-egalari-uchun-240-mln-somlik-sovrin-jamgarmasini-taqdim-etadi/",
-  "https://daryo.uz/2026/12/01/dedpul-va-rosomaxa-muxlislariga-kutilmagan-sovga-tayyorladi-video/",
   "https://daryo.uz/2026/12/01/shavkat-mirziyoyev-yangi-toshkentdagi-55-ming-orinli-stadion-qurilishi-bilan-tanishdi/",
   "https://daryo.uz/2026/12/01/uefa-barselonani-jarimaga-tortdi-2/",
   "https://daryo.uz/2026/12/01/ozbekistonda-10-7-kilogramm-giyohvandlik-vositasi-musodara-qilindi/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/10/shaxsga-doir-malumot-berilgan-har-bitta-holat-haqida-shaxsning-oziga-xabar-beriladi-qonun-loyihasi-64197",
   "https://kun.uz/news/2026/12/10/odamlar-26-million-yil-avval-10-tonnali-filni-nimtalagan-64188",
   "https://kun.uz/news/2026/12/10/live-xominaiyning-yadro-fatvosi-kuchini-yoqotdimi-geosiyosat-64189",
-  "https://daryo.uz/2026/12/10/kristian-eriksen-34-yoshida-faoliyatini-tugatganini-elon-qildi/"
+  "https://daryo.uz/2026/12/10/kristian-eriksen-34-yoshida-faoliyatini-tugatganini-elon-qildi/",
+  "https://kun.uz/news/2026/12/10/olimlar-otlarning-gayrioddiy-chidamliligini-zaharli-gaz-bilan-bogladi-64192",
+  "https://daryo.uz/2026/12/10/jamshid-qochqorovning-kambagallik-boyicha-nutqiga-izoh-berildi/",
+  "https://daryo.uz/2026/12/10/instagram-ustozini-yoqlab-borgan-zohirshoh-jorayev-yulduz-turdiyeva-xonadonida-toy-saida-rametova-faoliyatidagi-eng-qimmat-gonorar-qancha/",
+  "https://qalampir.uz/uz/news/ertaga-k-ayerlarda-k-or-yegishi-aytildi-6-147828"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4831,
-   "title": "Davlat ta’lim va tibbiyot tashkilotlarining bog‘larini xususiylashtirish taqiqlanadi",
-   "link": "https://kun.uz/news/2026/11/17/davlat-talim-va-tibbiyot-tashkilotlarining-boglarini-xususiylashtirish-taqiqlanadi-61077",
-   "at": "2026-11-17T19:41:33+05:00"
-  },
   {
    "message_id": 4832,
    "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
@@ -3809,6 +3803,12 @@
    "title": "Shaxsga doir ma’lumot berilgan har bitta holat haqida shaxsning o‘ziga xabar beriladi - qonun loyihasi",
    "link": "https://kun.uz/news/2026/12/10/shaxsga-doir-malumot-berilgan-har-bitta-holat-haqida-shaxsning-oziga-xabar-beriladi-qonun-loyihasi-64197",
    "at": "2026-12-10T11:30:34+05:00"
+  },
+  {
+   "message_id": 5219,
+   "title": "Jamshid Qo‘chqorovning kambag‘allik yo‘qotilgani haqidagi gapiga izoh berildi",
+   "link": "https://daryo.uz/2026/12/10/jamshid-qochqorovning-kambagallik-boyicha-nutqiga-izoh-berildi/",
+   "at": "2026-12-10T11:40:44+05:00"
   }
  ],
  "maxid": {
