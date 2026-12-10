@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/mu%D2%B3ozhirlar-k-ayigi-chukib-ketishi-ok-ibatida-kamida-100-kishi-%D2%B3alok-buldi-147349",
-  "https://kun.uz/news/2026/12/02/kim-yana-zirhli-poezdda-xitoyga-keldi-uning-ichida-nimalar-bor-63138",
-  "https://kun.uz/news/2026/12/02/har-kuni-kitob-oqiganlar-yolgizlikni-kamroq-his-qildi-63132",
   "https://daryo.uz/2026/12/02/sirdaryoda-cobalt-yuk-mashinasiga-urilib-yonib-ketdi-bir-kishi-halok-boldi/",
   "https://daryo.uz/2026/12/02/haven-bashkent-development-toshkentda-44-qavatli-minora-va-marriott-mehmonxonasiga-ega-luxury-toifasidagi-loyihani-taqdim-etdi/",
   "https://qalampir.uz/uz/news/mavritaniya-so%D2%B3illarida-fozhia-224-mu%D2%B3ozhir-chukib-ketdi-147350",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/10/bir-shaharda-tog-sahro-va-qor-dubayda-oila-bilan-qishki-tatilni-qanday-otkazish-mumkin/",
   "https://daryo.uz/2026/12/10/lokomotiv-ozbekiston-kubogi-sohibiga-aylandi/",
   "https://daryo.uz/2026/12/10/ozbekistonda-283-ta-korxonaga-elektr-energiyasi-va-gaz-uchun-24-4-mlrd-som-ortiqcha-hisoblangani-aniqlandi/",
-  "https://qalampir.uz/uz/news/-2553-147793"
+  "https://qalampir.uz/uz/news/-2553-147793",
+  "https://daryo.uz/2026/12/10/stalinning-qatiyatisiz-rossiya-bolmasligi-mumkin-edi-putin/",
+  "https://qalampir.uz/uz/news/unga-mukhlisman-tramp-erduganni-mak-tadi-147873",
+  "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4844,
-   "title": "Alisher Qodirov o‘zbek bolalarining boshqa tilda boshlang‘ich ta’lim olishiga cheklov qo‘yishni taklif qildi",
-   "link": "https://daryo.uz/2026/11/18/alisher-qodirov-ozbek-bolalarining-boshqa-tilda-boshlangich-talim-olishiga-cheklov-qoyishni-taklif-qildi/",
-   "at": "2026-11-18T17:26:03+05:00"
-  },
   {
    "message_id": 4845,
    "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
@@ -3809,6 +3803,12 @@
    "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
    "at": "2026-12-10T20:42:51+05:00"
+  },
+  {
+   "message_id": 5230,
+   "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
+   "at": "2026-12-10T21:23:01+05:00"
   }
  ],
  "maxid": {
