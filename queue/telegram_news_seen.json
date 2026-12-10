@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/balkhda-ayellarga-uz-ismlaridan-foydalanish-tak-ik-landi-147330",
-  "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
-  "https://kun.uz/news/2026/12/01/baxila-mojarosi-va-yth-qurbonlari-sonining-oshishi-mahalliy-dayjest-63083",
-  "https://daryo.uz/2026/12/01/ozbekistonda-gaz-neft-komir-qazish-qisqardi-avtomobil-va-benzin-ishlab-chiqarish-osdi/",
   "https://daryo.uz/2026/12/01/makron-trampni-fransiyadagi-prezidentlik-sayloviga-aralashmaslikka-chaqirdi/",
   "https://kun.uz/news/2026/12/01/si-jinping-va-kim-chen-in-pekinda-muzokara-otkazdi-63085",
   "https://daryo.uz/2026/12/01/yaponiyada-oziq-ovqat-sohasida-ishlamoqchi-bolgan-ozbekistonliklar-uchun-olti-oylik-bepul-kurslar-tashkil-etiladi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/10/ozbekneftgaz-futbol-klublariga-homiylik-qilishni-tiklamasligini-malum-qildi/",
   "https://qalampir.uz/uz/news/gruziyalik-murabbiy-andizhon-ni-boshk-aradigan-buldi-147850",
   "https://daryo.uz/2026/12/10/zelenskiy-yevropadagi-eng-nufuzli-shaxs-deb-topildi-putin-oltinchi-orinda/",
-  "https://qalampir.uz/uz/news/2026-yilda-google-dan-eng-kup-kimlar-va-nimalar-k-idirildi-147851"
+  "https://qalampir.uz/uz/news/2026-yilda-google-dan-eng-kup-kimlar-va-nimalar-k-idirildi-147851",
+  "https://kun.uz/news/2026/12/10/putindan-urush-qachon-yakunlanishi-haqida-sorashdi-64229",
+  "https://kun.uz/news/2026/12/10/ozbekneftgaz-rivaldoning-qarzini-tolamasligini-malum-qildi-64227",
+  "https://qalampir.uz/uz/news/uzbekneftgaz-rivaldoning-k-arzini-tulamaydi-147852",
+  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4835,
-   "title": "O‘zbekistonda yana to‘rtta bank islomiy bank faoliyati uchun litsenziya oldi",
-   "link": "https://daryo.uz/2026/11/18/ozbekistonda-yana-tortta-bank-islomiy-bank-faoliyati-uchun-litsenziya-oldi/",
-   "at": "2026-11-18T12:45:00+05:00"
-  },
   {
    "message_id": 4837,
    "title": "«Bu bolalar uchun har bir kun qadrli» - deputat palliativ yordamga oid qonun loyihasi kechikayotganini aytdi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda “prava” imtihoni narxini oshirish taklif qilingani rad etildi",
    "link": "https://daryo.uz/2026/12/10/ozbekistonda-prava-imtihoni-narxini-oshirish-taklif-qilingani-rad-etildi/",
    "at": "2026-12-10T14:41:23+05:00"
+  },
+  {
+   "message_id": 5224,
+   "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
+   "at": "2026-12-10T16:22:00+05:00"
   }
  ],
  "maxid": {
