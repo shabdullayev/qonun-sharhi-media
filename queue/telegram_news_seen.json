@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/ozbekistonda-eng-faol-vatandosh-investorlarning-top-100-royxati-tuziladi/",
-  "https://daryo.uz/2026/12/01/oksford-lugati-2026-yil-sozini-elon-qildi/",
-  "https://qalampir.uz/uz/news/prezident-uzbekiston-khalk-ini-sindorovning-galabasi-bilan-tabrikladi-147294",
-  "https://daryo.uz/2026/12/01/77-yoshli-rossiyalik-qoshiqchi-alla-pugachyovaning-istanbuldagi-konsertiga-chipta-narxi-qariyb-80-mln-som-etib-belgilandi/",
   "https://daryo.uz/2026/12/01/chelsi-xabi-alonso-bilan-xayrlashish-niyatida-emas/",
   "https://qalampir.uz/uz/news/energetik-ichimliklar-importi-tak-ik-landi-k-irgizistonda-147295",
   "https://qalampir.uz/uz/news/oksford-lugati-yil-suzini-e-lon-k-ildi-2-147297",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/10/toshkent-metrosida-42-yillik-poezd-nosozlik-tufayli-toxtab-qoldi-64156",
   "https://daryo.uz/2026/12/10/ozbekinvest-misr-jar-va-baaga-tashriflar-yakunlari-boyicha-eksport-kredit-agentliklari-bilan-hamkorlik-aloqalarini-mustahkamlamoqda/",
   "https://qalampir.uz/uz/news/real-madrid-arsenal-ni-safarda-maglub-etdi-147812",
-  "https://qalampir.uz/uz/news/taganrogda-ukraina-%D2%B3uzhumi-ok-ibatida-8-kishi-%D2%B3alok-buldi-147811"
+  "https://qalampir.uz/uz/news/taganrogda-ukraina-%D2%B3uzhumi-ok-ibatida-8-kishi-%D2%B3alok-buldi-147811",
+  "https://kun.uz/news/2026/12/10/rubio-zelenskiyni-noshukurlikda-aybladi-64152",
+  "https://daryo.uz/2026/12/10/ozbekistonda-elektromobillardan-foydalanish-ommalashtirilishi-mumkin/",
+  "https://qalampir.uz/uz/news/17-yashar-k-iz-onasiga-telefonini-bermaslik-uchun-uni-yutib-yubordi-147813",
+  "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4826,
-   "title": "Habib Nurmagomedov Usmon va uning sheriklarini ozod qilish bo‘yicha BAA hukumati bilan kelishib oldi — manba",
-   "link": "https://daryo.uz/2026/11/17/habib-nurmagomedov-usmon-va-uning-sheriklarini-ozod-qilish-boyicha-baa-hukumati-bilan-kelishib-oldi-manba/",
-   "at": "2026-11-17T11:10:01+05:00"
-  },
   {
    "message_id": 4827,
    "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
@@ -3809,6 +3803,12 @@
    "title": "Расширяются механизмы поддержки сферы культуры и искусства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva",
    "at": "2026-12-10T00:08:35+05:00"
+  },
+  {
+   "message_id": 5215,
+   "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin",
+   "at": "2026-12-10T09:20:28+05:00"
   }
  ],
  "maxid": {
