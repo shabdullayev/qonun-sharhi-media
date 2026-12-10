@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3usiylar-saudiyadagi-gazni-k-ayta-ishlash-inshootiga-zarba-berdi-147313",
-  "https://daryo.uz/2026/12/01/saida-mirziyoyeva-1-dekabr-kuni-putin-bilan-uchrashadi/",
-  "https://qalampir.uz/uz/news/saida-mirziyeeva-vladimir-putin-bilan-uchrashadi-147316",
-  "https://qalampir.uz/uz/news/%D2%B3usanov-osiye-oltin-tupi-da-3-urinni-egalladi-147315",
   "https://kun.uz/news/2026/12/01/ozbekistonning-eng-yaxshi-musiqasini-dunyoga-tanitishga-yordam-bermoqchiman-uolter-afanaseff-63023",
   "https://daryo.uz/2026/12/01/qadimgi-dehqonlar-qabrda-achitilgan-sut-qoldirgan-bu-nimani-anglatadi/",
   "https://daryo.uz/2026/12/01/ipoteka-bank-otp-group-uzcard-egalari-uchun-240-mln-somlik-sovrin-jamgarmasini-taqdim-etadi/",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/yangi-haval-5-yilgacha-0-bulgan-muddatli-tulov-shartlari-asosida-147815",
   "https://kun.uz/news/2026/12/10/golfstrimning-susayishi-evropani-muzlatmaydi-64186",
   "https://daryo.uz/2026/12/10/endryu-teytga-qarshi-ayblovlar-soni-46-taga-yetdi-unga-tortta-yangi-ayblov-qoshildi/",
-  "https://daryo.uz/2026/12/10/navoiyda-erini-oldirish-uchun-qotil-yollagan-ayol-8-5-yilga-qamaldi/"
+  "https://daryo.uz/2026/12/10/navoiyda-erini-oldirish-uchun-qotil-yollagan-ayol-8-5-yilga-qamaldi/",
+  "https://kun.uz/news/2026/12/10/shaxsga-doir-malumot-berilgan-har-bitta-holat-haqida-shaxsning-oziga-xabar-beriladi-qonun-loyihasi-64197",
+  "https://kun.uz/news/2026/12/10/odamlar-26-million-yil-avval-10-tonnali-filni-nimtalagan-64188",
+  "https://kun.uz/news/2026/12/10/live-xominaiyning-yadro-fatvosi-kuchini-yoqotdimi-geosiyosat-64189",
+  "https://daryo.uz/2026/12/10/kristian-eriksen-34-yoshida-faoliyatini-tugatganini-elon-qildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4830,
-   "title": "O‘zbekistonda bir yillik maktabga tayyorlov majburiy umumiy o‘rta ta’limning dastlabki bosqichi sifatida belgilanishi mu",
-   "link": "https://daryo.uz/2026/11/17/ozbekistonda-bir-yillik-maktabga-tayyorlov-majburiy-umumiy-orta-talimning-dastlabki-bosqichi-sifatida-belgilanishi-mumkin/",
-   "at": "2026-11-17T12:50:18+05:00"
-  },
   {
    "message_id": 4831,
    "title": "Davlat ta’lim va tibbiyot tashkilotlarining bog‘larini xususiylashtirish taqiqlanadi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda shaxsga doir ma’lumotlar uchinchi shaxsga berilganda fuqaro xabardor qilinadi",
    "link": "https://daryo.uz/2026/12/10/ozbekistonda-shaxsga-doir-malumotlar-uchinchi-shaxsga-berilganda-fuqaro-xabardor-qilinadi/",
    "at": "2026-12-10T10:40:27+05:00"
+  },
+  {
+   "message_id": 5218,
+   "title": "Shaxsga doir ma’lumot berilgan har bitta holat haqida shaxsning o‘ziga xabar beriladi - qonun loyihasi",
+   "link": "https://kun.uz/news/2026/12/10/shaxsga-doir-malumot-berilgan-har-bitta-holat-haqida-shaxsning-oziga-xabar-beriladi-qonun-loyihasi-64197",
+   "at": "2026-12-10T11:30:34+05:00"
   }
  ],
  "maxid": {
