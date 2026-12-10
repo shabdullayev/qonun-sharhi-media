@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-09T21:00:02+05:00",
+ "last_sent": "2026-12-10T08:00:25+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1525,10 +1525,13 @@
    "due": "2026-12-10T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5f44d147591dbad970c105d275046295c6ecd2d2/videos/2026-12-10/0800_hayot_20261210_otaona_tg.mp4",
    "caption": "Keksa ota-onaga yordam bermagan farzanddan aliment undiriladimi? 👵 Ha!\n\nVoyaga yetgan, mehnatga layoqatli farzandlar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga taʼminot berishi va ular to‘g‘risida g‘amxo‘rlik qilishi shart.\nIxtiyoriy yordam berilmasa, miqdorni sud farzandlarning oilaviy va moddiy ahvolini hisobga olib belgilaydi; u mehnatga haq to‘lash eng kam miqdorining 11,75 foizidan kam bo‘lmasligi kerak. Sud barcha voyaga yetgan, mehnatga layoqatli farzandlarni hisobga oladi.\n✅ Avval o‘zaro kelishing; kelisha olmasangiz — sudga murojaat qilinadi.\n\n📚 Manba: Oila kodeksi, 109 va 110-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nOta-onaga g‘amxo‘rlik — qarzmi yoki burchmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #otaona #aliment #oilakodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-10T08:00:25+05:00",
+   "message_id": 5214,
+   "signed": true
   },
   {
    "id": "2026-12-10_hayot_20261210_almashtirish",
