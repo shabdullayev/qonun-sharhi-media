@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/01/uznifning-franklin-templeton-boshqaruvi-bilan-bogliq-xarajatlari-9-oyda-241-mlrd-somni-tashkil-etdi-63026",
-  "https://kun.uz/news/2026/12/01/rossiya-ukraina-boylab-zarbalar-yolladi-63068",
-  "https://daryo.uz/2026/12/01/farzandi-uchun-hamma-narsaga-tayyor-disney-va-pixar-multfilmlaridagi-eng-yaxshi-ona-obrazlari/",
-  "https://daryo.uz/2026/12/01/toshkent-aeroportida-qariyb-1-7-mlrd-somlik-oltinni-noqonuniy-olib-chiqishga-urinish-aniqlandi/",
-  "https://qalampir.uz/uz/news/germaniyadagi-sunggi-ford-zavodi-sung-yepilmok-da-147327",
   "https://kun.uz/news/2026/12/01/andijonda-nogironligi-bolgan-bolalar-kaltaklangani-yuzasidan-jinoyat-ishi-qozgatildi-63014",
   "https://kun.uz/news/2026/12/01/putin-rekord-darajadagi-harbiy-xarajatlarni-oz-ichiga-olgan-davlat-byudjetini-tasdiqladi-63070",
   "https://kun.uz/news/2026/12/01/turkiyadagi-reydda-qulflangan-omborxonadan-6-nafar-ozbekistonlik-ayol-topildi-63025",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/10/googledan-2026-yilda-eng-kop-nimalar-qidirildi-top-reyting/",
   "https://qalampir.uz/uz/news/kolumbiya-prezidentiga-suik-asd-uyushtirildi-k-urbon-bor-147844",
   "https://qalampir.uz/uz/news/umraga-nok-onuniy-yubormok-chi-bulgan-shakhs-2-6-ming-bilan-ushlandi-147843",
-  "https://qalampir.uz/uz/news/yak-in-shark-dagi-urush-sabab-samoletlar-k-ushimcha-73-3-mln-kilometr-uchdi-147842"
+  "https://qalampir.uz/uz/news/yak-in-shark-dagi-urush-sabab-samoletlar-k-ushimcha-73-3-mln-kilometr-uchdi-147842",
+  "https://daryo.uz/2026/12/10/ozbekistonda-prava-imtihoni-narxini-oshirish-taklif-qilingani-rad-etildi/",
+  "https://daryo.uz/2026/12/10/ofk-klublar-musobaqalari-uchun-kvotalar-qanday-taqsimlandi-pfl-tushuntirish-berdi/",
+  "https://qalampir.uz/uz/news/maktablarda-k-ishki-ta-til-k-achondan-boshlanishi-aytildi-3-147847",
+  "https://qalampir.uz/uz/news/uzbekistonda-prava-narkhi-oshiriladimi-147845",
+  "https://qalampir.uz/uz/news/zha%D2%B3on-tozhi-va-millionlar-sindorov-tarikhiy-galaba-ostonasida-147846"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4834,
-   "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
-   "at": "2026-11-18T09:54:44+05:00"
-  },
   {
    "message_id": 4835,
    "title": "O‘zbekistonda yana to‘rtta bank islomiy bank faoliyati uchun litsenziya oldi",
@@ -3809,6 +3803,12 @@
    "title": "Ajrashish uchun qancha to‘lov qilinadi va uni kim to‘laydi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
    "at": "2026-12-10T12:31:22+05:00"
+  },
+  {
+   "message_id": 5223,
+   "title": "O‘zbekistonda “prava” imtihoni narxini oshirish taklif qilingani rad etildi",
+   "link": "https://daryo.uz/2026/12/10/ozbekistonda-prava-imtihoni-narxini-oshirish-taklif-qilingani-rad-etildi/",
+   "at": "2026-12-10T14:41:23+05:00"
   }
  ],
  "maxid": {
