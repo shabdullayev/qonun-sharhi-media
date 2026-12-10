@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/02/samarqandda-imom-moturidiy-majmuasi-yangilanadi-63109",
-  "https://qalampir.uz/uz/news/meksika-terma-zhamoasi-futbolchisi-zhch-doirasidagi-doping-testdan-uta-olmadi-147343",
-  "https://qalampir.uz/uz/news/aliyev-trampga-uning-surati-tushirilgan-gilam-sovga-k-ildi-video-147342",
-  "https://kun.uz/news/2026/12/02/marsdan-kelgan-uch-suratning-faqat-birida-meduza-korindi-63115",
-  "https://kun.uz/news/2026/12/02/ilhom-aliev-tramp-huzurida-eronni-tanqid-qildi-63131",
   "https://daryo.uz/2026/12/02/bizni-qiyin-oyin-kutmoqda-lempard-manchester-yunaytedga-qarshi-oyin-oldidan-fikr-bildirdi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
   "https://kun.uz/news/2026/12/02/andijonda-beshta-avtomobil-ishtirokida-yth-sodir-boldi-63137",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/10/kilian-mbappe-arsenalga-qarshi-bahsda-3-ta-rekordni-yangiladi/",
   "https://daryo.uz/2026/12/10/dunyo-uchinchi-jahon-urushiga-qanchalik-yaqin/",
   "https://qalampir.uz/uz/news/8-kishini-uldirgan-k-iz-chatgpt-bilan-masla%D2%B3atlashgani-ma-lum-buldi-147865",
-  "https://qalampir.uz/uz/news/zhuda-khavotirli-insoniyatni-eng-issik-yil-kutayetgan-bulishi-mumkin-147866"
+  "https://qalampir.uz/uz/news/zhuda-khavotirli-insoniyatni-eng-issik-yil-kutayetgan-bulishi-mumkin-147866",
+  "https://kun.uz/news/2026/12/10/centrum-air-samolyotiga-abdulhamid-cholpon-nomi-berildi-64264",
+  "https://kun.uz/news/2026/12/10/gerasimov-putinga-rossiya-qoshini-goyoki-zaporijjyaga-ikki-kilometr-masofada-yaqinlashgani-haqida-hisobot-berdi-64262",
+  "https://daryo.uz/2026/12/10/ozbekiston-2027-yilda-qarzlarni-qaytarish-va-foizlarga-72-trln-somdan-ortiq-sarflaydi/",
+  "https://qalampir.uz/uz/news/toshkentda-makhsus-shifokhonada-davolanayetgan-ma%D2%B3kum-vafot-etdi-147867",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4840,
-   "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
-   "at": "2026-11-18T16:26:04+05:00"
-  },
   {
    "message_id": 4842,
    "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
@@ -3809,6 +3803,12 @@
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
    "at": "2026-12-10T17:52:22+05:00"
+  },
+  {
+   "message_id": 5227,
+   "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
+   "at": "2026-12-10T20:12:47+05:00"
   }
  ],
  "maxid": {
