@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/metroga-28-ta-yangi-vagon-keltiriladi-yerustidagi-bekatlarga-qoshimcha-liftlar-ornatiladi/",
-  "https://qalampir.uz/uz/news/sirdareda-cobalt-yuk-mashinasiga-borib-urildi-k-ubron-bor-147344",
   "https://qalampir.uz/uz/news/kia-sonet-dekabr-oyining-okhirigacha-makhsus-yangi-yil-narkhida-147317",
   "https://kun.uz/news/2026/12/02/aqsh-ukrainadagi-urushning-boshqa-mintaqalarga-yoyilishidan-xavotirda-63140",
   "https://qalampir.uz/uz/news/flik-chempionlik-bonusini-barselona-khodimlariga-ulashdi-147347",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/10/vengriyada-bosh-vazirga-nisbatan-telefon-mojarosi-boyicha-ochilgan-ish-yopildi/",
   "https://kun.uz/news/2026/12/10/tinchlik-boyicha-nobel-mukofoti-85-yoshli-navi-pilleyga-topshirildi-64268",
   "https://daryo.uz/2026/12/10/ukraina-rossiyadagi-mudofaa-sanoati-zavodiga-zarba-berdi/",
-  "https://qalampir.uz/uz/news/uk-ituvchilar-uchun-mazhburiy-malaka-oshirish-tartibi-bekor-k-ilinishi-mumkin-147868"
+  "https://qalampir.uz/uz/news/uk-ituvchilar-uchun-mazhburiy-malaka-oshirish-tartibi-bekor-k-ilinishi-mumkin-147868",
+  "https://qalampir.uz/uz/news/va%D2%B3shiy-k-otillik-erkak-khotini-va-k-izini-uldirib-ularni-videoga-oldi-147869",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4842,
-   "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
-   "at": "2026-11-18T16:56:06+05:00"
-  },
   {
    "message_id": 4844,
    "title": "Alisher Qodirov o‘zbek bolalarining boshqa tilda boshlang‘ich ta’lim olishiga cheklov qo‘yishni taklif qildi",
@@ -3809,6 +3803,12 @@
    "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
    "at": "2026-12-10T20:12:47+05:00"
+  },
+  {
+   "message_id": 5228,
+   "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
+   "at": "2026-12-10T20:42:51+05:00"
   }
  ],
  "maxid": {
