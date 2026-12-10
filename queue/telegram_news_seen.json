@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/taniqli-shoir-va-dramaturg-usmon-azim-vafot-etdi/",
-  "https://qalampir.uz/uz/news/uzbekiston-khalk-shoiri-usmon-azim-vafot-etdi-147320",
   "https://daryo.uz/2026/12/01/liverpul-sardori-barselonaga-otishi-mumkin-as/",
   "https://daryo.uz/2026/12/01/2027-yilgi-premyeralar-li-do-xyon-va-lim-ji-yonning-ajralishi-otayotgan-yilning-eng-mashhur-saundtreki-koreys-kinosi-yangiliklari/",
   "https://kun.uz/news/2026/12/01/ozbekiston-xalq-shoiri-usmon-azim-vafot-etdi-63044",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/google-yilning-eng-kup-k-idirilgan-surovlarini-e-lon-k-ildi-147831",
   "https://kun.uz/news/2026/12/10/benzin-taqchilligi-ortidan-raqobat-qomitasi-raisi-orinbosari-ishdan-olindi-64201",
   "https://daryo.uz/2026/12/10/arsenalning-arteta-qol-ostidagi-galabasiz-seriyasi-6-ta-oyinga-yetdi/",
-  "https://daryo.uz/2026/12/10/ispaniyada-butun-bir-qishloq-28-500-yevroga-sotuvga-qoyildi/"
+  "https://daryo.uz/2026/12/10/ispaniyada-butun-bir-qishloq-28-500-yevroga-sotuvga-qoyildi/",
+  "https://daryo.uz/2026/12/10/sudyalikka-nomzodlar-yoshini-30-yoshga-tushirish-togrisidagi-qonun-senatda-maqullandi/",
+  "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4832,
-   "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
-   "at": "2026-11-17T23:12:29+05:00"
-  },
-  {
-   "message_id": 4833,
-   "title": "Samarqandda to‘rt kunlik chaqalog‘ini 85 ming dollarga sotmoqchi bo‘lgan ayolga sud hukmi o‘qildi",
-   "link": "https://daryo.uz/2026/11/18/samarqandda-tort-kunlik-chaqalogini-85-ming-dollarga-sotmoqchi-bolgan-ayolga-sud-hukmi-oqildi/",
-   "at": "2026-11-18T08:44:23+05:00"
-  },
   {
    "message_id": 4834,
    "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
@@ -3809,6 +3797,18 @@
    "title": "Jamshid Qo‘chqorovning kambag‘allik yo‘qotilgani haqidagi gapiga izoh berildi",
    "link": "https://daryo.uz/2026/12/10/jamshid-qochqorovning-kambagallik-boyicha-nutqiga-izoh-berildi/",
    "at": "2026-12-10T11:40:44+05:00"
+  },
+  {
+   "message_id": 5220,
+   "title": "Sudyalikka nomzodlar yoshini 30 yoshga tushirish to‘g‘risidagi qonun Senatda ma’qullandi",
+   "link": "https://daryo.uz/2026/12/10/sudyalikka-nomzodlar-yoshini-30-yoshga-tushirish-togrisidagi-qonun-senatda-maqullandi/",
+   "at": "2026-12-10T12:31:06+05:00"
+  },
+  {
+   "message_id": 5221,
+   "title": "Ajrashish uchun qancha to‘lov qilinadi va uni kim to‘laydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
+   "at": "2026-12-10T12:31:22+05:00"
   }
  ],
  "maxid": {
