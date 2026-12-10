@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/25-yeshli-gandbolchi-avto%D2%B3alokatda-vafot-etdi-147305",
-  "https://kun.uz/news/2026/12/01/suniy-intellekt-davrida-biznes-xavfsizligi-63015",
-  "https://kun.uz/news/2026/12/01/elektr-poezdidan-metro-va-avtobusga-bepul-otish-mumkin-boldi-63012",
   "https://daryo.uz/2026/12/01/apex-insurance-polislari-endi-apple-wallet-va-google-walletda-aksiyada-byd-yuan-up-elektromobili-oynaladi/",
   "https://daryo.uz/2026/12/01/aqshda-1945-yildan-beri-birinchi-marta-otish-orqali-qatl-etish-kechiktirildi/",
   "https://kun.uz/news/2026/12/01/kievga-kelgan-nato-qomondoni-va-boronga-tayyorlanayotgan-los-anjeles-kun-dayjesti-63018",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/rubio-zelenskiyni-noshukr-deb-atadi-147821",
   "https://kun.uz/news/2026/12/10/fargonada-fosh-etilgan-narkotarmoqning-izi-toshkentgacha-bordi-64168",
   "https://daryo.uz/2026/12/10/kolumbiya-prezidentiga-dron-bilan-suiqasd-qilishga-urinish-boldi/",
-  "https://qalampir.uz/uz/news/bugun-uzbekiston-kubogi-finali-bulib-utadi-147822"
+  "https://qalampir.uz/uz/news/bugun-uzbekiston-kubogi-finali-bulib-utadi-147822",
+  "https://kun.uz/news/2026/12/10/dunyodagi-eng-yirik-raketaning-birinchi-bosqichi-floridaga-yol-oldi-64176",
+  "https://daryo.uz/2026/12/10/ozbekistonda-shaxsga-doir-malumotlar-uchinchi-shaxsga-berilganda-fuqaro-xabardor-qilinadi/",
+  "https://daryo.uz/2026/12/10/yangi-haval-5-yilgacha-0-foiz-bolgan-muddatli-tolov-shartlari-asosida/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4829,
-   "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
-   "at": "2026-11-17T12:20:24+05:00"
-  },
   {
    "message_id": 4830,
    "title": "O‘zbekistonda bir yillik maktabga tayyorlov majburiy umumiy o‘rta ta’limning dastlabki bosqichi sifatida belgilanishi mu",
@@ -3809,6 +3803,12 @@
    "title": "2027 год – Год цифровизации в водном хозяйстве",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
    "at": "2026-12-10T09:30:26+05:00"
+  },
+  {
+   "message_id": 5217,
+   "title": "O‘zbekistonda shaxsga doir ma’lumotlar uchinchi shaxsga berilganda fuqaro xabardor qilinadi",
+   "link": "https://daryo.uz/2026/12/10/ozbekistonda-shaxsga-doir-malumotlar-uchinchi-shaxsga-berilganda-fuqaro-xabardor-qilinadi/",
+   "at": "2026-12-10T10:40:27+05:00"
   }
  ],
  "maxid": {
