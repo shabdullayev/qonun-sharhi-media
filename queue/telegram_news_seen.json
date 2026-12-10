@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/makron-trampni-fransiyadagi-prezidentlik-sayloviga-aralashmaslikka-chaqirdi/",
-  "https://kun.uz/news/2026/12/01/si-jinping-va-kim-chen-in-pekinda-muzokara-otkazdi-63085",
-  "https://daryo.uz/2026/12/01/yaponiyada-oziq-ovqat-sohasida-ishlamoqchi-bolgan-ozbekistonliklar-uchun-olti-oylik-bepul-kurslar-tashkil-etiladi/",
   "https://kun.uz/news/2026/12/01/ozbekistonda-radarlar-kopayib-unga-tushuvchilar-kamaydi-yhxx-buni-jarima-ballari-bilan-izohlamoqda-63087",
   "https://qalampir.uz/uz/news/si-tszin-pin-va-kim-chen-in-pekinda-muzokaralar-utkazdi-147332",
   "https://daryo.uz/2026/12/01/xvj-ozbekiston-iqtisodiyoti-2026-yilda-8-foiz-osishini-prognoz-qildi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/10/putindan-urush-qachon-yakunlanishi-haqida-sorashdi-64229",
   "https://kun.uz/news/2026/12/10/ozbekneftgaz-rivaldoning-qarzini-tolamasligini-malum-qildi-64227",
   "https://qalampir.uz/uz/news/uzbekneftgaz-rivaldoning-k-arzini-tulamaydi-147852",
-  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin"
+  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
+  "https://daryo.uz/2026/12/10/malika-diananing-mashhur-qora-koylagi-kimoshdi-savdosida-qariyb-6-mln-dollarga-sotildi/",
+  "https://qalampir.uz/uz/news/tozhikistonda-gaz-ombori-portladi-147853",
+  "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4837,
-   "title": "«Bu bolalar uchun har bir kun qadrli» - deputat palliativ yordamga oid qonun loyihasi kechikayotganini aytdi",
-   "link": "https://kun.uz/news/2026/11/18/bu-bolalar-uchun-har-bir-kun-qadrli-deputat-palliativ-yordamga-oid-qonun-loyihasi-kechikayotganini-aytdi-61167",
-   "at": "2026-11-18T15:45:42+05:00"
-  },
   {
    "message_id": 4839,
    "title": "Masjid oldida fotosessiya: shaxsiy erkinlik qayerda tugab, madaniy hurmat qayerdan boshlanadi?",
@@ -3809,6 +3803,12 @@
    "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-10T16:22:00+05:00"
+  },
+  {
+   "message_id": 5225,
+   "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
+   "at": "2026-12-10T16:32:00+05:00"
   }
  ],
  "maxid": {
