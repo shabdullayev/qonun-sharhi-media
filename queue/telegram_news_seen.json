@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/01/nvidia-rahbari-josuslik-mojarosi-ortidan-aqsh-kongressiga-chaqirildi/",
-  "https://qalampir.uz/uz/news/interstellar-fil-mi-yulduzi-vafot-etdi-147336",
-  "https://daryo.uz/2026/12/01/ozbekistonga-profilaktik-emlash-uchun-qariyb-4-3-mln-doza-vaksina-olib-kelindi/",
-  "https://qalampir.uz/uz/news/aliyev-ok-uyda-tramp-bilan-uchrashib-undan-mak-tov-eshitdi-video-147337",
   "https://daryo.uz/2026/12/01/sen-bilan-faxrlanamiz-assaubayevaning-onasi-sindorovni-qollab-quvvatladi/",
   "https://daryo.uz/2026/12/01/qozogistonda-film-va-seriallarni-noqonuniy-saytlarda-tomosha-qilganlarni-jarimaga-tortish-taklif-qilindi/",
   "https://kun.uz/news/2026/12/01/demokrat-chak-shumer-yanvar-oyidan-boshlab-aqsh-senatiga-rahbarlik-qiladi-63093",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/10/ozbekistonda-dollar-kursi-ketma-ket-oltinchi-kun-kotarildi-2/",
   "https://daryo.uz/2026/12/10/ychl-favoritlari-royxati-yangilandi-barselona-peshqadam-real-kuchli-uchlikda/",
   "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/",
-  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-oltinchi-kun-kutarildi-147860"
+  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-oltinchi-kun-kutarildi-147860",
+  "https://kun.uz/news/2026/12/10/maktabdagi-yagona-davlat-imtihoni-orqali-oliygohga-qabul-qilish-tizimi-taklif-etildi-64240",
+  "https://kun.uz/news/2026/12/10/ukraina-taganrogga-rossiya-chernihiv-ternopil-va-zaporijjyaga-hujum-qildi-64237",
+  "https://daryo.uz/2026/12/10/ozbekistonda-maktablarni-talim-sifatiga-qarab-uch-toifaga-ajratish-taklif-qilindi/",
+  "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4839,
-   "title": "Masjid oldida fotosessiya: shaxsiy erkinlik qayerda tugab, madaniy hurmat qayerdan boshlanadi?",
-   "link": "https://daryo.uz/2026/11/18/masjid-oldida-fotosessiya-shaxsiy-erkinlik-qayerda-tugab-madaniy-hurmat-qayerdan-boshlanadi/",
-   "at": "2026-11-18T16:05:45+05:00"
-  },
   {
    "message_id": 4840,
    "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
@@ -3809,6 +3803,12 @@
    "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
    "at": "2026-12-10T16:32:00+05:00"
+  },
+  {
+   "message_id": 5226,
+   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
+   "at": "2026-12-10T17:52:22+05:00"
   }
  ],
  "maxid": {
