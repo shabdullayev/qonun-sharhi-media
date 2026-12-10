@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/suv-ichsam-ham-qusardim-aktrisa-nigina-jabborova-ozdiruvchi-kokteyl-sabab-sogligida-jiddiy-muammolar-yuzaga-kelgani-haqida-video/",
   "https://daryo.uz/2026/12/02/ozbekistonda-loyihadan-ortiqcha-qavat-qurish-muammosi-senatda-kotarildi/",
   "https://qalampir.uz/uz/news/rasman-keldiyerova-uta-ab-e-bilan-bir-turnirida-k-atnashadi-147355",
   "https://kun.uz/news/2026/12/02/shov-shuvli-sarlavha-yoshlarni-rost-xabardan-ham-sovitdi-63154",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/10/urushdan-keyin-ukraina-mudofaasi-uchun-900-mlrd-dollar-kerak-boladi-ft/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-vladimir-putin-bilan-telefonda-gaplashdi-3-147876",
   "https://daryo.uz/2026/12/10/boks-lazizbek-mullajonov-raqibini-1-raunddayoq-nokaut-qildi-nurislom-ismoilov-wbc-kamarini-saqlab-qoldi/",
-  "https://qalampir.uz/uz/news/tramp-khitoy-bilan-savdo-sul%D2%B3ini-uzaytirishga-va-da-berdi-147877"
+  "https://qalampir.uz/uz/news/tramp-khitoy-bilan-savdo-sul%D2%B3ini-uzaytirishga-va-da-berdi-147877",
+  "https://daryo.uz/2026/12/10/ozbekistonda-mahkumlar-bilan-uchrashuv-narxi-oshdi-telefon-orqali-suhbatlar-uchun-daqiqalik-tarif-belgilandi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4845,
-   "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi",
-   "at": "2026-11-18T18:26:29+05:00"
-  },
   {
    "message_id": 4847,
    "title": "O‘zbekistonda 2026-yil boshidan beri korrupsiyaga qarshi tekshiruvlar natijasida 1,5 ming nafar xodim ishdan bo‘shatildi",
@@ -3809,6 +3803,12 @@
    "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
    "at": "2026-12-10T21:23:01+05:00"
+  },
+  {
+   "message_id": 5231,
+   "title": "O‘zbekistonda mahkumlar bilan uchrashuv xonalari narxi oshdi, telefon orqali suhbatlar uchun daqiqalik tarif belgilandi",
+   "link": "https://daryo.uz/2026/12/10/ozbekistonda-mahkumlar-bilan-uchrashuv-narxi-oshdi-telefon-orqali-suhbatlar-uchun-daqiqalik-tarif-belgilandi/",
+   "at": "2026-12-10T22:53:09+05:00"
   }
  ],
  "maxid": {
