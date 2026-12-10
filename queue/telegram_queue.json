@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-10T08:00:25+05:00",
+ "last_sent": "2026-12-10T13:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1538,10 +1538,13 @@
    "due": "2026-12-10T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5f44d147591dbad970c105d275046295c6ecd2d2/videos/2026-12-10/1300_hayot_20261210_almashtirish_tg.mp4",
    "caption": "Olgan kiyimingiz yoqmay qoldimi? 🛍 Uni almashtirishga 10 kuningiz bor!\n\nMaqbul sifatli nooziq-ovqat tovarini xarid qilingan kundan boshlab 10 kun ichida o‘sha sotuvchidan almashtirib olish mumkin; almashtirish uchun kerakli tovar sotuvda bo‘lmasa — pul qaytariladi.\nShartlari: tovar foydalanilmagan, shikastlanmagan, qadog‘i bilan, isteʼmol xususiyatlari saqlangan bo‘lishi va shu sotuvchidan olingani isbotlanishi kerak. Almashtirilmaydigan tovarlar ro‘yxatini hukumat belgilaydi.\n✅ Chekni va qadoqni saqlang, 10 kun ichida sotuvchiga murojaat qiling.\n\n📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 18-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nDo‘kon tovarni qaytarib olishdan bosh tortganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #xarid #tovarqaytarish",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-10T13:00:01+05:00",
+   "message_id": 5222,
+   "signed": true
   },
   {
    "id": "2026-12-10_hayot_20261210_suvbosdi",
