@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/ozbekistonda-qiymati-50-mln-dollardan-ortiq-bolgan-har-bir-investitsiya-loyihasiga-yagona-masul-biriktiriladi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
   "https://daryo.uz/2026/12/02/rossiya-droni-kiyevdagi-germaniya-elchixonasi-yaqiniga-kelib-urildi-8-kishi-halok-boldi-video/",
   "https://qalampir.uz/uz/news/olimlar-galaktikalardagi-k-orongi-materiyalar-buyicha-zhumbok-k-a-duch-keldi-147406",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/11/benzin-narxining-asossiz-oshirilishi-yuzasidan-ozbekneftgazga-nisbatan-ish-qozgatildi/",
   "https://qalampir.uz/uz/news/tanik-li-zhurnalist-sergey-yezhkov-vafot-etdi-147934",
   "https://qalampir.uz/uz/news/superliga-klublariga-440-mlrd-sum-azhratiladi-147933",
-  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi"
+  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
+  "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4876,
-   "title": "Пожарный аудит вместо проверок: ТЦ и рынки обяжут страховаться от пожаров",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
-   "at": "2026-11-20T12:45:25+05:00"
-  },
   {
    "message_id": 4877,
    "title": "Как проводится оценка и компенсация ущерба от техногенных чрезвычайных ситуаций",
@@ -3809,6 +3803,12 @@
    "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
    "at": "2026-12-11T17:27:33+05:00"
+  },
+  {
+   "message_id": 5244,
+   "title": "Er-xotinning umumiy mulki qanday bo‘linadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
+   "at": "2026-12-11T17:37:26+05:00"
   }
  ],
  "maxid": {
