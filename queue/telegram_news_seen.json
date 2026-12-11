@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/03/ozbekistonliklar-norvegiyada-ishlash-imkoniyatiga-ega-bolishi-mumkin-63287",
-  "https://daryo.uz/2026/12/03/netflixning-8-qismli-yangi-qorqinchli-seriali-platformada-eng-kop-tomosha-qilingan-loyihaga-aylandi/",
-  "https://qalampir.uz/uz/news/10-yil-oldin-yuk-olgan-turt-ayelning-zhasadlari-bir-uydan-topildi-147422",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
   "https://daryo.uz/2026/12/03/rossiya-estoniyaga-hujum-qilsa-nato-qanday-javob-qaytaradi-harbiy-simulyatsiya-natijalari-elon-qilindi/",
   "https://kun.uz/news/2026/12/03/ozbekistonga-kochib-keluvchilar-soni-qariyb-ikki-baravar-oshdi-63292",
   "https://kun.uz/news/2026/12/03/xitoy-uchuvchisiz-vertolyotni-korsatdi-63290",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/11/nega-ozbek-adabiyoti-nobel-ololmayapti-nima-dardda-tillaniso-nuryogdi-bilan-suhbat-64097",
   "https://daryo.uz/2026/12/11/voyajer-1-kosmik-apparati-qariyb-bir-oylik-uzilishdan-song-yana-yerga-malumot-uzata-boshladi/",
   "https://qalampir.uz/uz/news/zuravonlikdan-zhabrlangan-ayellarga-yerdam-kuchaytiriladi-147949",
-  "https://kun.uz/news/2026/12/11/voyajer-1-nosozlikdan-song-yana-erga-malumot-uzatishni-boshladi-64439"
+  "https://kun.uz/news/2026/12/11/voyajer-1-nosozlikdan-song-yana-erga-malumot-uzatishni-boshladi-64439",
+  "https://daryo.uz/2026/12/11/lukashenko-30-yildan-beri-tatilsiz-ishlayotganini-aytdi/",
+  "https://qalampir.uz/uz/news/bmt-ra%D2%B3barsiz-k-olishi-mumkin-147950",
+  "https://qalampir.uz/uz/news/sss-4-147940",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4879,
-   "title": "Вводится единый платежный свитч для обработки межбанковских платежей",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_edinyy_platejnyy_svitch_dlya_obrabotki_mejbankovskih_platejey",
-   "at": "2026-11-20T13:15:21+05:00"
-  },
   {
    "message_id": 4880,
    "title": "Смета по-новому: к чему готовиться строительным компаниям с 2027 года",
@@ -3809,6 +3803,12 @@
    "title": "Упрощаются процессы регистрации иностранных граждан",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
    "at": "2026-12-11T19:27:37+05:00"
+  },
+  {
+   "message_id": 5247,
+   "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
+   "at": "2026-12-11T22:28:06+05:00"
   }
  ],
  "maxid": {
