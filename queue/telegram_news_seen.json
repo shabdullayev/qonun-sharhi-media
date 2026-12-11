@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/ozbekistonda-elektr-energiyasi-ishlab-chiqarish-8-foizga-oshdi-import-22-foizga-kamaydi/",
-  "https://daryo.uz/2026/12/02/amaldagi-chempion-formula-1-afsonalarining-natijasini-takrorladi/",
-  "https://qalampir.uz/uz/news/-2548-147398",
   "https://kun.uz/news/2026/12/02/toshkentdagi-162-bogchada-bolaga-nisbatan-zoravonlik-holati-yuzasidan-tort-nafar-xodim-ishdan-boshatildi-63246",
   "https://kun.uz/news/2026/12/02/xitoy-orbitada-suniy-yoldoshlarga-zarba-bera-oladigan-qurolni-sinadi-aqsh-ham-sinovlarni-boshlagan-63243",
   "https://daryo.uz/2026/12/02/norvegiya-ozbekistonlik-payvandchi-va-tibbiyot-xodimlarini-ishga-qabul-qilish-imkoniyatlarini-organadi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/11/ozbekistonda-dollar-kursi-ketma-ket-yettinchi-kun-kotarildi-2/",
   "https://daryo.uz/2026/12/11/tramp-kuba-rahbariyatiga-shart-qoydi-turkiyaga-surgun-yoki-maduro-ssenariysi/",
   "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-yettinchi-kun-kutarildi-2-147936",
-  "https://qalampir.uz/uz/news/uzbekneftgaz-ga-nisbatan-ish-k-uzgatildi-2-147935"
+  "https://qalampir.uz/uz/news/uzbekneftgaz-ga-nisbatan-ish-k-uzgatildi-2-147935",
+  "https://daryo.uz/2026/12/11/davlat-aktivlarini-boshqarish-agentligining-sobiq-direktori-akmal-ortiqov-7-5-yilga-qamaldi/",
+  "https://qalampir.uz/uz/news/davaktiv-sobik-direktori-akmal-ortik-ov-7-yildan-ortik-muddatga-k-amaldi-147937",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4877,
-   "title": "Как проводится оценка и компенсация ущерба от техногенных чрезвычайных ситуаций",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_provoditsya_ocenka_i_kompensaciya_ushcherba_ot_tehnogennyh_chrezvychaynyh_situaciy",
-   "at": "2026-11-20T12:45:28+05:00"
-  },
   {
    "message_id": 4878,
    "title": "Стартовала подготовка к проведению международного конкурса стартапов с призовым фондом $5 млн",
@@ -3809,6 +3803,12 @@
    "title": "Er-xotinning umumiy mulki qanday bo‘linadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
    "at": "2026-12-11T17:37:26+05:00"
+  },
+  {
+   "message_id": 5245,
+   "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
+   "at": "2026-12-11T17:57:19+05:00"
   }
  ],
  "maxid": {
