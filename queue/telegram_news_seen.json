@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3isoblagichga-mu%D2%B3r-k-uymaslik-uchun-400-olgan-elektrik-ushlandi-147360",
-  "https://qalampir.uz/uz/news/ertaga-uzbekistonning-k-aysi-%D2%B3ududlarida-k-or-yegishi-aytildi-4-147359",
   "https://kun.uz/news/2026/12/02/asteroiddagi-quyosh-tutilishi-yaqindan-tasvirga-olindi-63163",
   "https://daryo.uz/2026/12/02/toshkentda-fuqarolik-jamiyati-haftaligi-start-oldi/",
   "https://kun.uz/news/2026/12/02/xitoy-qiruvchisining-ikkinchi-uchuvchisi-dronlar-harakatini-muvofiqlashtirishi-mumkin-63165",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/11/shavkat-mirziyoev-sindarovning-yurishlari-shaxmat-darsliklarida-organiladi-64290",
   "https://kun.uz/news/2026/12/11/prezident-javohir-sindarov-bilan-tunda-telefonlashdi-64287",
   "https://kun.uz/news/2026/12/11/tixanovskaya-putinning-yagona-xalq-haqidagi-gaplariga-javob-berdi-64294",
-  "https://daryo.uz/2026/12/11/netanyahu-hukmronligi-tugadi-gadi-ayzenkot-isroilning-yangi-bosh-vaziri-boldi/"
+  "https://daryo.uz/2026/12/11/netanyahu-hukmronligi-tugadi-gadi-ayzenkot-isroilning-yangi-bosh-vaziri-boldi/",
+  "https://daryo.uz/2026/12/11/sen-buni-uddalading-shavkat-mirziyoyev-javohir-sindorovni-tabriklab-mukofotladi/",
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-sindorovni-zha%D2%B3on-chempionligi-bilan-tabrikladi-147880"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4848,
-   "title": "Uy-joyga majburiy kiritish tartibi",
-   "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
-   "at": "2026-11-19T00:27:53+05:00"
-  },
   {
    "message_id": 4855,
    "title": "Tibbiyotda 560 mlrd so‘mlik qonunbuzilish holatlarining oldi olindi",
@@ -3809,6 +3803,12 @@
    "title": "Javohir Sindarov «Buyuk xizmatlari uchun» ordeni bilan mukofotlandi",
    "link": "https://kun.uz/news/2026/12/11/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi-64292",
    "at": "2026-12-11T08:15:06+05:00"
+  },
+  {
+   "message_id": 5233,
+   "title": "“Sen buni uddalading” — Shavkat Mirziyoyev Javohir Sindorovni tabriklab, mukofotladi",
+   "link": "https://daryo.uz/2026/12/11/sen-buni-uddalading-shavkat-mirziyoyev-javohir-sindorovni-tabriklab-mukofotladi/",
+   "at": "2026-12-11T08:35:16+05:00"
   }
  ],
  "maxid": {
