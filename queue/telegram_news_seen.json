@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/02/radarga-tushuvchilarning-kamayishi-va-sirdaryo-viloyatiga-yangi-nom-mahalliy-dayjest-63234",
-  "https://daryo.uz/2026/12/02/toshkent-viloyatidagi-37-ta-issiqxonadan-faqat-bittasida-filtr-ishlayotgani-malum-boldi/",
-  "https://qalampir.uz/uz/news/toshkentda-%D2%B3avoni-ifloslantirgan-35-nafar-%D2%B3uk-uk-buzar-zhazolandi-bitta-issik-khona-yepildi-147393",
   "https://daryo.uz/2026/12/02/kundalik-xaridlardan-dunyo-boylab-sayohatlargacha-humo-ozining-keng-kolamli-humo-bilan-qishki-poyga-nomli-aksiyasini-boshladi/",
   "https://daryo.uz/2026/12/02/ozbekiston-47-orinda-cies-kelajakdagi-eng-yaxshi-terma-jamoalar-reytingini-tuzdi/",
   "https://daryo.uz/2026/12/02/ohangaronda-240-mln-dollarlik-chiqindilarni-qayta-ishlash-zavodi-qurilmoqda/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/si-tszin-pin-kelasi-%D2%B3afta-tramp-bilan-uchrashadi-147922",
   "https://qalampir.uz/uz/news/kannavaro-uzbekiston-mtzh-bilan-shartnomasini-uzaytirdi-manba-147921",
   "https://qalampir.uz/uz/news/butun-duneni-ta-sirlantirgan-maymuncha-nobud-buldi-video-147919",
-  "https://qalampir.uz/uz/news/uzbekistonda-elektromobillar-va-elektrobuslar-ulushi-oshiriladi-147920"
+  "https://qalampir.uz/uz/news/uzbekistonda-elektromobillar-va-elektrobuslar-ulushi-oshiriladi-147920",
+  "https://daryo.uz/2026/12/11/ukrainadagi-urushda-rossiya-armiyasi-safida-2-6-mingdan-ortiq-markaziy-osiyolik-halok-boldi-bbc/",
+  "https://qalampir.uz/uz/news/zhavo%D2%B3irga-k-arshi-uynashdan-zavk-oldim-gukesh-147923",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dela_o_neplatejesposobnosti_uhodyat_v_onlayn_chto_izmenitsya_s_1_dekabrya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4871,
-   "title": "Вводится цифровой контроль криминогенной ситуации",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
-   "at": "2026-11-20T12:35:23+05:00"
-  },
   {
    "message_id": 4872,
    "title": "Волонтерство поможет попасть в кадровый резерв и на работу",
@@ -3809,6 +3803,12 @@
    "title": "Turkiyadagi o‘zbekistonliklar ogohlantirildi",
    "link": "https://daryo.uz/2026/12/11/turkiyadagi-ozbekistonliklar-ogohlantirildi-2/",
    "at": "2026-12-11T15:06:30+05:00"
+  },
+  {
+   "message_id": 5239,
+   "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dela_o_neplatejesposobnosti_uhodyat_v_onlayn_chto_izmenitsya_s_1_dekabrya",
+   "at": "2026-12-11T15:36:48+05:00"
   }
  ],
  "maxid": {
