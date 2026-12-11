@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/chilida-14-nafar-sportchi-%D2%B3ibsga-olindi-147358",
-  "https://kun.uz/news/2026/12/02/xitoyda-quyosh-panellari-orasida-osimliklar-atrofdagidan-ham-qalin-osdi-63161",
-  "https://kun.uz/news/2026/12/02/qarsaklar-bilan-qarshilangan-oliy-sud-qarori-bekor-bolishi-mumkin-chunki-bosh-prokuror-bundan-norozi-63168",
   "https://daryo.uz/2026/12/02/chao-degan-odam-qul-boladimi-italyancha-sozlarning-sirlari/",
   "https://daryo.uz/2026/12/02/livanda-hizbulloh-tarafdorlari-poytaxt-yollarini-tosib-ot-qoydi-foto-video/",
   "https://qalampir.uz/uz/news/%D2%B3isoblagichga-mu%D2%B3r-k-uymaslik-uchun-400-olgan-elektrik-ushlandi-147360",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/11/windarov-ozbek-javohiri-shaxmat-boyicha-jahon-tojini-qolga-kiritdi/",
   "https://kun.uz/news/2026/12/11/galabalaringiz-bardavom-bolsin-saida-mirziyoeva-javohir-sindarovni-tabrikladi-64282",
   "https://daryo.uz/2026/12/11/saida-mirziyoyeva-javohir-sindorovni-jahon-chempionligi-bilan-tabrikladi/",
-  "https://daryo.uz/2026/12/11/maqsadimga-yetdim-juda-baxtiyorman-javohir-sindorov-jahon-chempionligidan-keyin-nimalar-dedi/"
+  "https://daryo.uz/2026/12/11/maqsadimga-yetdim-juda-baxtiyorman-javohir-sindorov-jahon-chempionligidan-keyin-nimalar-dedi/",
+  "https://kun.uz/news/2026/12/11/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi-64292",
+  "https://kun.uz/news/2026/12/11/shavkat-mirziyoev-sindarovning-yurishlari-shaxmat-darsliklarida-organiladi-64290",
+  "https://kun.uz/news/2026/12/11/prezident-javohir-sindarov-bilan-tunda-telefonlashdi-64287"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4847,
-   "title": "O‘zbekistonda 2026-yil boshidan beri korrupsiyaga qarshi tekshiruvlar natijasida 1,5 ming nafar xodim ishdan bo‘shatildi",
-   "link": "https://daryo.uz/2026/11/18/ozbekistonda-2026-yil-boshidan-beri-korrupsiyaga-qarshi-tekshiruvlar-natijasida-1-5-ming-nafar-xodim-ishdan-boshatildi/",
-   "at": "2026-11-18T23:57:43+05:00"
-  },
   {
    "message_id": 4848,
    "title": "Uy-joyga majburiy kiritish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda mahkumlar bilan uchrashuv xonalari narxi oshdi, telefon orqali suhbatlar uchun daqiqalik tarif belgilandi",
    "link": "https://daryo.uz/2026/12/10/ozbekistonda-mahkumlar-bilan-uchrashuv-narxi-oshdi-telefon-orqali-suhbatlar-uchun-daqiqalik-tarif-belgilandi/",
    "at": "2026-12-10T22:53:09+05:00"
+  },
+  {
+   "message_id": 5232,
+   "title": "Javohir Sindarov «Buyuk xizmatlari uchun» ordeni bilan mukofotlandi",
+   "link": "https://kun.uz/news/2026/12/11/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi-64292",
+   "at": "2026-12-11T08:15:06+05:00"
   }
  ],
  "maxid": {
