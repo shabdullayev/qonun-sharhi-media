@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/ozbekistonda-chet-el-fuqarolari-va-fuqaroligi-bolmagan-shaxslarni-turgan-joyi-boyicha-royxatdan-otkazish-tartibi-belgilandi/",
-  "https://kun.uz/news/2026/12/02/rossiya-kiev-markaziga-dronlar-bilan-zarba-berdi-63240",
-  "https://daryo.uz/2026/12/02/ozbekiston-respublikasi-prezidenti-shavkat-mirziyoyevning-iordaniyaga-davlat-tashrifi-arafasida-oz-nabirasiga-yollagan-maktubini-oqib/",
-  "https://daryo.uz/2026/12/02/tesladan-bir-asr-avval-londonda-yaratilgan-elektr-taksilar-nega-muvaffaqiyatsizlikka-uchradi/",
   "https://qalampir.uz/uz/news/livanda-%D2%B3izbullo%D2%B3-tarafdorlari-yullarni-yepib-ommaviy-namoyish-boshladi-147403",
   "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
   "https://daryo.uz/2026/12/02/superkompyuter-manchester-yunaytedning-apldan-tushib-ketish-ehtimolini-baholadi/",
@@ -1999,7 +1995,11 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
   "https://daryo.uz/2026/12/11/magate-rahbari-eronga-qarshi-urushni-vaqt-sarflash-deb-atadi/",
   "https://daryo.uz/2026/12/11/muhtasham-yuz-yil-yulduzi-maryam-uzerli-turkiyada-yil-ayoli-deb-topildi/",
-  "https://qalampir.uz/uz/news/makrondan-modigacha-yetakchilarning-shakhsiy-ma-lumotlari-khavf-ostida-k-oldi-147929"
+  "https://qalampir.uz/uz/news/makrondan-modigacha-yetakchilarning-shakhsiy-ma-lumotlari-khavf-ostida-k-oldi-147929",
+  "https://kun.uz/news/2026/12/11/bayram-coca-cola-bilan-boshlanadi-yangi-yil-kampaniyasi-ozbekistonni-bayram-tadbirlari-va-yutuqli-oyinlar-bilan-birlashtiradi-64385",
+  "https://daryo.uz/2026/12/11/oliygohlarda-oqituvchilarning-yarmidan-kopi-ilmiy-darajaga-ega-emas-agentlik/",
+  "https://qalampir.uz/uz/news/suv-balosi-ekvadorda-toshk-inlar-unlab-odamlarning-boshini-yedi-147930",
+  "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4874,
-   "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
-   "at": "2026-11-20T12:45:20+05:00"
-  },
   {
    "message_id": 4875,
    "title": "В Каракалпакстане планируют привлечь $5 млрд инвестиций и создать 513 тыс. рабочих мест",
@@ -3809,6 +3803,12 @@
    "title": "Создаются специальные детские сады для детей осужденных женщин",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
    "at": "2026-12-11T16:47:12+05:00"
+  },
+  {
+   "message_id": 5242,
+   "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
+   "at": "2026-12-11T17:07:29+05:00"
   }
  ],
  "maxid": {
