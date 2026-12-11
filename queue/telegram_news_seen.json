@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/superliga-chempionlikni-qolga-kiritgan-neftchi-songgi-turda-mashaldan-yengildi/",
-  "https://qalampir.uz/uz/news/merey-omonboyeva-yangi-lavozimga-tayinlandi-147395",
-  "https://kun.uz/news/2026/12/02/rossiya-xarkivdagi-avtovokzalga-zarba-berdi-63230",
   "https://qalampir.uz/uz/news/makron-2032-yilda-yana-prezidentlikka-nomzodini-k-uyishi-mumkin-147397",
   "https://qalampir.uz/uz/news/uzbekiston-chempioni-mavsumni-maglubiyat-bilan-tugatdi-147396",
   "https://kun.uz/news/2026/12/02/telegram-yangiliklar-lentasini-ishga-tushiradi-63231",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/11/uzmetronom-asoschisi-va-bosh-muharriri-sergey-yejkov-vafot-etdi/",
   "https://daryo.uz/2026/12/11/bir-vaqtlar-pulim-bolsa-ham-uy-ololmaganman-avaz-oxun-propiska-mashaqqatlari-repertuar-masalasi-va-konsertdagi-gullar-taqdiri-haqida/",
   "https://daryo.uz/2026/12/11/ozbekiston-va-qozogiston-transchegaraviy-yerosti-suvlaridan-foydalanish-boyicha-memorandum-imzoladi/",
-  "https://daryo.uz/2026/12/11/ozbekiston-futbol-assotsiatsiyasi-fabio-kannavaro-bilan-shartnomani-osiyo-kubogi-oxirigacha-uzaytirdi-manba/"
+  "https://daryo.uz/2026/12/11/ozbekiston-futbol-assotsiatsiyasi-fabio-kannavaro-bilan-shartnomani-osiyo-kubogi-oxirigacha-uzaytirdi-manba/",
+  "https://daryo.uz/2026/12/11/humo-uzchessning-milliy-hamkori-ozbekiston-jahon-shaxmati-choqqisida/",
+  "https://daryo.uz/2026/12/11/turkiyadagi-ozbekistonliklar-ogohlantirildi-2/",
+  "https://qalampir.uz/uz/news/ogishlar-bulgan-mayram-akayeva-erining-prezidentligi-%D2%B3ak-ida-gapirdi-147918"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4870,
-   "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
-   "at": "2026-11-20T12:35:20+05:00"
-  },
   {
    "message_id": 4871,
    "title": "Вводится цифровой контроль криминогенной ситуации",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekiston yangi avtomobillar savdosida elektromobillar ulushi oshiriladi",
    "link": "https://daryo.uz/2026/12/11/ozbekiston-yangi-avtomobillar-savdosida-elektromobillar-ulushi-oshiriladi/",
    "at": "2026-12-11T14:16:20+05:00"
+  },
+  {
+   "message_id": 5238,
+   "title": "Turkiyadagi o‘zbekistonliklar ogohlantirildi",
+   "link": "https://daryo.uz/2026/12/11/turkiyadagi-ozbekistonliklar-ogohlantirildi-2/",
+   "at": "2026-12-11T15:06:30+05:00"
   }
  ],
  "maxid": {
