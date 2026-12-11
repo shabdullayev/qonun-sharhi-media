@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/superkompyuter-manchester-yunaytedning-apldan-tushib-ketish-ehtimolini-baholadi/",
-  "https://daryo.uz/2026/12/02/baxila-boyicha-xizmat-tekshiruvidan-song-boston-tumani-hokimiga-hayfsan-berildi/",
-  "https://qalampir.uz/uz/news/andizhonda-buvi-va-nabiraning-ulimiga-sabab-bulgan-%D2%B3aydovchiga-%D2%B3ukm-uk-ildi-147404",
-  "https://qalampir.uz/uz/news/162-bogchadagi-zuravonlik-ortidan-4-kishi-ishdan-%D2%B3aydaldi-147405",
   "https://daryo.uz/2026/12/02/ozbekistonda-qiymati-50-mln-dollardan-ortiq-bolgan-har-bir-investitsiya-loyihasiga-yagona-masul-biriktiriladi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
   "https://daryo.uz/2026/12/02/rossiya-droni-kiyevdagi-germaniya-elchixonasi-yaqiniga-kelib-urildi-8-kishi-halok-boldi-video/",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/suv-balosi-ekvadorda-toshk-inlar-unlab-odamlarning-boshini-yedi-147930",
   "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
   "https://daryo.uz/2026/12/11/ozbekistonda-2026-yilning-eng-yaxshi-yosh-futbolchisi-sovrini-uchun-nomzodlar-elon-qilindi-foto/",
-  "https://qalampir.uz/uz/news/erdugan-rolini-uynagan-akter-%D2%B3ibsga-olindi-147931"
+  "https://qalampir.uz/uz/news/erdugan-rolini-uynagan-akter-%D2%B3ibsga-olindi-147931",
+  "https://daryo.uz/2026/12/11/benzin-narxining-asossiz-oshirilishi-yuzasidan-ozbekneftgazga-nisbatan-ish-qozgatildi/",
+  "https://qalampir.uz/uz/news/tanik-li-zhurnalist-sergey-yezhkov-vafot-etdi-147934",
+  "https://qalampir.uz/uz/news/superliga-klublariga-440-mlrd-sum-azhratiladi-147933",
+  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4875,
-   "title": "В Каракалпакстане планируют привлечь $5 млрд инвестиций и создать 513 тыс. рабочих мест",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_karakalpakstane_planiruyut_privlech_usd_5_mlrd_investiciy_i_sozdat_513_tys_rabochih_mest",
-   "at": "2026-11-20T12:45:23+05:00"
-  },
   {
    "message_id": 4876,
    "title": "Пожарный аудит вместо проверок: ТЦ и рынки обяжут страховаться от пожаров",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
    "at": "2026-12-11T17:07:29+05:00"
+  },
+  {
+   "message_id": 5243,
+   "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
+   "at": "2026-12-11T17:27:33+05:00"
   }
  ],
  "maxid": {
