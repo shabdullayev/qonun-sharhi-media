@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/ozbekistonda-ilmiy-ishlar-samaradorligini-aholi-va-tadbirkorlar-baholashi-uchun-platforma-yaratiladi/",
-  "https://qalampir.uz/uz/news/endi-kutubkhonalarga-bosh-vazir-viloyat-va-tuman-%D2%B3okimlari-mas-ul-buladi-147380",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-sindorovga-yana-bir-bor-omad-tiladi-147379",
-  "https://daryo.uz/2026/12/02/penaltini-kim-tepishi-borasida-mbappe-bilan-kop-tortishib-qolardik-neymar/",
-  "https://daryo.uz/2026/12/02/bobur-mansurov-va-huvaydoning-vayner-bolib-ketishini-kutmagandim-munavvara-abdullayeva-saviyasiz-vaynlar-va-blogerlarga-dars-berayotgani-haqida/",
   "https://qalampir.uz/uz/news/uzbekistonda-yangi-davlat-mukofotlari-ta-sis-etiladi-147381",
   "https://daryo.uz/2026/12/02/mavritaniya-yaqinida-qayiq-agdarilib-224-nafar-migrant-halok-boldi/",
   "https://daryo.uz/2026/12/02/ozbekistonda-yangi-davlat-mukofotlari-tasis-etiladi/",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/11/xpeng-gx-tibetda-volvo-rekordini-32-metrga-yangiladi-64343",
   "https://daryo.uz/2026/12/11/shavkat-mirziyoyev-suma-chakrabartini-mehnat-shuhrati-ordeni-bilan-mukofotladi/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-suma-chakrabartini-mukofotladi-147899",
-  "https://qalampir.uz/uz/news/ukraina-rossiyaning-kime-zavodi-va-yirik-portiga-%D2%B3uzhum-k-ildi-147898"
+  "https://qalampir.uz/uz/news/ukraina-rossiyaning-kime-zavodi-va-yirik-portiga-%D2%B3uzhum-k-ildi-147898",
+  "https://kun.uz/news/2026/12/11/uzauto-motors-aj-nufuzli-xalqaro-sertifikatlarga-ega-boldi-64360",
+  "https://daryo.uz/2026/12/11/kelajak-haqidagi-eng-yaxshi-kinolar-insoniyatning-ertangi-kunini-korsatib-beruvchi-10-ta-film/",
+  "https://qalampir.uz/uz/news/khususiy-bogcha-va-maktablar-uchun-yangi-imtiyezlar-zhoriy-etiladi-147901",
+  "https://qalampir.uz/uz/news/karlsen-sindorovni-chempionlik-bilan-tabrikladi-147900",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4863,
-   "title": "Как организуют тендеры для крупных проектов градостроительства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
-   "at": "2026-11-20T09:34:59+05:00"
-  },
   {
    "message_id": 4865,
    "title": "Latviya rus tilidan foydalanishni cheklashga tayyorlanmoqda",
@@ -3809,6 +3803,12 @@
    "title": "Javohir Sindorov “Buyuk xizmatlari uchun” ordeni bilan mukofotlandi",
    "link": "https://daryo.uz/2026/12/11/javohir-sindorov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi/",
    "at": "2026-12-11T08:55:19+05:00"
+  },
+  {
+   "message_id": 5235,
+   "title": "Реформируется система управления кинематографом",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom",
+   "at": "2026-12-11T12:06:25+05:00"
   }
  ],
  "maxid": {
