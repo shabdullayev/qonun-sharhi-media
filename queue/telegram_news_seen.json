@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/03/global-isish-ilk-bor-oylik-hisobda-2-darajadan-oshdi-63265",
-  "https://daryo.uz/2026/12/03/putin-pashinyan-bilan-yuzma-yuz-gaplashib-oldi/",
   "https://qalampir.uz/uz/news/sobik-birinchi-khonimga-chik-arilgan-%D2%B3ukm-uz-kuchida-k-oldi-147412",
   "https://kun.uz/news/2026/12/03/ozbekistonda-bugun-kechga-borib-qor-yogishi-mumkin-63278",
   "https://daryo.uz/2026/12/03/mashhur-xonandaning-qizi-ekanini-yashirgan-taxallusini-otasi-tanlab-bergan-taniqli-aktyorning-kelini-bolgan-afruza-30-yoshda/",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/11/chiqindixonadan-xonadonlargacha-odamlar-hayotiga-xavf-solayotgan-eski-kotyollar-64412",
   "https://kun.uz/news/2026/12/11/kiev-markazida-harbiylar-otirgan-mashina-portlatildi-64407",
   "https://kun.uz/news/2026/12/11/shavkat-mirziyoev-mayamidagi-g20-sammitida-ishtirok-etadi-64410",
-  "https://daryo.uz/2026/12/11/shavkat-mirziyoyev-12-15-dekabr-kunlari-g20-sammitida-ishtirok-etish-uchun-aqshda-boladi/"
+  "https://daryo.uz/2026/12/11/shavkat-mirziyoyev-12-15-dekabr-kunlari-g20-sammitida-ishtirok-etish-uchun-aqshda-boladi/",
+  "https://kun.uz/news/2026/12/11/raqobat-qomitasi-suniy-taqchillik-yaratish-orqali-benzin-narxini-oshirish-alomatlari-yuzasidan-ish-qozgadi-64418",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4878,
-   "title": "Стартовала подготовка к проведению международного конкурса стартапов с призовым фондом $5 млн",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/startovala_podgotovka_k_provedeniyu_mejdunarodnogo_konkursa_startapov_s_prizovym_fondom_usd_5_mln",
-   "at": "2026-11-20T12:55:20+05:00"
-  },
   {
    "message_id": 4879,
    "title": "Вводится единый платежный свитч для обработки межбанковских платежей",
@@ -3809,6 +3803,12 @@
    "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
    "at": "2026-12-11T17:57:19+05:00"
+  },
+  {
+   "message_id": 5246,
+   "title": "Упрощаются процессы регистрации иностранных граждан",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
+   "at": "2026-12-11T19:27:37+05:00"
   }
  ],
  "maxid": {
