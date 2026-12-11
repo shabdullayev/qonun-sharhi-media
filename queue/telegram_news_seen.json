@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/vil-yarreal-ning-uzbekistonlik-%D2%B3imoyachi-uchun-500-ming-yevrolik-taklifi-rad-etildi-147385",
-  "https://qalampir.uz/uz/news/uzbekistonda-biznesni-ruykhatga-olishning-asosiy-bosk-ichi-yakunlandi-147384",
-  "https://daryo.uz/2026/12/02/xvj-ozbekistonni-davlat-xizmatchilari-daromadlarini-deklaratsiyalashga-yana-bir-bor-chaqirdi/",
-  "https://qalampir.uz/uz/news/khorizhliklarning-uzbekistonda-bulish-k-oidalari-uzgaradi-147386",
-  "https://qalampir.uz/uz/news/kartaga-pul-utkazishda-bank-komissiyasi-bekor-k-ilinishi-mumkin-147387",
   "https://daryo.uz/2026/12/02/ozarbayjonda-darvozabon-0-18-hisobidagi-maglubiyatdan-song-faoliyatini-yakunladi/",
   "https://qalampir.uz/uz/news/k-oratepa-suv-omboridan-nasoslarsiz-suv-yetkazib-berilishi-mumkin-147388",
   "https://daryo.uz/2026/12/02/ozbekistonda-dollar-kursi-oshdi-4/",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/11/ozgidromet-dam-olish-kunlari-qanday-ob-havo-kutilayotganini-malum-qildi-3/",
   "https://qalampir.uz/uz/news/%D2%B3afta-okhirida-k-or-eshik-k-ok-adi-147904",
   "https://qalampir.uz/uz/news/yaponiya-rossiya-bik-inida-gipertovushli-raketa-mazhmualarini-zhoylashtirdi-147905",
-  "https://qalampir.uz/uz/news/uta-ab-e-keldiyerovadan-revansh-olish-uchun-tozhikistonga-kelmaydi-147906"
+  "https://qalampir.uz/uz/news/uta-ab-e-keldiyerovadan-revansh-olish-uchun-tozhikistonga-kelmaydi-147906",
+  "https://daryo.uz/2026/12/11/meta-kompaniyasi-asoschisi-mark-sukerberg-tortinchi-marta-ota-boladi/",
+  "https://daryo.uz/2026/12/11/shimoliy-koreya-ikki-davlatni-yadroviy-zarbalar-uchun-nishon-deb-belgiladi/",
+  "https://qalampir.uz/uz/news/%D2%B3amma-boshpanaga-ak-shning-kiyevdagi-elchikhonasi-zudlik-bilan-masofaviy-ish-rezhimiga-utdi-147908",
+  "https://qalampir.uz/uz/news/%D2%B3indistonda-nipa%D2%B3-virusi-avzh-oldi-yuzlab-odamlar-karantinda-147907",
+  "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4865,
-   "title": "Latviya rus tilidan foydalanishni cheklashga tayyorlanmoqda",
-   "link": "https://kun.uz/news/2026/11/20/latviya-rus-tilidan-foydalanishni-cheklashga-tayyorlanmoqda-61500",
-   "at": "2026-11-20T10:14:43+05:00"
-  },
   {
    "message_id": 4866,
    "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
@@ -3809,6 +3803,12 @@
    "title": "Реформируется система управления кинематографом",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom",
    "at": "2026-12-11T12:06:25+05:00"
+  },
+  {
+   "message_id": 5236,
+   "title": "Bir bola uchun qancha aliment to‘lanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi",
+   "at": "2026-12-11T12:46:22+05:00"
   }
  ],
  "maxid": {
