@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/02/xitoy-qiruvchisining-ikkinchi-uchuvchisi-dronlar-harakatini-muvofiqlashtirishi-mumkin-63165",
-  "https://daryo.uz/2026/12/02/timur-alixonov-rafiqasi-farida-marimova-bilan-ajrashayotgani-haqidagi-mish-mishlarga-munosabat-bildirdi/",
-  "https://daryo.uz/2026/12/02/uefa-barselonani-jarimaga-tortdi-3/",
-  "https://qalampir.uz/uz/news/byd-bilan-tuk-nashgan-avtobus-yul-chetidagi-uyga-borib-urildi-video-147362",
   "https://qalampir.uz/uz/news/senatda-loyi%D2%B3adan-ortik-cha-k-avat-k-urish-masalasi-kutarildi-147363",
   "https://qalampir.uz/uz/news/neymar-pszhdan-ketishiga-sabab-bulgan-omillarni-ochik-ladi-147361",
   "https://qalampir.uz/uz/news/uefa-barselona-ni-zharimaga-tortdi-2-147364",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/11/sen-buni-uddalading-shavkat-mirziyoyev-javohir-sindorovni-tabriklab-mukofotladi/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-sindorovni-zha%D2%B3on-chempionligi-bilan-tabrikladi-147880",
   "https://kun.uz/news/2026/12/11/isroilda-netanyahu-davri-yakunlandi-64300",
-  "https://qalampir.uz/uz/news/prezident-sindorovni-buyuk-khizmatlari-uchun-ordeni-bilan-mukofotladi-147881"
+  "https://qalampir.uz/uz/news/prezident-sindorovni-buyuk-khizmatlari-uchun-ordeni-bilan-mukofotladi-147881",
+  "https://kun.uz/news/2026/12/11/ozbekistonda-mahkumlar-bilan-uchrashuv-va-suhbatlar-uchun-yangi-tariflar-belgilandi-64296",
+  "https://kun.uz/news/2026/12/11/rossiya-ukrainaning-tortta-yirik-shahriga-zarba-berdi-64298",
+  "https://daryo.uz/2026/12/11/javohir-sindorov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi/",
+  "https://qalampir.uz/uz/news/isroil-madrimov-nokaut-evaziga-galaba-k-ozondi-147882"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4855,
-   "title": "Tibbiyotda 560 mlrd so‘mlik qonunbuzilish holatlarining oldi olindi",
-   "link": "https://kun.uz/news/2026/11/19/tibbiyotda-560-mlrd-somlik-qonunbuzilish-holatlarining-oldi-olindi-61314",
-   "at": "2026-11-19T10:49:50+05:00"
-  },
   {
    "message_id": 4863,
    "title": "Как организуют тендеры для крупных проектов градостроительства",
@@ -3809,6 +3803,12 @@
    "title": "“Sen buni uddalading” — Shavkat Mirziyoyev Javohir Sindorovni tabriklab, mukofotladi",
    "link": "https://daryo.uz/2026/12/11/sen-buni-uddalading-shavkat-mirziyoyev-javohir-sindorovni-tabriklab-mukofotladi/",
    "at": "2026-12-11T08:35:16+05:00"
+  },
+  {
+   "message_id": 5234,
+   "title": "Javohir Sindorov “Buyuk xizmatlari uchun” ordeni bilan mukofotlandi",
+   "link": "https://daryo.uz/2026/12/11/javohir-sindorov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi/",
+   "at": "2026-12-11T08:55:19+05:00"
   }
  ],
  "maxid": {
