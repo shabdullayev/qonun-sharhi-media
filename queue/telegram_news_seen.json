@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/02/rossiya-dizelini-olib-kelgan-tanker-aqsh-sohillari-yaqinida-uch-haftadan-ortiq-kutib-yonalishini-ozgartirdi/",
   "https://kun.uz/news/2026/12/02/andijonda-buvi-va-nabira-olimiga-sababchi-bolgan-haydovchi-8-yilga-qamaldi-63226",
   "https://kun.uz/news/2026/12/02/banklarga-oz-mijozining-kartasini-toldirish-uchun-komissiya-olish-taqiqlanishi-mumkin-63205",
   "https://daryo.uz/2026/12/02/telegramda-yangiliklar-lentasi-paydo-boladi/",
@@ -1999,7 +1998,8 @@
   "https://qalampir.uz/uz/news/kkhdr-ak-sh-va-zhanubiy-koreyaga-yadroviy-zarba-bilan-ta%D2%B3did-k-ildi-147916",
   "https://qalampir.uz/uz/news/cokhta-audiokhabar-62-kishining-umriga-zomin-buldi-147915",
   "https://daryo.uz/2026/12/11/yovvoyi-tabiatning-eng-kulgili-suratlari-fototanlovi-goliblari-elon-qilindi/",
-  "https://qalampir.uz/uz/news/tramp-isroilning-yangi-bosh-vazirini-me%D2%B3monga-chak-irdi-147917"
+  "https://qalampir.uz/uz/news/tramp-isroilning-yangi-bosh-vazirini-me%D2%B3monga-chak-irdi-147917",
+  "https://daryo.uz/2026/12/11/ozbekiston-yangi-avtomobillar-savdosida-elektromobillar-ulushi-oshiriladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4866,
-   "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
-   "at": "2026-11-20T10:24:56+05:00"
-  },
   {
    "message_id": 4870,
    "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
@@ -3809,6 +3803,12 @@
    "title": "Bir bola uchun qancha aliment to‘lanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi",
    "at": "2026-12-11T12:46:22+05:00"
+  },
+  {
+   "message_id": 5237,
+   "title": "O‘zbekiston yangi avtomobillar savdosida elektromobillar ulushi oshiriladi",
+   "link": "https://daryo.uz/2026/12/11/ozbekiston-yangi-avtomobillar-savdosida-elektromobillar-ulushi-oshiriladi/",
+   "at": "2026-12-11T14:16:20+05:00"
   }
  ],
  "maxid": {
