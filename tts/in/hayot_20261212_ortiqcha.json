@@ -1,0 +1,24 @@
+{
+ "segments": [
+  {
+   "text": "Ish vaqti tugagach ham ishlashga majburlashyaptimi? Buning qonuniy chegarasi bormi?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Mehnat kodeksining bir yuz sakson to‘qqizinchi moddasiga ko‘ra, ortiqcha ishga yozma roziligingiz kerak. Favqulodda holat bundan mustasno.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Necha soatgacha ishlash mumkin?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Ikki kun ichida to‘rt soatdan oshmasin. Birinchi ikki soat uchun kamida bir yarim baravar haq to‘lanadi.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ishdagi do‘stlaringizga yuboring. Qonun sharhi.",
+   "voice": "qiz"
+  }
+ ]
+}

@@ -1041,4 +1041,115 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #qoshni #zarar #fuqarolikkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261212_ortiqcha",
+        "date": "2026-12-12", "slot": "0800",
+        "palette": "sky",
+        "hook": "Ish vaqtidan keyin ham\nishlatishyaptimi?",
+        "topic": "ORTIQCHA ISH",
+        "law": "Mehnat kodeksi, 189, 190 va 262-moddalar",
+        "law_short": "Mehnat kodeksi 189, 190, 262-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ish vaqti tugagach ham ishlashga majburlashyaptimi? Buning qonuniy chegarasi bormi?",
+             "sub": "Ish vaqti tugagach ham ishlashga majburlashyaptimi? Buning qonuniy chegarasi bormi?"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining bir yuz sakson to‘qqizinchi moddasiga ko‘ra, ortiqcha ishga yozma roziligingiz kerak. Favqulodda holat bundan mustasno.",
+             "sub": "Mehnat kodeksi 189-modda: ish vaqtidan tashqari ishga jalb qilish odatda xodimning yozma roziligi bilan amalga oshiriladi.",
+             "card": {"pill": "Mehnat kodeksi · 189-modda", "steps": ["Yozma rozilik kerak", "Favqulodda holatdan tashqari", "Rozi bo‘lmasangiz — rad eting"]}},
+            {"who": "qiz",
+             "tts": "Necha soatgacha ishlash mumkin?",
+             "sub": "Necha soatgacha ishlash mumkin?"},
+            {"who": "yigit",
+             "tts": "Ikki kun ichida to‘rt soatdan oshmasin. Birinchi ikki soat uchun kamida bir yarim baravar haq to‘lanadi.",
+             "sub": "Ikki kun ichida to‘rt soatdan oshmasligi kerak. Birinchi ikki soat — kamida 1,5 baravar, keyingisi — kamida 2 baravar haq.",
+             "card": {"pill": "Mehnat kodeksi · 190-modda", "big": "4 soat", "note": "ikki kun ichida ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ishdagi do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va ishdagi do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Ish vaqti tugagach ham ishlatishyaptimi? ⏰\n\n"
+            "Yozma roziliksiz ortiqcha ish odatda ruxsat etilmaydi (favqulodda holatlar bundan mustasno).\n"
+            "✅ Ikki kun ichida ko‘pi bilan 4 soat ortiqcha ish.\n"
+            "✅ Birinchi ikki soat uchun kamida 1,5 baravar, undan keyin kamida 2 baravar haq.\n\n"
+            "📚 Manba: Mehnat kodeksi, 189, 190, 262-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizning ishingizda ham shunday bo‘ladimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ortiqchaish #ishhaqi"
+        ),
+    },
+    {
+        "key": "hayot_20261212_nikoh",
+        "date": "2026-12-12", "slot": "1300",
+        "palette": "peach",
+        "hook": "Faqat imom nikohi\nbilan yashaysizmi?",
+        "topic": "NIKOH",
+        "law": "Oila kodeksi, 13 va 18-moddalar",
+        "law_short": "Oila kodeksi 13, 18-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Nikohni faqat imom o‘qitib qo‘ysa-yu, fuqarolik holati organiga bormasa, bu nikohmi?",
+             "sub": "Nikohni faqat imom o‘qitib qo‘ysa-yu, fuqarolik holati organiga bormasa, bu nikohmi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Oila kodeksining o‘n uchinchi moddasiga ko‘ra, diniy marosim bilan tuzilgan nikohning huquqiy kuchi yo‘q.",
+             "sub": "Oila kodeksi 13-modda: diniy rasm-rusum bilan tuzilgan nikoh huquqiy ahamiyatga ega emas. Nikoh fuqarolik holati organida tuziladi.",
+             "card": {"pill": "Oila kodeksi · 13-modda", "steps": ["Diniy marosim — yetarli emas", "Nikoh — fuqarolik holati organida", "Huquq — ro‘yxatdan o‘tgach"]}},
+            {"who": "qiz",
+             "tts": "Demak, er-xotinlik huquqi qachondan boshlanadi?",
+             "sub": "Demak, er-xotinlik huquqi qachondan boshlanadi?"},
+            {"who": "yigit",
+             "tts": "O‘n sakkizinchi moddaga ko‘ra, er-xotinlik ro‘yxatga olingan paytdan boshlanadi. Nikohni davlat ro‘yxatidan o‘tkazing.",
+             "sub": "Oila kodeksi 18-modda: nikohni tuzganlar ro‘yxatga olingan paytdan boshlab er-xotin hisoblanadi. Nikohni davlat ro‘yxatidan o‘tkazing.",
+             "card": {"pill": "Oila kodeksi · 18-modda", "big": "Ro‘yxatdan keyin", "note": "er-xotinlik huquqi shu paytdan boshlanadi"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yoshlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yoshlarga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Faqat imom nikohi bilan yashaysizmi? 💍\n\n"
+            "Diniy rasm-rusum bilan tuzilgan nikohning huquqiy ahamiyati yo‘q.\n"
+            "✅ Nikoh fuqarolik holati dalolatnomalarini qayd etish organida tuziladi.\n"
+            "✅ Er-xotinlik huquq va majburiyatlari ro‘yxatga olingan paytdan boshlanadi.\n\n"
+            "📚 Manba: Oila kodeksi, 13 va 18-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Do‘stlaringizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #nikoh #farzand"
+        ),
+    },
+    {
+        "key": "hayot_20261212_akkaunt",
+        "date": "2026-12-12", "slot": "2100",
+        "palette": "mint",
+        "hook": "Birovning akkauntiga\nruxsatsiz kirdingizmi?",
+        "topic": "AKKAUNT",
+        "law": "Jinoyat kodeksi, 278² -modda",
+        "law_short": "Jinoyat kodeksi 278²-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Do‘stingizning pochtasi yoki telegram akkauntiga parolini bilib kirsangiz, bu jinoyatmi?",
+             "sub": "Do‘stingizning pochtasi yoki telegram akkauntiga parolini bilib kirsangiz, bu jinoyatmi?"},
+            {"who": "yigit",
+             "tts": "Ha. Kompyuter axborotidan ruxsatsiz foydalanish, agar ma’lumot nusxalansa yoki yo‘q qilinsa, jinoyat hisoblanadi.",
+             "sub": "Jinoyat kodeksi 278²-modda: ruxsatsiz foydalanish, agar ma’lumot nusxalansa, o‘zgartirilsa yoki yo‘q qilinsa — jinoyat.",
+             "card": {"pill": "Jinoyat kodeksi · 278²-modda", "steps": ["Ruxsatsiz foydalanish — jinoyat", "Nusxalash, o‘zgartirish, yo‘q qilish", "Guruh yoki takror — jazo og‘irlashadi"]}},
+            {"who": "qiz",
+             "tts": "Jazo qanday bo‘ladi?",
+             "sub": "Jazo qanday bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Jazo bazaviy hisoblash miqdorining yuz baravarigacha jarima, yoki bir yilgacha axloq tuzatish ishlari.",
+             "sub": "Asosiy jazo: BHM ning 100 baravarigacha jarima, 3 yilgacha huquqdan mahrum qilish yoki 1 yilgacha axloq tuzatish ishlari. Parolni almashtiring.",
+             "card": {"pill": "Asosiy jazo", "big": "100 BHM", "note": "gacha jarima — yoki boshqa jazo turlari"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!", "end": True},
+        ],
+        "caption": (
+            "Do‘stingizning akkauntiga parolini bilib kirsangiz-chi? 🔐\n\n"
+            "Kompyuter axborotidan qonunga xilof ravishda, ruxsatsiz foydalanish jinoyat hisoblanadi.\n"
+            "✅ Ma’lumot nusxalansa, o‘zgartirilsa yoki yo‘q qilinsa — jinoyat.\n"
+            "✅ Guruh bo‘lib yoki takror sodir etilsa, jazo og‘irlashadi. Parolingizni almashtiring.\n\n"
+            "📚 Manba: Jinoyat kodeksi, 278²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Shunday holat yuz bergan bo‘lsa, izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #kiberxavfsizlik"
+        ),
+    },
 ]
