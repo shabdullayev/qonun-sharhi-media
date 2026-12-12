@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/toshkentda-instagram-orqali-tanishgan-ayolni-qariyb-164-mln-somga-aldaganlikda-gumonlangan-shaxs-ushlandi/",
-  "https://qalampir.uz/uz/news/25-yashar-yigit-instagram-da-tanishgan-ayelni-163-mln-sumga-ukhlatdi-147470",
   "https://daryo.uz/2026/12/03/qozogistonda-8-sinf-oquvchisi-talim-platformalariga-kiberhujum-uyushtirishda-gumonlanib-ushlandi/",
   "https://kun.uz/news/2026/12/03/gukesh-va-sindarov-sakkizinchi-partiyada-durang-oynadi-63403",
   "https://daryo.uz/2026/12/03/ozbekiston-banklari-aktivlari-1-kvadrillion-somdan-oshdi-foyda-va-muammoli-kreditlar-ozgarishi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/putin-urushni-makhsus-strategiya-asosida-davom-ettirmok-chi-bloomberg-148002",
   "https://daryo.uz/2026/12/12/ozbekistonda-dollar-kursi-ketma-ket-sakkizinchi-kun-kotarildi/",
   "https://qalampir.uz/uz/news/%D2%B3usanovning-belarusdagi-me%D2%B3nati-gvardiolaning-e-tiborini-tortdi-148004",
-  "https://qalampir.uz/uz/news/nodavlat-uk-uv-markazlariga-yangi-imtiyezlar-beriladi-148003"
+  "https://qalampir.uz/uz/news/nodavlat-uk-uv-markazlariga-yangi-imtiyezlar-beriladi-148003",
+  "https://daryo.uz/2026/12/12/napoleon-bonapartning-mashhur-qilichi-auksionga-qoyildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4888,
-   "title": "Yo‘l harakati qoidalarini buzganlik uchun jarima yuzasidan shikoyat berish",
-   "link": "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
-   "at": "2026-11-20T14:05:30+05:00"
-  },
   {
    "message_id": 4889,
    "title": "Aliment sabab chet elga chiqish taqiqini olib tashlashning 5 yo‘li",
@@ -3809,6 +3803,12 @@
    "title": "“Qurilishlar paytida ko‘zlari qayoqda edi?” - Newport’da yashovchilar Inspeksiyadan norozi",
    "link": "https://kun.uz/news/2026/12/12/qurilishlar-paytida-kozlari-qayoqda-edi-newportda-yashovchilar-inspektsiyadan-norozi-64123",
    "at": "2026-12-12T15:01:17+05:00"
+  },
+  {
+   "message_id": 5259,
+   "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv",
+   "at": "2026-12-12T18:52:20+05:00"
   }
  ],
  "maxid": {
