@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/sindorov-dunening-birinchi-rak-amli-shakhmatchisi-kabi-uynayapti-anish-giri-147445",
-  "https://qalampir.uz/uz/news/970-mingdan-ortik-oilaga-bir-martalik-moddiy-yerdam-beriladi-147446",
-  "https://qalampir.uz/uz/news/bomba-ta%D2%B3didi-bakuga-ketayetgan-samolet-favk-ulodda-k-undi-147447",
-  "https://qalampir.uz/uz/news/surkhondareda-noyeb-%D2%B3ayvonlarni-ovlaganlar-k-amaldi-video-147448",
-  "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
-  "https://daryo.uz/2026/12/03/bitkoin-narxi-songgi-ikki-yildagi-eng-past-darajaga-tushdi/",
   "https://daryo.uz/2026/12/03/toshkentda-leapmotor-bilan-toqnashgan-damas-haydovchisi-va-yolovchisi-vafot-etdi/",
   "https://daryo.uz/2026/12/03/1-million-som-pensiya-va-bozordagi-tarozi-nurgul-opa-qanday-kun-koryapti/",
   "https://daryo.uz/2026/12/03/yangi-nasos-stansiyasi-okmkni-sanoat-suvi-bilan-barqaror-taminlaydi/",
@@ -1999,7 +1993,13 @@
   "https://qalampir.uz/uz/news/kiyevda-avtomobil-portlatilishi-ok-ibatida-ukrainalik-%D2%B3arbiy-k-umondon-%D2%B3alok-buldi-147968",
   "https://kun.uz/news/2026/12/12/toshkentda-yaqin-uch-kun-havo-ifloslanishi-kuchayishi-mumkin-64511",
   "https://daryo.uz/2026/12/12/tramp-saudiya-arabistoni-bilan-atom-energetikasi-boyicha-kelishuvni-kechiktirishi-mumkin-wsj/",
-  "https://qalampir.uz/uz/news/fifa-2026-yilgi-the-best-tak-dirlash-marosimini-bekor-k-ildi-147969"
+  "https://qalampir.uz/uz/news/fifa-2026-yilgi-the-best-tak-dirlash-marosimini-bekor-k-ildi-147969",
+  "https://kun.uz/news/2026/12/12/hayotsiz-sayyoralarda-ham-hayot-izlari-paydo-bolishi-mumkin-64507",
+  "https://daryo.uz/2026/12/12/toshkentda-yaqin-uch-kun-davomida-havoning-ifloslanish-darajasi-ortishi-mumkin/",
+  "https://daryo.uz/2026/12/12/u-na-kema-na-samolyot-edi-kaspiyda-mudrayotgan-sovet-maxluqi-haqida-nimalar-malum/",
+  "https://daryo.uz/2026/12/12/ozbekistonlik-hakamlar-ispaniya-va-italiya-ortasidagi-u-17-jahon-chempionati-finalida-ishlaydi/",
+  "https://qalampir.uz/uz/news/ak-shda-257-ming-bolaning-ota-onasi-%D2%B3ibsga-tushdi-147970",
+  "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4883,
-   "title": "Утвержден обновленный узбекский алфавит",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_obnovlennyy_uzbekskiy_alfavit",
-   "at": "2026-11-20T13:45:28+05:00"
-  },
   {
    "message_id": 4884,
    "title": "Как будет проходить государственная регистрация медработников",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda tungi shovqin uchun jarimalar keskin oshirildi",
    "link": "https://kun.uz/news/2026/12/12/ozbekistonda-tungi-shovqin-uchun-jarimalar-keskin-oshirildi-64471",
    "at": "2026-12-12T08:50:08+05:00"
+  },
+  {
+   "message_id": 5253,
+   "title": "O‘tgan yilgi foydalanilmagan ta’tildan foydalanish mumkinmi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+   "at": "2026-12-12T11:20:49+05:00"
   }
  ],
  "maxid": {
