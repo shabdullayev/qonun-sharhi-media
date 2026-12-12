@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-12T13:00:02+05:00",
+ "last_sent": "2026-12-12T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1590,10 +1590,13 @@
    "due": "2026-12-12T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3e4d682c59ddd5f98fb0cbcd3295e0fbad59c71c/videos/2026-12-12/2100_hayot_20261212_akkaunt_tg.mp4",
    "caption": "Do‘stingizning akkauntiga parolini bilib kirsangiz-chi? 🔐\n\nKompyuter axborotidan qonunga xilof ravishda, ruxsatsiz foydalanish jinoyat hisoblanadi.\n✅ Ma’lumot nusxalansa, o‘zgartirilsa yoki yo‘q qilinsa — jinoyat.\n✅ Guruh bo‘lib yoki takror sodir etilsa, jazo og‘irlashadi. Parolingizni almashtiring.\n\n📚 Manba: Jinoyat kodeksi, 278²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nShunday holat yuz bergan bo‘lsa, izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #kiberxavfsizlik",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-12T21:00:02+05:00",
+   "message_id": 5261,
+   "signed": true
   }
  ]
 }
