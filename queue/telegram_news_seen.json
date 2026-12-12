@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/superliga-sovrindorlari-anik-buldi-147459",
-  "https://daryo.uz/2026/12/03/bojxona-tojikistonga-dori-olib-ketayotgan-yuk-mashinalari-ozbekistonda-nega-ushlab-turilganini-izohladi/",
-  "https://daryo.uz/2026/12/03/gta-vi-bond-va-vampirlar-time-jurnali-2026-yilning-10-ta-eng-yaxshi-videooyinini-elon-qildi-foto/",
-  "https://qalampir.uz/uz/news/uzbekistonda-sun-iy-intellektni-1-sinfdan-urgatish-boshlanadi-147461",
   "https://qalampir.uz/uz/news/uchuvchi-kursantlar-uchun-15-yillik-%D2%B3arbiy-khizmat-zhoriy-etilishi-mumkin-147460",
   "https://kun.uz/news/2026/12/03/superligada-mavsum-yakunlandi-osiyo-kuboklari-yollanmalari-va-otish-oyinlari-taqvimi-63378",
   "https://daryo.uz/2026/12/03/ozbekistonda-oquv-markazlariga-yer-va-binolar-30-foiz-arzon-narxda-auksionga-chiqariladi/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/12/live-netanyahuning-hokimiyatdan-ayrilishi-va-putinning-strategik-ustunlik-iddaosi-geosiyosat-64522",
   "https://qalampir.uz/uz/news/fifa-tramp-ma-muriyatining-surovi-bilan-amaldorni-ishdan-bushatdi-oav-147983",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
-  "https://daryo.uz/2026/12/12/tez-tez-bosh-ogrishi-nimadan-darak-beradi-etiborsiz-qoldirmaslik-kerak-bolgan-9-simptom/"
+  "https://daryo.uz/2026/12/12/tez-tez-bosh-ogrishi-nimadan-darak-beradi-etiborsiz-qoldirmaslik-kerak-bolgan-9-simptom/",
+  "https://kun.uz/news/2026/12/12/qurilishlar-paytida-kozlari-qayoqda-edi-newportda-yashovchilar-inspektsiyadan-norozi-64123",
+  "https://daryo.uz/2026/12/12/yangi-sergelida-5-5-kilometrlik-tezkor-avtobus-yolagi-tashkil-etilishi-rejalashtirilmoqda/",
+  "https://qalampir.uz/uz/news/uzbekiston-va-keniya-urtasida-aviak-atnovlar-yulga-k-uyilishi-mumkin-147986",
+  "https://qalampir.uz/uz/news/samsung-ning-81-ming-dollarlik-oltin-smartfoni-yasaldi-147985"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4887,
-   "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
-   "at": "2026-11-20T13:55:35+05:00"
-  },
   {
    "message_id": 4888,
    "title": "Yo‘l harakati qoidalarini buzganlik uchun jarima yuzasidan shikoyat berish",
@@ -3809,6 +3803,12 @@
    "title": "Учреждены новые государственные награды",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
    "at": "2026-12-12T14:31:15+05:00"
+  },
+  {
+   "message_id": 5258,
+   "title": "“Qurilishlar paytida ko‘zlari qayoqda edi?” - Newport’da yashovchilar Inspeksiyadan norozi",
+   "link": "https://kun.uz/news/2026/12/12/qurilishlar-paytida-kozlari-qayoqda-edi-newportda-yashovchilar-inspektsiyadan-norozi-64123",
+   "at": "2026-12-12T15:01:17+05:00"
   }
  ],
  "maxid": {
