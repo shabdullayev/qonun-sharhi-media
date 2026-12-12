@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/toshkentda-leapmotor-bilan-toqnashgan-damas-haydovchisi-va-yolovchisi-vafot-etdi/",
-  "https://daryo.uz/2026/12/03/1-million-som-pensiya-va-bozordagi-tarozi-nurgul-opa-qanday-kun-koryapti/",
   "https://daryo.uz/2026/12/03/yangi-nasos-stansiyasi-okmkni-sanoat-suvi-bilan-barqaror-taminlaydi/",
   "https://qalampir.uz/uz/news/braziliya-terma-zhamoasining-sobik-futbolchisi-avto%D2%B3alokatda-vafot-etdi-147449",
   "https://daryo.uz/2026/12/03/sahnalashtirilgan-toy-chinakam-rashk-va-yurakni-hapqirtiruvchi-tuygular-soxta-nikoh-haqidagi-5-ta-dorama-treyler/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/12/u-na-kema-na-samolyot-edi-kaspiyda-mudrayotgan-sovet-maxluqi-haqida-nimalar-malum/",
   "https://daryo.uz/2026/12/12/ozbekistonlik-hakamlar-ispaniya-va-italiya-ortasidagi-u-17-jahon-chempionati-finalida-ishlaydi/",
   "https://qalampir.uz/uz/news/ak-shda-257-ming-bolaning-ota-onasi-%D2%B3ibsga-tushdi-147970",
-  "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi"
+  "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+  "https://kun.uz/news/2026/12/12/nasa-quyosh-shamolini-40-kun-davomida-uch-olchamda-kuzatdi-64509",
+  "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4884,
-   "title": "Как будет проходить государственная регистрация медработников",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_budet_prohodit_gosudarstvennaya_registraciya_medrabotnikov",
-   "at": "2026-11-20T13:45:30+05:00"
-  },
   {
    "message_id": 4885,
    "title": "Предпринимателям в процессе банкротства откроют специальные счета",
@@ -3809,6 +3803,12 @@
    "title": "O‘tgan yilgi foydalanilmagan ta’tildan foydalanish mumkinmi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
    "at": "2026-12-12T11:20:49+05:00"
+  },
+  {
+   "message_id": 5254,
+   "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
+   "at": "2026-12-12T11:30:48+05:00"
   }
  ],
  "maxid": {
