@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/sindorov-tojni-tortib-oladimi-siyosatga-qorishib-ketgan-150-yillik-tarix-va-qosimjonovdan-ilhomlangan-avlod/",
-  "https://daryo.uz/2026/12/03/ozbekistonda-dollar-kursi-yana-kotarildi-10/",
-  "https://qalampir.uz/uz/news/dollar-kursi-yana-kutarildi-59-147455",
   "https://qalampir.uz/uz/news/k-ashk-adareda-ota-uz-k-izini-shafk-at-sizlarcha-kaltakladi-147456",
   "https://kun.uz/news/2026/12/03/jismoniy-va-yuridik-shaxslarning-tadbirlarida-qoriqlash-xizmati-korsatiladi-63375",
   "https://daryo.uz/2026/12/03/makron-va-bernemning-soxta-suhbati-tarqalgach-kreml-ularni-yadroviy-urushga-tayyorlanishda-aybladi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/darsga-kechikkani-uchun-utirib-turishga-mazhburlangan-uk-uvchi-vafot-etdi-147978",
   "https://daryo.uz/2026/12/12/namanganda-fuqaroni-qamatish-bilan-qorqitib-pul-talab-qilgan-profilaktika-inspektori-3-2-yilga-qamaldi/",
   "https://qalampir.uz/uz/news/biz-uchun-%D2%B3ak-orat-eron-ak-shning-moddiy-yerdamini-rad-etdi-147979",
-  "https://qalampir.uz/uz/news/2026-yilda-35-zhurnalist-ishi-sababli-%D2%B3alok-buldi-147980"
+  "https://qalampir.uz/uz/news/2026-yilda-35-zhurnalist-ishi-sababli-%D2%B3alok-buldi-147980",
+  "https://qalampir.uz/uz/news/pekin-va-london-26-yillik-pauzadan-sung-%D2%B3arbiy-%D2%B3amkorlikni-kengaytiradi-147982",
+  "https://qalampir.uz/uz/news/dam-olish-kuni-k-anday-ob-%D2%B3avo-bulishi-aytildi-147981",
+  "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4885,
-   "title": "Предпринимателям в процессе банкротства откроют специальные счета",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/predprinimatelyam_v_processe_bankrotstva_otkroyut_specialnye_scheta",
-   "at": "2026-11-20T13:55:29+05:00"
-  },
   {
    "message_id": 4886,
    "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
    "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
    "at": "2026-12-12T11:30:48+05:00"
+  },
+  {
+   "message_id": 5256,
+   "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
+   "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
+   "at": "2026-12-12T13:41:07+05:00"
   }
  ],
  "maxid": {
