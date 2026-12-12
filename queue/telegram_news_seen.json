@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/ozbekiston-superligasida-mavsum-yakunlandi-neftchi-chempion-paxtakor-va-navbahor-sovrindorlar-qatorida/",
-  "https://daryo.uz/2026/12/03/toshkentda-47-nafar-xorijlik-tashkil-etgan-noqonuniy-koll-markaz-faoliyati-fosh-etildi/",
   "https://daryo.uz/2026/12/03/turon-nomini-olayotgan-sidaryo-yangi-davlat-mukofotlari-va-kutubxonalar-islohoti-senatorlar-prezident-taklifini-olqishladi/",
   "https://qalampir.uz/uz/news/superliga-sovrindorlari-anik-buldi-147459",
   "https://daryo.uz/2026/12/03/bojxona-tojikistonga-dori-olib-ketayotgan-yuk-mashinalari-ozbekistonda-nega-ushlab-turilganini-izohladi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/12/rossiya-tojikistonda-glonass-navigatsiya-tizimi-stansiyasini-joylashtiradi/",
   "https://daryo.uz/2026/12/12/sulaymon-ferit-emir-turk-aktyorlarining-eng-mashhur-rollari/",
   "https://daryo.uz/2026/12/12/serbiyadagi-mudofaa-zavodida-portlashlar-yuz-berdi-700-ga-yaqin-odam-jarohatlandi-video/",
-  "https://kun.uz/news/2026/12/12/live-netanyahuning-hokimiyatdan-ayrilishi-va-putinning-strategik-ustunlik-iddaosi-geosiyosat-64522"
+  "https://kun.uz/news/2026/12/12/live-netanyahuning-hokimiyatdan-ayrilishi-va-putinning-strategik-ustunlik-iddaosi-geosiyosat-64522",
+  "https://qalampir.uz/uz/news/fifa-tramp-ma-muriyatining-surovi-bilan-amaldorni-ishdan-bushatdi-oav-147983",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4886,
-   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
-   "at": "2026-11-20T13:55:32+05:00"
-  },
   {
    "message_id": 4887,
    "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
@@ -3809,6 +3803,12 @@
    "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
    "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
    "at": "2026-12-12T13:41:07+05:00"
+  },
+  {
+   "message_id": 5257,
+   "title": "Учреждены новые государственные награды",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
+   "at": "2026-12-12T14:31:15+05:00"
   }
  ],
  "maxid": {
