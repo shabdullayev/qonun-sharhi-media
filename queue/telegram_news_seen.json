@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/yilning-eng-boy-ayol-sportchilari-elon-qilindi/",
-  "https://daryo.uz/2026/12/03/britaniya-ortidan-fransiya-ham-makron-va-bernemning-internetda-tarqalgan-suhbatini-soxta-deb-atadi/",
   "https://daryo.uz/2026/12/03/manchester-yunayted-450-mln-dollardan-ayrilishi-mumkin-daily-mail/",
   "https://kun.uz/news/2026/12/04/rubio-rossiyaning-tinchlikka-tayyorligiga-shubha-bildirdi-63411",
   "https://kun.uz/news/2026/12/04/xvj-ozbekiston-iqtisodiyotining-haddan-tashqari-qizib-ketishidan-ogohlantirdi-63413",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/ortik-cha-ovk-atlanishga-moyillikning-uchta-omili-ma-lum-buldi-148012",
   "https://daryo.uz/2026/12/12/dunyodagi-eng-keksa-ayol-117-yoshida-vafot-etdi-2/",
   "https://qalampir.uz/uz/news/claude-ai-besh-soatda-yangi-sayyera-nomzodini-topdi-148014",
-  "https://kun.uz/news/2026/12/12/shaffof-suv-ham-zaharli-bolishi-mumkin-ozbek-olimlari-suvdagi-qorgoshinni-aniqlash-usulini-yaratdi-64546"
+  "https://kun.uz/news/2026/12/12/shaffof-suv-ham-zaharli-bolishi-mumkin-ozbek-olimlari-suvdagi-qorgoshinni-aniqlash-usulini-yaratdi-64546",
+  "https://qalampir.uz/uz/news/ukrainadagi-portlashlar-zarari-10-mlrd-dollarga-yetdi-148015",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4890,
-   "title": "Mehnat ta’tilini boshqa vaqtga ko‘chirish: ta’tilda vaqtida kasal bo‘lsa ta’til kuyadimi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
-   "at": "2026-11-20T14:05:34+05:00"
-  },
   {
    "message_id": 4891,
    "title": "Bir oylik armiya bepul: kimlar pul to‘lamasdan armiyaga bora oladi?",
@@ -3809,6 +3803,12 @@
    "title": "Senat Toshkentda SHHT universal markazini joylashtirishni ma’qulladi",
    "link": "https://daryo.uz/2026/12/12/senat-toshkentda-shht-universal-markazini-joylashtirishni-maqulladi/",
    "at": "2026-12-12T20:12:15+05:00"
+  },
+  {
+   "message_id": 5262,
+   "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
+   "at": "2026-12-12T21:42:43+05:00"
   }
  ],
  "maxid": {
