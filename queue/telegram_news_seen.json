@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/03/toshkentliklarni-haqorat-qilgan-yigit-10-sutkaga-qamaldi/",
   "https://kun.uz/news/2026/12/03/toshkentda-4-dekabr-kuni-ommaviy-tadbir-tufayli-13-ta-kocha-vaqtincha-yopiladi-63405",
   "https://daryo.uz/2026/12/03/onlab-kongressmenlar-trampdan-uitkoffni-tinchlik-muzokaralaridan-chetlatishni-soradi/",
   "https://daryo.uz/2026/12/03/ozbekiston-savdo-sanoat-palatasi-xalqaro-savdo-palatasiga-azo-boldi/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/12/yaqin-sharqni-beqarorlashtirayotgan-husiylar-kim/",
   "https://qalampir.uz/uz/news/bel-giya-%D2%B3ukumati-iste-foga-chik-di-148010",
   "https://qalampir.uz/uz/news/sokhta-uchuvchi-kompaniyalarni-chuv-tushirib-245-marta-bepul-parvoz-k-ildi-148011",
-  "https://qalampir.uz/uz/news/bagri-k-on-ota-bosh-vazir-buldi-endi-isroilni-yakhshi-kurib-k-olishlari-mumkinmish-148009"
+  "https://qalampir.uz/uz/news/bagri-k-on-ota-bosh-vazir-buldi-endi-isroilni-yakhshi-kurib-k-olishlari-mumkinmish-148009",
+  "https://daryo.uz/2026/12/12/senat-toshkentda-shht-universal-markazini-joylashtirishni-maqulladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4889,
-   "title": "Aliment sabab chet elga chiqish taqiqini olib tashlashning 5 yo‘li",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
-   "at": "2026-11-20T14:05:32+05:00"
-  },
   {
    "message_id": 4890,
    "title": "Mehnat ta’tilini boshqa vaqtga ko‘chirish: ta’tilda vaqtida kasal bo‘lsa ta’til kuyadimi?",
@@ -3809,6 +3803,12 @@
    "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv",
    "at": "2026-12-12T18:52:20+05:00"
+  },
+  {
+   "message_id": 5260,
+   "title": "Senat Toshkentda SHHT universal markazini joylashtirishni ma’qulladi",
+   "link": "https://daryo.uz/2026/12/12/senat-toshkentda-shht-universal-markazini-joylashtirishni-maqulladi/",
+   "at": "2026-12-12T20:12:15+05:00"
   }
  ],
  "maxid": {
