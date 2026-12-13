@@ -1,0 +1,24 @@
+{
+ "segments": [
+  {
+   "text": "Homilador ekaningizni bilib, ish beruvchi sizni ishdan bo‘shatmoqchimi? Bunga haqqi bormi?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Yo‘q. Mehnat kodeksining to‘rt yuz sakkizinchi moddasiga ko‘ra, homilador ayol bilan mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishga yo‘l qo‘yilmaydi. Tashkilot tugatilishi bundan mustasno.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Shartnoma muddati tugab qolsa-chi?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Muddatli shartnomani ish beruvchi, qoida tariqasida, homiladorlik oxirigacha uzaytirishi shart. Buning uchun yozma ariza va tibbiy ma’lumotnoma bering.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va bo‘lajak onalarga yuboring. Qonun sharhi.",
+   "voice": "qiz"
+  }
+ ]
+}

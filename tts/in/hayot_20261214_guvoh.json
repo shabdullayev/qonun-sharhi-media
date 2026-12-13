@@ -1,0 +1,24 @@
+{
+ "segments": [
+  {
+   "text": "Tergovchi sizni guvoh sifatida chaqirdimi? Bormasangiz nima bo‘ladi?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Jinoyat-protsessual kodeksining oltmish oltinchi moddasiga ko‘ra, guvoh chaqiruvga binoan kelishi shart. Uzrsiz kelmasa, ikki yuz oltmish birinchi modda bo‘yicha majburiy keltiriladi.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Guvohning huquqlari-chi?",
+   "voice": "qiz"
+  },
+  {
+   "text": "Advokat yordamidan foydalanishingiz, o‘zingizga va yaqin qarindoshlaringizga qarshi ko‘rsatuv bermasligingiz mumkin. Bayonnoma bilan tanishib, keyin imzolang.",
+   "voice": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "voice": "qiz"
+  }
+ ]
+}

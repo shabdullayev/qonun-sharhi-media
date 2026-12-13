@@ -1152,4 +1152,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #kiberxavfsizlik"
         ),
     },
+    {
+        "key": "hayot_20261214_shovqin",
+        "date": "2026-12-14", "slot": "0800",
+        "palette": "teal",
+        "hook": "Qo‘shningiz tunda\nshovqin qilyaptimi?",
+        "topic": "TUNGI SHOVQIN",
+        "law": "Ma’muriy javobgarlik to‘g‘risidagi kodeks, 192-modda",
+        "law_short": "MJtK 192-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Qo‘shningiz yarim tunda baland musiqa qo‘yib, uxlatmayaptimi? Buning uchun jarima bormi?",
+             "sub": "Qo‘shningiz yarim tunda baland musiqa qo‘yib, uxlatmayaptimi? Buning uchun jarima bormi?"},
+            {"who": "yigit",
+             "tts": "Bor. Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz to‘qson ikkinchi moddasiga ko‘ra, tungi soat yigirma uchdan ertalabki yettigacha shovqin qilish taqiqlanadi.",
+             "sub": "MJtK 192-modda: tungi soat 23:00 dan 07:00 gacha shovqin qilish taqiqlanadi. Dam olish va bayram kunlari — 22:00 dan 09:00 gacha.",
+             "card": {"pill": "MJtK · 192-modda", "rows": [["Tungi vaqt", "23:00–07:00"], ["Dam olish, bayram", "22:00–09:00"]], "note": "shovqin taqiqlangan vaqt"}},
+            {"who": "qiz",
+             "tts": "Jarimasi qancha?",
+             "sub": "Jarimasi qancha?"},
+            {"who": "yigit",
+             "tts": "Fuqarolarga bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima. Bir yil ichida takrorlansa, besh baravaridan yetti baravarigacha. Ichki ishlar organiga murojaat qiling.",
+             "sub": "Fuqarolarga BHM ning 3 baravaridan 5 baravarigacha jarima. Bir yil ichida takrorlansa — 5 baravaridan 7 baravarigacha. Ichki ishlar organiga murojaat qiling.",
+             "card": {"pill": "Fuqarolarga jarima", "big": "3–5 BHM", "note": "bir yil ichida takrorlansa — 5–7 BHM"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va qo‘shnilaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Qo‘shningiz tunda shovqin qilib, uxlatmayaptimi? 🔊\n\n"
+            "Tungi soat 23:00 dan 07:00 gacha, dam olish va bayram kunlari esa 22:00 dan 09:00 gacha shovqin qilish taqiqlanadi.\n"
+            "✅ Fuqarolarga BHM ning 3 baravaridan 5 baravarigacha jarima.\n"
+            "✅ Bir yil ichida takrorlansa — 5 baravaridan 7 baravarigacha. Ichki ishlar organiga murojaat qiling.\n\n"
+            "📚 Manba: Ma’muriy javobgarlik to‘g‘risidagi kodeks, 192-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizda ham shovqinli qo‘shni bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #shovqin #qoshni #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261214_homilador",
+        "date": "2026-12-14", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Homilador ayolni\nishdan bo‘shatishadimi?",
+        "topic": "HOMILADORLIK",
+        "law": "Mehnat kodeksi, 408-modda",
+        "law_short": "Mehnat kodeksi 408-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Homilador ekaningizni bilib, ish beruvchi sizni ishdan bo‘shatmoqchimi? Bunga haqqi bormi?",
+             "sub": "Homilador ekaningizni bilib, ish beruvchi sizni ishdan bo‘shatmoqchimi? Bunga haqqi bormi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Mehnat kodeksining to‘rt yuz sakkizinchi moddasiga ko‘ra, homilador ayol bilan mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishga yo‘l qo‘yilmaydi. Tashkilot tugatilishi bundan mustasno.",
+             "sub": "Mehnat kodeksi 408-modda: homilador ayol bilan shartnomani ish beruvchining tashabbusiga ko‘ra bekor qilishga yo‘l qo‘yilmaydi. Tashkilot tugatilishi bundan mustasno.",
+             "card": {"pill": "Mehnat kodeksi · 408-modda", "steps": ["Ish beruvchi tashabbusi bilan — mumkin emas", "Istisno: tashkilot tugatilsa", "Nafaqa huquqi saqlanadi"]}},
+            {"who": "qiz",
+             "tts": "Shartnoma muddati tugab qolsa-chi?",
+             "sub": "Shartnoma muddati tugab qolsa-chi?"},
+            {"who": "yigit",
+             "tts": "Muddatli shartnomani ish beruvchi, qoida tariqasida, homiladorlik oxirigacha uzaytirishi shart. Buning uchun yozma ariza va tibbiy ma’lumotnoma bering.",
+             "sub": "Muddatli shartnomani ish beruvchi, qoida tariqasida, homiladorlik oxirigacha uzaytirishi shart. Yozma ariza va tibbiy ma’lumotnoma bering.",
+             "card": {"pill": "Muddatli shartnoma", "steps": ["Homiladorlik oxirigacha uzaytiriladi", "Yozma ariza bering", "Tibbiy ma’lumotnoma ilova qiling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va bo‘lajak onalarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va bo‘lajak onalarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Homilador ayolni ishdan bo‘shatish mumkinmi? 🤰\n\n"
+            "Homilador ayol bilan mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishga yo‘l qo‘yilmaydi (tashkilot tugatilishi bundan mustasno).\n"
+            "✅ Muddatli shartnoma, qoida tariqasida, homiladorlik oxirigacha uzaytiriladi (ayrim istisnolar bor).\n"
+            "✅ Buning uchun yozma ariza va tibbiy ma’lumotnoma bering.\n\n"
+            "📚 Manba: Mehnat kodeksi, 408-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Shunday holatga duch kelganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #homiladorlik #ayollarhuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20261214_guvoh",
+        "date": "2026-12-14", "slot": "2100",
+        "palette": "peach",
+        "hook": "Guvoh sifatida\nchaqirishdimi?",
+        "topic": "CHAQIRUV",
+        "law": "Jinoyat-protsessual kodeksi, 66 va 261-moddalar",
+        "law_short": "JPK 66, 261-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Tergovchi sizni guvoh sifatida chaqirdimi? Bormasangiz nima bo‘ladi?",
+             "sub": "Tergovchi sizni guvoh sifatida chaqirdimi? Bormasangiz nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Jinoyat-protsessual kodeksining oltmish oltinchi moddasiga ko‘ra, guvoh chaqiruvga binoan kelishi shart. Uzrsiz kelmasa, ikki yuz oltmish birinchi modda bo‘yicha majburiy keltiriladi.",
+             "sub": "JPK 66-modda: guvoh chaqiruvga binoan kelishi shart. Uzrsiz kelmasa, 261-modda bo‘yicha majburiy keltiriladi.",
+             "card": {"pill": "JPK · 66, 261-moddalar", "steps": ["Chaqiruvga binoan kelish shart", "Uzrsiz kelmasa — majburiy keltirish", "Bilganini to‘g‘ri aytish shart"]}},
+            {"who": "qiz",
+             "tts": "Guvohning huquqlari-chi?",
+             "sub": "Guvohning huquqlari-chi?"},
+            {"who": "yigit",
+             "tts": "Advokat yordamidan foydalanishingiz, o‘zingizga va yaqin qarindoshlaringizga qarshi ko‘rsatuv bermasligingiz mumkin. Bayonnoma bilan tanishib, keyin imzolang.",
+             "sub": "Advokat yordamidan foydalanishingiz, o‘zingizga va yaqin qarindoshlaringizga qarshi ko‘rsatuv bermasligingiz mumkin. Bayonnoma bilan tanishib, keyin imzolang.",
+             "card": {"pill": "Guvohning huquqlari", "steps": ["Advokat yordami", "O‘ziga va yaqinlariga qarshi ko‘rsatuv bermaslik", "Bayonnoma bilan tanishish"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Guvoh sifatida chaqirishsa, bormaslik mumkinmi? 📄\n\n"
+            "Guvoh chaqiruvga binoan kelishi shart. Uzrsiz sabab bilan kelmasa, majburiy keltirilishi mumkin.\n"
+            "✅ Advokat yordamidan foydalanish huquqingiz bor.\n"
+            "✅ O‘zingizga va yaqin qarindoshlaringizga qarshi ko‘rsatuv bermasligingiz mumkin. Bayonnoma bilan tanishib, keyin imzolang.\n\n"
+            "📚 Manba: Jinoyat-protsessual kodeksi, 66 va 261-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Bu haqda savolingiz bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #guvoh #chaqiruv #advokat"
+        ),
+    },
 ]
