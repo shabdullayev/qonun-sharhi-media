@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/04/manchester-yunayted-chelsi-va-tottenxem-17-yoshli-xitoylik-hujumchi-uchun-kurashmoqda/",
-  "https://daryo.uz/2026/12/04/forish-toglarida-adashib-qolgan-ikki-qizaloq-qutqarildi/",
-  "https://qalampir.uz/uz/news/pashinyan-putin-bilan-zhiddiy-masalada-kelishuvga-erishdi-147499",
-  "https://daryo.uz/2026/12/04/toshkentda-sovuq-havo-sabab-gaz-zapravkalar-ishiga-vaqtinchalik-cheklovlar-kiritilishi-mumkin/",
   "https://qalampir.uz/uz/news/toshkentda-metan-zapravka-lar-vak-tinchalik-yepilishi-mumkin-147500",
   "https://kun.uz/news/2026/12/04/1-foizlik-soliq-keshbek-faqat-naqd-puldagi-xaridlar-uchun-saqlab-qolinishi-mumkin-63492",
   "https://daryo.uz/2026/12/04/xitoyda-ikki-barobar-tez-uchuvchi-dron-vertolyot-yaratildi/",
@@ -1999,7 +1995,11 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah",
   "https://daryo.uz/2026/12/13/turkiya-rossiyadan-olgan-s-400-raketa-tizimlarini-indoneziyaga-sotadi-oav/",
   "https://kun.uz/news/2026/12/13/qushlar-tabiat-muvozanatining-bebaho-nemati-64600",
-  "https://qalampir.uz/uz/news/kkhdr-yaponiyani-keskin-ogo%D2%B3lantirdi-148036"
+  "https://qalampir.uz/uz/news/kkhdr-yaponiyani-keskin-ogo%D2%B3lantirdi-148036",
+  "https://daryo.uz/2026/12/13/ozbekiston-superligasi-2027-28-yilgi-mavsumdan-boshlab-kuz-bahor-tizimiga-otadi/",
+  "https://daryo.uz/2026/12/13/ayoz-bobo-filmidagi-erka-qiz-marfusha-tomoshabinga-qanday-saboqlar-beradi/",
+  "https://qalampir.uz/uz/news/uzbekistonlik-ayel-istanbul-aeroportida-farzandli-buldi-148037",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4896,
-   "title": "Oqlangan shaxsni ishga tiklash: ish beruvchi rad etsa nima qilish kerak?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/oqlangan-shaxsni-ishga-tiklash-ish-beruvchi-rad-etsa-nima-qilish-kerak",
-   "at": "2026-11-20T14:25:40+05:00"
-  },
   {
    "message_id": 4897,
    "title": "Salvador prezidenti uchinchi muddatga o‘z nomzodini qo‘ydi",
@@ -3809,6 +3803,12 @@
    "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah",
    "at": "2026-12-13T16:26:12+05:00"
+  },
+  {
+   "message_id": 5269,
+   "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
+   "at": "2026-12-13T17:06:15+05:00"
   }
  ],
  "maxid": {
