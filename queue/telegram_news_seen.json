@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/04/tuproqdan-hol-sorash-kuni-toshkentda-xalqaro-anjuman-otmoqda-63388",
-  "https://daryo.uz/2026/12/04/global-isish-tezlashmoqda-noyabrda-sayyora-harorati-tarixiy-rekordni-yangiladi/",
   "https://daryo.uz/2026/12/04/aqshda-ishlab-chiqarilgan-elektromobil-bir-quvvatlanishda-1003-km-yol-bosib-jahon-rekordini-ornatdi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
   "https://daryo.uz/2026/12/04/koz-grippidan-qanday-himoyalanish-mumkin-mutaxassis-tavsiyalari/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/k-ozogistondagi-yt%D2%B3da-uzbekistonlik-zhurnalist-%D2%B3alok-buldi-148035",
   "https://daryo.uz/2026/12/13/seulda-haydovchisiz-taksilar-bepul-xizmat-korsatishni-boshlaydi/",
   "https://kun.uz/news/2026/12/13/aqshdagi-vatandoshlar-850-mln-dollarlik-loyihalarni-amalga-oshirishni-taklif-qildi-64606",
-  "https://daryo.uz/2026/12/13/ufc-335-diego-lopes-hamda-charlz-oliveyra-ortasidagi-jang-58-soniya-ichida-yakunlandi-video/"
+  "https://daryo.uz/2026/12/13/ufc-335-diego-lopes-hamda-charlz-oliveyra-ortasidagi-jang-58-soniya-ichida-yakunlandi-video/",
+  "https://daryo.uz/2026/12/13/ayollarda-infarkt-qanday-namoyon-boladi-kopchilik-bilmaydigan-xavfli-belgilar/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4895,
-   "title": "Texnikumda qizlarga grant: kontraktni davlat to‘laydigan 5 ta soha",
-   "link": "https://yuridikmaslahat.uz/maqolalar/texnikumda-qizlarga-grant-kontraktni-davlat-tolaydigan-5-ta-soha",
-   "at": "2026-11-20T14:15:48+05:00"
-  },
   {
    "message_id": 4896,
    "title": "Oqlangan shaxsni ishga tiklash: ish beruvchi rad etsa nima qilish kerak?",
@@ -3809,6 +3803,12 @@
    "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
    "at": "2026-12-13T11:55:20+05:00"
+  },
+  {
+   "message_id": 5268,
+   "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah",
+   "at": "2026-12-13T16:26:12+05:00"
   }
  ],
  "maxid": {
