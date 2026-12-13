@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/04/tesla-ulkan-billur-quyosh-zavodining-ilk-tasvirlarini-elon-qildi-63457",
   "https://kun.uz/news/2026/12/04/davlat-xaridlarida-korruptsiyani-aniqlash-uchun-49-ta-xavf-indikatori-tasdiqlandi-63466",
   "https://daryo.uz/2026/12/04/ozbekistonda-2027-yil-yanvarida-qanday-ob-havo-boladi/",
   "https://kun.uz/news/2026/12/04/hafta-oxirida-qor-yogishi-davom-etadi-63478",
@@ -1999,7 +1998,8 @@
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-sharafiga-may-amida-tantanali-k-abul-marosimi-uyushtirildi-148029",
   "https://daryo.uz/2026/12/13/ozgidromet-hafta-boshida-qanday-ob-havo-bolishini-malum-qildi-2/",
   "https://qalampir.uz/uz/news/ayrimlar-boylikning-k-uliga-aylanib-k-olgan-zhaparov-148030",
-  "https://qalampir.uz/uz/news/tramp-zelenskiydan-putinning-%D2%B3uzuriga-borishni-talab-k-ildi-oav-148027"
+  "https://qalampir.uz/uz/news/tramp-zelenskiydan-putinning-%D2%B3uzuriga-borishni-talab-k-ildi-oav-148027",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4894,
-   "title": "Yangi o‘zbek alifbosi: qonun imzolandi, qaysi harflar o‘zgaradi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/yangi-ozbek-alifbosi-qonun-imzolandi-qaysi-harflar-ozgaradi",
-   "at": "2026-11-20T14:15:46+05:00"
-  },
   {
    "message_id": 4895,
    "title": "Texnikumda qizlarga grant: kontraktni davlat to‘laydigan 5 ta soha",
@@ -3809,6 +3803,12 @@
    "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
    "at": "2026-12-13T08:44:43+05:00"
+  },
+  {
+   "message_id": 5267,
+   "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
+   "at": "2026-12-13T11:55:20+05:00"
   }
  ],
  "maxid": {
