@@ -1167,7 +1167,7 @@ VIDEOS = [
             {"who": "yigit",
              "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz to‘qson ikkinchi moddasiga ko‘ra, tungi soat yigirma uchdan ertalabki yettigacha shovqin qilish taqiqlanadi.",
              "sub": "MJtK 192-modda: tungi soat 23:00 dan 07:00 gacha shovqin qilish taqiqlanadi. Dam olish va bayram kunlari — 22:00 dan 09:00 gacha.",
-             "card": {"pill": "MJtK · 192-modda", "rows": [["Tungi vaqt", "23:00–07:00"], ["Dam olish, bayram", "22:00–09:00"]], "note": "shovqin taqiqlangan vaqt"}},
+             "card": {"pill": "MJtK · 192-modda", "steps": ["Tunda: 23:00 dan 07:00 gacha", "Dam olish, bayram: 22:00–09:00", "Baland musiqa, shovqinli ishlar"]}},
             {"who": "qiz",
              "tts": "Jarimasi qancha?",
              "sub": "Jarimasi qancha?"},
