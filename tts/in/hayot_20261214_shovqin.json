@@ -2,11 +2,11 @@
  "rate": "+12%",
  "segments": [
   {
-   "text": "Qo‘shningiz yarim tunda baland musiqa qo‘yib, uxlatmayaptimi? Buning uchun jarima bormi?",
+   "text": "Qo‘shningiz yarim tunda baland musiqa qo‘yib, uxlatmayaptimi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bor. Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz to‘qson ikkinchi moddasiga ko‘ra, tungi soat yigirma uchdan ertalabki yettigacha shovqin qilish taqiqlanadi.",
+   "text": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz to‘qson ikkinchi moddasiga ko‘ra, tungi soat yigirma uchdan ertalabki yettigacha shovqin qilish taqiqlanadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Fuqarolarga bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima. Bir yil ichida takrorlansa, besh baravaridan yetti baravarigacha. Ichki ishlar organiga murojaat qiling.",
+   "text": "Fuqarolarga bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima, takrorlansa, yetti baravarigacha. Ichki ishlar organiga murojaat qiling.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
