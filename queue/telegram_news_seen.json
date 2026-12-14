@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3asanboy-dusmatov-bir-zhangda-ikkita-kamar-yutdi-147545",
-  "https://daryo.uz/2026/12/05/namanganda-korishda-nuqsoni-bor-farzandini-2400-dollarga-sotishga-uringan-er-xotin-qamaldi/",
-  "https://qalampir.uz/uz/news/toshkent-a%D2%B3olisi-ogo%D2%B3lantirildi-147546",
-  "https://kun.uz/news/2026/12/05/aqsh-nato-ei-va-ukraina-rossiyani-zudlik-bilan-tinchlik-muzokaralariga-chaqirdi-63591",
   "https://daryo.uz/2026/12/05/nukusga-bormasdan-luvrga-kirish-dam-olish-kunlari-qayerga-borsa-boladi/",
   "https://kun.uz/news/2026/12/05/har-tortinchi-maktabda-oquvchilar-soni-meyordan-15-baravar-kop-63593",
   "https://kun.uz/news/2026/12/05/trampning-sobiq-maslahatchisi-olti-oyga-qamaldi-63595",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/14/arsenal-sitidan-uzoqlashmoqda-real-oyinida-hokkeycha-hisob-64721",
   "https://kun.uz/news/2026/12/14/xitoyning-termoyadro-reaktori-yaponiyaning-23-yillik-rekordini-yangiladi-64713",
   "https://daryo.uz/2026/12/14/tashqarida-qish-chinozliklarga-suyultirilgan-gaz-bekobodliklarga-otin-va-komir-gamlash-tavsiya-qilindi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-uk-uvchilar-uchun-yagona-imti%D2%B3on-tizimi-zhoriy-etiladi-148068"
+  "https://qalampir.uz/uz/news/uzbekistonda-uk-uvchilar-uchun-yagona-imti%D2%B3on-tizimi-zhoriy-etiladi-148068",
+  "https://kun.uz/news/2026/12/14/bennu-asteroidida-hayot-uchun-zarur-molekulaning-uchala-qismi-ham-topildi-64716",
+  "https://daryo.uz/2026/12/14/manchester-yunayted-egalari-klubni-qaysi-holatda-sotishi-mumkinligi-malum-qilindi/",
+  "https://qalampir.uz/uz/news/portlash-ok-ibatida-53-ish-chini-kon-bosib-k-oldi-148069",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4902,
-   "title": "Bloger va vaynerlarga “Reklama to‘g‘risida”gi qonun talablari tushuntirildi",
-   "link": "https://qalampir.uz/uz/news/bloger-va-vaynerlarga-reklama-tugrisida-gi-k-onun-talablari-tushuntirildi-146682",
-   "at": "2026-11-20T16:45:56+05:00"
-  },
   {
    "message_id": 4903,
    "title": "AQSh Kongressida O‘zbekiston kuni nishonlandi",
@@ -3809,6 +3803,12 @@
    "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
    "at": "2026-12-14T11:10:10+05:00"
+  },
+  {
+   "message_id": 5276,
+   "title": "Выплата Героям Узбекистана увеличена в 10 раз",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
+   "at": "2026-12-14T12:00:12+05:00"
   }
  ],
  "maxid": {
