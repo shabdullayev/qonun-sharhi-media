@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/04/bugun-zimmamga-ulkan-masuliyat-yuklandi-saida-mirziyoeva-63557",
-  "https://qalampir.uz/uz/news/khalk-bilan-khalk-uchun-katta-yulga-chik-dik-saida-mirziyeeva-147534",
-  "https://kun.uz/news/2026/12/04/shavkat-mirziyoev-yangi-ozbekiston-partiyasi-bilan-hamkorlikda-ishlashga-tayyorligini-bildirdi-63560",
-  "https://kun.uz/news/2026/12/04/navoiyda-gaz-idorasi-xodimlari-sovuq-boshlangach-uyma-uy-yurib-odamlarning-pechkasini-yigib-olmoqda-63559",
-  "https://qalampir.uz/uz/news/real-val-verde-bilan-shartnomani-uzaytirdi-147535",
   "https://kun.uz/news/2026/12/04/rossiya-propagandasi-makron-va-byornemning-kaliningrad-qamali-haqidagi-suhbati-stenogrammasini-tarqatdi-63562",
   "https://daryo.uz/2026/12/04/bugun-zimmamga-ulkan-masuliyat-yuklandi-saida-mirziyoyeva/",
   "https://kun.uz/news/2026/12/04/janubiy-koreya-sobiq-prezidentining-jazo-muddati-qisqartirildi-63565",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/14/mikel-arteta-aplda-eng-kop-galaba-qozongan-murabbiylar-top-10-taligiga-kirdi/",
   "https://qalampir.uz/uz/news/%D2%B3usanovning-chelsi-ga-k-arshi-uyini-k-anday-ba%D2%B3olandi-148057",
   "https://kun.uz/news/2026/12/14/putin-sarmat-raketasi-jangovar-navbatchilikka-qoyilganini-elon-qildi-64670",
-  "https://qalampir.uz/uz/news/g20-otasi-88-yeshida-vafot-etdi-148058"
+  "https://qalampir.uz/uz/news/g20-otasi-88-yeshida-vafot-etdi-148058",
+  "https://kun.uz/news/2026/12/14/xitoy-140-metrli-suzuvchi-kosmodrom-qurdi-64685",
+  "https://kun.uz/news/2026/12/14/maktablarda-yagona-davlat-imtihoni-joriy-etiladi-64691",
+  "https://daryo.uz/2026/12/14/ozbekistonda-oquvchilar-uchun-yagona-baholash-va-imtihonlar-tizimi-joriy-etiladi-prezident-farmoni/",
+  "https://qalampir.uz/uz/news/yaponiyada-ayel-kishining-takht-vorisi-bulishi-talab-k-ilinmok-da-148059",
+  "https://qalampir.uz/uz/news/%D2%B3usniddin-alik-ulov-328-kunlik-tanaffusdan-sung-maydonga-k-aytdi-148060"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4899,
-   "title": "Said Abdulaziz Yusupov 10 yilga ozodlikdan mahrum qilindi",
-   "link": "https://daryo.uz/2026/11/20/said-abdulaziz-yusupov-10-yilga-ozodlikdan-mahrum-qilindi/",
-   "at": "2026-11-20T16:05:46+05:00"
-  },
   {
    "message_id": 4900,
    "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
@@ -3809,6 +3803,12 @@
    "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
    "at": "2026-12-14T08:39:26+05:00"
+  },
+  {
+   "message_id": 5273,
+   "title": "O‘zbekistonda o‘quvchilar uchun yagona baholash va imtihonlar tizimi joriy etiladi — prezident farmoni",
+   "link": "https://daryo.uz/2026/12/14/ozbekistonda-oquvchilar-uchun-yagona-baholash-va-imtihonlar-tizimi-joriy-etiladi-prezident-farmoni/",
+   "at": "2026-12-14T10:39:34+05:00"
   }
  ],
  "maxid": {
