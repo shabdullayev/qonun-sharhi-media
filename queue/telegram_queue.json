@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-14T13:00:02+05:00",
+ "last_sent": "2026-12-14T21:00:03+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1629,10 +1629,13 @@
    "due": "2026-12-14T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/75d5d064489b1bebc253d95cc029f4dbb7c657fd/videos/2026-12-14/2100_hayot_20261214_guvoh_tg.mp4",
    "caption": "Guvoh sifatida chaqirishsa, bormaslik mumkinmi? 📄\n\nGuvoh chaqiruvga binoan kelishi shart. Uzrsiz sabab bilan kelmasa, majburiy keltirilishi mumkin.\n✅ Advokat yordamidan foydalanish huquqingiz bor.\n✅ O‘zingizga va yaqin qarindoshlaringizga qarshi ko‘rsatuv bermasligingiz mumkin. Bayonnoma bilan tanishib, keyin imzolang.\n\n📚 Manba: Jinoyat-protsessual kodeksi, 66 va 261-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu haqda savolingiz bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #guvoh #chaqiruv #advokat",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-14T21:00:03+05:00",
+   "message_id": 5284,
+   "signed": true
   },
   {
    "id": "2026-12-15_hayot_20261215_bola",
