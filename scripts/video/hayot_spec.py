@@ -1266,4 +1266,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #guvoh #chaqiruv #advokat"
         ),
     },
+    {
+        "key": "hayot_20261215_bola",
+        "date": "2026-12-15", "slot": "0800",
+        "palette": "mint",
+        "hook": "Ajrashsangiz, bola\nkim bilan qoladi?",
+        "topic": "BOLA TARBIYASI",
+        "law": "Oila kodeksi, 75-modda",
+        "law_short": "Oila kodeksi 75-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ota-ona ajrashsa, bola kim bilan qoladi: ota bilanmi yoki ona bilanmi?",
+             "sub": "Ota-ona ajrashsa, bola kim bilan qoladi: ota bilanmi yoki ona bilanmi?"},
+            {"who": "yigit",
+             "tts": "Oila kodeksining yetmish beshinchi moddasiga ko‘ra, ota-ona alohida yashaganda bolaning qayerda yashashi ularning kelishuviga binoan belgilanadi. Kelishuv bo‘lmasa, nizoni sud hal etadi.",
+             "sub": "Oila kodeksi 75-modda: ota-ona alohida yashaganda bolaning qayerda yashashi ularning kelishuviga binoan belgilanadi. Kelishuv bo‘lmasa, nizoni sud hal etadi.",
+             "card": {"pill": "Oila kodeksi · 75-modda", "steps": ["Avvalo — ota-onaning kelishuvi", "Kelishuv bo‘lmasa — sud hal etadi", "Bolaning manfaati eng ustun"]}},
+            {"who": "qiz",
+             "tts": "Sud nimalarga qaraydi?",
+             "sub": "Sud nimalarga qaraydi?"},
+            {"who": "yigit",
+             "tts": "Bolaning manfaati va fikriga, kimga bog‘lanib qolganiga, yoshiga hamda tarbiya sharoitlariga. Kelisha olmasangiz, sudga da’vo arizasi bering.",
+             "sub": "Bolaning manfaati va fikriga, kimga bog‘lanib qolganiga, yoshiga hamda tarbiya sharoitlariga. Kelisha olmasangiz, sudga da’vo arizasi bering.",
+             "card": {"pill": "Sud hisobga oladi", "steps": ["Bolaning manfaati va fikri", "Kimga bog‘langani, yoshi", "Tarbiya uchun sharoitlar"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va tanishlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va tanishlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ota-ona ajrashsa, bola kim bilan qoladi? 👨‍👩‍👧\n\n"
+            "Ota-ona alohida yashaganda bolaning qayerda yashashi ularning kelishuviga binoan belgilanadi.\n"
+            "✅ Kelishuv bo‘lmasa, nizoni sud bolaning eng ustun manfaatlaridan kelib chiqib, uning fikrini hisobga olgan holda hal etadi.\n"
+            "✅ Sud bolaning kimga bog‘lanib qolganini, yoshini, ota-onaning shaxsiy fazilatlarini va tarbiya sharoitlarini hisobga oladi.\n\n"
+            "📚 Manba: Oila kodeksi, 75-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, sud eng avvalo nimaga qarashi kerak? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #bola #ajrashish"
+        ),
+    },
+    {
+        "key": "hayot_20261215_mastrul",
+        "date": "2026-12-15", "slot": "1300",
+        "palette": "sky",
+        "hook": "Mast holda rulga\no‘tirsangiz-chi?",
+        "topic": "MAST HAYDOVCHI",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 131 va 136-moddalar",
+        "law_short": "MJtK 131, 136-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Mast holda rulga o‘tirgan haydovchini qanday jazo kutadi?",
+             "sub": "Mast holda rulga o‘tirgan haydovchini qanday jazo kutadi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning bir yuz o‘ttiz birinchi moddasiga ko‘ra, transport vositasini boshqarish huquqidan uch yilga mahrum qilinadi va bazaviy hisoblash miqdorining qirq baravari miqdorida jarima solinadi.",
+             "sub": "MJtK 131-modda: transport vositasini boshqarish huquqidan 3 yilga mahrum qilinadi va BHM ning 40 baravari miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 131-modda", "rows": [["Huquqdan mahrum", "3 yil"], ["Jarima", "40 BHM"]], "note": "mast holda boshqarganlik uchun"}},
+            {"who": "qiz",
+             "tts": "Tekshiruvdan bosh tortsa-chi?",
+             "sub": "Tekshiruvdan bosh tortsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz o‘ttiz oltinchi moddaga ko‘ra, bu ham jazolanadi: huquqdan uch yilga mahrum qilish va o‘ttiz baravar jarima. Ichgan bo‘lsangiz, rulga o‘tirmang, taksi chaqiring.",
+             "sub": "MJtK 136-modda: bu ham jazolanadi — huquqdan 3 yilga mahrum qilish va BHM ning 30 baravari miqdorida jarima. Ichgan bo‘lsangiz, rulga o‘tirmang, taksi chaqiring.",
+             "card": {"pill": "MJtK · 136-modda", "rows": [["Huquqdan mahrum", "3 yil"], ["Jarima", "30 BHM"]], "note": "tekshiruvdan bo‘yin tovlaganlik uchun"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Mast holda rulga o‘tirgan haydovchini qanday jazo kutadi? 🚗\n\n"
+            "Transport vositasini mast holda boshqargan haydovchi boshqarish huquqidan 3 yilga mahrum qilinadi va BHM ning 40 baravari miqdorida jarima to‘laydi.\n"
+            "✅ Mastlikni aniqlash tekshiruvidan bo‘yin tovlash ham jazolanadi: huquqdan 3 yilga mahrum qilish va BHM ning 30 baravari miqdorida jarima.\n"
+            "✅ Ichgan bo‘lsangiz, rulga o‘tirmang — taksi chaqiring.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 131 va 136-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, bu jazo yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #haydovchi #jarima #yhq"
+        ),
+    },
+    {
+        "key": "hayot_20261215_shaxsiysir",
+        "date": "2026-12-15", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Shaxsiy siringizni\ntarqatishdimi?",
+        "topic": "SHAXSIY HAYOT",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 46¹-modda; Jinoyat kodeksi, 141¹-modda",
+        "law_short": "MJtK 46¹-modda, Jinoyat kodeksi 141¹-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kimdir shaxsiy yoki oilaviy siringizni roziligingizsiz internetga tarqatdimi?",
+             "sub": "Kimdir shaxsiy yoki oilaviy siringizni roziligingizsiz internetga tarqatdimi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik to‘g‘risidagi kodeksning qirq olti prim moddasiga ko‘ra, bunday ma’lumotni qonunga xilof ravishda yig‘ish yoki tarqatish uchun bazaviy hisoblash miqdorining o‘n baravaridan qirq baravarigacha jarima solinadi.",
+             "sub": "MJtK 46¹-modda: bunday ma’lumotni qonunga xilof ravishda yig‘ish yoki tarqatish uchun BHM ning 10 baravaridan 40 baravarigacha jarima solinadi.",
+             "card": {"pill": "MJtK · 46¹-modda", "big": "10–40 BHM", "note": "jarima — shaxsiy yoki oilaviy sirni roziliksiz yig‘ish, tarqatish"}},
+            {"who": "qiz",
+             "tts": "Yana takrorlasa-chi?",
+             "sub": "Yana takrorlasa-chi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy jazodan keyin takrorlansa, bu jinoyat: ellik baravaridan yuz baravarigacha jarima yoki boshqa jazo. Skrinshot olib, ichki ishlar organiga ariza bering.",
+             "sub": "Ma’muriy jazodan keyin takrorlansa — Jinoyat kodeksi 141¹-modda: BHM ning 50 baravaridan 100 baravarigacha jarima yoki boshqa jazo. Skrinshot olib, ichki ishlar organiga ariza bering.",
+             "card": {"pill": "Jinoyat kodeksi · 141¹-modda", "steps": ["Ma’muriy jazodan keyin takrorlansa — jinoyat", "50–100 BHM jarima yoki boshqa jazo", "Skrinshot oling, IIO ga ariza bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Shaxsiy yoki oilaviy siringizni roziligingizsiz tarqatishsa-chi? 🔒\n\n"
+            "Shaxsiy yoki oilaviy sirni tashkil etuvchi maʼlumotlarni shaxsning roziligisiz, qonunga xilof ravishda yig‘ish yoki tarqatish uchun BHM ning 10 baravaridan 40 baravarigacha jarima belgilangan.\n"
+            "✅ Maʼmuriy jazo qo‘llanilganidan keyin takrorlansa — jinoiy javobgarlik: BHM ning 50 baravaridan 100 baravarigacha jarima yoki boshqa jazo.\n"
+            "✅ Dalil sifatida skrinshot oling va ichki ishlar organiga ariza bering.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 46¹-modda; Jinoyat kodeksi, 141¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz bunday holatga duch kelganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #shaxsiyhayot #internet #jinoyatkodeksi"
+        ),
+    },
 ]
