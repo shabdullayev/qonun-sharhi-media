@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/04/prezident-jahon-banki-rahbariyatini-qabul-qildi/",
-  "https://qalampir.uz/uz/news/k-ashk-adareda-ota-uz-k-izini-shafk-at-sizlarcha-kaltakladi-2-147537",
-  "https://qalampir.uz/uz/news/uzbekiston-mma-assotsiatsiyasi-tugatildi-147538",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
   "https://kun.uz/news/2026/12/04/ozbekistonda-mma-assotsiatsiyasi-va-uning-hududiy-bolinmalari-faoliyati-tugatildi-63570",
   "https://daryo.uz/2026/12/04/qozogistonda-kiyimi-yonsa-ham-ot-ochirishda-davom-etgan-qutqaruvchi-mukofotlandi-video/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-zha%D2%B3on-banki-ra%D2%B3bariyatini-k-abul-k-ildi-147539",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/14/isroil-tashqi-ishlar-vaziri-bolalar-kattalarning-urushlarida-qurbon-bolmasligi-kerakligini-aytdi-biroq-falastin-davlati-yaqin-yillarda-tashkil-etilmasligini-takidladi/",
   "https://daryo.uz/2026/12/14/svet-qachon-yonsa-ishni-oshanda-davom-ettiramiz-gazsiz-mahallada-pechka-yasayotgan-margilonlik-payvandchi-hikoyasi/",
   "https://qalampir.uz/uz/news/meta-da-global-uzilish-facebook-instagram-va-whatsapp-ishlamay-k-oldi-148061",
-  "https://qalampir.uz/uz/news/gollivudning-mash%D2%B3ur-yevuz-k-a%D2%B3ramonlaridan-biri-vafot-etdi-148062"
+  "https://qalampir.uz/uz/news/gollivudning-mash%D2%B3ur-yevuz-k-a%D2%B3ramonlaridan-biri-vafot-etdi-148062",
+  "https://kun.uz/news/2026/12/14/xitoyning-c919-samolyotlari-tort-yilga-etmay-10-million-yolovchi-tashidi-64693",
+  "https://kun.uz/news/2026/12/14/maktablar-yashil-sariq-va-qizil-toifalarga-ajratiladi-64700",
+  "https://daryo.uz/2026/12/14/bayraming-muborak-bolsin-megajin-makoley-kalkin-30-yildan-beri-kris-kolumbusni-uyda-yolgiz-filmidagi-ibora-bilan-tabriklaydi/",
+  "https://daryo.uz/2026/12/14/ozbekistonda-ayrim-oqituvchilarga-30-mln-somdan-pul-mukofoti-beriladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4900,
-   "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
-   "at": "2026-11-20T16:05:59+05:00"
-  },
   {
    "message_id": 4901,
    "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda o‘quvchilar uchun yagona baholash va imtihonlar tizimi joriy etiladi — prezident farmoni",
    "link": "https://daryo.uz/2026/12/14/ozbekistonda-oquvchilar-uchun-yagona-baholash-va-imtihonlar-tizimi-joriy-etiladi-prezident-farmoni/",
    "at": "2026-12-14T10:39:34+05:00"
+  },
+  {
+   "message_id": 5274,
+   "title": "O‘zbekistonda ayrim o‘qituvchilarga 30 mln so‘mdan pul mukofoti beriladi",
+   "link": "https://daryo.uz/2026/12/14/ozbekistonda-ayrim-oqituvchilarga-30-mln-somdan-pul-mukofoti-beriladi/",
+   "at": "2026-12-14T10:59:44+05:00"
   }
  ],
  "maxid": {
