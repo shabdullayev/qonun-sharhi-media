@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/04/ozbekistonda-mma-assotsiatsiyasi-va-uning-hududiy-bolinmalari-faoliyati-tugatildi-63570",
-  "https://daryo.uz/2026/12/04/qozogistonda-kiyimi-yonsa-ham-ot-ochirishda-davom-etgan-qutqaruvchi-mukofotlandi-video/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-zha%D2%B3on-banki-ra%D2%B3bariyatini-k-abul-k-ildi-147539",
-  "https://qalampir.uz/uz/news/1-7-mln-bola-bogchaga-navbatda-turibdi-%D2%B3isob-palatasi-147540",
-  "https://daryo.uz/2026/12/04/mourinyo-manchester-sitining-ikki-futbolchisini-realga-olib-kelmoqchi/",
   "https://kun.uz/news/2026/12/04/putin-mayamidagi-g20-sammitiga-bormaydi-63574",
   "https://daryo.uz/2026/12/04/estoniya-rossiya-bilan-chegarani-qayta-ochish-shartini-malum-qildi/",
   "https://qalampir.uz/uz/news/me%D2%B3ribon-aliyeva-saida-mirziyeevani-tabrikladi-147541",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/14/xitoyning-c919-samolyotlari-tort-yilga-etmay-10-million-yolovchi-tashidi-64693",
   "https://kun.uz/news/2026/12/14/maktablar-yashil-sariq-va-qizil-toifalarga-ajratiladi-64700",
   "https://daryo.uz/2026/12/14/bayraming-muborak-bolsin-megajin-makoley-kalkin-30-yildan-beri-kris-kolumbusni-uyda-yolgiz-filmidagi-ibora-bilan-tabriklaydi/",
-  "https://daryo.uz/2026/12/14/ozbekistonda-ayrim-oqituvchilarga-30-mln-somdan-pul-mukofoti-beriladi/"
+  "https://daryo.uz/2026/12/14/ozbekistonda-ayrim-oqituvchilarga-30-mln-somdan-pul-mukofoti-beriladi/",
+  "https://kun.uz/news/2026/12/14/timsohning-mushukdek-keladigan-qadimgi-qarindoshi-topildi-64697",
+  "https://kun.uz/news/2026/12/14/ayrim-oqituvchilarga-30-mln-somdan-mukofot-beriladi-64702",
+  "https://daryo.uz/2026/12/14/hindistondagi-shaxtada-portlash-odamlar-kon-ichida-qolib-ketdi-video/",
+  "https://qalampir.uz/uz/news/makron-va-bern-em-trampning-kurortida-yashashdan-bosh-tortdi-148063",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4901,
-   "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
-   "at": "2026-11-20T16:25:56+05:00"
-  },
   {
    "message_id": 4902,
    "title": "Bloger va vaynerlarga “Reklama to‘g‘risida”gi qonun talablari tushuntirildi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda ayrim o‘qituvchilarga 30 mln so‘mdan pul mukofoti beriladi",
    "link": "https://daryo.uz/2026/12/14/ozbekistonda-ayrim-oqituvchilarga-30-mln-somdan-pul-mukofoti-beriladi/",
    "at": "2026-12-14T10:59:44+05:00"
+  },
+  {
+   "message_id": 5275,
+   "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
+   "at": "2026-12-14T11:10:10+05:00"
   }
  ],
  "maxid": {
