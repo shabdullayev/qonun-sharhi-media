@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3usanovdan-biroz-k-urk-aman-%D2%B3oland-147569",
-  "https://qalampir.uz/uz/news/yulak-upirilib-3-kishi-chuk-urga-tushib-ketdi-video-147570",
   "https://daryo.uz/2026/12/05/sevishganlar-dostlar-va-raqiblar-bir-necha-marta-birga-suratga-tushgan-gollivud-yulduzlari/",
   "https://daryo.uz/2026/12/05/tashqarida-qor-yogib-turganda-korpaga-oranib-tomosha-qilish-uchun-7-ta-serial/",
   "https://qalampir.uz/uz/news/rossiya-yadro-markazidagi-favk-ulodda-%D2%B3olat-fozhia-sababi-aytildi-147571",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/14/luiza-rasulova-svet-ochgani-sabab-liftda-qolib-ketdi-hududiy-elektr-tarmoqlari-holatga-munosabat-bildirdi/",
   "https://daryo.uz/2026/12/14/restoran-atir-va-vino-oz-biznesini-yolga-qoygan-turk-aktyorlari/",
   "https://daryo.uz/2026/12/14/ozbekistondagi-ikkita-otmga-rektor-vazifasini-bajaruvchilar-tayinlandi/",
-  "https://qalampir.uz/uz/news/sardor-razhabov-yangi-lavozimga-tayinlidi-148091"
+  "https://qalampir.uz/uz/news/sardor-razhabov-yangi-lavozimga-tayinlidi-148091",
+  "https://daryo.uz/2026/12/14/joze-mourinyo-la-liga-tarixiga-kirdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4905,
-   "title": "Крупные градостроительные проекты получат дополнительные льготы",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
-   "at": "2026-11-20T20:16:39+05:00"
-  },
   {
    "message_id": 4906,
    "title": "Квоты на экспорт и импорт: новые правила их распределения",
@@ -3809,6 +3803,12 @@
    "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
    "at": "2026-12-14T14:30:35+05:00"
+  },
+  {
+   "message_id": 5280,
+   "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
+   "at": "2026-12-14T17:31:01+05:00"
   }
  ],
  "maxid": {
