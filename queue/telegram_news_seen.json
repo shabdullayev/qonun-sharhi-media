@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/04/ozbekiston-bmtda-isroilning-falastin-hududidan-chiqib-ketishini-yoqlab-ovoz-berdi/",
-  "https://qalampir.uz/uz/news/dollar-kursi-yana-kutarildi-60-147523",
   "https://kun.uz/news/2026/12/04/yangi-ozbekiston-partiyasiga-bosh-kotib-saylandi-63534",
   "https://kun.uz/news/2026/12/04/ozbekiston-bmtda-isroil-qoshinlarini-falastin-hududlaridan-olib-chiqish-uchun-ovoz-berdi-63532",
   "https://daryo.uz/2026/12/04/yerga-eng-yaqin-qora-tuynuk-aniqlandi-u-650-yoruglik-yili-masofada-joylashgan/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/14/shavkat-mirziyoyev-mayamida-aqsh-savdo-vaziri-xovard-latnik-bilan-muzokaralar-otkazdi/",
   "https://qalampir.uz/uz/news/prezident-ak-shda-aliyev-bilan-uchrashdi-148046",
   "https://daryo.uz/2026/12/14/aqsh-savdo-vaziri-biz-ozbekistonning-dostlari-va-hamkorlari-bolishdan-mamnunmiz/",
-  "https://qalampir.uz/uz/news/prezident-may-amida-oltita-yirik-ak-sh-kompaniyasi-ra%D2%B3barlarini-k-abul-k-ildi-148047"
+  "https://qalampir.uz/uz/news/prezident-may-amida-oltita-yirik-ak-sh-kompaniyasi-ra%D2%B3barlarini-k-abul-k-ildi-148047",
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-may-amida-ak-sh-savdo-vaziri-bilan-muzokaralar-utkazdi-148048",
+  "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4898,
-   "title": "Said Abdulaziz Yusupov 10 yilga qamaldi",
-   "link": "https://kun.uz/news/2026/11/20/said-abdulaziz-yusupov-10-yilga-qamaldi-61580",
-   "at": "2026-11-20T15:35:36+05:00"
-  },
   {
    "message_id": 4899,
    "title": "Said Abdulaziz Yusupov 10 yilga ozodlikdan mahrum qilindi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda benzinni naqd pulga sotishga ruxsat berildi",
    "link": "https://daryo.uz/2026/12/13/ozbekistonda-benzinni-naqd-pulga-sotishga-ruxsat-berildi/",
    "at": "2026-12-13T19:16:32+05:00"
+  },
+  {
+   "message_id": 5272,
+   "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
+   "at": "2026-12-14T08:39:26+05:00"
   }
  ],
  "maxid": {
