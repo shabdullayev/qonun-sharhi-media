@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/05/nukusga-bormasdan-luvrga-kirish-dam-olish-kunlari-qayerga-borsa-boladi/",
-  "https://kun.uz/news/2026/12/05/har-tortinchi-maktabda-oquvchilar-soni-meyordan-15-baravar-kop-63593",
-  "https://kun.uz/news/2026/12/05/trampning-sobiq-maslahatchisi-olti-oyga-qamaldi-63595",
-  "https://daryo.uz/2026/12/05/sovuq-kunlarga-moslashayotgan-poytaxt-qorli-kochalardan-fotoreportaj/",
-  "https://qalampir.uz/uz/news/shokka-tushdim-ut-uchiruvchi-olov-ichidan-tirik-chik-di-video-147547",
   "https://daryo.uz/2026/12/05/ozbekistonda-tort-oyda-firibgarlikda-ishlatilgan-qariyb-1-4-mingta-bank-kartasi-haqida-malumot-kelib-tushdi/",
   "https://kun.uz/news/2026/12/05/putin-kemalarni-rossiya-bayrogi-ostiga-otkazishni-osonlashtirdi-63599",
   "https://kun.uz/news/2026/12/05/bloklangan-gaz-hisoblagichini-qayta-ishga-tushirish-tartibi-ochiqlandi-63597",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/14/bennu-asteroidida-hayot-uchun-zarur-molekulaning-uchala-qismi-ham-topildi-64716",
   "https://daryo.uz/2026/12/14/manchester-yunayted-egalari-klubni-qaysi-holatda-sotishi-mumkinligi-malum-qilindi/",
   "https://qalampir.uz/uz/news/portlash-ok-ibatida-53-ish-chini-kon-bosib-k-oldi-148069",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
+  "https://kun.uz/news/2026/12/14/xitoy-dronlarga-qarshi-420-tonnali-uchar-tig-kemasini-namoyish-etdi-64718",
+  "https://daryo.uz/2026/12/14/germaniyada-chet-ellik-yolovchilar-bolgan-avtobus-agdarilib-ketdi/",
+  "https://daryo.uz/2026/12/14/tarix-yaratgan-oldnotni-qollab-quvvatlaylik-ular-pubg-mobile-jahon-grand-finaliga-yollanma-olgan-ilk-ozbekiston-jamoasi/",
+  "https://qalampir.uz/uz/news/%D2%B3arbiy-mashgulotlar-vak-tida-vertolet-k-ulab-6-%D2%B3arbiy-%D2%B3alok-buldi-148070",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4903,
-   "title": "AQSh Kongressida O‘zbekiston kuni nishonlandi",
-   "link": "https://kun.uz/news/2026/11/20/aqsh-kongressida-ozbekiston-kuni-nishonlandi-61567",
-   "at": "2026-11-20T16:55:54+05:00"
-  },
   {
    "message_id": 4904,
    "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
@@ -3809,6 +3803,12 @@
    "title": "Выплата Героям Узбекистана увеличена в 10 раз",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
    "at": "2026-12-14T12:00:12+05:00"
+  },
+  {
+   "message_id": 5277,
+   "title": "В медицинских учреждениях внедряются аутсорсинговые услуги",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
+   "at": "2026-12-14T12:10:09+05:00"
   }
  ],
  "maxid": {
