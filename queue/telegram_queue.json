@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-14T08:00:02+05:00",
+ "last_sent": "2026-12-14T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1616,10 +1616,13 @@
    "due": "2026-12-14T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/75d5d064489b1bebc253d95cc029f4dbb7c657fd/videos/2026-12-14/1300_hayot_20261214_homilador_tg.mp4",
    "caption": "Homilador ayolni ishdan bo‘shatish mumkinmi? 🤰\n\nHomilador ayol bilan mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishga yo‘l qo‘yilmaydi (tashkilot tugatilishi bundan mustasno).\n✅ Muddatli shartnoma, qoida tariqasida, homiladorlik oxirigacha uzaytiriladi (ayrim istisnolar bor).\n✅ Buning uchun yozma ariza va tibbiy ma’lumotnoma bering.\n\n📚 Manba: Mehnat kodeksi, 408-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nShunday holatga duch kelganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #homiladorlik #ayollarhuquqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-14T13:00:02+05:00",
+   "message_id": 5278,
+   "signed": true
   },
   {
    "id": "2026-12-14_hayot_20261214_guvoh",
