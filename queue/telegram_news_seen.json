@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/kosmosdan-raketaga-%D2%B3uzhum-khitoy-yangi-k-urolini-sinovdan-utkazdi-147575",
-  "https://daryo.uz/2026/12/05/jigar-salomatligi-uchun-eng-foydali-uchta-mahsulot/",
-  "https://daryo.uz/2026/12/05/tramp-oq-uy-matbuot-kotibi-lavozimiga-maykl-uoltsni-tayinladi/",
-  "https://qalampir.uz/uz/news/energetiklarni-butunlay-tak-ik-lash-taklif-etildi-k-ozogistonda-147577",
   "https://qalampir.uz/uz/news/5-%D2%B3ududda-3-2-mlrd-sumlik-svet-ni-ugirlagan-shovvozlar-ushlandi-147576",
   "https://daryo.uz/2026/12/05/kredit-shartlari-sizni-qoniqtirmayaptimi-uni-octobankda-qulay-shartlarda-qayta-moliyalashtiring/",
   "https://qalampir.uz/uz/news/zhuda-khursandman-keldiyerova-ab-e-bilan-ba%D2%B3s-%D2%B3ak-ida-gapirdi-147580",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/14/ozbekiston-va-shveysariya-ortasida-haftasiga-28-tagacha-aviaqatnov-amalga-oshiriladi/",
   "https://qalampir.uz/uz/news/biz-endi-boshlayapmiz-kursisidan-ayrilgan-netan-yakhu-khavfli-k-adam-tashladi-148095",
   "https://kun.uz/news/2026/12/14/tolqin-teshaboev-boshqa-otm-rektorligiga-otkazildi-64780",
-  "https://qalampir.uz/uz/news/narkhoz-ning-sobik-rektoriga-ish-berildi-148096"
+  "https://qalampir.uz/uz/news/narkhoz-ning-sobik-rektoriga-ish-berildi-148096",
+  "https://kun.uz/news/2026/12/14/senator-deyns-kongressdagi-faoliyatini-yakunlamoqda-va-markaziy-osiyo-boyicha-vorisini-aytdi-64785",
+  "https://daryo.uz/2026/12/14/oz-tasirini-berdi-sindorovning-ustozi-daryoda-elon-qilingan-intervyu-haqida/",
+  "https://qalampir.uz/uz/news/barselona-yamalni-250-million-yevroga-sotishdan-bosh-tortdi-148098",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4906,
-   "title": "Квоты на экспорт и импорт: новые правила их распределения",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kvoty_na_eksport_i_import_novye_pravila_ih_raspredeleniya",
-   "at": "2026-11-20T21:26:50+05:00"
-  },
   {
    "message_id": 4907,
    "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
    "at": "2026-12-14T17:31:01+05:00"
+  },
+  {
+   "message_id": 5281,
+   "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
+   "at": "2026-12-14T18:41:24+05:00"
   }
  ],
  "maxid": {
