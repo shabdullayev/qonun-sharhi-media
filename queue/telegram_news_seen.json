@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/05/hasanboy-dosmatov-istanbulda-ikki-chempionlik-kamarini-qolga-kiritdi/",
-  "https://daryo.uz/2026/12/05/yevropa-nato-aqsh-va-ukraina-rossiyani-tinchlik-muzokaralarini-tezroq-boshlashga-chaqirdi/",
-  "https://qalampir.uz/uz/news/bu-uyin-bilan-fakhrlanmayman-sindorov-147557",
   "https://kun.uz/news/2026/12/05/keldiyorova-va-abe-tokioda-yana-toqnash-keladi-63630",
   "https://kun.uz/news/2026/12/05/nodirbek-abdusattorov-ketma-ket-ikkinchi-bor-londonda-chempion-boldi-63632",
   "https://daryo.uz/2026/12/05/ozbekistonda-har-bir-tuman-va-shahardagi-bittadan-maktabda-gimnastika-klubi-tashkil-etiladi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/14/lautaro-martines-interning-a-seriyadagi-topurarlari-royxatida-ikkinchi-oringa-kotarildi/",
   "https://qalampir.uz/uz/news/uzbekiston-boeing-ga-22-ta-787-dreamliner-buyurtma-k-ildi-148076",
   "https://daryo.uz/2026/12/14/anjelina-joli-20-yil-deganda-hindistonga-bordi-va-sarida-korinish-berdi/",
-  "https://daryo.uz/2026/12/14/ozbekistonda-bogchalar-soni-39-mingdan-oshdi-ularning-tortdan-uch-qismi-oilaviy-bogchalar/"
+  "https://daryo.uz/2026/12/14/ozbekistonda-bogchalar-soni-39-mingdan-oshdi-ularning-tortdan-uch-qismi-oilaviy-bogchalar/",
+  "https://daryo.uz/2026/12/14/bangladeshda-uchta-rossiyalik-aes-xodimi-olik-holda-topildi-olimlar-soni-51-taga-yetdi/",
+  "https://qalampir.uz/uz/news/%D2%B3ar-kuni-vak-t-topib-gaplashaman-prezident-chet-elda-uk-iyetgan-ugli-%D2%B3ak-ida-gapirdi-148077",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4904,
-   "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
-   "at": "2026-11-20T19:16:30+05:00"
-  },
   {
    "message_id": 4905,
    "title": "Крупные градостроительные проекты получат дополнительные льготы",
@@ -3809,6 +3803,12 @@
    "title": "В медицинских учреждениях внедряются аутсорсинговые услуги",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
    "at": "2026-12-14T12:10:09+05:00"
+  },
+  {
+   "message_id": 5279,
+   "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
+   "at": "2026-12-14T14:30:35+05:00"
   }
  ],
  "maxid": {
