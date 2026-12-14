@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-12T21:00:02+05:00",
+ "last_sent": "2026-12-14T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1603,10 +1603,13 @@
    "due": "2026-12-14T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/75d5d064489b1bebc253d95cc029f4dbb7c657fd/videos/2026-12-14/0800_hayot_20261214_shovqin_tg.mp4",
    "caption": "Qo‘shningiz tunda shovqin qilib, uxlatmayaptimi? 🔊\n\nTungi soat 23:00 dan 07:00 gacha, dam olish va bayram kunlari esa 22:00 dan 09:00 gacha shovqin qilish taqiqlanadi.\n✅ Fuqarolarga BHM ning 3 baravaridan 5 baravarigacha jarima.\n✅ Bir yil ichida takrorlansa — 5 baravaridan 7 baravarigacha. Ichki ishlar organiga murojaat qiling.\n\n📚 Manba: Ma’muriy javobgarlik to‘g‘risidagi kodeks, 192-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda ham shovqinli qo‘shni bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #shovqin #qoshni #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-14T08:00:02+05:00",
+   "message_id": 5271,
+   "signed": true
   },
   {
    "id": "2026-12-14_hayot_20261214_homilador",
