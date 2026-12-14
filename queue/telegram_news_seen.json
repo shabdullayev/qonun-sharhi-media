@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/pokistonda-kon-%D2%B3uzhumga-uchradi-k-urbonlar-bor-147582",
-  "https://daryo.uz/2026/12/05/yosh-shunchaki-raqam-hayotga-boshqacha-nigoh-bilan-qarashga-undaydigan-8-ta-film/",
-  "https://daryo.uz/2026/12/05/shavkat-mirziyoyev-xalqaro-taraqqiyot-uyushmasining-21-oraliq-anjumani-ishtirokchilariga-tabrik-yolladi/",
   "https://qalampir.uz/uz/news/kup-kvartirali-uylarda-kirish-chik-ish-nazorati-kuchaytiriladi-147583",
   "https://daryo.uz/2026/12/05/toshkent-aeroportida-qiymati-533-mln-somdan-ortiq-zargarlik-buyumlari-va-qadimiy-oltin-tanga-aniqlandi/",
   "https://qalampir.uz/uz/news/rossiyada-migrantlar-oila-a-zolari-uchun-%D2%B3am-avans-tulaydi-147585",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/14/ozbekistonda-36-ta-kochma-zapravka-ish-boshladi/",
   "https://daryo.uz/2026/12/14/netanyahu-yillar-davomida-qochib-kelgan-tergov-isroilda-7-oktyabr-fojiasi-aybdorlari-aniqlanadi/",
   "https://qalampir.uz/uz/news/osiyeliklarga-nafratni-tukhtating-amerikaliklar-oshpazning-ulimi-ortidan-bosh-kutardi-148101",
-  "https://qalampir.uz/uz/news/zhaparov-kuniga-necha-soat-ukhlashini-aytdi-148100"
+  "https://qalampir.uz/uz/news/zhaparov-kuniga-necha-soat-ukhlashini-aytdi-148100",
+  "https://daryo.uz/2026/12/14/britaniya-rossiyani-energetika-sohasiga-kiberhujum-uyushtirishda-ayblab-sanksiyalar-joriy-etdi/",
+  "https://qalampir.uz/uz/news/yana-3-ta-oliygo%D2%B3ga-yangi-rektorlar-tayinlandi-148102",
+  "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4907,
-   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
-   "at": "2026-11-21T13:19:39+05:00"
-  },
   {
    "message_id": 4909,
    "title": "O‘zbekiston fuqarolarini Avstraliyaga ishga yuborish bo‘yicha dastlabki amaliy muzokaralar o‘tkazildi",
@@ -3809,6 +3803,12 @@
    "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
    "at": "2026-12-14T18:41:24+05:00"
+  },
+  {
+   "message_id": 5282,
+   "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi",
+   "at": "2026-12-14T19:21:33+05:00"
   }
  ],
  "maxid": {
