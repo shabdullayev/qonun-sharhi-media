@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.15-1.18, loudnorm",
+ "segments": [
+  {
+   "text": "Yo‘lni telefonga qarab kesib o‘tasizmi? Jarimasi borligini bilasizmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz sakkizinchi moddasiga ko‘ra, piyoda yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Avariya holatini keltirib chiqarsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Unda jarima bazaviy hisoblash miqdorining bir baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}

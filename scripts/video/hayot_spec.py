@@ -1380,4 +1380,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #shaxsiyhayot #internet #jinoyatkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261216_piyoda",
+        "date": "2026-12-16", "slot": "0800",
+        "palette": "teal",
+        "hook": "Yo‘lni telefonga\nqarab kesasizmi?",
+        "topic": "PIYODA",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 138-modda",
+        "law_short": "MJtK 138-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yo‘lni telefonga qarab kesib o‘tasizmi? Jarimasi borligini bilasizmi?",
+             "sub": "Yo‘lni telefonga qarab kesib o‘tasizmi? Jarimasi borligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz sakkizinchi moddasiga ko‘ra, piyoda yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+             "sub": "MJtK 138-modda: piyoda yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki BHM ning 1/3 qismi miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 138-modda", "big": "1/3 BHM", "note": "ogohlantirish yoki jarima — piyoda qoidabuzarligi uchun"}},
+            {"who": "qiz",
+             "tts": "Avariya holatini keltirib chiqarsa-chi?",
+             "sub": "Avariya holatini keltirib chiqarsa-chi?"},
+            {"who": "yigit",
+             "tts": "Unda jarima bazaviy hisoblash miqdorining bir baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting.",
+             "sub": "Unda jarima BHM ning 1 baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Avariya holati — 1 BHM jarima", "Faqat o‘tish joyidan, yashil chiroqda", "Yo‘lda telefonga qaramang"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Yo‘lni telefonga qarab kesib o‘tsangiz, jarima bormi? 🚶\n\n"
+            "Piyoda svetofor signaliga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida (o‘tish joyida ham) telefondan foydalansa, ogohlantiriladi yoki BHM ning 1/3 qismi miqdorida jarima solinadi.\n"
+            "✅ Bu qoidabuzarlik avariya holatini vujudga keltirsa — BHM ning 1 baravari miqdorida jarima.\n"
+            "✅ Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting, telefonni esa cho‘ntakka soling.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 138-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz yo‘lni kesib o‘tayotganda telefonga qaraysizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #piyoda #jarima #yhq"
+        ),
+    },
+    {
+        "key": "hayot_20261216_davomuddati",
+        "date": "2026-12-16", "slot": "1300",
+        "palette": "peach",
+        "hook": "Sudga borishga\nkechikmadingizmi?",
+        "topic": "DAʼVO MUDDATI",
+        "law": "Fuqarolik kodeksi, 150, 153 va 154-moddalar",
+        "law_short": "Fuqarolik kodeksi 150, 153, 154-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Huquqingiz buzildi, lekin sudga borishni yillab kechiktiryapsizmi? Buning muddati borligini bilasizmi?",
+             "sub": "Huquqingiz buzildi, lekin sudga borishni yillab kechiktiryapsizmi? Buning muddati borligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining bir yuz ellikinchi moddasiga ko‘ra, umumiy da’vo muddati uch yil. Bir yuz ellik to‘rtinchi moddaga ko‘ra, u huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi.",
+             "sub": "Fuqarolik kodeksi 150-modda: umumiy da’vo muddati — 3 yil. 154-modda: u huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi.",
+             "card": {"pill": "Fuqarolik kodeksi · 150, 154-moddalar", "big": "3 yil", "note": "umumiy da’vo muddati — buzilishni bilgan kundan"}},
+            {"who": "qiz",
+             "tts": "Uch yil o‘tib ketsa-chi?",
+             "sub": "3 yil o‘tib ketsa-chi?"},
+            {"who": "yigit",
+             "tts": "Sud arizani baribir qabul qiladi. Lekin qarshi taraf muddat o‘tganini aytsa, da’vo rad etiladi. Shuning uchun hujjatlarni saqlang va uch yil ichida sudga murojaat qiling.",
+             "sub": "153-modda: sud arizani baribir qabul qiladi. Lekin qarshi taraf muddat o‘tganini aytsa, da’vo rad etiladi. Shuning uchun hujjatlarni saqlang va 3 yil ichida sudga murojaat qiling.",
+             "card": {"pill": "Fuqarolik kodeksi · 153-modda", "steps": ["Sud arizani baribir qabul qiladi", "Taraf muddat o‘tganini aytsa — rad etiladi", "Hujjatlarni saqlang, 3 yil ichida murojaat qiling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Sudga murojaat qilishning muddati bormi? ⏳\n\n"
+            "Umumiy daʼvo muddati — 3 yil. U shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan o‘ta boshlaydi.\n"
+            "✅ Muddat o‘tgan bo‘lsa ham sud arizani qabul qiladi, lekin nizodagi taraf muddat o‘tganini aytsa, daʼvo rad etiladi.\n"
+            "✅ Ayrim talablar uchun qonunda maxsus muddatlar belgilangan. Hujjatlarni saqlang va murojaatni kechiktirmang.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 150, 153 va 154-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz bu muddat haqida bilarmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #fuqarolikkodeksi #sud #davomuddati"
+        ),
+    },
+    {
+        "key": "hayot_20261216_nikohshartnoma",
+        "date": "2026-12-16", "slot": "2100",
+        "palette": "mint",
+        "hook": "Nikoh shartnomasi\nnima beradi?",
+        "topic": "NIKOH SHARTNOMASI",
+        "law": "Oila kodeksi, 29, 30 va 31-moddalar",
+        "law_short": "Oila kodeksi 29, 30, 31-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "To‘ydan oldin nikoh shartnomasi tuzish mumkinligini bilasizmi? U nima beradi?",
+             "sub": "To‘ydan oldin nikoh shartnomasi tuzish mumkinligini bilasizmi? U nima beradi?"},
+            {"who": "yigit",
+             "tts": "Oila kodeksining yigirma to‘qqizinchi moddasiga ko‘ra, nikoh shartnomasi er va xotinning mulkiy huquq hamda majburiyatlarini belgilaydi. O‘ttizinchi moddaga ko‘ra, u nikohdan oldin ham, nikoh davrida ham tuzilishi mumkin.",
+             "sub": "Oila kodeksi 29-modda: nikoh shartnomasi er va xotinning mulkiy huquq hamda majburiyatlarini belgilaydi. 30-modda: u nikohdan oldin ham, nikoh davrida ham tuzilishi mumkin.",
+             "card": {"pill": "Oila kodeksi · 29, 30-moddalar", "steps": ["Er-xotinning mulkiy huquq va majburiyatlari", "Nikohdan oldin ham tuzish mumkin", "Nikoh davrida ham tuzish mumkin"]}},
+            {"who": "qiz",
+             "tts": "Uni qanday rasmiylashtirish kerak?",
+             "sub": "Uni qanday rasmiylashtirish kerak?"},
+            {"who": "yigit",
+             "tts": "Yozma shaklda tuziladi va notarial tartibda tasdiqlanadi. Unda mol-mulk kimga tegishli bo‘lishini kelishib olasiz. Buning uchun ikkalangiz birga notariusga murojaat qiling.",
+             "sub": "Yozma shaklda tuziladi va notarial tartibda tasdiqlanadi. Unda mol-mulk kimga tegishli bo‘lishini kelishib olasiz. Buning uchun ikkalangiz birga notariusga murojaat qiling.",
+             "card": {"pill": "Qanday rasmiylashtiriladi?", "steps": ["Yozma shaklda tuziladi", "Notarial tartibda tasdiqlanadi", "Mol-mulk kimga tegishli bo‘lishi kelishiladi"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va turmush qurayotgan tanishlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va turmush qurayotgan tanishlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Nikoh shartnomasi nima va u nima beradi? 💍\n\n"
+            "Nikoh shartnomasi — er va xotinning nikoh davridagi va nikohdan ajratilgan taqdirdagi mulkiy huquq hamda majburiyatlarini belgilovchi kelishuv.\n"
+            "✅ U nikoh davlat ro‘yxatidan o‘tkazilgunga qadar ham, nikoh davrida ham tuzilishi mumkin.\n"
+            "✅ Yozma shaklda tuziladi va notarial tartibda tasdiqlanadi — buning uchun notariusga murojaat qiling.\n\n"
+            "📚 Manba: Oila kodeksi, 29, 30 va 31-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, nikoh shartnomasi kerakmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #nikohshartnomasi #oila"
+        ),
+    },
 ]

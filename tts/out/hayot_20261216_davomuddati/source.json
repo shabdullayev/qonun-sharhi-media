@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.15-1.18, loudnorm",
+ "segments": [
+  {
+   "text": "Huquqingiz buzildi, lekin sudga borishni yillab kechiktiryapsizmi? Buning muddati borligini bilasizmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Fuqarolik kodeksining bir yuz ellikinchi moddasiga ko‘ra, umumiy da’vo muddati uch yil. Bir yuz ellik to‘rtinchi moddaga ko‘ra, u huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Uch yil o‘tib ketsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Sud arizani baribir qabul qiladi. Lekin qarshi taraf muddat o‘tganini aytsa, da’vo rad etiladi. Shuning uchun hujjatlarni saqlang va uch yil ichida sudga murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}

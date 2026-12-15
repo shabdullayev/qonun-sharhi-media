@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.15-1.18, loudnorm",
+ "segments": [
+  {
+   "text": "To‘ydan oldin nikoh shartnomasi tuzish mumkinligini bilasizmi? U nima beradi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Oila kodeksining yigirma to‘qqizinchi moddasiga ko‘ra, nikoh shartnomasi er va xotinning mulkiy huquq hamda majburiyatlarini belgilaydi. O‘ttizinchi moddaga ko‘ra, u nikohdan oldin ham, nikoh davrida ham tuzilishi mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Uni qanday rasmiylashtirish kerak?",
+   "who": "qiz"
+  },
+  {
+   "text": "Yozma shaklda tuziladi va notarial tartibda tasdiqlanadi. Unda mol-mulk kimga tegishli bo‘lishini kelishib olasiz. Buning uchun ikkalangiz birga notariusga murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va turmush qurayotgan tanishlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}
