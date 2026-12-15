@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/07/ozbekistonda-19-million-gektar-ekin-maydoni-kosmosdan-kuzatilmoqda-63801",
-  "https://kun.uz/news/2026/12/07/raqamli-valyuta-nima-va-u-qanday-ishlaydi-63803",
-  "https://daryo.uz/2026/12/07/prezident-agrobankning-viloyat-bolinmalarida-situatsion-markazlar-tashkil-etishni-topshirdi/",
   "https://qalampir.uz/uz/news/12-yil-oldin-bedarak-yuk-olgan-samoletni-k-idirish-ishlari-k-ayta-boshlandi-147653",
   "https://qalampir.uz/uz/news/n-yu-york-metrosida-%D2%B3uzhumga-uchragan-42-yeshli-khitoylik-oshpaz-vafot-etdi-147651",
   "https://qalampir.uz/uz/news/superliganing-ramziy-zhamoasi-e-lon-k-ilindi-147652",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/15/bogcha-va-maktabga-ishga-kirishda-yangi-tartib-va-hududlarda-gaz-istemoli-limiti-mahalliy-dayjest-64989",
   "https://kun.uz/news/2026/12/15/merts-va-meloni-putinni-keskin-tanqid-qildi-64985",
   "https://daryo.uz/2026/12/15/rossiyada-aqsh-fuqarosi-giyohvand-moddalar-kontrabandasi-ortidan-7-5-yilga-qamaldi/",
-  "https://daryo.uz/2026/12/15/filippin-qirgoqlarida-yuzlab-dengiz-toshbaqalari-nobud-boldi-olimlar-sababini-qidirmoqda/"
+  "https://daryo.uz/2026/12/15/filippin-qirgoqlarida-yuzlab-dengiz-toshbaqalari-nobud-boldi-olimlar-sababini-qidirmoqda/",
+  "https://kun.uz/news/2026/12/15/g20-sammitida-markaziy-osiyoda-tinchlik-va-farovonlikni-mustahkamlashga-qaratilgan-deklaratsiya-imzolanadi-64993",
+  "https://qalampir.uz/uz/news/ak-sh-sudi-k-irgizistonlikning-ulim-zhazosini-uz-kuchida-k-oldirdi-148175",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4923,
-   "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
-   "at": "2026-11-22T13:04:35+05:00"
-  },
   {
    "message_id": 4924,
    "title": "O‘zbekistonda tadbirkorlarni anonim murojaatlar asosida tekshirish taqiqlanadi",
@@ -3809,6 +3803,12 @@
    "title": "Toshkentda chiqindi tariflari 33,3 foizga oshadi",
    "link": "https://kun.uz/news/2026/12/15/toshkentda-chiqindi-tariflari-333-foizga-oshadi-64974",
    "at": "2026-12-15T18:25:42+05:00"
+  },
+  {
+   "message_id": 5295,
+   "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
+   "at": "2026-12-15T20:16:29+05:00"
   }
  ],
  "maxid": {
