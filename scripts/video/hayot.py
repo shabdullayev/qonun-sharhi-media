@@ -193,7 +193,10 @@ def card_layers(c):
                 cy = top + rh * (i + 0.5)
                 d.rounded_rectangle([60 * S, cy - rh * 0.40, cw - 60 * S, cy + rh * 0.40], radius=30 * S, fill=(252, 240, 214), outline=GOLD, width=4 * S)
                 d.text((110 * S, cy), lab, font=font(70 * S, "ExtraBold"), anchor="lm", fill=INK)
-                stroke_text(d, (cw - 120 * S, cy), val, font(110 * S, "ExtraBold"), BORDO, GOLD_L, int(6 * S), shadow=False, anchor="rm")
+                # qiymat yorliq ustiga chiqib ketmasligi uchun bo‘sh joyga moslab kichraytiriladi
+                labw = d.textlength(lab, font=font(70 * S, "ExtraBold")) / S
+                vf, _ = fit(d, val, 110, max(200, (cw / S) - 120 - 110 - labw - 50))
+                stroke_text(d, (cw - 120 * S, cy), val, vf, BORDO, GOLD_L, int(6 * S), shadow=False, anchor="rm")
             if c.get("note") and k >= n:
                 d.text((cw / 2, bot - 10 * S), c["note"], font=font(46 * S, "Bold"), anchor="mm", fill=(110, 70, 60))
         elif "steps" in c:
