@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/mbappe-arsenal-ga-k-arshi-uyinini-utkazib-yuborishi-mumkin-147665",
-  "https://www.advice.uz/oz/document/4210",
   "https://www.advice.uz/oz/document/4211",
   "https://www.advice.uz/oz/document/4212",
   "https://kun.uz/news/2026/12/07/hafta-davomida-yana-qor-yogishi-mumkin-63812",
@@ -1999,7 +1997,9 @@
   "https://www.advice.uz/oz/document/4197",
   "https://daryo.uz/2026/12/15/janubiy-koreya-dunyoda-birinchi-bolib-fuqarolar-uchun-bepul-milliy-suniy-intellekt-xizmatini-ishga-tushirdi/",
   "https://www.advice.uz/oz/document/4203",
-  "https://www.advice.uz/oz/document/4207"
+  "https://www.advice.uz/oz/document/4207",
+  "https://daryo.uz/2026/12/15/assaubayeva-javohir-sindorov-bilan-turmush-qurishi-mumkinligi-haqidagi-qisqa-javob-berdi/",
+  "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4927,
-   "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
-   "at": "2026-11-22T19:35:48+05:00"
-  },
   {
    "message_id": 4930,
    "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "Toshkentda «Ayollar, tinchlik va xavfsizlik» mavzusida mintaqaviy konferensiya o‘tkazildi",
    "link": "https://kun.uz/news/2026/12/15/toshkentda-ayollar-tinchlik-va-xavfsizlik-mavzusida-mintaqaviy-konferentsiya-otkazildi-64996",
    "at": "2026-12-15T20:46:08+05:00"
+  },
+  {
+   "message_id": 5298,
+   "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi",
+   "at": "2026-12-15T23:47:10+05:00"
   }
  ],
  "maxid": {
