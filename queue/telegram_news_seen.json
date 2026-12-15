@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/06/infantinoning-aqshdagi-4-mln-dollarlik-soliq-xarajatlari-fifa-tomonidan-qoplangani-malum-boldi/",
-  "https://qalampir.uz/uz/news/rossiyada-talaba-k-izlarni-%D2%B3am-armiyaga-chak-irish-boshlandi-147607",
-  "https://daryo.uz/2026/12/06/bir-yil-oldin-suniy-intellekt-ozbekcha-gapira-olmasdi-prezident-bilan-uchrashgan-kotib-ai-startapi-haqida/",
-  "https://kun.uz/news/2026/12/06/yangi-ozbekiston-partiyasi-turon-viloyati-va-byudjet-loyihasi-hafta-dayjesti-63678",
   "https://daryo.uz/2026/12/06/aqshda-nidal-hasan-otib-oldirildi-qatlni-jonli-efirda-namoyish-etish-rejalashtirilgan-edi/",
   "https://daryo.uz/2026/12/06/fargonada-ayolni-traktor-gildiragi-bosib-qoldi/",
   "https://daryo.uz/2026/12/06/vazn-ortishi-uyqusizlik-va-charchoq-hammasiga-kortizol-aybdormi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/15/mirziyoyev-vyetnam-prezidentini-toshkentdagi-qoshilmaslik-harakati-sammitiga-taklif-qildi/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-v-yetnam-prezidentini-toshkentdagi-k-ushilmaslik-%D2%B3arakati-sammitiga-taklif-k-ildi-148123",
   "https://kun.uz/news/2026/12/15/toshkent-viloyatida-havoni-ifloslantirgan-gisht-zavodiga-moliyaviy-sanktsiyalar-qollandi-64848",
-  "https://qalampir.uz/uz/news/ziroat-mirziyeeva-ak-sh-birinchi-khonimi-nomidan-utkazilgan-rasmiy-tushlikda-k-atnashdi-148124"
+  "https://qalampir.uz/uz/news/ziroat-mirziyeeva-ak-sh-birinchi-khonimi-nomidan-utkazilgan-rasmiy-tushlikda-k-atnashdi-148124",
+  "https://kun.uz/news/2026/12/15/ziroat-mirziyoeva-melaniya-tramp-nomidan-uyushtirilgan-rasmiy-tushlikda-qatnashdi-64861",
+  "https://kun.uz/news/2026/12/15/merts-g20-sammitida-lavrovga-keskin-savol-berdi-64851",
+  "https://daryo.uz/2026/12/15/ular-apl-darajasida-emas-karrager-manchester-yunayted-himoyachilari-haqida/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4916,
-   "title": "Yangilangan alifboga o‘tish tartibi belgilanmoqda: pasport, darsliklar va boshqa hujjatlarda qanday o‘zgarishlar bo‘ladi",
-   "link": "https://kun.uz/news/2026/11/21/yangilangan-alifboga-otish-tartibi-belgilanmoqda-pasport-darsliklar-va-boshqa-hujjatlarda-qanday-ozgarishlar-boladi-61742",
-   "at": "2026-11-21T20:41:11+05:00"
-  },
   {
    "message_id": 4917,
    "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
@@ -3809,6 +3803,12 @@
    "title": "Uy-joyga majburiy kiritish tartibi",
    "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
    "at": "2026-12-15T02:53:04+05:00"
+  },
+  {
+   "message_id": 5287,
+   "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
+   "at": "2026-12-15T08:34:01+05:00"
   }
  ],
  "maxid": {
