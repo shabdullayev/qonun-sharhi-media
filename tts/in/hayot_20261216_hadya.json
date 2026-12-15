@@ -1,0 +1,25 @@
+{
+ "rate": "+12%",
+ "segments": [
+  {
+   "text": "Uyingizni yaqiningizga hadya qildingiz. Keyin uni qaytarib olish mumkinmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Faqat sud orqali. Fuqarolik kodeksining besh yuz yettinchi moddasiga ko‘ra, hadya oluvchi hadya qiluvchining yoki uning yaqinlarining hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir etsa, hadya bekor qilinishi mumkin.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Shunchaki fikrimdan qaytsam-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Kodeksda bunday asos yo‘q. Besh yuz to‘rtinchi moddaga ko‘ra, ko‘chmas mulk hadyasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi. Imzolashdan oldin yaxshilab o‘ylang.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

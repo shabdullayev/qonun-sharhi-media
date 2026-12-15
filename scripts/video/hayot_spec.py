@@ -1380,4 +1380,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #shaxsiyhayot #internet #jinoyatkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261216_intizom",
+        "date": "2026-12-16", "slot": "0800",
+        "palette": "peach",
+        "hook": "Kechiksangiz jarima\nsolishadimi?",
+        "topic": "INTIZOMIY JAZO",
+        "law": "Mehnat kodeksi, 312, 313 va 314-moddalar",
+        "law_short": "Mehnat kodeksi 312, 313, 314-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishga kechikkaningiz uchun boshliq xohlagancha jarima sola oladimi?",
+             "sub": "Ishga kechikkaningiz uchun boshliq xohlagancha jarima sola oladimi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Mehnat kodeksining uch yuz o‘n ikkinchi moddasida intizomiy jazo uch xil: hayfsan, o‘rtacha oylik ish haqining o‘ttiz foizidan, ichki qoidalarda ko‘rsatilgan hollarda ellik foizidan oshmaydigan jarima yoki shartnomani bekor qilish.",
+             "sub": "Yo‘q. Mehnat kodeksi 312-modda: intizomiy jazo 3 xil — hayfsan, o‘rtacha oylik ish haqining 30 foizidan (ichki qoidalarda ko‘rsatilgan hollarda 50 foizidan) oshmaydigan jarima yoki shartnomani bekor qilish.",
+             "card": {"pill": "Mehnat kodeksi · 312-modda", "steps": ["Hayfsan", "Jarima — o‘rtacha oylikning 30% gacha (ichki qoidalarda 50% gacha)", "Mehnat shartnomasini bekor qilish"]}},
+            {"who": "qiz",
+             "tts": "Jazo qanday tartibda qo‘llanadi?",
+             "sub": "Jazo qanday tartibda qo‘llanadi?"},
+            {"who": "yigit",
+             "tts": "Avval sizdan yozma tushuntirish talab qilinishi shart. Jazo nojo‘ya harakat aniqlangan kundan boshlab bir oy ichida qo‘llanadi. Tushuntirish xatida o‘z vajlaringizni yozing.",
+             "sub": "Avval sizdan yozma tushuntirish talab qilinishi shart. Jazo nojo‘ya harakat aniqlangan kundan boshlab 1 oy ichida qo‘llanadi. Tushuntirish xatida o‘z vajlaringizni yozing.",
+             "card": {"pill": "313, 314-moddalar", "steps": ["Avval yozma tushuntirish talab qilinadi", "Aniqlangan kundan 1 oy ichida qo‘llanadi", "Bitta nojo‘ya harakat uchun — bitta jazo"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ishga kechiksangiz, boshliq xohlagancha jarima sola oladimi? ⏰\n\n"
+            "Yo‘q. Intizomiy jazo faqat 3 xil: hayfsan, o‘rtacha oylik ish haqining 30 foizidan (ichki mehnat tartibi qoidalarida nazarda tutilgan hollarda 50 foizidan) oshmaydigan jarima yoki mehnat shartnomasini bekor qilish.\n"
+            "✅ Jazodan oldin xodimdan yozma tushuntirish talab qilinishi shart; bitta nojo‘ya harakat uchun faqat bitta jazo qo‘llanadi.\n"
+            "✅ Jazo nojo‘ya harakat aniqlangan kundan boshlab 1 oy ichida qo‘llanadi. Tushuntirish xatida o‘z vajlaringizni yozing.\n\n"
+            "📚 Manba: Mehnat kodeksi, 312, 313 va 314-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Ishxonangizda kechikkanlik uchun jarima bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ish #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261216_hadya",
+        "date": "2026-12-16", "slot": "1300",
+        "palette": "mint",
+        "hook": "Hadya qilingan uyni\nqaytarib bo‘ladimi?",
+        "topic": "HADYA",
+        "law": "Fuqarolik kodeksi, 504 va 507-moddalar",
+        "law_short": "Fuqarolik kodeksi 504, 507-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Uyingizni yaqiningizga hadya qildingiz. Keyin uni qaytarib olish mumkinmi?",
+             "sub": "Uyingizni yaqiningizga hadya qildingiz. Keyin uni qaytarib olish mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Faqat sud orqali. Fuqarolik kodeksining besh yuz yettinchi moddasiga ko‘ra, hadya oluvchi hadya qiluvchining yoki uning yaqinlarining hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir etsa, hadya bekor qilinishi mumkin.",
+             "sub": "Faqat sud orqali. Fuqarolik kodeksi 507-modda: hadya oluvchi hadya qiluvchining yoki uning yaqinlarining hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir etsa, hadya bekor qilinishi mumkin.",
+             "card": {"pill": "Fuqarolik kodeksi · 507-modda", "steps": ["Hadya faqat sud tartibida bekor qilinadi", "Asos: hayot yoki sog‘liqqa qarshi qasddan jinoyat", "Hadya qiluvchi yoki uning yaqinlariga nisbatan"]}},
+            {"who": "qiz",
+             "tts": "Shunchaki fikrimdan qaytsam-chi?",
+             "sub": "Shunchaki fikrimdan qaytsam-chi?"},
+            {"who": "yigit",
+             "tts": "Kodeksda bunday asos yo‘q. Besh yuz to‘rtinchi moddaga ko‘ra, ko‘chmas mulk hadyasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi. Imzolashdan oldin yaxshilab o‘ylang.",
+             "sub": "Kodeksda bunday asos yo‘q. 504-modda: ko‘chmas mulk hadyasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi. Imzolashdan oldin yaxshilab o‘ylang.",
+             "card": {"pill": "Fuqarolik kodeksi · 504-modda", "steps": ["Ko‘chmas mulk hadyasi notarial tasdiqlanadi", "Davlat ro‘yxatidan o‘tkaziladi", "Imzolashdan oldin yaxshilab o‘ylang"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Hadya qilingan uyni qaytarib olish mumkinmi? 🏠\n\n"
+            "Hadya faqat sud tartibida va qonunda ko‘rsatilgan asoslar bo‘yicha bekor qilinadi. Masalan, hadya oluvchi hadya qiluvchining, uning oila aʼzolari yoki yaqin qarindoshlarining hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir etsa.\n"
+            "✅ «Fikrimdan qaytdim» degan asos kodeksda nazarda tutilmagan.\n"
+            "✅ Ko‘chmas mulkni hadya qilish shartnomasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi — imzolashdan oldin yaxshilab o‘ylang.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 504 va 507-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz mulkingizni hadya qilgan bo‘larmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #hadya #uyjoy #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261216_zoravonlik",
+        "date": "2026-12-16", "slot": "2100",
+        "palette": "teal",
+        "hook": "Oilada zo‘ravonlikka\njazo bormi?",
+        "topic": "OILAVIY ZO‘RAVONLIK",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 59²-modda",
+        "law_short": "MJtK 59²-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Turmush o‘rtog‘i qo‘rqitsa, kamsitsa yoki ursa, buning uchun javobgarlik bormi?",
+             "sub": "Turmush o‘rtog‘i qo‘rqitsa, kamsitsa yoki ursa, buning uchun javobgarlik bormi?"},
+            {"who": "yigit",
+             "tts": "Bor. Ma’muriy javobgarlik kodeksining ellik to‘qqiz ikki prim moddasiga ko‘ra, oilaviy zo‘ravonlik uchun bazaviy hisoblash miqdorining o‘n baravaridan yigirma baravarigacha jarima yoki o‘n sutkagacha ma’muriy qamoq qo‘llanadi.",
+             "sub": "Bor. MJtK 59²-modda: oilaviy zo‘ravonlik uchun BHM ning 10 baravaridan 20 baravarigacha jarima yoki 10 sutkagacha ma’muriy qamoq qo‘llanadi.",
+             "card": {"pill": "MJtK · 59²-modda", "rows": [["Jarima", "10–20 BHM"], ["Qamoq", "10 sutkagacha"]], "note": "jinoyat alomatlari bo‘lmagan hollarda"}},
+            {"who": "qiz",
+             "tts": "Ursa-chi?",
+             "sub": "Ursa-chi?"},
+            {"who": "yigit",
+             "tts": "Do‘pposlash yoki sog‘liq yomonlashuviga olib kelmagan yengil tan jarohati uchun shunday jarima yoki o‘n besh sutkagacha qamoq. Jim turmang, ichki ishlar organiga murojaat qiling.",
+             "sub": "Do‘pposlash yoki sog‘liq yomonlashuviga olib kelmagan yengil tan jarohati uchun — shunday jarima yoki 15 sutkagacha qamoq. Jim turmang, ichki ishlar organiga murojaat qiling.",
+             "card": {"pill": "59²-modda · 2-qism", "rows": [["Jarima", "10–20 BHM"], ["Qamoq", "15 sutkagacha"]], "note": "do‘pposlash, yengil tan jarohati uchun"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Oilada zo‘ravonlik uchun javobgarlik bormi? 🛡️\n\n"
+            "Bor. Er (xotin), sobiq er (xotin), birga yashayotgan yoki umumiy farzandi bor shaxsga nisbatan qo‘rqitish, shaʼni va qadr-qimmatini kamsitish kabi harakatlar uchun, jinoyat alomatlari bo‘lmasa, BHM ning 10 baravaridan 20 baravarigacha jarima yoki 10 sutkagacha maʼmuriy qamoq belgilangan.\n"
+            "✅ Do‘pposlash yoki sog‘liqning qisqa muddatli yomonlashuviga olib kelmagan yengil tan jarohati uchun — shunday jarima yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ Jim turmang — ichki ishlar organiga murojaat qiling.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 59²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, bu jazo yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oila #zoravonlik #ayollarhuquqi"
+        ),
+    },
 ]
