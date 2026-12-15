@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/07/fvv-ogohlantiruvchi-smslar-uchun-pul-echilmasligini-malum-qildi-63751",
-  "https://daryo.uz/2026/12/07/husiylar-saudiya-arabistonidagi-osmonopar-binoga-hujum-qildi/",
   "https://qalampir.uz/uz/news/peres-mourin-oni-iste-foga-chik-arishni-uylamok-da-oav-147644",
   "https://qalampir.uz/uz/news/yaponiya-mudofaa-vazirining-rafik-asi-uz-uglini-mashinada-urib-yubordi-147643",
   "https://kun.uz/news/2026/12/07/tesla-har-10-soniyada-bitta-rulsiz-taksi-ishlab-chiqarmoqchi-63767",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/15/chatgptga-kompyuterni-ovozli-buyruqlar-bilan-boshqarish-funksiyasi-qoshildi/",
   "https://daryo.uz/2026/12/15/click-pul-otkazmalari-uchun-beshta-sayohat-yollanmasini-oynaydi/",
   "https://daryo.uz/2026/12/15/the-new-yorker-jurnali-2026-yilning-eng-yaxshi-seriallarini-elon-qildi/",
-  "https://qalampir.uz/uz/news/yer-a%D2%B3olisi-keyingi-yillarda-keskin-k-ariydi-bmt-148167"
+  "https://qalampir.uz/uz/news/yer-a%D2%B3olisi-keyingi-yillarda-keskin-k-ariydi-bmt-148167",
+  "https://daryo.uz/2026/12/15/toshkentda-yangi-yil-bayrami-munosabati-bilan-uchta-avtobus-yonalishi-vaqtincha-ozgartirildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4921,
-   "title": "Утверждены цены на сжиженный газ для населения",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_ceny_na_sjijennyy_gaz_dlya_naseleniya",
-   "at": "2026-11-22T00:02:06+05:00"
-  },
   {
    "message_id": 4922,
    "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda korrupsiyaga oid jinoyatlarni sodir etgan ayrim shaxslarga nisbatan cheklovlar kuchaytirilishi mumkin",
    "link": "https://daryo.uz/2026/12/15/ozbekistonda-korrupsiyaga-oid-jinoyatlarni-sodir-etgan-ayrim-shaxslarga-nisbatan-cheklovlar-kuchaytirilishi-mumkin/",
    "at": "2026-12-15T17:45:31+05:00"
+  },
+  {
+   "message_id": 5293,
+   "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
+   "at": "2026-12-15T18:15:59+05:00"
   }
  ],
  "maxid": {
