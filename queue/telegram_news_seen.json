@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzgidromet-tezkor-ogo%D2%B3lantirish-bilan-chik-di-40-147654",
-  "https://daryo.uz/2026/12/07/qamchiq-dovonida-kuchli-yogingarchilik-kutilmoqda-ikki-viloyatda-qor-kochishi-xavfi-elon-qilindi/",
-  "https://qalampir.uz/uz/news/uzbekiston-890-ming-gektardan-5-million-tonnadan-ortik-pakhta-oldi-147656",
   "https://qalampir.uz/uz/news/pozitsiyam-tulik-galaba-keltirishi-kerak-edi-gukesh-147655",
   "https://kun.uz/news/2026/12/07/real-ochko-yoqotdi-atletiko-5-ta-gol-urib-yutqazdi-63809",
   "https://daryo.uz/2026/12/07/osiyo-taraqqiyot-banki-ozbekistonga-300-mln-dollar-ajratadi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/15/ozbekiston-milliy-jamoasi-2027-yilda-polsha-bilan-ortoqlik-oyini-otkazishi-mumkin-manba/",
   "https://kun.uz/news/2026/12/15/toshkentda-xorijliklar-tashkil-etgan-yashirin-koll-markaz-aniqlandi-64991",
   "https://daryo.uz/2026/12/15/ozbekistonda-ip-manzil-joylashuv-va-shaxsiy-yozishmalar-shaxsga-doir-malumot-sifatida-belgilanishi-mumkin/",
-  "https://qalampir.uz/uz/news/toshkent-markazidagi-vazirlik-binosi-k-ariyb-240-mlrd-sumga-sotildi-148176"
+  "https://qalampir.uz/uz/news/toshkent-markazidagi-vazirlik-binosi-k-ariyb-240-mlrd-sumga-sotildi-148176",
+  "https://kun.uz/news/2026/12/15/toshkentda-ayollar-tinchlik-va-xavfsizlik-mavzusida-mintaqaviy-konferentsiya-otkazildi-64996",
+  "https://daryo.uz/2026/12/15/urushning-korinmas-tovoni-rossiya-va-ukraina-mehnat-bozoridagi-qiyinchiliklar/",
+  "https://qalampir.uz/uz/news/guterrish-bosh-assambleya-oldida-sunggi-bor-nutk-k-ildi-148177"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4924,
-   "title": "O‘zbekistonda tadbirkorlarni anonim murojaatlar asosida tekshirish taqiqlanadi",
-   "link": "https://daryo.uz/2026/11/22/ozbekistonda-tadbirkorlarni-anonim-murojaatlar-asosida-tekshirish-taqiqlanadi/",
-   "at": "2026-11-22T16:45:09+05:00"
-  },
   {
    "message_id": 4927,
    "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
    "at": "2026-12-15T20:16:29+05:00"
+  },
+  {
+   "message_id": 5296,
+   "title": "Toshkentda «Ayollar, tinchlik va xavfsizlik» mavzusida mintaqaviy konferensiya o‘tkazildi",
+   "link": "https://kun.uz/news/2026/12/15/toshkentda-ayollar-tinchlik-va-xavfsizlik-mavzusida-mintaqaviy-konferentsiya-otkazildi-64996",
+   "at": "2026-12-15T20:46:08+05:00"
   }
  ],
  "maxid": {
