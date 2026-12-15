@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/toshkent-maktablarida-shartnoma-asosida-k-urik-lash-khizmati-yulga-k-uyiladi-147631",
-  "https://qalampir.uz/uz/news/putin-leningrad-atom-muzerar-kemasini-suvga-tushirishga-rukhsat-berdi-147630",
-  "https://kun.uz/news/2026/12/06/barcha-tuman-va-shaharlar-hokimlari-barqaror-rivojlanish-sohasida-britaniya-tajribasini-organmoqda-63722",
   "https://daryo.uz/2026/12/06/tolibon-ayollarning-ismini-taqiqlamagan-bunday-xabar-nega-tarqaldi/",
   "https://daryo.uz/2026/12/06/oradan-10-yil-otib-tokioda-oltin-medalni-qolga-kiritdim-diyora-keldiyorova/",
   "https://kun.uz/news/2026/12/06/onga-yaqin-ayoqshda-657-ming-litr-neft-mahsuloti-sifatsiz-ekanligi-aniqlandi-63726",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/15/andijonda-bir-nechta-avtomobil-ishtirokida-yth-sodir-boldi/",
   "https://qalampir.uz/uz/news/saida-mirziyeeva-g20-sammitidagi-ishtirok-nega-mu%D2%B3imligini-aytdi-148146",
   "https://daryo.uz/2026/12/15/2027-yilda-ekranlarga-qaytadigan-mashhur-koreys-aktyorlari/",
-  "https://daryo.uz/2026/12/15/eron-rasmiylari-aqsh-dengiz-blokadasini-buzishga-buyruq-berdi/"
+  "https://daryo.uz/2026/12/15/eron-rasmiylari-aqsh-dengiz-blokadasini-buzishga-buyruq-berdi/",
+  "https://kun.uz/news/2026/12/15/baffet-vasiyatnomasining-tafsilotlari-ochiqlandi-64931",
+  "https://daryo.uz/2026/12/15/ozbekistonning-2027-yilgi-davlat-byudjeti-togrisidagi-qonun-loyihasi-senatga-yuborildi/",
+  "https://qalampir.uz/uz/news/%D2%B3amma-undan-k-urk-adi-tramp-erduganga-mavtok-larni-yegdirdi-148147"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4917,
-   "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
-   "at": "2026-11-21T21:21:32+05:00"
-  },
   {
    "message_id": 4918,
    "title": "Samarqandda yigit ijara uyda tanish qizni bo‘g‘ib o‘ldirdi",
@@ -3809,6 +3803,12 @@
    "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
    "at": "2026-12-15T08:34:01+05:00"
+  },
+  {
+   "message_id": 5289,
+   "title": "O‘zbekistonning 2027-yilgi davlat byudjeti to‘g‘risidagi qonun loyihasi Senatga yuborildi",
+   "link": "https://daryo.uz/2026/12/15/ozbekistonning-2027-yilgi-davlat-byudjeti-togrisidagi-qonun-loyihasi-senatga-yuborildi/",
+   "at": "2026-12-15T13:34:45+05:00"
   }
  ],
  "maxid": {
