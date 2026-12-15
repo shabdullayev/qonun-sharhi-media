@@ -2,11 +2,11 @@
  "rate": "+12%",
  "segments": [
   {
-   "text": "Turmush o‘rtog‘i qo‘rqitsa, kamsitsa yoki ursa, buning uchun javobgarlik bormi?",
+   "text": "Turmush o‘rtog‘i qo‘rqitsa yoki ursa, javobgarlik bormi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Bor. Ma’muriy javobgarlik kodeksining ellik to‘qqiz ikki prim moddasiga ko‘ra, oilaviy zo‘ravonlik uchun bazaviy hisoblash miqdorining o‘n baravaridan yigirma baravarigacha jarima yoki o‘n sutkagacha ma’muriy qamoq qo‘llanadi.",
+   "text": "Bor. Ma’muriy javobgarlik kodeksining ellik to‘qqiz ikki prim moddasiga ko‘ra, oilaviy zo‘ravonlik uchun bazaviy hisoblash miqdorining o‘n baravaridan yigirma baravarigacha jarima yoki o‘n sutkagacha qamoq qo‘llanadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Do‘pposlash yoki sog‘liq yomonlashuviga olib kelmagan yengil tan jarohati uchun shunday jarima yoki o‘n besh sutkagacha qamoq. Jim turmang, ichki ishlar organiga murojaat qiling.",
+   "text": "Do‘pposlash yoki sog‘liq yomonlashuviga olib kelmagan yengil tan jarohati uchun shunday jarima yoki o‘n besh sutkagacha qamoq. Jim turmang, ichki ishlar organiga ariza bering.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
