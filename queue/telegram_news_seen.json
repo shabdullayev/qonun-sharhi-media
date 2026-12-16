@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/08/toshkentda-cobalt-maxsus-yolakda-avtobus-bilan-toqnashdi-63905",
-  "https://kun.uz/news/2026/12/08/dunyoning-suv-va-ekin-erlariga-eng-boy-davlatlari-63908",
   "https://daryo.uz/2026/12/08/toshkentda-41-kg-giyohvandlik-moddasi-tarqalishining-oldi-olindi-qidiruvdagi-388-kishi-ushlandi/",
   "https://qalampir.uz/uz/news/dustim-emas-zelenskiy-trampni-rossiyaga-yen-bosishda-aybladi-147709",
   "https://kun.uz/news/2026/12/08/toshkentda-palov-tayyorlash-xarajati-134-ming-somga-yaqinlashdi-63910",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/16/ozbekistonda-mobil-telefon-raqamini-yagona-portal-orqali-boshqa-shaxs-nomiga-otkazish-mumkin-boladi/",
   "https://qalampir.uz/uz/news/eron-ak-shning-dengiz-blokadasini-yerib-utmok-chi-148233",
   "https://qalampir.uz/uz/news/katanetsning-yerdamchisi-neftchi-da-ish-boshladi-148231",
-  "https://qalampir.uz/uz/news/%D2%B3indistonda-1-8-mlln-eksponatli-muzey-k-uriladi-148232"
+  "https://qalampir.uz/uz/news/%D2%B3indistonda-1-8-mlln-eksponatli-muzey-k-uriladi-148232",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4936,
-   "title": "Instagram: Botir Qodirov qizining tug‘ilgan kunini nishonladi, “Qalpoq”dagi Farmon mashinasini yangiladi, Nargiza Abdull",
-   "link": "https://daryo.uz/2026/11/23/instagram-botir-qodirov-qizining-tugilgan-kunini-nishonladi-qalpoqdagi-farmon-mashinasini-yangiladi-nargiza-abdullayevadan-yangilik/",
-   "at": "2026-11-23T11:58:47+05:00"
-  },
-  {
-   "message_id": 4939,
-   "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
-   "at": "2026-11-23T14:49:25+05:00"
-  },
   {
    "message_id": 4940,
    "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
@@ -3809,6 +3797,18 @@
    "title": "O‘zbekistonda moliyaviy hisobotning uchta milliy standarti tasdiqlandi",
    "link": "https://daryo.uz/2026/12/16/ozbekistonda-moliyaviy-hisobotning-uchta-milliy-standarti-tasdiqlandi/",
    "at": "2026-12-16T15:29:55+05:00"
+  },
+  {
+   "message_id": 5307,
+   "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
+   "at": "2026-12-16T17:00:30+05:00"
+  },
+  {
+   "message_id": 5308,
+   "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
+   "at": "2026-12-16T17:00:33+05:00"
   }
  ],
  "maxid": {
