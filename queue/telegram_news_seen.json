@@ -1,32 +1,5 @@
 {
  "links": [
-  "https://www.advice.uz/oz/document/4621",
-  "https://www.advice.uz/oz/document/4622",
-  "https://www.advice.uz/oz/document/4623",
-  "https://www.advice.uz/oz/document/4624",
-  "https://www.advice.uz/oz/document/4626",
-  "https://www.advice.uz/oz/document/4627",
-  "https://www.advice.uz/oz/document/4628",
-  "https://www.advice.uz/oz/document/4629",
-  "https://www.advice.uz/oz/document/4630",
-  "https://www.advice.uz/oz/document/4631",
-  "https://www.advice.uz/oz/document/4633",
-  "https://www.advice.uz/oz/document/4655",
-  "https://www.advice.uz/oz/document/4657",
-  "https://www.advice.uz/oz/document/4658",
-  "https://www.advice.uz/oz/document/4659",
-  "https://www.advice.uz/oz/document/4660",
-  "https://www.advice.uz/oz/document/4661",
-  "https://www.advice.uz/oz/document/4663",
-  "https://www.advice.uz/oz/document/4664",
-  "https://www.advice.uz/oz/document/4665",
-  "https://daryo.uz/2026/12/07/ozbekistonda-moliyaviy-xizmatlar-bir-yilda-46-2-foizga-qimmatlashdi/",
-  "https://qalampir.uz/uz/news/e%D2%B3timoliy-global-falokat-sabab-milliarderlarning-paytavasiga-k-urt-tushdi-147678",
-  "https://www.advice.uz/oz/document/4666",
-  "https://www.advice.uz/oz/document/4667",
-  "https://www.advice.uz/oz/document/4668",
-  "https://www.advice.uz/oz/document/4669",
-  "https://www.advice.uz/oz/document/4671",
   "https://www.advice.uz/oz/document/4672",
   "https://www.advice.uz/oz/document/4673",
   "https://www.advice.uz/oz/document/4674",
@@ -1999,7 +1972,34 @@
   "https://www.advice.uz/oz/document/4590",
   "https://www.advice.uz/oz/document/4591",
   "https://www.advice.uz/oz/document/4592",
-  "https://www.advice.uz/oz/document/4593"
+  "https://www.advice.uz/oz/document/4593",
+  "https://kun.uz/news/2026/12/16/xitoydan-moskvaga-yol-olgan-poezd-dengiz-bogozidan-paromda-otadi-65064",
+  "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/",
+  "https://qalampir.uz/uz/news/98-yeshli-otakhon-25-marta-otzhimaniye-k-ilib-zha%D2%B3on-rekordini-urnatdi-148206",
+  "https://qalampir.uz/uz/news/melonining-k-pop-mukhlisi-bulgan-k-izi-zhanubiy-koreya-prezidentiga-maktub-yulladi-video-148204",
+  "https://qalampir.uz/uz/news/bellingem-dunening-eng-k-immat-yarim-%D2%B3imoyachisiga-aylandi-148205",
+  "https://www.advice.uz/oz/document/4594",
+  "https://www.advice.uz/oz/document/4595",
+  "https://www.advice.uz/oz/document/4596",
+  "https://www.advice.uz/oz/document/4597",
+  "https://www.advice.uz/oz/document/4598",
+  "https://www.advice.uz/oz/document/4599",
+  "https://www.advice.uz/oz/document/4600",
+  "https://www.advice.uz/oz/document/4601",
+  "https://www.advice.uz/oz/document/4602",
+  "https://www.advice.uz/oz/document/4604",
+  "https://www.advice.uz/oz/document/4605",
+  "https://www.advice.uz/oz/document/4606",
+  "https://www.advice.uz/oz/document/4612",
+  "https://www.advice.uz/oz/document/4613",
+  "https://www.advice.uz/oz/document/4614",
+  "https://www.advice.uz/oz/document/4615",
+  "https://www.advice.uz/oz/document/4616",
+  "https://www.advice.uz/oz/document/4617",
+  "https://www.advice.uz/oz/document/4618",
+  "https://www.advice.uz/oz/document/4619",
+  "https://www.advice.uz/oz/document/4620",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenen_poryadok_rassmotreniya_besspornyh_trebovaniy_o_vzyskanii_zadoljennosti"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4930,
-   "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin",
-   "at": "2026-11-22T22:56:22+05:00"
-  },
   {
    "message_id": 4931,
    "title": "Стоимость проектно-изыскательских работ будут рассчитывать по единым критериям",
@@ -3809,6 +3803,12 @@
    "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi",
    "at": "2026-12-15T23:47:10+05:00"
+  },
+  {
+   "message_id": 5300,
+   "title": "Изменен порядок рассмотрения бесспорных требований о взыскании задолженности",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenen_poryadok_rassmotreniya_besspornyh_trebovaniy_o_vzyskanii_zadoljennosti",
+   "at": "2026-12-16T10:49:19+05:00"
   }
  ],
  "maxid": {
