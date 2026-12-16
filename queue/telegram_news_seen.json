@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/07/samarqandda-telegramdagi-narkodokon-bilan-bogliq-50-kishi-qolga-olindi/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-uzbekistonliklarni-konstitutsiyaning-34-yilligi-bilan-tabrikladi-147690",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
   "https://daryo.uz/2026/12/07/bunyodkor-futbol-klubi-bosh-direktori-ozgardi/",
   "https://daryo.uz/2026/12/07/tesla-va-spacex-birlashish-boyicha-muzokaralarni-toxtatdi/",
   "https://daryo.uz/2026/12/07/stounhenjda-toy-otkazishga-ruxsat-beriladi/",
@@ -1999,7 +1995,11 @@
   "https://www.advice.uz/oz/document/4802",
   "https://www.advice.uz/oz/document/4803",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
+  "https://kun.uz/news/2026/12/16/ekvatorning-ikki-tomonidagi-egizak-tsiklonlar-bir-kadrga-tushdi-65079",
+  "https://qalampir.uz/uz/news/olimlar-talabalarda-stressni-kamaytirishning-oddiy-usulini-anik-ladi-148210",
+  "https://qalampir.uz/uz/news/maktab-direktorlariga-bitiruvchilar-natizhasi-uchun-ustama-berilmaydi-148209",
+  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4933,
-   "title": "O‘zbekistonlik bokschiga Qozog‘iston fuqaroligi berildi",
-   "link": "https://daryo.uz/2026/11/23/ozbekistonlik-bokschiga-qozogiston-fuqaroligi-berildi/",
-   "at": "2026-11-23T08:48:05+05:00"
-  },
   {
    "message_id": 4934,
    "title": "Umid Mamadaminov energetika vazirining birinchi o‘rinbosari lavozimidan ozod etildi",
@@ -3809,6 +3803,12 @@
    "title": "Как организуют тендеры для крупных проектов градостроительства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
    "at": "2026-12-16T11:19:23+05:00"
+  },
+  {
+   "message_id": 5303,
+   "title": "Haqorat uchun qanday javobgarlik bor?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
+   "at": "2026-12-16T11:29:25+05:00"
   }
  ],
  "maxid": {
