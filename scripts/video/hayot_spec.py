@@ -1516,7 +1516,7 @@ VIDEOS = [
             {"who": "yigit",
              "tts": "Yengil tan jarohati yoki ancha miqdorda zarar yetkazilgan bo‘lsa, o‘ttiz baravar jarima, uch yilga haydovchilik huquqidan mahrum etish yoki o‘n besh sutkagacha qamoq. Joyingizda qoling, yo‘l-patrul xizmatini chaqiring.",
              "sub": "Yengil tan jarohati yoki ancha miqdorda zarar yetkazilgan bo‘lsa — 30 BHM jarima, 3 yilga haydovchilik huquqidan mahrum etish yoki 15 sutkagacha qamoq. Joyingizda qoling, YPX ni chaqiring.",
-             "card": {"pill": "137-modda · 2-qism", "rows": [["Jarima", "30 BHM"], ["Huquqdan mahrum", "3 yil"], ["Qamoq", "15 sutkagacha"]], "note": "yengil jarohat yoki ancha zarar bo‘lsa"}},
+             "card": {"pill": "137-modda · 2-qism", "rows": [["Jarima", "30 BHM"], ["Mahrum etish", "3 yil"], ["Qamoq", "15 sutkagacha"]], "note": "yengil jarohat yoki ancha zarar bo‘lsa"}},
             {"who": "qiz",
              "tts": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring. Qonun sharhi.",
              "sub": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring!",
