@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/07/ozbekistonda-issiqxona-xojaliklari-uch-yilga-aylanmadan-olinadigan-soliqdan-ozod-qilinishi-mumkin/",
-  "https://kun.uz/news/2026/12/07/ukraina-bosh-qomondoni-rossiya-bilan-muzokara-otkazishdan-mano-yoqligini-aytdi-63865",
-  "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
   "https://daryo.uz/2026/12/07/bu-butun-markaziy-osiyo-uchun-tarixiy-galaba-boladi-assaubayevaning-onasi-sindorov-haqida-gapirdi/",
   "https://qalampir.uz/uz/news/ertaga-k-anday-ob-%D2%B3avo-bulishi-aytildi-97-147694",
   "https://kun.uz/news/2026/12/07/primoreda-migrantlar-mehnatiga-qoyilgan-taqiq-yumshatildi-63867",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/yuk-olgan-opa-singillarning-zhasadi-beton-ostidan-topildi-148211",
   "https://kun.uz/news/2026/12/16/tramp-g20-sammiti-yakunlari-boyicha-putin-tinchlik-kelishuviga-erishishni-istayapti-zelenskiy-esa-yoq-65088",
   "https://kun.uz/news/2026/12/16/xitoy-superkompyuteri-kvant-masalasini-atigi-105-daqiqada-echdi-65086",
-  "https://daryo.uz/2026/12/16/jigarlarimning-menga-befarqligi-konglimga-ogir-botadi-kumush-razzoqova-farzandli-bolmagani-sababi-va-uzoq-yillar-yolgon-bilan-yashagani-haqida/"
+  "https://daryo.uz/2026/12/16/jigarlarimning-menga-befarqligi-konglimga-ogir-botadi-kumush-razzoqova-farzandli-bolmagani-sababi-va-uzoq-yillar-yolgon-bilan-yashagani-haqida/",
+  "https://kun.uz/news/2026/12/16/kommunal-qarzdorlikni-undirish-uchun-endi-notariusga-murojaat-qilinadi-65099",
+  "https://kun.uz/news/2026/12/16/minglab-pingvinlar-makon-tutgan-orol-marsni-eslatadi-65089",
+  "https://qalampir.uz/uz/news/tuman-va-yakhmalak-ertaga-k-anday-ob-%D2%B3avo-bulishi-aytildi-148213"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4934,
-   "title": "Umid Mamadaminov energetika vazirining birinchi o‘rinbosari lavozimidan ozod etildi",
-   "link": "https://daryo.uz/2026/11/23/umid-mamadaminov-energetika-vazirining-birinchi-orinbosari-lavozimidan-ozod-etildi/",
-   "at": "2026-11-23T09:28:15+05:00"
-  },
   {
    "message_id": 4935,
    "title": "O‘zbekistonda 294 mingdan ortiq obyektga mulk va ijara huquqlari e’tirof etildi",
@@ -3809,6 +3803,12 @@
    "title": "Haqorat uchun qanday javobgarlik bor?",
    "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
    "at": "2026-12-16T11:29:25+05:00"
+  },
+  {
+   "message_id": 5304,
+   "title": "Kommunal qarzdorlikni undirish uchun endi notariusga murojaat qilinadi",
+   "link": "https://kun.uz/news/2026/12/16/kommunal-qarzdorlikni-undirish-uchun-endi-notariusga-murojaat-qilinadi-65099",
+   "at": "2026-12-16T11:59:12+05:00"
   }
  ],
  "maxid": {
