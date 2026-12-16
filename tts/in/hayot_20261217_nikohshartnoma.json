@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Nikohdan oldin mol-mulkni kelishib olish mumkinmi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Ha. Oila kodeksining yigirma to‘qqizinchi moddasiga ko‘ra, nikoh shartnomasi er-xotinning nikoh davridagi va ajrashgandagi mulkiy huquq va majburiyatlarini belgilaydi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Qanday tuziladi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "O‘ttizinchi moddaga ko‘ra, yozma tuziladi va notarial tasdiqlanadi. Nikohdan oldin ham, keyin ham tuzish mumkin. Bolalarga oid huquqlarni esa unda belgilab bo‘lmaydi. Notariusga murojaat qiling.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va turmush qurayotganlarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

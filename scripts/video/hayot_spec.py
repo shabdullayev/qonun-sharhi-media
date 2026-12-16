@@ -1494,4 +1494,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #oila #zoravonlik #ayollarhuquqi"
         ),
     },
+    {
+        "key": "hayot_20261217_ythketish",
+        "date": "2026-12-17", "slot": "0800",
+        "palette": "sky",
+        "hook": "Avariya joyidan\nketib qolsangiz?",
+        "topic": "AVARIYA",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 137-modda",
+        "law_short": "MJtK 137-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Avtohalokatdan keyin voqea joyidan ketib qolsangiz, nima bo‘ladi?",
+             "sub": "Avtohalokatdan keyin voqea joyidan ketib qolsangiz, nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz yettinchi moddasiga ko‘ra, bazaviy hisoblash miqdorining o‘n besh baravari miqdorida jarima solinadi.",
+             "sub": "MJtK 137-modda: qoidalarni buzib hodisa joyidan ketib qolgan qatnashchiga BHM ning 15 baravari miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 137-modda", "big": "15 BHM", "note": "jarima — hodisa joyidan ketib qolgani uchun"}},
+            {"who": "qiz",
+             "tts": "Odam shikastlansa-chi?",
+             "sub": "Odam shikastlansa-chi?"},
+            {"who": "yigit",
+             "tts": "Yengil tan jarohati yoki ancha miqdorda zarar yetkazilgan bo‘lsa, o‘ttiz baravar jarima, uch yilga haydovchilik huquqidan mahrum etish yoki o‘n besh sutkagacha qamoq. Joyingizda qoling, yo‘l-patrul xizmatini chaqiring.",
+             "sub": "Yengil tan jarohati yoki ancha miqdorda zarar yetkazilgan bo‘lsa — 30 BHM jarima, 3 yilga haydovchilik huquqidan mahrum etish yoki 15 sutkagacha qamoq. Joyingizda qoling, YPX ni chaqiring.",
+             "card": {"pill": "137-modda · 2-qism", "rows": [["Jarima", "30 BHM"], ["Huquqdan mahrum", "3 yil"], ["Qamoq", "15 sutkagacha"]], "note": "yengil jarohat yoki ancha zarar bo‘lsa"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va haydovchi tanishlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Avariyadan keyin voqea joyidan ketib qolsangiz, nima bo‘ladi? 🚗\n\n"
+            "Yo‘l-transport hodisasi qatnashchisi belgilangan qoidalarni buzib hodisa joyidan ketib qolsa — BHM ning 15 baravari miqdorida jarima.\n"
+            "✅ Hodisa jabrlanuvchiga yengil tan jarohati yoki ancha miqdorda moddiy zarar yetkazgan bo‘lsa — BHM ning 30 baravari miqdorida jarima yoki 3 yilga transport vositasini boshqarish huquqidan mahrum etish yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ Joyingizda qoling va yo‘l-patrul xizmatini chaqiring.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 137-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, bu jazo yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #avariya #haydovchi #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261217_nikohshartnoma",
+        "date": "2026-12-17", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Nikoh shartnomasi\nnima beradi?",
+        "topic": "NIKOH SHARTNOMASI",
+        "law": "Oila kodeksi, 29, 30 va 31-moddalar",
+        "law_short": "Oila kodeksi 29, 30, 31-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Nikohdan oldin mol-mulkni kelishib olish mumkinmi?",
+             "sub": "Nikohdan oldin mol-mulkni kelishib olish mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Ha. Oila kodeksining yigirma to‘qqizinchi moddasiga ko‘ra, nikoh shartnomasi er-xotinning nikoh davridagi va ajrashgandagi mulkiy huquq va majburiyatlarini belgilaydi.",
+             "sub": "Ha. Oila kodeksi 29-modda: nikoh shartnomasi er-xotinning nikoh davridagi va ajrashgandagi mulkiy huquq va majburiyatlarini belgilaydi.",
+             "card": {"pill": "Oila kodeksi · 29-modda", "steps": ["Er-xotin o‘rtasidagi kelishuv", "Mulkiy huquq va majburiyatlar", "Nikoh davrida va ajrashganda"]}},
+            {"who": "qiz",
+             "tts": "Qanday tuziladi?",
+             "sub": "Qanday tuziladi?"},
+            {"who": "yigit",
+             "tts": "O‘ttizinchi moddaga ko‘ra, yozma tuziladi va notarial tasdiqlanadi. Nikohdan oldin ham, keyin ham tuzish mumkin. Bolalarga oid huquqlarni esa unda belgilab bo‘lmaydi. Notariusga murojaat qiling.",
+             "sub": "30-modda: yozma tuziladi va notarial tasdiqlanadi. Nikohdan oldin ham, keyin ham tuzish mumkin. Bolalarga oid huquqlarni esa unda belgilab bo‘lmaydi (31-modda). Notariusga murojaat qiling.",
+             "card": {"pill": "30, 31-moddalar", "steps": ["Yozma shakl + notarial tasdiq", "Nikohdan oldin yoki nikoh davrida", "Bolalarga oid huquqlar belgilanmaydi"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va turmush qurayotganlarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va turmush qurayotganlarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Nikohdan oldin mol-mulkni kelishib olish mumkinmi? 💍\n\n"
+            "Ha. Nikoh shartnomasi — er-xotinning nikoh davridagi va (yoki) nikohdan ajratilgan taqdirdagi mulkiy huquq va majburiyatlarini belgilovchi kelishuv.\n"
+            "✅ U nikoh qayd etilgunga qadar ham, nikoh davrida ham tuzilishi mumkin; yozma shaklda tuziladi va notarial tartibda tasdiqlanadi.\n"
+            "✅ Unda bolalarga nisbatan huquq va majburiyatlarni yoki shaxsiy nomulkiy munosabatlarni belgilab bo‘lmaydi. Tuzish uchun notariusga murojaat qiling.\n\n"
+            "📚 Manba: Oila kodeksi, 29, 30 va 31-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz nikoh shartnomasi tuzgan bo‘larmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #nikoh #oilakodeksi #nikohshartnomasi"
+        ),
+    },
+    {
+        "key": "hayot_20261217_mudofaa",
+        "date": "2026-12-17", "slot": "2100",
+        "palette": "mint",
+        "hook": "O‘zini himoya qilish\njinoyatmi?",
+        "topic": "ZARURIY MUDOFAA",
+        "law": "Jinoyat kodeksi, 37-modda",
+        "law_short": "Jinoyat kodeksi 37-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Sizga hujum qilishdi, o‘zingizni himoya qildingiz. Javobgarlik bormi?",
+             "sub": "Sizga hujum qilishdi, o‘zingizni himoya qildingiz. Javobgarlik bormi?"},
+            {"who": "yigit",
+             "tts": "Jinoyat kodeksining o‘ttiz yettinchi moddasiga ko‘ra, qonunga xilof tajovuzdan himoyalanib tajovuzchiga zarar yetkazish, mudofaa chegarasidan chiqilmasa, jinoyat emas.",
+             "sub": "Jinoyat kodeksi 37-modda: qonunga xilof tajovuzdan himoyalanib tajovuzchiga zarar yetkazish, zaruriy mudofaa chegarasidan chiqilmasa, jinoyat emas.",
+             "card": {"pill": "Jinoyat kodeksi · 37-modda", "steps": ["Qonunga xilof tajovuzdan himoya", "Zarar tajovuzchiga yetkaziladi", "Chegaradan chiqilmasa — jinoyat emas"]}},
+            {"who": "qiz",
+             "tts": "Chegara qayerda?",
+             "sub": "Chegara qayerda?"},
+            {"who": "yigit",
+             "tts": "Himoya tajovuzning xususiyati va xavflilik darajasiga butunlay mos kelmasa, chegaradan chiqilgan bo‘ladi. Qochish imkoni bo‘lsa ham, himoyalanish huquqingiz bor. Keyin darhol ichki ishlar organiga xabar bering.",
+             "sub": "Himoya tajovuzning xususiyati va xavflilik darajasiga butunlay mos kelmasa, chegaradan chiqilgan bo‘ladi. Qochish imkoni bo‘lsa ham, himoyalanish huquqingiz bor. Keyin darhol ichki ishlar organiga xabar bering.",
+             "card": {"pill": "37-modda", "steps": ["Himoya tajovuz xavfiga mos bo‘lsin", "Qochish imkoni bo‘lsa ham huquq saqlanadi", "Darhol ichki ishlar organiga xabar bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "O‘zingizni himoya qilib, hujum qilgan odamga zarar yetkazsangiz, javobgarlik bormi? 🛡️\n\n"
+            "Qonunga xilof tajovuzdan himoyalanish chog‘ida tajovuzchiga zarar yetkazish, zaruriy mudofaa chegarasidan chetga chiqilmagan bo‘lsa, jinoyat deb topilmaydi.\n"
+            "✅ Tajovuzning xususiyati va xavflilik darajasiga butunlay muvofiq kelmaydigan mudofaa — chegaradan chetga chiqish.\n"
+            "✅ Boshqalardan yordam so‘rash yoki tajovuzdan boshqa yo‘l bilan qutulish imkoni bo‘lsa ham, mudofaa huquqi saqlanadi. Zarar yetkazish maqsadida hujumni qasddan qo‘zg‘atish esa mudofaa emas.\n"
+            "✅ Xavf o‘tgach, darhol ichki ishlar organiga xabar bering.\n\n"
+            "📚 Manba: Jinoyat kodeksi, 37-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Mudofaa chegarasi qayerda deb o‘ylaysiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #zaruriymudofaa #jinoyatkodeksi #xavfsizlik"
+        ),
+    },
 ]

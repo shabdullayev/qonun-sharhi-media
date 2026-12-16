@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Sizga hujum qilishdi, o‘zingizni himoya qildingiz. Javobgarlik bormi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Jinoyat kodeksining o‘ttiz yettinchi moddasiga ko‘ra, qonunga xilof tajovuzdan himoyalanib tajovuzchiga zarar yetkazish, mudofaa chegarasidan chiqilmasa, jinoyat emas.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Chegara qayerda?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Himoya tajovuzning xususiyati va xavflilik darajasiga butunlay mos kelmasa, chegaradan chiqilgan bo‘ladi. Qochish imkoni bo‘lsa ham, himoyalanish huquqingiz bor. Keyin darhol ichki ishlar organiga xabar bering.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}
