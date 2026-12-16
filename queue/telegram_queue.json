@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-16T08:00:01+05:00",
+ "last_sent": "2026-12-16T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1694,10 +1694,13 @@
    "due": "2026-12-16T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/61ce2de984c9d71199b2f59a06861724fceeff6d/videos/2026-12-16/1300_hayot_20261216_hadya_tg.mp4",
    "caption": "Hadya qilingan uyni qaytarib olish mumkinmi? 🏠\n\nHadya faqat sud tartibida va qonunda ko‘rsatilgan asoslar bo‘yicha bekor qilinadi. Masalan, hadya oluvchi hadya qiluvchining, uning oila aʼzolari yoki yaqin qarindoshlarining hayoti yoki sog‘lig‘iga qarshi qasddan jinoyat sodir etsa.\n✅ «Fikrimdan qaytdim» degan asos kodeksda nazarda tutilmagan.\n✅ Ko‘chmas mulkni hadya qilish shartnomasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi — imzolashdan oldin yaxshilab o‘ylang.\n\n📚 Manba: Fuqarolik kodeksi, 504 va 507-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz mulkingizni hadya qilgan bo‘larmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #hadya #uyjoy #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-16T13:00:02+05:00",
+   "message_id": 5305,
+   "signed": true
   },
   {
    "id": "2026-12-16_hayot_20261216_zoravonlik",
