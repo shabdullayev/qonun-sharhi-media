@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-16T13:00:02+05:00",
+ "last_sent": "2026-12-16T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1707,10 +1707,13 @@
    "due": "2026-12-16T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/61ce2de984c9d71199b2f59a06861724fceeff6d/videos/2026-12-16/2100_hayot_20261216_zoravonlik_tg.mp4",
    "caption": "Oilada zo‘ravonlik uchun javobgarlik bormi? 🛡️\n\nBor. Er (xotin), sobiq er (xotin), birga yashayotgan yoki umumiy farzandi bor shaxsga nisbatan qo‘rqitish, shaʼni va qadr-qimmatini kamsitish kabi harakatlar uchun, jinoyat alomatlari bo‘lmasa, BHM ning 10 baravaridan 20 baravarigacha jarima yoki 10 sutkagacha maʼmuriy qamoq belgilangan.\n✅ Do‘pposlash yoki sog‘liqning qisqa muddatli yomonlashuviga olib kelmagan yengil tan jarohati uchun — shunday jarima yoki 15 sutkagacha maʼmuriy qamoq.\n✅ Jim turmang — ichki ishlar organiga murojaat qiling.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 59²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jazo yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #zoravonlik #ayollarhuquqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-16T21:00:02+05:00",
+   "message_id": 5309,
+   "signed": true
   },
   {
    "id": "2026-12-17_hayot_20261217_ythketish",
