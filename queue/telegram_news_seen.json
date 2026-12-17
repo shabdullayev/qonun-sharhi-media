@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/08/buxoroda-1-5-ming-dollar-evaziga-haydovchilik-guvohnomasi-olib-berishni-vada-qilgan-shaxs-ushlandi/",
-  "https://kun.uz/news/2026/12/08/forbes-dunyoning-eng-nufuzli-100-nafar-ayoli-reytingini-elon-qildi-63976",
-  "https://daryo.uz/2026/12/08/eron-yoqilgini-tejash-uchun-hafta-ortasida-dam-olish-kuni-elon-qildi/",
-  "https://qalampir.uz/uz/news/turkmanistonda-simli-internet-tezligi-pasaytirildi-147745",
-  "https://kun.uz/news/2026/12/08/ozbekiston-u-20-terma-jamoasi-osiyo-kubogidagi-raqiblarini-bilib-oldi-63978",
   "https://daryo.uz/2026/12/08/holand-oziga-yangi-jamoa-tanladi-el-nacional/",
   "https://daryo.uz/2026/12/08/qozogiston-bmtning-kiberjinoyatchilikka-qarshi-konvensiyasini-ratifikatsiya-qildi/",
   "https://daryo.uz/2026/12/08/kiyimlar-qabristoni-moda-sanoati-chiqindixonasiga-aylangan-atakama-choli/",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/17/isroil-suriya-hududidagi-bmt-postiga-zarba-berdi-tort-nafar-tinchlikparvar-askar-oldirildi-65211",
   "https://daryo.uz/2026/12/17/taekvondo-ozbekiston-jahon-reytingida-birinchi-oringa-kotarildi/",
   "https://qalampir.uz/uz/news/rasman-uzbekiston-mezbonligidagi-zhch-tak-vimi-uzgardi-148268",
-  "https://qalampir.uz/uz/news/g20-sammitining-parda-ortida-tramp-me%D2%B3monlar-va-kutilmagan-la%D2%B3zalar-148244"
+  "https://qalampir.uz/uz/news/g20-sammitining-parda-ortida-tramp-me%D2%B3monlar-va-kutilmagan-la%D2%B3zalar-148244",
+  "https://daryo.uz/2026/12/17/42-yillik-xizmatim-davomidagi-eng-xavfli-davrni-boshdan-kechirmoqdamiz-germaniya-armiyasi-boshligi/",
+  "https://qalampir.uz/uz/news/zangiotadagi-omborkhonada-yengin-sodir-buldi-148271",
+  "https://qalampir.uz/uz/news/italiyada-usmirlarga-izhtimoiy-tarmok-tak-ik-landi-148270",
+  "https://qalampir.uz/uz/news/ak-shning-turtta-shtati-yirik-si-kompaniyalarini-sudga-berdi-148269",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4941,
-   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
-   "at": "2026-11-23T16:59:51+05:00"
-  },
   {
    "message_id": 4943,
    "title": "Pashinyan Armanistonning yangi konstitutsiya loyihasidan Qorabog‘ga oid havolani olib tashladi",
@@ -3809,6 +3803,12 @@
    "title": "Yangi yildan moliyaviy hisobot tartibi o‘zgaradi",
    "link": "https://kun.uz/news/2026/12/17/yangi-yildan-moliyaviy-hisobot-tartibi-ozgaradi-65175",
    "at": "2026-12-17T08:54:02+05:00"
+  },
+  {
+   "message_id": 5312,
+   "title": "Перерегистрировать номер мобильного телефона на имя другого человека можно будет через my.gov.uz",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz",
+   "at": "2026-12-17T10:24:36+05:00"
   }
  ],
  "maxid": {
