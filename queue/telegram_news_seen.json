@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/tozhikistonga-uchayetgan-samolet-favk-ulodda-signal-berib-yunalishini-uzgartirdi-147787",
-  "https://daryo.uz/2026/12/09/sirdaryoda-gentraga-sirena-ornatib-pravasiz-harakatlangan-yigitga-chora-korildi/",
-  "https://qalampir.uz/uz/news/uzbekistonning-khalk-aro-zakhiralari-1-yildagi-eng-past-kursatkichga-tushdi-147788",
   "https://daryo.uz/2026/12/09/eron-yevropaga-yetib-bora-oladigan-raketani-sinovdan-otkazganini-davo-qildi/",
   "https://daryo.uz/2026/12/09/superliga-otish-oyini-bunyodkor-surxonni-maglub-etib-elitada-qolish-masalasini-uddaladi/",
   "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/17/surxondaryoda-litsenziyasiz-kirakashlik-qilgan-haydovchidan-1-million-som-pora-olgan-inspektor-4-yilga-qamaldi/",
   "https://kun.uz/news/2026/12/17/ijtimoiy-himoyaga-muhtoj-bolalarga-500-dollar-miqdoridagi-bir-martalik-pul-mukofoti-beriladi-65312",
   "https://daryo.uz/2026/12/17/britaniya-bosh-vaziri-700-yillik-tarixga-ega-lordlar-palatasini-tugatishga-vada-berdi/",
-  "https://daryo.uz/2026/12/17/ozbekistonda-bogchalar-qishki-tatil-davrida-ham-odatiy-tartibda-ishlaydi/"
+  "https://daryo.uz/2026/12/17/ozbekistonda-bogchalar-qishki-tatil-davrida-ham-odatiy-tartibda-ishlaydi/",
+  "https://daryo.uz/2026/12/17/rossiyada-mushkul-ahvolda-qolgan-ayol-va-uning-8-oylik-farzandi-ozbekistonga-qaytarildi/",
+  "https://daryo.uz/2026/12/17/mauro-ikardi-lokomotivning-taklifini-rad-etdi/",
+  "https://qalampir.uz/uz/news/k-ishki-ta-til-uzaytirildi-uk-ituvchilar-maoshi-k-isk-aradimi-148314"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4954,
-   "title": "Создаются специальные детские сады для детей осужденных женщин",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
-   "at": "2026-11-24T15:04:10+05:00"
-  },
   {
    "message_id": 4955,
    "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
@@ -3809,6 +3803,12 @@
    "title": "Создаются фонды для развития общественных зеленых зон",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon",
    "at": "2026-12-17T18:16:17+05:00"
+  },
+  {
+   "message_id": 5322,
+   "title": "Rossiyada mushkul ahvolda qolgan ayol va uning 8 oylik farzandi O‘zbekistonga qaytarildi",
+   "link": "https://daryo.uz/2026/12/17/rossiyada-mushkul-ahvolda-qolgan-ayol-va-uning-8-oylik-farzandi-ozbekistonga-qaytarildi/",
+   "at": "2026-12-17T19:46:22+05:00"
   }
  ],
  "maxid": {
