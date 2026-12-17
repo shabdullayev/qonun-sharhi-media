@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-17T08:00:01+05:00",
+ "last_sent": "2026-12-17T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1733,10 +1733,13 @@
    "due": "2026-12-17T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e60fee6a9f4d47803c8e5432dcab9098a41ad982/videos/2026-12-17/1300_hayot_20261217_nikohshartnoma_tg.mp4",
    "caption": "Nikohdan oldin mol-mulkni kelishib olish mumkinmi? 💍\n\nHa. Nikoh shartnomasi — er-xotinning nikoh davridagi va (yoki) nikohdan ajratilgan taqdirdagi mulkiy huquq va majburiyatlarini belgilovchi kelishuv.\n✅ U nikoh qayd etilgunga qadar ham, nikoh davrida ham tuzilishi mumkin; yozma shaklda tuziladi va notarial tartibda tasdiqlanadi.\n✅ Unda bolalarga nisbatan huquq va majburiyatlarni yoki shaxsiy nomulkiy munosabatlarni belgilab bo‘lmaydi. Tuzish uchun notariusga murojaat qiling.\n\n📚 Manba: Oila kodeksi, 29, 30 va 31-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz nikoh shartnomasi tuzgan bo‘larmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #nikoh #oilakodeksi #nikohshartnomasi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-17T13:00:02+05:00",
+   "message_id": 5315,
+   "signed": true
   },
   {
    "id": "2026-12-17_hayot_20261217_mudofaa",
