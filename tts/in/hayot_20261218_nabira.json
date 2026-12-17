@@ -1,0 +1,25 @@
+{
+ "rate": "+18%",
+ "segments": [
+  {
+   "text": "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Bor. Oila kodeksining yetmish yettinchi moddasiga ko‘ra, bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Ota-ona ruxsat bermasa-chi?",
+   "voice": "uz-UZ-MadinaNeural"
+  },
+  {
+   "text": "Avval vasiylik va homiylik organiga murojaat qiling: u ota-onani ko‘rishishga imkon berishga majbur qilishi mumkin. Qaror bajarilmasa, sudga da’vo bering. Sud bolaning manfaatlari va fikrini hisobga oladi.",
+   "voice": "uz-UZ-SardorNeural"
+  },
+  {
+   "text": "Saqlab qo‘ying va bobo-buvilarga yuboring. Qonun sharhi.",
+   "voice": "uz-UZ-MadinaNeural"
+  }
+ ]
+}

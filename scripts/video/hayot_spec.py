@@ -1609,4 +1609,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #zaruriymudofaa #jinoyatkodeksi #xavfsizlik"
         ),
     },
+    {
+        "key": "hayot_20261218_piyoda",
+        "date": "2026-12-18", "slot": "0800",
+        "palette": "peach",
+        "hook": "Piyodaga ham\njarima bormi?",
+        "topic": "PIYODA",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 138-modda",
+        "law_short": "MJtK 138-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima borligini bilasizmi?",
+             "sub": "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima borligini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz sakkizinchi moddasiga ko‘ra, piyoda svetofor ishorasiga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+             "sub": "MJtK 138-modda: piyoda svetofor ishorasiga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa — ogohlantirish yoki BHM ning 1/3 qismi miqdorida jarima.",
+             "card": {"pill": "MJtK · 138-modda", "big": "1/3 BHM", "note": "ogohlantirish yoki jarima"}},
+            {"who": "qiz",
+             "tts": "Avariya holati yuzaga kelsa-chi?",
+             "sub": "Avariya holati yuzaga kelsa-chi?"},
+            {"who": "yigit",
+             "tts": "Unda jarima bazaviy hisoblash miqdorining bir baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting va telefonni cho‘ntakka soling.",
+             "sub": "Unda jarima BHM ning 1 baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting va telefonni cho‘ntakka soling.",
+             "card": {"pill": "138-modda · 3-qism", "rows": [["Oddiy holat", "1/3 BHM"], ["Avariya holati", "1 BHM"]], "note": "piyoda uchun jarima"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima bor 🚶\n\n"
+            "Piyoda svetofor yoki tartibga soluvchi ishorasiga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida (piyodalar o‘tish joyida ham) telefondan foydalansa — ogohlantirish yoki BHM ning uchdan bir qismi miqdorida jarima.\n"
+            "✅ Shu qoidabuzarlik avariya holatini keltirib chiqarsa — BHM ning 1 baravari miqdorida jarima.\n"
+            "✅ Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting, telefonni cho‘ntakka soling.\n\n"
+            "📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 138-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Siz yo‘lda telefonga qaraysizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #piyoda #jarima #yolharakati"
+        ),
+    },
+    {
+        "key": "hayot_20261218_nabira",
+        "date": "2026-12-18", "slot": "1300",
+        "palette": "teal",
+        "hook": "Nabirangizni\nko‘rsatishmayaptimi?",
+        "topic": "BOBO VA BUVI",
+        "law": "Oila kodeksi, 77-modda",
+        "law_short": "Oila kodeksi 77-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi?",
+             "sub": "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi?"},
+            {"who": "yigit",
+             "tts": "Bor. Oila kodeksining yetmish yettinchi moddasiga ko‘ra, bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.",
+             "sub": "Bor. Oila kodeksi 77-modda: bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.",
+             "card": {"pill": "Oila kodeksi · 77-modda", "steps": ["Bobo va buvi", "Aka-uka, opa-singil", "Boshqa yaqin qarindoshlar"]}},
+            {"who": "qiz",
+             "tts": "Ota-ona ruxsat bermasa-chi?",
+             "sub": "Ota-ona ruxsat bermasa-chi?"},
+            {"who": "yigit",
+             "tts": "Avval vasiylik va homiylik organiga murojaat qiling: u ota-onani ko‘rishishga imkon berishga majbur qilishi mumkin. Qaror bajarilmasa, sudga da’vo bering. Sud bolaning manfaatlari va fikrini hisobga oladi.",
+             "sub": "Avval vasiylik va homiylik organiga murojaat qiling: u ota-onani ko‘rishishga imkon berishga majbur qilishi mumkin. Qaror bajarilmasa, sudga daʼvo bering. Sud bolaning manfaatlari va fikrini hisobga oladi.",
+             "card": {"pill": "Nima qilish kerak?", "steps": ["Vasiylik va homiylik organiga murojaat", "Qaror bajarilmasa — sudga daʼvo", "Sud bola manfaatini hisobga oladi"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va bobo-buvilarga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va bobo-buvilarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi? 👵\n\n"
+            "Bor. Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.\n"
+            "✅ Ota-ona (ulardan biri) bunga imkon bermasa, vasiylik va homiylik organi ularni ko‘rishishga imkon berishga majbur qilishi mumkin.\n"
+            "✅ Organ qarori bajarilmasa, yaqin qarindoshlar yoki organning o‘zi to‘siqlarni bartaraf etish haqida sudga daʼvo bilan murojaat qilishi mumkin. Sud nizoni bolaning manfaatlaridan kelib chiqib, uning fikrini hisobga olib hal qiladi.\n\n"
+            "📚 Manba: Oila kodeksi, 77-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizningcha, bobo-buvi nabirani qanchalik tez-tez ko‘rishi kerak? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oila #nabira #oilakodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261218_davomuddati",
+        "date": "2026-12-18", "slot": "2100",
+        "palette": "lavender",
+        "hook": "3 yil o‘tsa,\nhaqingiz kuyadimi?",
+        "topic": "DAʼVO MUDDATI",
+        "law": "Fuqarolik kodeksi, 150, 153, 154 va 157-moddalar",
+        "law_short": "Fuqarolik kodeksi 150, 153, 154, 157-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Haqingizni sud orqali necha yil ichida talab qilish mumkin? Kechiksangiz nima bo‘ladi?",
+             "sub": "Haqingizni sud orqali necha yil ichida talab qilish mumkin? Kechiksangiz nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining bir yuz ellikinchi moddasiga ko‘ra, umumiy da’vo muddati uch yil. U huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi.",
+             "sub": "Fuqarolik kodeksi 150-modda: umumiy daʼvo muddati — 3 yil. U huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi (154-modda).",
+             "card": {"pill": "Fuqarolik kodeksi · 150-modda", "big": "3 yil", "note": "umumiy daʼvo muddati"}},
+            {"who": "qiz",
+             "tts": "Uch yil o‘tib ketsa-chi?",
+             "sub": "3 yil o‘tib ketsa-chi?"},
+            {"who": "yigit",
+             "tts": "Sud arizani baribir qabul qiladi, lekin nizodagi taraf muddat o‘tganini aytsa, da’vo rad etiladi. Qarzdor qarzini tan olsa, muddat qaytadan boshlanadi. Kechiktirmang va hujjatlarni saqlang.",
+             "sub": "Sud arizani baribir qabul qiladi, lekin nizodagi taraf muddat o‘tganini aytsa, daʼvo rad etiladi (153-modda). Qarzdor qarzini tan olsa, muddat qaytadan boshlanadi (157-modda). Kechiktirmang va hujjatlarni saqlang.",
+             "card": {"pill": "153, 157-moddalar", "steps": ["Sud arizani baribir qabul qiladi", "Taraf aytsa — daʼvo rad etiladi", "Qarz tan olinsa — muddat qaytadan"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Haqingizni sud orqali necha yil ichida talab qilish mumkin? ⏳\n\n"
+            "Umumiy daʼvo muddati — 3 yil. U shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlanadi; ijro muddati belgilangan majburiyatlarda — shu muddat tugagach.\n"
+            "✅ Muddat o‘tgan bo‘lsa ham sud talabni ko‘rib chiqishga qabul qiladi, lekin nizodagi taraf muddat o‘tganini bildirsa, bu daʼvoni rad etishga asos bo‘ladi.\n"
+            "✅ Daʼvo belgilangan tartibda bildirilsa yoki majburiy shaxs qarzini tan olganini ko‘rsatuvchi harakat qilsa, muddat uziladi va qaytadan boshlanadi.\n"
+            "✅ Kechiktirmang, tilxat va shartnomalarni saqlang.\n\n"
+            "📚 Manba: Fuqarolik kodeksi, 150, 153, 154 va 157-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\n"
+            "Sizda muddati o‘tib ketgan haq bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #davomuddati #qarz #fuqarolikkodeksi"
+        ),
+    },
 ]
