@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
-  "https://kun.uz/news/2026/12/09/ozbekiston-hukumati-yanada-koproq-qarz-olishni-moljallamoqda-64091",
   "https://daryo.uz/2026/12/09/biri-urushga-ketdi-boshqasi-siyosatga-kirdi-rossiyaga-kochgan-amerikaliklar-taqdiri/",
   "https://daryo.uz/2026/12/09/mourinyo-vinisiusning-kelajagiga-oydinlik-kiritdi/",
   "https://qalampir.uz/uz/news/mening-ismim-k-ayerda-%D2%B3uk-uk-i-cheklanayetgan-ayellar-147798",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/tiktok-rekord-mik-dorda-zharimaga-tortildi-148322",
   "https://kun.uz/news/2026/12/17/behzod-normatov-prezidentning-yoqilgi-energetika-masalalari-boyicha-maslahatchisi-lavozimidan-ozod-etildi-65338",
   "https://daryo.uz/2026/12/17/ikki-ming-kishi-ozodlikka-chiqdi-rossiya-va-ukraina-ortasidagi-eng-yirik-asirlar-almashinuvi-suratlarda/",
-  "https://qalampir.uz/uz/news/%D2%B3indistondagi-konda-portlash-k-urbonlar-33-kishiga-yetdi-148323"
+  "https://qalampir.uz/uz/news/%D2%B3indistondagi-konda-portlash-k-urbonlar-33-kishiga-yetdi-148323",
+  "https://kun.uz/news/2026/12/17/ozbekiston-noyabr-va-dekabr-oylarida-tabiiy-gaz-eksportini-toxtatdi-energetika-vazirligi-65340",
+  "https://daryo.uz/2026/12/17/ozbekistonda-standartlar-ixtiyoriy-boladi-ishlab-chiqaruvchilar-ularni-ozi-tanlay-oladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4957,
-   "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
-   "at": "2026-11-24T16:04:28+05:00"
-  },
   {
    "message_id": 4958,
    "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
@@ -3809,6 +3803,12 @@
    "title": "Prezident huzurida mahsulotlar xavfsizligini ta’minlash va bozor nazoratini joriy etish masalalari ko‘rib chiqildi",
    "link": "https://kun.uz/news/2026/12/17/prezident-huzurida-mahsulotlar-xavfsizligini-taminlash-va-bozor-nazoratini-joriy-etish-masalalari-korib-chiqildi-65318",
    "at": "2026-12-17T20:26:37+05:00"
+  },
+  {
+   "message_id": 5326,
+   "title": "O‘zbekistonda standartlar ixtiyoriy bo‘ladi: ishlab chiqaruvchilar ularni o‘zi tanlay oladi",
+   "link": "https://daryo.uz/2026/12/17/ozbekistonda-standartlar-ixtiyoriy-boladi-ishlab-chiqaruvchilar-ularni-ozi-tanlay-oladi/",
+   "at": "2026-12-17T22:57:09+05:00"
   }
  ],
  "maxid": {
