@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-17T13:00:02+05:00",
+ "last_sent": "2026-12-17T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1746,10 +1746,13 @@
    "due": "2026-12-17T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e60fee6a9f4d47803c8e5432dcab9098a41ad982/videos/2026-12-17/2100_hayot_20261217_mudofaa_tg.mp4",
    "caption": "O‘zingizni himoya qilib, hujum qilgan odamga zarar yetkazsangiz, javobgarlik bormi? 🛡️\n\nQonunga xilof tajovuzdan himoyalanish chog‘ida tajovuzchiga zarar yetkazish, zaruriy mudofaa chegarasidan chetga chiqilmagan bo‘lsa, jinoyat deb topilmaydi.\n✅ Tajovuzning xususiyati va xavflilik darajasiga butunlay muvofiq kelmaydigan mudofaa — chegaradan chetga chiqish.\n✅ Boshqalardan yordam so‘rash yoki tajovuzdan boshqa yo‘l bilan qutulish imkoni bo‘lsa ham, mudofaa huquqi saqlanadi. Zarar yetkazish maqsadida hujumni qasddan qo‘zg‘atish esa mudofaa emas.\n✅ Xavf o‘tgach, darhol ichki ishlar organiga xabar bering.\n\n📚 Manba: Jinoyat kodeksi, 37-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMudofaa chegarasi qayerda deb o‘ylaysiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #zaruriymudofaa #jinoyatkodeksi #xavfsizlik",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-17T21:00:02+05:00",
+   "message_id": 5325,
+   "signed": true
   },
   {
    "id": "2026-12-18_hayot_20261218_piyoda",
