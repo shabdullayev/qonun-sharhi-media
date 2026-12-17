@@ -2,11 +2,11 @@
  "rate": "+18%",
  "segments": [
   {
-   "text": "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima borligini bilasizmi?",
+   "text": "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima bor!",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz sakkizinchi moddasiga ko‘ra, piyoda svetofor ishorasiga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+   "text": "Ma’muriy javobgarlik kodeksining bir yuz o‘ttiz sakkizinchi moddasiga ko‘ra, piyoda svetoforga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida telefondan foydalansa, ogohlantiriladi yoki bazaviy hisoblash miqdorining uchdan bir qismicha jarima solinadi.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Unda jarima bazaviy hisoblash miqdorining bir baravari bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting va telefonni cho‘ntakka soling.",
+   "text": "Unda jarima bir baravar bo‘ladi. Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting.",
    "voice": "uz-UZ-SardorNeural"
   },
   {
