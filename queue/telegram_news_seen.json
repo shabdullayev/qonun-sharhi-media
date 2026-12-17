@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/09/latviya-rossiyadan-kirayotgan-barcha-avtomobillarni-skanerdan-otkazadi-64002",
-  "https://daryo.uz/2026/12/09/ozbekistonda-maoshsiz-qolgan-hindistonlik-ishchilarning-bir-qismiga-pullari-tolab-berildi/",
-  "https://qalampir.uz/uz/news/%D2%B3ayetimdagi-eng-yakhshi-kun-buldi-sindorov-147756",
-  "https://kun.uz/news/2026/12/09/ozbekistonda-har-uch-kishidan-biri-16-yoshga-tolmagan-64004",
   "https://qalampir.uz/uz/news/armaniston-poytakhtida-chet-tillarida-uk-itiladigan-sinflar-tugatiladi-147757",
   "https://kun.uz/news/2026/12/09/5-ming-dollargacha-tovarni-deklaratsiyasiz-olib-chiqish-mumkin-bolishi-kutilmoqda-64009",
   "https://kun.uz/news/2026/12/09/aqsh-suniy-yoldoshlari-xitoyning-maxfiy-kosmoplani-ichiga-ilk-bor-moraladi-64007",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/17/oskar-2027-mukofotining-12-ta-nominatsiya-boyicha-qisqa-royxati-elon-qilindi/",
   "https://kun.uz/news/2026/12/17/titanda-kassini-aniqlay-olmagan-gaz-erdan-turib-topildi-65241",
   "https://kun.uz/news/2026/12/17/2026-yilning-eng-hayratlanarli-10-ta-osmonopar-binosi-tanlandi-65239",
-  "https://qalampir.uz/uz/news/khakerlar-si-yerdamida-ak-sh-adliya-vazirligi-tizimiga-%D2%B3uzhum-k-ildi-148279"
+  "https://qalampir.uz/uz/news/khakerlar-si-yerdamida-ak-sh-adliya-vazirligi-tizimiga-%D2%B3uzhum-k-ildi-148279",
+  "https://kun.uz/news/2026/12/17/atabek-kamalov-qamoqqa-olindi-65244",
+  "https://kun.uz/news/2026/12/17/qishki-tatil-oldidan-qoshimcha-poezd-qatnovlari-yolga-qoyiladi-65243",
+  "https://daryo.uz/2026/12/17/yangi-yil-oldidan-restoran-va-kafelar-istemolchilar-huquqlarini-buzmaslik-boyicha-ogohlantirildi/",
+  "https://qalampir.uz/uz/news/duneda-341-zhurnalist-k-amok-da-khitoy-isroil-va-rossiya-yetakchi-148280"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4943,
-   "title": "Pashinyan Armanistonning yangi konstitutsiya loyihasidan Qorabog‘ga oid havolani olib tashladi",
-   "link": "https://daryo.uz/2026/11/23/pashinyan-armanistonning-yangi-konstitutsiya-loyihasidan-qorabogga-oid-havolani-olib-tashladi/",
-   "at": "2026-11-23T17:09:40+05:00"
-  },
   {
    "message_id": 4945,
    "title": "Armanistonning yangi konstitutsiyasi loyihasi e’lon qilindi. Unda Qorabog‘ga oid havola yo‘q",
@@ -3809,6 +3803,12 @@
    "title": "Перерегистрировать номер мобильного телефона на имя другого человека можно будет через my.gov.uz",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz",
    "at": "2026-12-17T10:24:36+05:00"
+  },
+  {
+   "message_id": 5313,
+   "title": "Atabek Kamalov qamoqqa olindi",
+   "link": "https://kun.uz/news/2026/12/17/atabek-kamalov-qamoqqa-olindi-65244",
+   "at": "2026-12-17T12:14:43+05:00"
   }
  ],
  "maxid": {
