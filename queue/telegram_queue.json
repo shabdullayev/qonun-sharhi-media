@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-16T21:00:02+05:00",
+ "last_sent": "2026-12-17T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1720,10 +1720,13 @@
    "due": "2026-12-17T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e60fee6a9f4d47803c8e5432dcab9098a41ad982/videos/2026-12-17/0800_hayot_20261217_ythketish_tg.mp4",
    "caption": "Avariyadan keyin voqea joyidan ketib qolsangiz, nima bo‘ladi? 🚗\n\nYo‘l-transport hodisasi qatnashchisi belgilangan qoidalarni buzib hodisa joyidan ketib qolsa — BHM ning 15 baravari miqdorida jarima.\n✅ Hodisa jabrlanuvchiga yengil tan jarohati yoki ancha miqdorda moddiy zarar yetkazgan bo‘lsa — BHM ning 30 baravari miqdorida jarima yoki 3 yilga transport vositasini boshqarish huquqidan mahrum etish yoki 15 sutkagacha maʼmuriy qamoq.\n✅ Joyingizda qoling va yo‘l-patrul xizmatini chaqiring.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 137-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jazo yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #avariya #haydovchi #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-17T08:00:01+05:00",
+   "message_id": 5310,
+   "signed": true
   },
   {
    "id": "2026-12-17_hayot_20261217_nikohshartnoma",
