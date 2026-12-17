@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/ukraina-buyicha-tinchlik-muzokaralari-yil-okhirigacha-tukhtatildi-147759",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
   "https://kun.uz/news/2026/12/09/superkompyuter-bir-soniyada-757-trilliondan-ortiq-boglanishni-qayta-ishladi-64021",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/17/qishki-tatil-davrida-talabalarga-poyezd-chiptalari-50-foiz-chegirma-bilan-sotiladi/",
   "https://daryo.uz/2026/12/17/hindistondagi-komir-konida-portlash-qurbonlar-soni-33-nafarga-yetdi-video/",
   "https://qalampir.uz/uz/news/urozovning-transfer-narkhi-oshdi-148284",
-  "https://qalampir.uz/uz/news/poyezdlar-k-atnovi-kupaytirilib-talabalarga-chegirma-beriladi-148283"
+  "https://qalampir.uz/uz/news/poyezdlar-k-atnovi-kupaytirilib-talabalarga-chegirma-beriladi-148283",
+  "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4948,
-   "title": "Daniya maktablarida mobil telefonlardan foydalanish taqiqlanadi",
-   "link": "https://daryo.uz/2026/11/23/daniya-maktablarida-mobil-telefonlardan-foydalanish-taqiqlanadi/",
-   "at": "2026-11-23T23:10:59+05:00"
-  },
   {
    "message_id": 4949,
    "title": "Реформируется система управления кинематографом",
@@ -3809,6 +3803,12 @@
    "title": "Toshkentda tergovdagi ayolni zo‘ralagani rad etilgan sobiq IIBB xodimi qamoqqa olindi",
    "link": "https://daryo.uz/2026/12/17/toshkentda-tergovdagi-ayolni-zoralagani-rad-etilgan-sobiq-iibb-xodimi-qamoqqa-olindi/",
    "at": "2026-12-17T12:34:52+05:00"
+  },
+  {
+   "message_id": 5316,
+   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
+   "at": "2026-12-17T13:15:08+05:00"
   }
  ],
  "maxid": {
