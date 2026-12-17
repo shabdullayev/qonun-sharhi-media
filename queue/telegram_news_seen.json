@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
-  "https://kun.uz/news/2026/12/09/superkompyuter-bir-soniyada-757-trilliondan-ortiq-boglanishni-qayta-ishladi-64021",
   "https://kun.uz/news/2026/12/09/50-kilogrammdan-ogir-yuk-kotaradigan-robot-pat-tekkanini-ham-sezadi-64018",
   "https://daryo.uz/2026/12/09/toshkentda-teslani-katta-tezlikda-boshqargan-shaxs-1-yilga-pravadan-mahrum-etildi/",
   "https://kun.uz/news/2026/12/09/osmonopar-binolar-tomiga-dronlar-qonadigan-daraxt-ornatish-taklif-etildi-64023",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/urozovning-transfer-narkhi-oshdi-148284",
   "https://qalampir.uz/uz/news/poyezdlar-k-atnovi-kupaytirilib-talabalarga-chegirma-beriladi-148283",
   "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
-  "https://daryo.uz/2026/12/17/noqulay-ob-havoda-kochaga-chiqmasdan-kuniga-10-ming-qadam-yurishning-10-ta-oddiy-usuli/"
+  "https://daryo.uz/2026/12/17/noqulay-ob-havoda-kochaga-chiqmasdan-kuniga-10-ming-qadam-yurishning-10-ta-oddiy-usuli/",
+  "https://kun.uz/news/2026/12/17/ketsin-zelenskiy-korruptsion-media-va-savdo-bitimlari-tramp-g20-yakunlari-boyicha-matbuot-anjumanida-nimalar-dedi-65253",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4949,
-   "title": "Реформируется система управления кинематографом",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom",
-   "at": "2026-11-24T10:53:20+05:00"
-  },
   {
    "message_id": 4950,
    "title": "Maktabga bir yillik majburiy tayyorlovga oid qonun loyihasi Senatga yuborildi",
@@ -3809,6 +3803,12 @@
    "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
    "at": "2026-12-17T13:15:08+05:00"
+  },
+  {
+   "message_id": 5317,
+   "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
+   "at": "2026-12-17T13:35:16+05:00"
   }
  ],
  "maxid": {
