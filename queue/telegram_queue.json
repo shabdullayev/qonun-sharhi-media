@@ -1747,6 +1747,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-18_hayot_20261218_piyoda",
+   "due": "2026-12-18T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/92d3cb853a36e2ca0ba05c6661b20e9267609f33/videos/2026-12-18/0800_hayot_20261218_piyoda_tg.mp4",
+   "caption": "Yo‘lni telefonga qarab kesib o‘tasizmi? Piyodaga ham jarima bor 🚶\n\nPiyoda svetofor yoki tartibga soluvchi ishorasiga bo‘ysunmasa, yo‘lni belgilanmagan joydan kesib o‘tsa yoki qatnov qismida (piyodalar o‘tish joyida ham) telefondan foydalansa — ogohlantirish yoki BHM ning uchdan bir qismi miqdorida jarima.\n✅ Shu qoidabuzarlik avariya holatini keltirib chiqarsa — BHM ning 1 baravari miqdorida jarima.\n✅ Yo‘lni faqat o‘tish joyidan, yashil chiroqda kesib o‘ting, telefonni cho‘ntakka soling.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 138-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz yo‘lda telefonga qaraysizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #piyoda #jarima #yolharakati",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-18_hayot_20261218_nabira",
+   "due": "2026-12-18T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/92d3cb853a36e2ca0ba05c6661b20e9267609f33/videos/2026-12-18/1300_hayot_20261218_nabira_tg.mp4",
+   "caption": "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi? 👵\n\nBor. Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.\n✅ Ota-ona (ulardan biri) bunga imkon bermasa, vasiylik va homiylik organi ularni ko‘rishishga imkon berishga majbur qilishi mumkin.\n✅ Organ qarori bajarilmasa, yaqin qarindoshlar yoki organning o‘zi to‘siqlarni bartaraf etish haqida sudga daʼvo bilan murojaat qilishi mumkin. Sud nizoni bolaning manfaatlaridan kelib chiqib, uning fikrini hisobga olib hal qiladi.\n\n📚 Manba: Oila kodeksi, 77-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bobo-buvi nabirani qanchalik tez-tez ko‘rishi kerak? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #nabira #oilakodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-18_hayot_20261218_davomuddati",
+   "due": "2026-12-18T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/92d3cb853a36e2ca0ba05c6661b20e9267609f33/videos/2026-12-18/2100_hayot_20261218_davomuddati_tg.mp4",
+   "caption": "Haqingizni sud orqali necha yil ichida talab qilish mumkin? ⏳\n\nUmumiy daʼvo muddati — 3 yil. U shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlanadi; ijro muddati belgilangan majburiyatlarda — shu muddat tugagach.\n✅ Muddat o‘tgan bo‘lsa ham sud talabni ko‘rib chiqishga qabul qiladi, lekin nizodagi taraf muddat o‘tganini bildirsa, bu daʼvoni rad etishga asos bo‘ladi.\n✅ Daʼvo belgilangan tartibda bildirilsa yoki majburiy shaxs qarzini tan olganini ko‘rsatuvchi harakat qilsa, muddat uziladi va qaytadan boshlanadi.\n✅ Kechiktirmang, tilxat va shartnomalarni saqlang.\n\n📚 Manba: Fuqarolik kodeksi, 150, 153, 154 va 157-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda muddati o‘tib ketgan haq bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #davomuddati #qarz #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
