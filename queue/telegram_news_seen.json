@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/09/50-kilogrammdan-ogir-yuk-kotaradigan-robot-pat-tekkanini-ham-sezadi-64018",
-  "https://daryo.uz/2026/12/09/toshkentda-teslani-katta-tezlikda-boshqargan-shaxs-1-yilga-pravadan-mahrum-etildi/",
-  "https://kun.uz/news/2026/12/09/osmonopar-binolar-tomiga-dronlar-qonadigan-daraxt-ornatish-taklif-etildi-64023",
-  "https://kun.uz/news/2026/12/09/1-kg-uzum-170-ming-som-qishda-ham-ishkomda-xonqizning-xirmona-uzumi-64006",
   "https://daryo.uz/2026/12/09/forbes-2026-yilning-eng-nufuzli-ayollari-royxatini-elon-qildi/",
   "https://qalampir.uz/uz/news/khotinini-146-marta-k-aychi-bilan-urib-uldirgan-erkak-umrbod-k-amaldi-147761",
   "https://kun.uz/news/2026/12/09/xalq-bankida-korruptsiya-xavfi-qanday-nazorat-qilinadi-64014",
@@ -1999,7 +1995,11 @@
   "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
   "https://daryo.uz/2026/12/17/noqulay-ob-havoda-kochaga-chiqmasdan-kuniga-10-ming-qadam-yurishning-10-ta-oddiy-usuli/",
   "https://kun.uz/news/2026/12/17/ketsin-zelenskiy-korruptsion-media-va-savdo-bitimlari-tramp-g20-yakunlari-boyicha-matbuot-anjumanida-nimalar-dedi-65253",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
+  "https://daryo.uz/2026/12/17/latviyada-qoriqchi-rossiyaga-josuslik-qilgani-uchun-qamaldi/",
+  "https://qalampir.uz/uz/news/tramp-epshteyn-%D2%B3uzhzhatlarini-ochik-lash-buyicha-k-onunga-veto-k-uydi-148286",
+  "https://qalampir.uz/uz/news/oston-urunov-zharo%D2%B3at-sabab-safdan-chik-di-148285",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4950,
-   "title": "Maktabga bir yillik majburiy tayyorlovga oid qonun loyihasi Senatga yuborildi",
-   "link": "https://daryo.uz/2026/11/24/maktabga-bir-yillik-majburiy-tayyorlovga-oid-qonun-loyihasi-senatga-yuborildi/",
-   "at": "2026-11-24T12:33:25+05:00"
-  },
   {
    "message_id": 4951,
    "title": "Chet el avtomobillarining O‘zbekistonda bo‘lish muddati 180 kungacha uzaytirilishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
    "at": "2026-12-17T13:35:16+05:00"
+  },
+  {
+   "message_id": 5318,
+   "title": "В Ташкенте создается филиал Курчатовского института",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
+   "at": "2026-12-17T13:45:16+05:00"
   }
  ],
  "maxid": {
