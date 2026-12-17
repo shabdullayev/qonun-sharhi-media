@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/09/aqsh-suniy-yoldoshlari-xitoyning-maxfiy-kosmoplani-ichiga-ilk-bor-moraladi-64007",
-  "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-davlat-royxatidan-otkazildi/",
-  "https://daryo.uz/2026/12/09/ozbekiston-kubogi-finalini-xitoylik-hakamlar-boshqarib-boradi/",
   "https://kun.uz/news/2026/12/09/qutb-yogdusi-avstraliya-osmonini-pushti-rangga-boyadi-64016",
   "https://daryo.uz/2026/12/09/ishdan-tashqari-hayot-nega-har-bir-insonning-sevimli-mashguloti-bolishi-kerak/",
   "https://daryo.uz/2026/12/09/asterium-va-solana-superteam-hamkorlik-shartnomasini-imzoladi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/17/yangi-yil-oldidan-restoran-va-kafelar-istemolchilar-huquqlarini-buzmaslik-boyicha-ogohlantirildi/",
   "https://qalampir.uz/uz/news/duneda-341-zhurnalist-k-amok-da-khitoy-isroil-va-rossiya-yetakchi-148280",
   "https://daryo.uz/2026/12/17/tramp-epshteyn-fayllari-haqidagi-qonun-loyihasiga-veto-qoydi/",
-  "https://qalampir.uz/uz/news/uzbekiston-fifa-dan-25-mln-dollar-oladi-148281"
+  "https://qalampir.uz/uz/news/uzbekiston-fifa-dan-25-mln-dollar-oladi-148281",
+  "https://daryo.uz/2026/12/17/toshkentda-tergovdagi-ayolni-zoralagani-rad-etilgan-sobiq-iibb-xodimi-qamoqqa-olindi/",
+  "https://daryo.uz/2026/12/17/assaubayeva-tortinchi-jahon-chempionligi-sari-harakatni-boshladi/",
+  "https://daryo.uz/2026/12/17/ozbekistonda-qishki-tatil-davrida-34-ta-qoshimcha-poyezd-reysi-yolga-qoyiladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4945,
-   "title": "Armanistonning yangi konstitutsiyasi loyihasi e’lon qilindi. Unda Qorabog‘ga oid havola yo‘q",
-   "link": "https://qalampir.uz/uz/news/armanistonning-yangi-konstitutsiyasi-loyi%D2%B3asi-e-lon-k-ilindi-unda-k-orabogga-oid-%D2%B3avola-yuk-146825",
-   "at": "2026-11-23T18:09:56+05:00"
-  },
   {
    "message_id": 4948,
    "title": "Daniya maktablarida mobil telefonlardan foydalanish taqiqlanadi",
@@ -3809,6 +3803,12 @@
    "title": "Atabek Kamalov qamoqqa olindi",
    "link": "https://kun.uz/news/2026/12/17/atabek-kamalov-qamoqqa-olindi-65244",
    "at": "2026-12-17T12:14:43+05:00"
+  },
+  {
+   "message_id": 5314,
+   "title": "Toshkentda tergovdagi ayolni zo‘ralagani rad etilgan sobiq IIBB xodimi qamoqqa olindi",
+   "link": "https://daryo.uz/2026/12/17/toshkentda-tergovdagi-ayolni-zoralagani-rad-etilgan-sobiq-iibb-xodimi-qamoqqa-olindi/",
+   "at": "2026-12-17T12:34:52+05:00"
   }
  ],
  "maxid": {
