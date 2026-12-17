@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-yer-va-mol-mulk-soligi-oshirilishi-mumkin-147789",
-  "https://kun.uz/news/2026/12/09/nega-ozbek-adabiyoti-nobel-ololmayapti-nima-dardda-tillaniso-nuryogdi-bilan-suhbat-64097",
   "https://daryo.uz/2026/12/09/alisa-freyndlix-92-yoshda-gertsoglar-avlodidan-bolgan-institutdan-haydalishiga-oz-qolgan-familiyasi-sabab-quvginda-yashagan-aktrisaning-kopchilik-bilmaydigan-hayot-yoli/",
   "https://qalampir.uz/uz/news/kristian-eriksen-faoliyatini-yakunladi-147791",
   "https://daryo.uz/2026/12/09/tramp-oilasining-boyligi-700-million-dollarga-kamaydi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/17/yonilgi-sarfini-30-foizga-kamaytirishi-mumkin-kelajak-samolyotlarining-qanoti-qanday-boladi/",
   "https://daryo.uz/2026/12/17/kamala-harris-yana-aqsh-prezidentligiga-nomzodini-qoyishi-mumkin/",
   "https://kun.uz/news/2026/12/17/salkam-bir-oylik-qishki-tatil-va-ruhiy-salomatlik-brigadalari-mahalliy-dayjest-65315",
-  "https://daryo.uz/2026/12/17/ozbekistonda-xavfli-mahsulotlarni-15-ish-kunida-bozordan-qaytarib-olish-majburiyati-joriy-etiladi/"
+  "https://daryo.uz/2026/12/17/ozbekistonda-xavfli-mahsulotlarni-15-ish-kunida-bozordan-qaytarib-olish-majburiyati-joriy-etiladi/",
+  "https://kun.uz/news/2026/12/17/prezident-huzurida-mahsulotlar-xavfsizligini-taminlash-va-bozor-nazoratini-joriy-etish-masalalari-korib-chiqildi-65318",
+  "https://daryo.uz/2026/12/17/yevropaning-tort-davlati-rossiyani-tiyib-turish-uchun-havo-mudofaasini-birlashtirdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4956,
-   "title": "Chet davlatning harbiy xizmatiga kirgan o‘zbekistonliklar ozodlikdan mahrum qilinishi mumkin",
-   "link": "https://daryo.uz/2026/11/24/chet-davlatning-harbiy-xizmatiga-kirgan-ozbekistonliklar-ozodlikdan-mahrum-qilinishi-mumkin/",
-   "at": "2026-11-24T16:04:11+05:00"
-  },
   {
    "message_id": 4957,
    "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda xavfli mahsulotlarni 15 ish kunida bozordan qaytarib olish majburiyati joriy etiladi",
    "link": "https://daryo.uz/2026/12/17/ozbekistonda-xavfli-mahsulotlarni-15-ish-kunida-bozordan-qaytarib-olish-majburiyati-joriy-etiladi/",
    "at": "2026-12-17T20:16:37+05:00"
+  },
+  {
+   "message_id": 5324,
+   "title": "Prezident huzurida mahsulotlar xavfsizligini ta’minlash va bozor nazoratini joriy etish masalalari ko‘rib chiqildi",
+   "link": "https://kun.uz/news/2026/12/17/prezident-huzurida-mahsulotlar-xavfsizligini-taminlash-va-bozor-nazoratini-joriy-etish-masalalari-korib-chiqildi-65318",
+   "at": "2026-12-17T20:26:37+05:00"
   }
  ],
  "maxid": {
