@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/09/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-kotarildi-2/",
-  "https://qalampir.uz/uz/news/dollar-kursi-yana-kutarildi-61-147790",
   "https://qalampir.uz/uz/news/uzbekistonda-yer-va-mol-mulk-soligi-oshirilishi-mumkin-147789",
   "https://kun.uz/news/2026/12/09/nega-ozbek-adabiyoti-nobel-ololmayapti-nima-dardda-tillaniso-nuryogdi-bilan-suhbat-64097",
   "https://daryo.uz/2026/12/09/alisa-freyndlix-92-yoshda-gertsoglar-avlodidan-bolgan-institutdan-haydalishiga-oz-qolgan-familiyasi-sabab-quvginda-yashagan-aktrisaning-kopchilik-bilmaydigan-hayot-yoli/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/k-ishki-ta-til-uzaytirildi-uk-ituvchilar-maoshi-k-isk-aradimi-148314",
   "https://qalampir.uz/uz/news/k-ishki-ta-tilda-bogchalar-yepilmaydi-ta-lim-vazirligi-148315",
   "https://daryo.uz/2026/12/17/yonilgi-sarfini-30-foizga-kamaytirishi-mumkin-kelajak-samolyotlarining-qanoti-qanday-boladi/",
-  "https://daryo.uz/2026/12/17/kamala-harris-yana-aqsh-prezidentligiga-nomzodini-qoyishi-mumkin/"
+  "https://daryo.uz/2026/12/17/kamala-harris-yana-aqsh-prezidentligiga-nomzodini-qoyishi-mumkin/",
+  "https://kun.uz/news/2026/12/17/salkam-bir-oylik-qishki-tatil-va-ruhiy-salomatlik-brigadalari-mahalliy-dayjest-65315",
+  "https://daryo.uz/2026/12/17/ozbekistonda-xavfli-mahsulotlarni-15-ish-kunida-bozordan-qaytarib-olish-majburiyati-joriy-etiladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4955,
-   "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
-   "at": "2026-11-24T15:44:15+05:00"
-  },
   {
    "message_id": 4956,
    "title": "Chet davlatning harbiy xizmatiga kirgan o‘zbekistonliklar ozodlikdan mahrum qilinishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Rossiyada mushkul ahvolda qolgan ayol va uning 8 oylik farzandi O‘zbekistonga qaytarildi",
    "link": "https://daryo.uz/2026/12/17/rossiyada-mushkul-ahvolda-qolgan-ayol-va-uning-8-oylik-farzandi-ozbekistonga-qaytarildi/",
    "at": "2026-12-17T19:46:22+05:00"
+  },
+  {
+   "message_id": 5323,
+   "title": "O‘zbekistonda xavfli mahsulotlarni 15 ish kunida bozordan qaytarib olish majburiyati joriy etiladi",
+   "link": "https://daryo.uz/2026/12/17/ozbekistonda-xavfli-mahsulotlarni-15-ish-kunida-bozordan-qaytarib-olish-majburiyati-joriy-etiladi/",
+   "at": "2026-12-17T20:16:37+05:00"
   }
  ],
  "maxid": {
