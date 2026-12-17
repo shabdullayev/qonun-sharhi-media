@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/eronda-davlat-muassasalari-bir-kunga-yepiladi-147738",
   "https://kun.uz/news/2026/12/08/markaziy-bank-uzcard-va-humo-odatdagi-rejimda-ishlayotganini-malum-qildi-63962",
   "https://daryo.uz/2026/12/08/markaziy-bank-uzcard-va-humo-orqali-tolovlarda-kuzatilgan-muammolarga-izoh-berdi/",
   "https://qalampir.uz/uz/news/khitoy-oltin-zakhiralari-buyicha-yetakchilar-k-atoriga-k-ushildi-147739",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/17/speed-chess-championship-javohir-sindorov-fabiano-karuanani-yengib-chorak-finalga-chiqdi/",
   "https://kun.uz/news/2026/12/17/evro-taqdiri-ispaniyalik-iqtisodchiga-topshirildi-65173",
   "https://kun.uz/news/2026/12/17/xitoyda-ozbek-tili-uchun-alohida-kafedra-ochilishi-mumkin-65171",
-  "https://qalampir.uz/uz/news/k-abi%D2%B3-isroil-suriyada-bmt-tinchlikparvar-kuchlarining-4-nafarini-uldirdi-148261"
+  "https://qalampir.uz/uz/news/k-abi%D2%B3-isroil-suriyada-bmt-tinchlikparvar-kuchlarining-4-nafarini-uldirdi-148261",
+  "https://kun.uz/news/2026/12/17/yangi-yildan-moliyaviy-hisobot-tartibi-ozgaradi-65175"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4940,
-   "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
-   "at": "2026-11-23T14:59:35+05:00"
-  },
   {
    "message_id": 4941,
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
    "at": "2026-12-16T17:00:33+05:00"
+  },
+  {
+   "message_id": 5311,
+   "title": "Yangi yildan moliyaviy hisobot tartibi o‘zgaradi",
+   "link": "https://kun.uz/news/2026/12/17/yangi-yildan-moliyaviy-hisobot-tartibi-ozgaradi-65175",
+   "at": "2026-12-17T08:54:02+05:00"
   }
  ],
  "maxid": {
