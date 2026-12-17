@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/09/tort-metrdan-qalin-muzni-yoradigan-kema-uchun-yadro-yonilgisi-tayyorlandi-64029",
-  "https://qalampir.uz/uz/news/2026-yilning-eng-yakhshi-kitoblari-e-lon-k-ilindi-147763",
-  "https://qalampir.uz/uz/news/%D2%B3usanovning-barselona-ga-k-arshi-uyinni-k-anday-ba%D2%B3olandi-147762",
-  "https://kun.uz/news/2026/12/09/lyuksemburg-tashqi-savdoga-bogliqlik-boyicha-dunyoda-birinchi-orinni-egalladi-64034",
   "https://daryo.uz/2026/12/09/andijonda-3-1-mlrd-somdan-ortiq-mablag-aylanmasiga-ega-noqonuniy-qimor-oyinlari-fosh-etildi/",
   "https://daryo.uz/2026/12/09/ozbekiston-qayerda-joylashganini-bilib-oling-22-yil-avval-rustam-qosimjonovning-galabasi-haqida-xorij-matbuoti-nimalar-yozgan/",
   "https://kun.uz/news/2026/12/09/yangi-oy-va-tolin-oyda-odamlar-odatdagidan-20-30-daqiqa-kechroq-yotgan-64039",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/uchinchi-zha%D2%B3on-urushi-insoniyat-uchun-sunggisi-buladi-lukashenko-148288",
   "https://kun.uz/news/2026/12/17/talabalar-uchun-poezd-chiptalariga-50-foiz-chegirma-elon-qilindi-65258",
   "https://daryo.uz/2026/12/17/isitish-tizimisiz-yashaydigan-va-qishni-tabassum-bilan-qarshilaydigan-xitoyliklarning-sovuqdan-saqlanishga-yordam-beradigan-8-odati/",
-  "https://daryo.uz/2026/12/17/mogulistondan-yana-1-3-ming-bosh-bayat-zotli-qoylar-olib-kelindi/"
+  "https://daryo.uz/2026/12/17/mogulistondan-yana-1-3-ming-bosh-bayat-zotli-qoylar-olib-kelindi/",
+  "https://daryo.uz/2026/12/17/kattalar-zoravonlikni-tarbiya-usuli-deb-biladi-bogchalarda-bolalar-nega-zoravonlikka-uchraydi/",
+  "https://qalampir.uz/uz/news/psikhiatr-va-narkologlarning-makhsus-tibbiy-brigadalari-tuziladi-148289",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
+  "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4951,
-   "title": "Chet el avtomobillarining O‘zbekistonda bo‘lish muddati 180 kungacha uzaytirilishi mumkin",
-   "link": "https://daryo.uz/2026/11/24/chet-el-avtomobillarining-ozbekistonda-bolish-muddati-180-kungacha-uzaytirilishi-mumkin/",
-   "at": "2026-11-24T12:53:35+05:00"
-  },
-  {
-   "message_id": 4952,
-   "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dela_o_neplatejesposobnosti_uhodyat_v_onlayn_chto_izmenitsya_s_1_dekabrya",
-   "at": "2026-11-24T14:13:56+05:00"
-  },
   {
    "message_id": 4953,
    "title": "Erta nikoh, 16 yoshga to‘lmaganlar homiladorligi haqida xabar bermagan mas’ullar jarimaga tortilishi mumkin",
@@ -3809,6 +3797,18 @@
    "title": "В Ташкенте создается филиал Курчатовского института",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
    "at": "2026-12-17T13:45:16+05:00"
+  },
+  {
+   "message_id": 5319,
+   "title": "Реформируется система оказания наркологических и психиатрических услуг",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
+   "at": "2026-12-17T14:35:28+05:00"
+  },
+  {
+   "message_id": 5320,
+   "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
+   "at": "2026-12-17T14:35:34+05:00"
   }
  ],
  "maxid": {
