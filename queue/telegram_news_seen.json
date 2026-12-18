@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/09/rossiyaliklarning-har-tortinchisi-putindan-urush-qachon-tugashini-soramoqchi-64126",
-  "https://qalampir.uz/uz/news/uzbekistonda-k-ancha-ru%D2%B3iy-kasal-borligi-ochik-landi-147806",
-  "https://qalampir.uz/uz/news/sss-3-147803",
-  "https://kun.uz/news/2026/12/09/mental-salomatlik-milliy-tibbiyot-markazi-tashkil-etiladi-64129",
-  "https://daryo.uz/2026/12/09/openai-oz-modellari-puankarening-murakkab-matematik-gipotezasini-rad-etganini-malum-qildi/",
   "https://qalampir.uz/uz/news/ayrim-shifokorlarga-50-mln-sum-bir-martalik-tulov-va-ustama-beriladi-147807",
   "https://daryo.uz/2026/12/09/ozbekistonda-har-yili-1-5-ming-tibbiyot-xodimining-ipoteka-boyicha-boshlangich-badalini-qisman-qoplash-taklif-etildi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/tuzok-k-a-tushgan-mitti-zhonivor-fanga-noma-lum-sut-emizuvchi-turi-bulib-chik-di-148326",
   "https://kun.uz/news/2026/12/18/yhxb-chilonzordagi-piyodalar-svetoforini-ortiqcha-deb-hisobladi-65353",
   "https://kun.uz/news/2026/12/18/kosovoda-parlamentdagi-tarsaki-ommaviy-tartibsizliklarga-sabab-boldi-65351",
-  "https://daryo.uz/2026/12/18/xitoy-qirgiziston-ozbekiston-temiryoli-2031-yilda-ishga-tushadi/"
+  "https://daryo.uz/2026/12/18/xitoy-qirgiziston-ozbekiston-temiryoli-2031-yilda-ishga-tushadi/",
+  "https://kun.uz/news/2026/12/18/ozbekiston-kompaniyalari-london-birjasidan-4-mlrd-funtgacha-kapital-jalb-qilishi-mumkin-65357",
+  "https://kun.uz/news/2026/12/18/ruminiya-rossiyani-diversiyalar-uyushtirishda-aybladi-65355",
+  "https://daryo.uz/2026/12/18/ozbekistonda-tadbirkorlarni-elektrdan-ogohlantirmay-uzish-taqiqlanadi/",
+  "https://qalampir.uz/uz/news/toshkentdan-%D2%B3ududlarga-%D2%B3ar-kuni-50-ga-yak-in-k-ushimcha-avtobus-k-atnaydi-148327",
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4959,
-   "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
-   "at": "2026-11-24T20:25:18+05:00"
-  },
-  {
-   "message_id": 4960,
-   "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
-   "link": "https://yuridikmaslahat.uz/maqolalar/nikoh-shartnomasi-tuzmoqchi-bolganlar-uchun-5-ta-muhim-qoida",
-   "at": "2026-11-24T22:05:36+05:00"
-  },
   {
    "message_id": 4969,
    "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
@@ -3809,6 +3797,18 @@
    "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
    "at": "2026-12-17T23:07:24+05:00"
+  },
+  {
+   "message_id": 5329,
+   "title": "O‘zbekistonda tadbirkorlarni elektrdan ogohlantirmay uzish taqiqlanadi",
+   "link": "https://daryo.uz/2026/12/18/ozbekistonda-tadbirkorlarni-elektrdan-ogohlantirmay-uzish-taqiqlanadi/",
+   "at": "2026-12-18T09:11:29+05:00"
+  },
+  {
+   "message_id": 5330,
+   "title": "Dekret puli qachon to‘lab beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
+   "at": "2026-12-18T09:11:46+05:00"
   }
  ],
  "maxid": {
