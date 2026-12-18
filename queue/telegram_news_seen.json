@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/10/raqobat-qomitasi-raisi-orinbosari-farrux-qoraboyev-ishdan-olindi/",
-  "https://daryo.uz/2026/12/10/stalin-serialidan-qrim-tatarlar-deportatsiyasini-oqlovchi-sahna-olib-tashlandi/",
-  "https://qalampir.uz/uz/news/google-yilning-eng-kup-k-idirilgan-surovlarini-e-lon-k-ildi-147831",
   "https://kun.uz/news/2026/12/10/benzin-taqchilligi-ortidan-raqobat-qomitasi-raisi-orinbosari-ishdan-olindi-64201",
   "https://daryo.uz/2026/12/10/arsenalning-arteta-qol-ostidagi-galabasiz-seriyasi-6-ta-oyinga-yetdi/",
   "https://daryo.uz/2026/12/10/ispaniyada-butun-bir-qishloq-28-500-yevroga-sotuvga-qoyildi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/18/oqituvchilarga-dekabr-uchun-avans-kechikayotganiga-munosabat-bildirildi/",
   "https://qalampir.uz/uz/news/uzbekiston-marokashga-yangi-elchi-tayinladi-148356",
   "https://daryo.uz/2026/12/18/eron-bir-kunda-sakkizta-neft-tankeriga-hujum-qildi-bu-aqsh-bilan-urush-boshlanganidan-beri-eng-yuqori-korsatkichdir/",
-  "https://qalampir.uz/uz/news/uk-ituvchilarga-avans-tulovi-kechikayetganiga-izo%D2%B3-berildi-148357"
+  "https://qalampir.uz/uz/news/uk-ituvchilarga-avans-tulovi-kechikayetganiga-izo%D2%B3-berildi-148357",
+  "https://daryo.uz/2026/12/18/magnus-karlsen-javohir-sindorovga-qarshi-supermatch-otkazish-taklifini-rad-etdi/",
+  "https://daryo.uz/2026/12/18/fransiyada-futbolchi-ikkita-sariq-kartochka-olganiga-qaramay-maydondan-chetlatilmadi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4976,
-   "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
-   "at": "2026-11-25T17:59:42+05:00"
-  },
   {
    "message_id": 4977,
    "title": "Chet el avtomobillarining O‘zbekistonda bo‘lish muddati uzaytirilishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "«Dyuna»dagi Arrakis sayyorasida yarim million ulkan chuvalchang yashashi mumkin",
    "link": "https://kun.uz/news/2026/12/18/dyunadagi-arrakis-sayyorasida-yarim-million-ulkan-chuvalchang-yashashi-mumkin-65424",
    "at": "2026-12-18T11:32:10+05:00"
+  },
+  {
+   "message_id": 5338,
+   "title": "Спортивные школы-интернаты станут школами мастерства по олимпийским видам спорта",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta",
+   "at": "2026-12-18T14:23:15+05:00"
   }
  ],
  "maxid": {
