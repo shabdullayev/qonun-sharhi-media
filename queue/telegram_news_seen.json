@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/rossiyada-urushga-ketgan-surkhondarelik-yigit-buyicha-tekshiruv-boshlandi-147859",
-  "https://qalampir.uz/uz/news/putin-urush-k-achon-tugashi-%D2%B3ak-idagi-savol-zhavob-berdi-147858",
-  "https://qalampir.uz/uz/news/yevropaning-eng-nufuzli-shakhslari-e-lon-k-ilindi-147857",
   "https://daryo.uz/2026/12/10/makron-prezidentlikni-tark-etgach-oz-biznes-imperiyasini-yaratmoqchi/",
   "https://daryo.uz/2026/12/10/ozbekistonda-noyabr-oyida-tortta-kredit-tashkiloti-jarimaga-tortildi/",
   "https://daryo.uz/2026/12/10/ozbekistonda-dollar-kursi-ketma-ket-oltinchi-kun-kotarildi-2/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/ertaga-uzbekistonning-k-aysi-%D2%B3ududlarida-k-or-yegishi-aytildi-5-148376",
   "https://daryo.uz/2026/12/18/aqshning-sabi-startapi-fikrlarni-matnga-aylantiradigan-qalpoq-yaratadi/",
   "https://daryo.uz/2026/12/18/yangi-bankning-kreditorlar-bilan-hisob-kitoblari-toliq-yakunlandi/",
-  "https://qalampir.uz/uz/news/uzbekistonning-eng-yakhshi-futbolchisi-bulish-uchun-nomzodlar-e-lon-k-ilindi-148378"
+  "https://qalampir.uz/uz/news/uzbekistonning-eng-yakhshi-futbolchisi-bulish-uchun-nomzodlar-e-lon-k-ilindi-148378",
+  "https://kun.uz/news/2026/12/18/qashqadaryoda-25-ming-kishilik-toy-tashkil-etgan-fuqaro-jarimaga-tortildi-65492",
+  "https://daryo.uz/2026/12/18/xorijda-shartnomasiz-ishlayotgan-fuqarolarga-ish-staji-uchun-ixtiyoriy-ijtimoiy-soliq-tolash-huquqi-berilishi-mumkin/",
+  "https://daryo.uz/2026/12/18/bir-kitob-uch-kun-qirgizistonda-ozbekiston-tajribasi-asosida-mahkumlar-jazosini-qisqartirish-taklif-qilindi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4991,
-   "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
-   "at": "2026-11-26T12:53:32+05:00"
-  },
   {
    "message_id": 4992,
    "title": "“KXDRning yadroviy maqomiga tajovuz urush e’lon qilishga teng” — Kim Chen In",
@@ -3809,6 +3803,12 @@
    "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-18T18:14:35+05:00"
+  },
+  {
+   "message_id": 5343,
+   "title": "“Bir kitob — uch kun”: Qirg‘izistonda O‘zbekiston tajribasi asosida mahkumlar jazosini qisqartirish taklif qilindi",
+   "link": "https://daryo.uz/2026/12/18/bir-kitob-uch-kun-qirgizistonda-ozbekiston-tajribasi-asosida-mahkumlar-jazosini-qisqartirish-taklif-qilindi/",
+   "at": "2026-12-18T18:54:33+05:00"
   }
  ],
  "maxid": {
