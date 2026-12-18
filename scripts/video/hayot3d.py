@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(__file__))
 import hayot as HY
+import face_anim as FA
 import hayot_spec as HS
 from render import W, H, dur, font, wrap
 
@@ -218,8 +219,27 @@ def main():
     for i in range(1, len(sm)):
         sm[i] = sm[i - 1] + (min(venv_f[i], 1.3) - sm[i - 1]) * 0.25
 
+    # og‘iz ochilishi (tez ko‘tariladi, sekinroq yopiladi) va ko‘z pirpiratish jadvali
+    mo = np.zeros_like(venv_f)
+    for i in range(1, len(mo)):
+        tgt = min(max((venv_f[i] - 0.10) / 0.85, 0), 1) ** 0.65
+        mo[i] = mo[i - 1] + (tgt - mo[i - 1]) * (0.55 if tgt > mo[i - 1] else 0.32)
+    brng = random.Random(seed + 7)
+    blink_t, bt = [], brng.uniform(0.8, 2.0)
+    while bt < total:
+        blink_t.append(bt)
+        bt += brng.uniform(2.0, 4.2)
+
+    def blink_at(t):
+        for b0 in blink_t:
+            d = t - b0
+            if 0 <= d < 0.20:
+                return math.sin(math.pi * d / 0.20) ** 0.6
+        return 0.0
+
     # ---- boshlovchi kadrlari
     stills = {w: cover(Image.open(p).convert("RGB")) for w, p in HOSTS.items()}
+    faces = {w: FA.Face(np.array(im), w) for w, im in stills.items()}
     clip_paths = {i: os.path.join(clipdir, f"{i:02d}.mp4") for i in range(len(lines))}
     readers = {}
 
@@ -232,7 +252,9 @@ def main():
             if fr is not None:
                 return fr
         # zaxira: portret, nafas olish + ovozga mos «jonli» harakat (bosh qimirlashi, yengil sakrash)
-        img = stills[lines[i]["who"]]
+        fi_ = min(int(t * FPS), len(mo) - 1)
+        talking = starts[i] <= t <= starts[i] + durs[i] + 0.1
+        img = Image.fromarray(faces[lines[i]["who"]].render(mo[fi_] if talking else 0.0, blink_at(t)))
         e = sm[min(int(t * FPS), len(sm) - 1)]
         k = 1.03 + 0.010 * math.sin(t * 1.6) + 0.025 * min(1, max(0, (t - starts[i]) / 6)) + 0.018 * e
         cw, ch = W / k, H / k
