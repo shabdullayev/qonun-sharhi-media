@@ -1724,4 +1724,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #davomuddati #qarz #fuqarolikkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261219_qisqartirish",
+        "date": "2026-12-19", "slot": "0800",
+        "palette": "mint",
+        "hook": "Shtat qisqarsa,\nsizga nima tegadi?",
+        "topic": "QISQARTIRISH",
+        "law": "Mehnat kodeksi, 165 va 173-moddalar",
+        "law_short": "Mehnat kodeksi 165, 173-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishxonada shtat qisqaryaptimi? Sizga nima tegishli?",
+             "sub": "Ishxonada shtat qisqaryaptimi? Sizga nima tegishli?"},
+            {"who": "yigit",
+             "tts": "Mehnat kodeksining bir yuz oltmish beshinchi moddasiga ko‘ra, ish beruvchi sizni kamida ikki oy oldin yozma ravishda ogohlantirishi shart. Bu muddatni pulli kompensatsiya bilan almashtirishi mumkin.",
+             "sub": "Mehnat kodeksi 165-modda: ish beruvchi sizni kamida 2 oy oldin yozma ravishda, imzo qo‘ydirib ogohlantirishi shart. U bu muddatni pulli kompensatsiya bilan almashtirishi mumkin.",
+             "card": {"pill": "Mehnat kodeksi · 165-modda", "big": "2 oy", "note": "oldin yozma ogohlantirish yoki pulli kompensatsiya"}},
+            {"who": "qiz",
+             "tts": "Ishdan bo‘shatish nafaqasi-chi?",
+             "sub": "Ishdan bo‘shatish nafaqasi-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz yetmish uchinchi moddaga ko‘ra, u stajga bog‘liq: uch yilgacha o‘rtacha oylikning kamida ellik foizi, o‘n besh yildan ortiq bo‘lsa, ikki yuz foizi. Ogohlantirish xatini saqlab qo‘ying.",
+             "sub": "173-modda: nafaqa stajga bog‘liq — 3 yilgacha o‘rtacha oylik ish haqining kamida 50 foizi, 15 yildan ortiq bo‘lsa — 200 foizi. Ogohlantirish xatini saqlab qo‘ying.",
+             "card": {"pill": "173-modda · nafaqa", "rows": [["3 yilgacha", "50%"], ["5–10 yil", "100%"], ["15 yildan ortiq", "200%"]], "note": "o‘rtacha oylik ish haqidan, kamida"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ishxonada shtat qisqaryaptimi? Sizga nima tegishli? 💼\n\n"
+            "Xodimlar soni yoki shtati o‘zgargani sababli mehnat shartnomasini bekor qilishdan oldin ish beruvchi xodimni kamida 2 oy oldin yozma ravishda (imzo qo‘ydirib) ogohlantirishi shart. Ish beruvchi bu muddatni unga mutanosib pulli kompensatsiya bilan almashtirishga haqli.\n"
+            "✅ Ishdan bo‘shatish nafaqasi shu ish beruvchidagi stajga bog‘liq va o‘rtacha oylik ish haqining quyidagi miqdoridan kam bo‘lmaydi: 3 yilgacha — 50%, 3–5 yil — 75%, 5–10 yil — 100%, 10–15 yil — 150%, 15 yildan ortiq — 200%.\n"
+            "✅ Ogohlantirish xatining nusxasini va buyruqni saqlab qo‘ying.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 165 va 173-moddalar") + "\n\n"
+            "Sizni ishdan bo‘shatishda oldindan ogohlantirishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #qisqartirish #ishchihuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20261219_qimor",
+        "date": "2026-12-19", "slot": "1300",
+        "palette": "sky",
+        "hook": "Qimorga jarima\nqancha?",
+        "topic": "QIMOR",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 191-modda",
+        "law_short": "MJtK 191-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Noqonuniy qimorga pul tikyapsizmi? Jarimasi qancha?",
+             "sub": "Noqonuniy qimorga pul tikyapsizmi? Jarimasi qancha?"},
+            {"who": "yigit",
+             "tts": "Ma’muriy javobgarlik kodeksining bir yuz to‘qson birinchi moddasiga ko‘ra, qimor o‘yinlarida qonunga xilof ravishda ishtirok etganlik uchun bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima solinadi. Tikilgan pul va yutuq musodara qilinadi.",
+             "sub": "MJtK 191-modda: qimor o‘yinlarida qonunga xilof ravishda ishtirok etganlik uchun BHM ning 3 baravaridan 5 baravarigacha jarima. Tikilgan pul va yutuq musodara qilinadi.",
+             "card": {"pill": "MJtK · 191-modda", "big": "3–5 BHM", "note": "jarima + tikilgan pul va yutuq musodarasi"}},
+            {"who": "qiz",
+             "tts": "Yana takrorlansa-chi?",
+             "sub": "Yana takrorlansa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yil ichida takrorlansa yoki voyaga yetmagan shaxs jalb qilinsa, jarima besh baravaridan o‘n baravarigacha. Bunday o‘yinlardan uzoq turing.",
+             "sub": "1 yil ichida takrorlansa yoki voyaga yetmagan shaxs jalb qilinsa — jarima BHM ning 5 baravaridan 10 baravarigacha. Bunday o‘yinlardan uzoq turing.",
+             "card": {"pill": "191-modda · 2-qism", "rows": [["Birinchi marta", "3–5 BHM"], ["1 yil ichida takror", "5–10 BHM"]], "note": "musodara bilan birga"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Noqonuniy qimorga pul tikyapsizmi? Jarimasi qancha? 🎰\n\n"
+            "Qimor va tavakkalchilikka asoslangan boshqa o‘yinlarda qonunga xilof ravishda ishtirok etganlik uchun BHM ning 3 baravaridan 5 baravarigacha jarima solinadi, o‘yin ashyolari, tikilgan pul va yutuq musodara qilinadi.\n"
+            "✅ Jazo qo‘llanilganidan keyin 1 yil ichida takrorlansa yoki voyaga yetmagan shaxs o‘yinga jalb qilinsa — BHM ning 5 baravaridan 10 baravarigacha jarima.\n"
+            "✅ Bunday o‘yinlardan uzoq turing.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 191-modda") + "\n\n"
+            "Sizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #qimor #jarima #mamuriyjavobgarlik"
+        ),
+    },
+    {
+        "key": "hayot_20261219_ishonchnoma",
+        "date": "2026-12-19", "slot": "2100",
+        "palette": "peach",
+        "hook": "Ishonchnoma necha\nyil amal qiladi?",
+        "topic": "ISHONCHNOMA",
+        "law": "Fuqarolik kodeksi, 139, 141 va 142-moddalar",
+        "law_short": "Fuqarolik kodeksi 139, 141, 142-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Birovga ishonchnoma berdingizmi? U qachongacha amal qilishini bilasizmi?",
+             "sub": "Birovga ishonchnoma berdingizmi? U qachongacha amal qilishini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Fuqarolik kodeksining bir yuz o‘ttiz to‘qqizinchi moddasiga ko‘ra, ishonchnoma ko‘pi bilan uch yilga beriladi. Muddati ko‘rsatilmasa, berilgan kundan boshlab bir yil amal qiladi. Sanasi yozilmagan ishonchnoma haqiqiy emas.",
+             "sub": "Fuqarolik kodeksi 139-modda: ishonchnoma ko‘pi bilan 3 yilga beriladi. Muddati ko‘rsatilmagan bo‘lsa, berilgan kundan boshlab 1 yil amal qiladi. Berilgan kuni yozilmagan ishonchnoma haqiqiy emas.",
+             "card": {"pill": "Fuqarolik kodeksi · 139-modda", "rows": [["Eng ko‘p muddat", "3 yil"], ["Muddat yozilmasa", "1 yil"], ["Sana yozilmasa", "haqiqiy emas"]]}},
+            {"who": "qiz",
+             "tts": "Uni bekor qilsa bo‘ladimi?",
+             "sub": "Uni bekor qilsa bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va tegishli uchinchi shaxslarga xabar bering.",
+             "sub": "Ha. 141-modda: ishonchnomani istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va tegishli uchinchi shaxslarga xabar bering (142-modda).",
+             "card": {"pill": "141, 142-moddalar", "steps": ["Istagan vaqtda bekor qilish mumkin", "Vakilga xabar bering", "Uchinchi shaxslarga xabar bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Birovga ishonchnoma berdingizmi? U qachongacha amal qiladi? 📝\n\n"
+            "Ishonchnoma ko‘pi bilan 3 yil muddatga berilishi mumkin. Muddati ko‘rsatilmagan bo‘lsa, berilgan kundan boshlab 1 yil o‘z kuchini saqlaydi. Berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas.\n"
+            "✅ Ishonchnoma bergan shaxs uni istagan vaqtda bekor qilishi mumkin.\n"
+            "✅ Bekor qilganingiz haqida vakilga va ishonchnoma qaratilgan, sizga maʼlum uchinchi shaxslarga xabar bering.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 139, 141 va 142-moddalar") + "\n\n"
+            "Siz kimgadir ishonchnoma berganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #ishonchnoma #notarius #fuqarolikkodeksi"
+        ),
+    },
 ]
