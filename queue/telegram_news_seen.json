@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/10/vengriyada-bosh-vazirga-nisbatan-telefon-mojarosi-boyicha-ochilgan-ish-yopildi/",
   "https://kun.uz/news/2026/12/10/tinchlik-boyicha-nobel-mukofoti-85-yoshli-navi-pilleyga-topshirildi-64268",
   "https://daryo.uz/2026/12/10/ukraina-rossiyadagi-mudofaa-sanoati-zavodiga-zarba-berdi/",
   "https://qalampir.uz/uz/news/uk-ituvchilar-uchun-mazhburiy-malaka-oshirish-tartibi-bekor-k-ilinishi-mumkin-147868",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/18/valeriy-zalujniy-ukrainaning-britaniyadagi-elchisi-lavozimidan-istefoga-chiqdi-65512",
   "https://daryo.uz/2026/12/18/britaniyalik-milliarder-tabiatni-tiklash-uchun-15-ming-gektardan-ortiq-yerini-hadya-qildi/",
   "https://daryo.uz/2026/12/18/javohir-sindorov-21-yoshgacha-magnus-karlsendan-yaxshiroq-natija-korsatdi/",
-  "https://daryo.uz/2026/12/18/appledan-boshatilgan-xodimlar-oz-kompaniyasini-tashkil-etdi/"
+  "https://daryo.uz/2026/12/18/appledan-boshatilgan-xodimlar-oz-kompaniyasini-tashkil-etdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4994,
-   "title": "Voleybolni yanada rivojlantirish va ommalashtirish chora-tadbirlari belgilandi",
-   "link": "https://kun.uz/news/2026/11/26/voleybolni-yanada-rivojlantirish-va-ommalashtirish-chora-tadbirlari-belgilandi-62409",
-   "at": "2026-11-26T18:14:25+05:00"
-  },
   {
    "message_id": 4995,
    "title": "Специалисты по кибербезопасности будут проходить повышение квалификации не реже одного раза в два года",
@@ -3809,6 +3803,12 @@
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
    "at": "2026-12-18T20:05:01+05:00"
+  },
+  {
+   "message_id": 5347,
+   "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
+   "at": "2026-12-18T23:47:11+05:00"
   }
  ],
  "maxid": {
