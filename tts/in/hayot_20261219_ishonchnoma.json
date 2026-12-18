@@ -2,7 +2,7 @@
  "rate": "+18%",
  "segments": [
   {
-   "text": "Birovga ishonchnoma berdingizmi? U qachongacha amal qilishini bilasizmi?",
+   "text": "Ishonchnoma berdingizmi? U qachongacha amal qiladi?",
    "voice": "uz-UZ-MadinaNeural"
   },
   {
@@ -14,7 +14,7 @@
    "voice": "uz-UZ-MadinaNeural"
   },
   {
-   "text": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va tegishli uchinchi shaxslarga xabar bering.",
+   "text": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va uchinchi shaxslarga xabar bering.",
    "voice": "uz-UZ-SardorNeural"
   },
   {

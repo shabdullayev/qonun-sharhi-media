@@ -1810,8 +1810,8 @@ VIDEOS = [
         "law_short": "Fuqarolik kodeksi 139, 141, 142-moddalar",
         "lines": [
             {"who": "qiz",
-             "tts": "Birovga ishonchnoma berdingizmi? U qachongacha amal qilishini bilasizmi?",
-             "sub": "Birovga ishonchnoma berdingizmi? U qachongacha amal qilishini bilasizmi?"},
+             "tts": "Ishonchnoma berdingizmi? U qachongacha amal qiladi?",
+             "sub": "Ishonchnoma berdingizmi? U qachongacha amal qiladi?"},
             {"who": "yigit",
              "tts": "Fuqarolik kodeksining bir yuz o‘ttiz to‘qqizinchi moddasiga ko‘ra, ishonchnoma ko‘pi bilan uch yilga beriladi. Muddati ko‘rsatilmasa, berilgan kundan boshlab bir yil amal qiladi. Sanasi yozilmagan ishonchnoma haqiqiy emas.",
              "sub": "Fuqarolik kodeksi 139-modda: ishonchnoma ko‘pi bilan 3 yilga beriladi. Muddati ko‘rsatilmagan bo‘lsa, berilgan kundan boshlab 1 yil amal qiladi. Berilgan kuni yozilmagan ishonchnoma haqiqiy emas.",
@@ -1820,8 +1820,8 @@ VIDEOS = [
              "tts": "Uni bekor qilsa bo‘ladimi?",
              "sub": "Uni bekor qilsa bo‘ladimi?"},
             {"who": "yigit",
-             "tts": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va tegishli uchinchi shaxslarga xabar bering.",
-             "sub": "Ha. 141-modda: ishonchnomani istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va tegishli uchinchi shaxslarga xabar bering (142-modda).",
+             "tts": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va uchinchi shaxslarga xabar bering.",
+             "sub": "Ha. 141-modda: ishonchnomani istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va uchinchi shaxslarga xabar bering (142-modda).",
              "card": {"pill": "141, 142-moddalar", "steps": ["Istagan vaqtda bekor qilish mumkin", "Vakilga xabar bering", "Uchinchi shaxslarga xabar bering"]}},
             {"who": "qiz",
              "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
@@ -1829,7 +1829,7 @@ VIDEOS = [
              "end": True},
         ],
         "caption": (
-            "Birovga ishonchnoma berdingizmi? U qachongacha amal qiladi? 📝\n\n"
+            "Ishonchnoma berdingizmi? U qachongacha amal qiladi? 📝\n\n"
             "Ishonchnoma ko‘pi bilan 3 yil muddatga berilishi mumkin. Muddati ko‘rsatilmagan bo‘lsa, berilgan kundan boshlab 1 yil o‘z kuchini saqlaydi. Berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas.\n"
             "✅ Ishonchnoma bergan shaxs uni istagan vaqtda bekor qilishi mumkin.\n"
             "✅ Bekor qilganingiz haqida vakilga va ishonchnoma qaratilgan, sizga maʼlum uchinchi shaxslarga xabar bering.\n\n"
