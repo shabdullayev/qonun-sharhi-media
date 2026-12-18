@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-18T13:00:02+05:00",
+ "last_sent": "2026-12-18T21:00:04+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1785,10 +1785,13 @@
    "due": "2026-12-18T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-18/2100_hayot_20261218_davomuddati_tg.mp4",
    "caption": "Haqingizni sud orqali necha yil ichida talab qilish mumkin? ⏳\n\nUmumiy daʼvo muddati — 3 yil. U shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan boshlanadi; ijro muddati belgilangan majburiyatlarda — shu muddat tugagach.\n✅ Muddat o‘tgan bo‘lsa ham sud talabni ko‘rib chiqishga qabul qiladi, lekin nizodagi taraf muddat o‘tganini bildirsa, bu daʼvoni rad etishga asos bo‘ladi.\n✅ Daʼvo belgilangan tartibda bildirilsa yoki majburiy shaxs qarzini tan olganini ko‘rsatuvchi harakat qilsa, muddat uziladi va qaytadan boshlanadi.\n✅ Kechiktirmang, tilxat va shartnomalarni saqlang.\n\n📚 Manba: Fuqarolik kodeksi, 150, 153, 154 va 157-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda muddati o‘tib ketgan haq bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #davomuddati #qarz #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-18T21:00:04+05:00",
+   "message_id": 5346,
+   "signed": true
   },
   {
    "id": "2026-12-19_hayot_20261219_qisqartirish",
