@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/10/ekstremal-kambgallik-bartaraf-etildi-lekin-kambagallik-toliq-yoqolmadi-vazirning-bayonotiga-izoh-berildi-64200",
-  "https://kun.uz/news/2026/12/10/real-arsenalga-4-ta-gol-urdi-liverpul-kambek-qurboni-boldi-64205",
-  "https://qalampir.uz/uz/news/toshkentda-ketma-ket-ikkita-avtomobil-yenib-ketdi-147832",
   "https://qalampir.uz/uz/news/shakhsiy-ma-lumotlarni-berishda-fuk-arolar-roziligi-talab-etiladi-147833",
   "https://daryo.uz/2026/12/10/bollivud-faqat-raqslardan-iborat-emas-reytingi-7-dan-yuqori-bolgan-10-ta-hind-trilleri/",
   "https://qalampir.uz/uz/news/uzbekistonda-sud-yalikka-nomzodlar-uchun-yesh-talabi-tushiriladi-147834",
@@ -1999,7 +1996,10 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ohotnichi_putevki_budut_oformlyatsya_tolko_onlayn",
   "https://kun.uz/news/2026/12/18/hafta-oxirida-qor-yogishi-kutilmoqda-65450",
   "https://kun.uz/news/2026/12/18/tramp-vetosini-enggan-kongress-va-yadroviy-zarba-haqida-soralayotgan-rossiyaliklar-kun-dayjesti-65451",
-  "https://daryo.uz/2026/12/18/2026-yilning-tanqidchilar-tomonidan-eng-yomon-deb-topilgan-10-ta-filmi/"
+  "https://daryo.uz/2026/12/18/2026-yilning-tanqidchilar-tomonidan-eng-yomon-deb-topilgan-10-ta-filmi/",
+  "https://daryo.uz/2026/12/18/ozbekistonda-dam-olish-kuni-harorat-yana-pasayib-qator-hududlarda-qor-yogishi-mumkin/",
+  "https://qalampir.uz/uz/news/kia-k3-uchun-yangi-tulov-shartlari-e-lon-k-ilindi-oyiga-1-2-mln-sumdan-stavka-0-dan-148342",
+  "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4980,
-   "title": "Вводятся льготы для бизнеса, развивающего туризм на водохранилищах",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_lgoty_dlya_biznesa_razvivayushchego_turizm_na_vodohranilishchah",
-   "at": "2026-11-26T00:00:59+05:00"
-  },
   {
    "message_id": 4984,
    "title": "Hokimliklarning normativ-huquqiy hujjatlari ustidan ma’muriy sudga shikoyat qilish mumkin bo‘ladi",
@@ -3809,6 +3803,12 @@
    "title": "Охотничьи путевки будут оформляться только онлайн",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ohotnichi_putevki_budut_oformlyatsya_tolko_onlayn",
    "at": "2026-12-18T14:43:34+05:00"
+  },
+  {
+   "message_id": 5340,
+   "title": "Ajrashish uchun qancha to‘lov qilinadi va uni kim to‘laydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
+   "at": "2026-12-18T15:03:37+05:00"
   }
  ],
  "maxid": {
