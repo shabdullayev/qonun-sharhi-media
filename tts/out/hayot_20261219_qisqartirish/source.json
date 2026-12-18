@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ishxonada shtat qisqaryaptimi? Sizga nima tegishli?",
+   "who": "qiz"
+  },
+  {
+   "text": "Mehnat kodeksining bir yuz oltmish beshinchi moddasiga ko‘ra, ish beruvchi sizni kamida ikki oy oldin yozma ravishda ogohlantirishi shart. Bu muddatni pulli kompensatsiya bilan almashtirishi mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ishdan bo‘shatish nafaqasi-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yuz yetmish uchinchi moddaga ko‘ra, u stajga bog‘liq: uch yilgacha o‘rtacha oylikning kamida ellik foizi, o‘n besh yildan ortiq bo‘lsa, ikki yuz foizi. Ogohlantirish xatini saqlab qo‘ying.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}

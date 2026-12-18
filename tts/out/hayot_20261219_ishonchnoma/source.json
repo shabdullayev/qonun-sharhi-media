@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ishonchnoma berdingizmi? U qachongacha amal qiladi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Fuqarolik kodeksining bir yuz o‘ttiz to‘qqizinchi moddasiga ko‘ra, ishonchnoma ko‘pi bilan uch yilga beriladi. Muddati ko‘rsatilmasa, berilgan kundan boshlab bir yil amal qiladi. Sanasi yozilmagan ishonchnoma haqiqiy emas.",
+   "who": "yigit"
+  },
+  {
+   "text": "Uni bekor qilsa bo‘ladimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ha. Bir yuz qirq birinchi moddaga ko‘ra, uni istagan vaqtda bekor qilishingiz mumkin. Bu haqda vakilingizga va uchinchi shaxslarga xabar bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}

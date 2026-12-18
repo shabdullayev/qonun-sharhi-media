@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Noqonuniy qimorga pul tikyapsizmi? Jarimasi qancha?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ma’muriy javobgarlik kodeksining bir yuz to‘qson birinchi moddasiga ko‘ra, qimor o‘yinlarida qonunga xilof ravishda ishtirok etganlik uchun bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima solinadi. Tikilgan pul va yutuq musodara qilinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Yana takrorlansa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yil ichida takrorlansa yoki voyaga yetmagan shaxs jalb qilinsa, jarima besh baravaridan o‘n baravarigacha. Bunday o‘yinlardan uzoq turing.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}
