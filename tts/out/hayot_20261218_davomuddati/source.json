@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Haqingizni sud orqali necha yil ichida talab qilish mumkin?",
+   "who": "qiz"
+  },
+  {
+   "text": "Fuqarolik kodeksining bir yuz ellikinchi moddasiga ko‘ra, umumiy da’vo muddati uch yil. U huquqingiz buzilganini bilgan yoki bilishingiz lozim bo‘lgan kundan boshlanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Uch yil o‘tib ketsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Sud arizani qabul qiladi, lekin nizodagi taraf muddat o‘tganini aytsa, da’vo rad etiladi. Qarzdor qarzini tan olsa, muddat qaytadan boshlanadi. Kechiktirmang, hujjatlarni saqlang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Qonun sharhi.",
+   "who": "qiz"
+  }
+ ]
+}
