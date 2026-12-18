@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-fuk-arolardan-asossiz-undirilgan-millionlar-k-aytarildi-147848",
-  "https://kun.uz/news/2026/12/10/toshkentda-livan-va-ozbek-oshxonasi-bir-dasturxonda-jamlangan-hikaya-by-amir-restorani-ochildi-64211",
-  "https://daryo.uz/2026/12/10/yevropa-ittifoqi-yoki-yevrosiyo-iqtisodiy-ittifoqi-armanistonda-referendum-otkaziladi/",
   "https://daryo.uz/2026/12/10/apl-jamoalari-2014-yildan-beri-birinchi-marta-chempionlar-ligasi-tur-oyinida-galaba-qozona-olmadi/",
   "https://daryo.uz/2026/12/10/jensen-huang-endi-nvidiada-yiliga-1-dollar-maosh-oladi/",
   "https://kun.uz/news/2026/12/10/politico-evropaning-eng-nufuzli-odamlari-reytingini-tuzdi-64221",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/18/nega-tarixga-ega-buyumlar-qadrli-dizayner-kulturolog-va-listee-platformasi-vakili-bu-haqda-fikr-bildirdi-65476",
   "https://kun.uz/news/2026/12/18/urush-boshidan-buyon-eng-yirik-asirlar-almashinuvi-otkazildi-suratlar-65472",
   "https://daryo.uz/2026/12/18/aqshdan-ketganlar-1950-yillardan-beri-ilk-bor-kelganlardan-kop-boldi/",
-  "https://qalampir.uz/uz/news/tezyurar-poyezdlarga-%D2%B3am-50-foizlik-chegirma-e-lon-k-ilindi-148367"
+  "https://qalampir.uz/uz/news/tezyurar-poyezdlarga-%D2%B3am-50-foizlik-chegirma-e-lon-k-ilindi-148367",
+  "https://kun.uz/news/2026/12/18/javohirning-kelajagi-uchun-sud-raisiligidan-ketgandim-komil-sindarov-65470",
+  "https://daryo.uz/2026/12/18/qashqadaryoda-2-5-ming-kishilik-toy-qilgan-fuqaro-4-4-mln-som-jarimaga-tortildi/",
+  "https://qalampir.uz/uz/news/fifa-trampga-topshirilgan-tinchlik-mukofotini-berishda-davom-etadi-148368"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4984,
-   "title": "Hokimliklarning normativ-huquqiy hujjatlari ustidan ma’muriy sudga shikoyat qilish mumkin bo‘ladi",
-   "link": "https://daryo.uz/2026/11/26/hokimliklarning-normativ-huquqiy-hujjatlari-ustidan-mamuriy-sudga-shikoyat-qilish-mumkin-boladi/",
-   "at": "2026-11-26T09:22:42+05:00"
-  },
   {
    "message_id": 4985,
    "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
@@ -3809,6 +3803,12 @@
    "title": "Ajrashish uchun qancha to‘lov qilinadi va uni kim to‘laydi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
    "at": "2026-12-18T15:03:37+05:00"
+  },
+  {
+   "message_id": 5341,
+   "title": "Qashqadaryoda 2,5 ming kishilik to‘y qilgan fuqaro 4,4 mln so‘m jarimaga tortildi",
+   "link": "https://daryo.uz/2026/12/18/qashqadaryoda-2-5-ming-kishilik-toy-qilgan-fuqaro-4-4-mln-som-jarimaga-tortildi/",
+   "at": "2026-12-18T17:04:04+05:00"
   }
  ],
  "maxid": {
