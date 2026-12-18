@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/10/eng-olis-radiohalqa-qora-tuynukdan-qolgan-iz-bolishi-mumkin-64166",
-  "https://daryo.uz/2026/12/10/javohir-sindorovning-ilk-murabbiyi-uni-menga-olib-kelishganida-besh-yoshda-edi/",
-  "https://qalampir.uz/uz/news/rubio-zelenskiyni-noshukr-deb-atadi-147821",
-  "https://kun.uz/news/2026/12/10/fargonada-fosh-etilgan-narkotarmoqning-izi-toshkentgacha-bordi-64168",
   "https://daryo.uz/2026/12/10/kolumbiya-prezidentiga-dron-bilan-suiqasd-qilishga-urinish-boldi/",
   "https://qalampir.uz/uz/news/bugun-uzbekiston-kubogi-finali-bulib-utadi-147822",
   "https://kun.uz/news/2026/12/10/dunyodagi-eng-yirik-raketaning-birinchi-bosqichi-floridaga-yol-oldi-64176",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/uzgidromet-tezkor-ogo%D2%B3lantirish-bilan-chik-di-41-148338",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
-  "https://qalampir.uz/uz/news/zhurnalistlarga-suik-asd-tayyerlagan-eron-fuk-arolari-britaniyada-k-amaldi-148340"
+  "https://qalampir.uz/uz/news/zhurnalistlarga-suik-asd-tayyerlagan-eron-fuk-arolari-britaniyada-k-amaldi-148340",
+  "https://kun.uz/news/2026/12/18/chigirtkaning-oyoqlarida-ham-hid-bilish-azolari-topildi-65428",
+  "https://kun.uz/news/2026/12/18/dyunadagi-arrakis-sayyorasida-yarim-million-ulkan-chuvalchang-yashashi-mumkin-65424",
+  "https://daryo.uz/2026/12/18/meksika-prezidenti-g20-sammitiga-ekonom-klassda-uchib-3-yulduzli-mehmonxonada-turdi/",
+  "https://qalampir.uz/uz/news/karlsen-sindorovga-k-arshi-ba%D2%B3sni-rad-etdi-148341"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4975,
-   "title": "O‘zbekistonda 12 yillik ta’limga o‘tish: qonun loyihasi Senatga yuborildi",
-   "link": "https://qalampir.uz/uz/news/uzbekistonda-12-yillik-ta-limga-utish-k-onun-loyi%D2%B3asi-senatga-yuborildi-146962",
-   "at": "2026-11-25T17:59:26+05:00"
-  },
   {
    "message_id": 4976,
    "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
@@ -3809,6 +3803,12 @@
    "title": "2027 год – Год цифровизации в водном хозяйстве",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
    "at": "2026-12-18T11:12:47+05:00"
+  },
+  {
+   "message_id": 5336,
+   "title": "«Dyuna»dagi Arrakis sayyorasida yarim million ulkan chuvalchang yashashi mumkin",
+   "link": "https://kun.uz/news/2026/12/18/dyunadagi-arrakis-sayyorasida-yarim-million-ulkan-chuvalchang-yashashi-mumkin-65424",
+   "at": "2026-12-18T11:32:10+05:00"
   }
  ],
  "maxid": {
