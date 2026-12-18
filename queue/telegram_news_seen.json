@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/10/ozbekistonda-talim-dasturlariga-suniy-intellekt-boyicha-mavzular-kiritilishi-rejalashtirilmoqda/",
-  "https://kun.uz/news/2026/12/10/maktablar-talim-sifatiga-kora-yashil-sariq-va-qizil-toifalarga-ajratiladi-64243",
   "https://kun.uz/news/2026/12/10/barcha-pedagoglarga-suniy-intellektdan-foydalanish-konikmalari-orgatiladi-64245",
   "https://daryo.uz/2026/12/10/qon-tahlili-orqali-baxt-darajasini-aniqlash-mumkinmi-olimlar-javob-berdi/",
   "https://kun.uz/news/2026/12/10/chatgpt-endi-foydalanuvchilarni-ozi-bloklaydi-va-chatlarni-yopib-qoyadi-64250",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/18/gollivudda-zelenskiy-haqida-film-suratga-olinadi-bosh-rolni-avval-trampni-oynagan-aktyor-ijro-etadi/",
   "https://qalampir.uz/uz/news/eng-yakhshi-milliy-oshkhonalar-e-lon-k-ilindi-uzbekiston-nechanchi-urinda-148380",
   "https://daryo.uz/2026/12/18/qirgiziston-aholisi-bolalar-bilan-ozbekistonga-otishdagi-qiyinchiliklardan-shikoyat-qildi/",
-  "https://qalampir.uz/uz/news/kosmosda-2-soat-davomida-kuringan-sirli-ob-yekt-olimlarni-%D2%B3ayratga-soldi-148381"
+  "https://qalampir.uz/uz/news/kosmosda-2-soat-davomida-kuringan-sirli-ob-yekt-olimlarni-%D2%B3ayratga-soldi-148381",
+  "https://kun.uz/news/2026/12/18/fargona-viloyatida-ozbekiston-turkiya-maxsus-sanoat-zonasi-tashkil-etiladi-65496",
+  "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4993,
-   "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
-   "at": "2026-11-26T16:24:15+05:00"
-  },
   {
    "message_id": 4994,
    "title": "Voleybolni yanada rivojlantirish va ommalashtirish chora-tadbirlari belgilandi",
@@ -3809,6 +3803,12 @@
    "title": "Kontrakt pulidan 12 foiz daromad solig‘ini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulidan-12-foiz-daromad-soligini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-18T19:14:45+05:00"
+  },
+  {
+   "message_id": 5345,
+   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
+   "at": "2026-12-18T20:05:01+05:00"
   }
  ],
  "maxid": {
