@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-18T08:00:01+05:00",
+ "last_sent": "2026-12-18T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1772,10 +1772,13 @@
    "due": "2026-12-18T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/0584ba8698df928ce68a2bab86e09c981de11dcf/videos/2026-12-18/1300_hayot_20261218_nabira_tg.mp4",
    "caption": "Nabirangizni sizga ko‘rsatishmayaptimi? Bobo va buvining huquqi bormi? 👵\n\nBor. Bobo, buvi, aka-uka, opa-singil va boshqa yaqin qarindoshlar bola bilan ko‘rishib turish huquqiga ega.\n✅ Ota-ona (ulardan biri) bunga imkon bermasa, vasiylik va homiylik organi ularni ko‘rishishga imkon berishga majbur qilishi mumkin.\n✅ Organ qarori bajarilmasa, yaqin qarindoshlar yoki organning o‘zi to‘siqlarni bartaraf etish haqida sudga daʼvo bilan murojaat qilishi mumkin. Sud nizoni bolaning manfaatlaridan kelib chiqib, uning fikrini hisobga olib hal qiladi.\n\n📚 Manba: Oila kodeksi, 77-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bobo-buvi nabirani qanchalik tez-tez ko‘rishi kerak? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #nabira #oilakodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-18T13:00:02+05:00",
+   "message_id": 5337,
+   "signed": true
   },
   {
    "id": "2026-12-18_hayot_20261218_davomuddati",
