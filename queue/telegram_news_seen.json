@@ -1,14 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/10/toshkentdan-venaga-2027-yilda-togridan-togri-parvozlar-rejalashtirilmoqda-64150",
-  "https://kun.uz/news/2026/12/10/chadda-tugilish-darajasi-janubiy-koreyadagidan-qariyb-sakkiz-baravar-yuqori-64161",
-  "https://daryo.uz/2026/12/10/psixologlar-meyordan-ortiq-ovqatlanishning-sababini-aniqladi/",
-  "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/",
-  "https://qalampir.uz/uz/news/toshkent-metrosida-42-yillik-poyezd-tukhtab-k-oldi-147817",
-  "https://kun.uz/news/2026/12/10/iordaniyada-qariyb-bir-asrdan-beri-ozbeklar-jamoasi-yashab-kelmoqda-64164",
-  "https://kun.uz/news/2026/12/10/ozbekinvest-misr-jar-va-baaga-tashriflar-yakunlari-boyicha-eksport-kredit-agentliklari-bilan-aloqalarni-mustahkamlamoqda-64171",
-  "https://qalampir.uz/uz/news/irok-da-gta-vi-videouyini-tak-ik-landi-147820",
-  "https://qalampir.uz/uz/news/surkhondareda-10-dan-ortik-yangi-turizm-markazi-ochiladi-147819",
   "https://qalampir.uz/uz/news/yechlda-pley-offga-chik-k-an-6-ta-zhamoa-nomi-ma-lum-buldi-147818",
   "https://kun.uz/news/2026/12/10/eng-olis-radiohalqa-qora-tuynukdan-qolgan-iz-bolishi-mumkin-64166",
   "https://daryo.uz/2026/12/10/javohir-sindorovning-ilk-murabbiyi-uni-menga-olib-kelishganida-besh-yoshda-edi/",
@@ -1999,7 +1990,16 @@
   "https://kun.uz/news/2026/12/18/yangi-toshkent-162-mlrd-sarmoya-jalb-qilmoqda-birinchi-loyihalar-orasida-crystal-avenue-ham-bor-65365",
   "https://kun.uz/news/2026/12/18/apollon-11-uchirilgan-tarixiy-maydonga-ilk-bor-super-heavy-olib-kelindi-65411",
   "https://daryo.uz/2026/12/18/javohir-sindorov-suratidan-reklamada-ruxsatsiz-foydalangan-shaxs-sudga-berildi/",
-  "https://qalampir.uz/uz/news/britaniyada-800-nafar-lordning-urnini-saylangan-senatorlar-egallashi-mumkin-148337"
+  "https://qalampir.uz/uz/news/britaniyada-800-nafar-lordning-urnini-saylangan-senatorlar-egallashi-mumkin-148337",
+  "https://kun.uz/news/2026/12/18/qizil-kitobga-kiritilgan-mitti-yirtqich-kameraga-tushdi-65418",
+  "https://kun.uz/news/2026/12/18/toshkent-viloyatining-uch-tumanida-qor-kochish-xavfi-elon-qilindi-65421",
+  "https://daryo.uz/2026/12/18/bostonliqning-togli-hududlarida-qor-kochish-xavfi-elon-qilindi/",
+  "https://daryo.uz/2026/12/18/ozbekiston-xorijlik-ishchilar-uchun-yangi-mehnat-bozoriga-aylanayaptimi/",
+  "https://daryo.uz/2026/12/18/netflixning-mario-kasas-bosh-rolni-ijro-etgan-yangi-trilleri-imdbda-kutilmagan-hitga-aylandi/",
+  "https://qalampir.uz/uz/news/sindorov-suratidan-rukhsat-siz-foydalangan-avtosalon-khodimiga-chora-kurildi-148339",
+  "https://qalampir.uz/uz/news/uzgidromet-tezkor-ogo%D2%B3lantirish-bilan-chik-di-41-148338",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4973,
-   "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sokrashcheny_sroki_pravovoy_ekspertizy_npa_ministerstv_i_vedomstv",
-   "at": "2026-11-25T16:19:14+05:00"
-  },
-  {
-   "message_id": 4974,
-   "title": "12 yillik ta’limni joriy etish to‘g‘risidagi qonun Senatga yuborildi",
-   "link": "https://kun.uz/news/2026/11/25/12-yillik-talimni-joriy-etish-togrisidagi-qonun-senatga-yuborildi-62241",
-   "at": "2026-11-25T17:59:21+05:00"
-  },
   {
    "message_id": 4975,
    "title": "O‘zbekistonda 12 yillik ta’limga o‘tish: qonun loyihasi Senatga yuborildi",
@@ -3809,6 +3797,18 @@
    "title": "Aliment qarzini davlat qachon to‘lab beradi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/aliment-qarzini-davlat-qachon-tolab-beradi",
    "at": "2026-12-18T10:52:11+05:00"
+  },
+  {
+   "message_id": 5334,
+   "title": "Как организуют деятельность высших школ музыки и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
+   "at": "2026-12-18T11:12:44+05:00"
+  },
+  {
+   "message_id": 5335,
+   "title": "2027 год – Год цифровизации в водном хозяйстве",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
+   "at": "2026-12-18T11:12:47+05:00"
   }
  ],
  "maxid": {
