@@ -93,6 +93,34 @@ def question_layer(text):
     return HY.down(img, w, h), (x0, y0)
 
 
+def sfx_boom(dur_=0.9):
+    tt = np.arange(int(dur_ * SR)) / SR
+    return 0.9 * np.sin(2 * np.pi * (40 + 70 * np.exp(-tt * 9)) * tt) * np.exp(-tt * 4.5)
+
+
+def sfx_riser(dur_=1.1):
+    tt = np.arange(int(dur_ * SR)) / SR
+    f = 200 + 1400 * (tt / dur_) ** 2
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return 0.25 * np.sin(ph) * (tt / dur_) ** 1.5
+
+
+def sfx_shimmer(seed):
+    rng = np.random.default_rng(seed)
+    tt = np.arange(int(0.7 * SR)) / SR
+    out = np.zeros_like(tt)
+    for k_ in range(5):
+        f = rng.uniform(1800, 3600)
+        d = k_ * 0.06
+        out += np.where(tt >= d, np.sin(2 * np.pi * f * (tt - d)) * np.exp(-(tt - d) * 7), 0)
+    return 0.12 * out
+
+
+def sfx_click():
+    tt = np.arange(int(0.03 * SR)) / SR
+    return 0.4 * np.sin(2 * np.pi * 2400 * tt) * np.exp(-tt * 180)
+
+
 def main():
     a = sys.argv
     key, ttsdir, outpath = a[1], a[2], a[3]
@@ -164,6 +192,13 @@ def main():
         for i in bubbles:
             HY.add(sfx, HY.sfx_pop(), starts[i] - 0.05, 0.7)
         HY.add(sfx, HY.sfx_ding(), starts[end_i] - 0.05, 0.9)
+        HY.add(sfx, sfx_boom(), 0.0, 0.9)                       # ilmoq: past chastotali zarba
+        HY.add(sfx, sfx_riser(), max(0, starts[end_i] - 1.1), 0.5)  # yakun oldidan ko‘tariluvchi tovush
+        for i in cards:
+            HY.add(sfx, sfx_boom(0.5), starts[i] - 0.02, 0.45)  # kartochka chiqishi
+            HY.add(sfx, sfx_shimmer(seed + i), starts[i] + 0.05, 0.35)
+        for i in range(1, len(lines)):
+            HY.add(sfx, sfx_click(), starts[i] - 0.12, 0.5)      # kesim
         mix = mix + sfx
         mix = mix / max(1.0, np.abs(mix).max() / 0.95)
         wav = os.path.join(work, "a.wav")
@@ -173,6 +208,15 @@ def main():
             wf.setsampwidth(2)
             wf.setframerate(SR)
             wf.writeframes(np.repeat(pcm16[:, None], 2, axis=1).tobytes())
+
+    # ovoz konverti (boshlovchi harakati uchun)
+    hop = SR // FPS
+    venv_f = np.array([np.sqrt(np.mean(voice[i * hop:(i + 1) * hop] ** 2) + 1e-9) for i in range(nfr + 2)])
+    venv_f = np.nan_to_num(venv_f)
+    venv_f = venv_f / (np.percentile(venv_f, 95) + 1e-9)
+    sm = np.zeros_like(venv_f)
+    for i in range(1, len(sm)):
+        sm[i] = sm[i - 1] + (min(venv_f[i], 1.3) - sm[i - 1]) * 0.25
 
     # ---- boshlovchi kadrlari
     stills = {w: cover(Image.open(p).convert("RGB")) for w, p in HOSTS.items()}
@@ -187,11 +231,16 @@ def main():
             fr = readers[i].get(max(0, int((t - starts[i]) * FPS)))
             if fr is not None:
                 return fr
-        # zaxira: portret + nafas olish
+        # zaxira: portret, nafas olish + ovozga mos «jonli» harakat (bosh qimirlashi, yengil sakrash)
         img = stills[lines[i]["who"]]
-        k = 1.014 + 0.012 * math.sin(t * 1.6) + 0.02 * min(1, max(0, (t - starts[i]) / 6))
+        e = sm[min(int(t * FPS), len(sm) - 1)]
+        k = 1.03 + 0.010 * math.sin(t * 1.6) + 0.025 * min(1, max(0, (t - starts[i]) / 6)) + 0.018 * e
         cw, ch = W / k, H / k
-        return img.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - ch) * 0.45, (W + cw) / 2, (H - ch) * 0.45 + ch))
+        dx = (W - cw) / 2 + (W - cw) * 0.35 * math.sin(t * 0.7 + i) + 6 * e * math.sin(t * 9)
+        dy = (H - ch) * 0.45 - 10 * e
+        dx = min(max(dx, 0), W - cw)
+        dy = min(max(dy, 0), H - ch)
+        return img.resize((W, H), Image.BICUBIC, box=(dx, dy, dx + cw, dy + ch))
 
     win_w, win_h = WIN[2] - WIN[0], WIN[3] - WIN[1]
     win_mask = rounded_mask(win_w, win_h, 46)
@@ -232,6 +281,16 @@ def main():
         z = 1.03 + 0.035 * min(1, max(0, dt) / max(durs[si], 1)) + punch
         cw, ch = W / z, H / z
         full = src.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - ch) * 0.4, (W + cw) / 2, (H - ch) * 0.4 + ch))
+        if si > 0 and dt < 0.22:
+            # «whip» o‘tish: yangi kadr yon tomondan tez kirib keladi (harakat xiraligi bilan)
+            off = int((1 - HY.ease(dt / 0.22)) * W * 0.22) * (1 if si % 2 else -1)
+            blur = full.filter(ImageFilter.BoxBlur(int(18 * (1 - dt / 0.22)) + 1))
+            full = Image.new("RGB", (W, H))
+            full.paste(blur, (off, 0))
+            if off > 0:
+                full.paste(blur.crop((W - off, 0, W, H)).transpose(Image.FLIP_LEFT_RIGHT), (0, 0))
+            elif off < 0:
+                full.paste(blur.crop((0, 0, -off, H)).transpose(Image.FLIP_LEFT_RIGHT), (W + off, 0))
         if sp < 0.02:
             fr = full.convert("RGBA")
         else:

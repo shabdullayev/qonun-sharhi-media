@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Kuniga o‘n soatdan ishlayapsizmi? Qonun bo‘yicha qancha bo‘lishi kerak?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining bir yuz sakson ikkinchi moddasiga ko‘ra, ish vaqti haftasiga qirq soatdan oshmasligi kerak.",
+   "who": "yigit"
+  },
+  {
+   "text": "O‘smirlar uchun-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "To‘rt yuz o‘n beshinchi moddaga ko‘ra, o‘n olti yoshdan o‘n sakkiz yoshgacha haftasiga o‘ttiz olti soat, o‘n besh yoshdan o‘n olti yoshgacha yigirma to‘rt soat. Ortiqcha ishlatishsa, mehnat inspeksiyasiga murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

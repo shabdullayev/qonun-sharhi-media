@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Farzandingizni maktabga yubormayapsizmi? Buning jarimasi bor!",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining qirq yettinchi moddasiga ko‘ra, bolaning majburiy ta’lim olishiga to‘sqinlik qilgan ota-onaga bazaviy hisoblash miqdorining o‘n besh baravaridan yigirma baravarigacha jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Takrorlansa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yil ichida takrorlansa, yigirma baravaridan o‘ttiz baravarigacha jarima yoki o‘n besh sutkagacha ma’muriy qamoq. Farzandingiz ta’lim olishini ta’minlang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

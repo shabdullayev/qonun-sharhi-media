@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Pasportingiz yo‘qolib qoldimi? Buning uchun jarima bormi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining ikki yuz yigirma uchinchi moddasiga ko‘ra, pasport yoki ID-kartani yo‘qotish uchun bazaviy hisoblash miqdorining bir baravari miqdorida jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Muddati o‘tgan pasport bilan yursa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Yaroqli pasport yoki ID-kartasiz yashash uchun bazaviy hisoblash miqdorining yarmi miqdorida jarima, bir yil ichida takrorlansa, uch baravar. Muddatini kuzatib, o‘z vaqtida almashtiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

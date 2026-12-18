@@ -1838,4 +1838,232 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #ishonchnoma #notarius #fuqarolikkodeksi"
         ),
     },
+    {
+        "key": "hayot_20261220_ishvaqti",
+        "date": "2026-12-20", "slot": "0800",
+        "palette": "teal",
+        "hook": "Kuniga 10 soat\nishlash mumkinmi?",
+        "topic": "ISH VAQTI",
+        "law": "Mehnat kodeksi, 182 va 415-moddalar",
+        "law_short": "Mehnat kodeksi 182, 415-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kuniga o‘n soatdan ishlayapsizmi? Qonun bo‘yicha qancha bo‘lishi kerak?",
+             "sub": "Kuniga 10 soatdan ishlayapsizmi? Qonun bo‘yicha qancha bo‘lishi kerak?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining bir yuz sakson ikkinchi moddasiga ko‘ra, ish vaqti haftasiga qirq soatdan oshmasligi kerak.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 182-modda: ish vaqti haftasiga 40 soatdan oshmasligi kerak.",
+             "card": {"pill": "Mehnat kodeksi · 182-modda", "big": "40 soat", "note": "haftasiga ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "O‘smirlar uchun-chi?",
+             "sub": "O‘smirlar uchun-chi?"},
+            {"who": "yigit",
+             "tts": "To‘rt yuz o‘n beshinchi moddaga ko‘ra, o‘n olti yoshdan o‘n sakkiz yoshgacha haftasiga o‘ttiz olti soat, o‘n besh yoshdan o‘n olti yoshgacha yigirma to‘rt soat. Ortiqcha ishlatishsa, mehnat inspeksiyasiga murojaat qiling.",
+             "sub": "415-modda: 16 yoshdan 18 yoshgacha haftasiga 36 soat, 15 yoshdan 16 yoshgacha 24 soat. Ortiqcha ishlatishsa, mehnat inspeksiyasiga murojaat qiling.",
+             "card": {"pill": "415-modda · o‘smirlar", "rows": [["16–18 yosh", "36 soat"], ["15–16 yosh", "24 soat"]], "note": "haftasiga ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Kuniga 10 soatdan ishlayapsizmi? Qonun bo‘yicha qancha bo‘lishi kerak? ⏰\n\n"
+            "Ish vaqtining normal davomiyligi besh yoki olti kunlik ish haftasida haftasiga 40 soatdan ortiq bo‘lishi mumkin emas.\n"
+            "✅ 16 yoshdan 18 yoshgacha bo‘lgan xodimlar uchun — haftasiga ko‘pi bilan 36 soat, 15 yoshdan 16 yoshgacha — 24 soat.\n"
+            "✅ Qonundan ortiq ishlatishsa, mehnat inspeksiyasiga murojaat qiling.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 182 va 415-moddalar") + "\n\n"
+            "Siz haftasiga necha soat ishlaysiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishvaqti #ishchihuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20261220_homilador",
+        "date": "2026-12-20", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Eringiz ta’minot\nbermayaptimi?",
+        "topic": "TAʼMINOT",
+        "law": "Oila kodeksi, 117, 118 va 119-moddalar",
+        "law_short": "Oila kodeksi 117, 118, 119-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Homiladorsiz, eringiz esa ta’minot bermayaptimi?",
+             "sub": "Homiladorsiz, eringiz esa taʼminot bermayaptimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining bir yuz o‘n yettinchi moddasiga ko‘ra, xotin homiladorlik davrida va bola tug‘ilgandan keyin uch yil davomida imkoniyati bor eridan sud orqali aliment talab qilishi mumkin.",
+             "sub": "Men Qonun sharhiman. Oila kodeksi 117-modda: xotin homiladorlik davrida va bola tug‘ilgandan keyin 3 yil davomida imkoniyati bor eridan sud orqali aliment talab qilishi mumkin.",
+             "card": {"pill": "Oila kodeksi · 117-modda", "big": "3 yil", "note": "homiladorlik davri va bola tug‘ilgandan keyin"}},
+            {"who": "qiz",
+             "tts": "Ajrashib ketgan bo‘lsa-chi?",
+             "sub": "Ajrashib ketgan bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz o‘n sakkizinchi moddaga ko‘ra, sobiq xotin ham shu muddatda aliment olish huquqiga ega. Kelishuv bo‘lmasa, sud har oy to‘lanadigan qat’iy summa belgilaydi.",
+             "sub": "118-modda: sobiq xotin ham shu muddatda aliment olish huquqiga ega. Kelishuv bo‘lmasa, sud har oy to‘lanadigan qatʼiy summa belgilaydi (119-modda).",
+             "card": {"pill": "118, 119-moddalar", "steps": ["Homiladorlik davrida", "Bola 3 yoshga to‘lguncha", "Kelishuv bo‘lmasa — sud"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va kerakli odamga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Homiladorsiz, eringiz esa taʼminot bermayaptimi? 🤰\n\n"
+            "Xotin homiladorlik davrida va bola tug‘ilgan kundan boshlab 3 yil davomida yetarli mablag‘i bor eridan sud orqali taʼminot (aliment) talab qilishga haqli.\n"
+            "✅ Nikohdan ajralganidan keyin ham sobiq xotin shu muddatda aliment talab qilishi mumkin.\n"
+            "✅ Kelishuv bo‘lmasa, sud alimentni har oy pul bilan to‘lanadigan qatʼiy summada belgilaydi.\n\n"
+            + SRC.format(law="Oila kodeksi, 117, 118 va 119-moddalar") + "\n\n"
+            "Bu huquq haqida bilarmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oila #aliment #oilakodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261220_tovlamachilik",
+        "date": "2026-12-20", "slot": "2100",
+        "palette": "sky",
+        "hook": "Qo‘rqitib pul\nso‘rashyaptimi?",
+        "topic": "TOVLAMACHILIK",
+        "law": "Jinoyat kodeksi, 165-modda",
+        "law_short": "Jinoyat kodeksi 165-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Sirni oshkor qilaman deb sizdan pul talab qilishyaptimi?",
+             "sub": "Sirni oshkor qilaman deb sizdan pul talab qilishyaptimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Bu tovlamachilik. Jinoyat kodeksining bir yuz oltmish beshinchi moddasiga ko‘ra, qo‘rqitib pul yoki mol-mulk talab qilish uch yildan besh yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish bilan jazolanadi.",
+             "sub": "Men Qonun sharhiman. Bu tovlamachilik. Jinoyat kodeksi 165-modda: qo‘rqitib pul yoki mol-mulk talab qilish 3 yildan 5 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish bilan jazolanadi.",
+             "card": {"pill": "Jinoyat kodeksi · 165-modda", "big": "3–5 yil", "note": "ozodlikni cheklash yoki ozodlikdan mahrum qilish"}},
+            {"who": "qiz",
+             "tts": "Guruh bo‘lib qilishsa-chi?",
+             "sub": "Guruh bo‘lib qilishsa-chi?"},
+            {"who": "yigit",
+             "tts": "Til biriktirgan guruh yoki takroran qilinsa, besh yildan o‘n yilgacha ozodlikdan mahrum qilinadi. Pul bermang, yozishmalarni saqlab, ichki ishlar organiga murojaat qiling.",
+             "sub": "Til biriktirgan guruh yoki takroran qilinsa, 5 yildan 10 yilgacha ozodlikdan mahrum qilinadi. Pul bermang, yozishmalarni saqlab, ichki ishlar organiga murojaat qiling.",
+             "card": {"pill": "165-modda · 2-qism", "rows": [["Oddiy holat", "3–5 yil"], ["Guruh, takror", "5–10 yil"]], "note": "pul bermang — murojaat qiling"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Sirni oshkor qilaman deb sizdan pul talab qilishyaptimi? 🚨\n\n"
+            "Bu tovlamachilik: zo‘rlik ishlatish, mulkni yo‘q qilish, maxfiy maʼlumotni oshkor qilish yoki tuhmat tarqatish bilan qo‘rqitib mol-mulk yoki pul talab qilish 3 yildan 5 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish bilan jazolanadi.\n"
+            "✅ Takroran, ko‘p miqdorda yoki oldindan til biriktirgan guruh tomonidan sodir etilsa — 5 yildan 10 yilgacha ozodlikdan mahrum qilish.\n"
+            "✅ Pul bermang, yozishmalarni saqlang va ichki ishlar organiga murojaat qiling.\n\n"
+            + SRC.format(law="Jinoyat kodeksi, 165-modda") + "\n\n"
+            "Bunday holatga duch kelganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #tovlamachilik #jinoyatkodeksi #xavfsizlik"
+        ),
+    },
+    {
+        "key": "hayot_20261221_pasport",
+        "date": "2026-12-21", "slot": "0800",
+        "palette": "peach",
+        "hook": "Pasport yo‘qolsa\njarima bormi?",
+        "topic": "PASPORT",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 223-modda",
+        "law_short": "MJtK 223-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Pasportingiz yo‘qolib qoldimi? Buning uchun jarima bormi?",
+             "sub": "Pasportingiz yo‘qolib qoldimi? Buning uchun jarima bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining ikki yuz yigirma uchinchi moddasiga ko‘ra, pasport yoki ID-kartani yo‘qotish uchun bazaviy hisoblash miqdorining bir baravari miqdorida jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 223-modda: pasport yoki ID-kartani yo‘qotish uchun BHM ning 1 baravari miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 223-modda", "big": "1 BHM", "note": "pasport yoki ID-kartani yo‘qotish"}},
+            {"who": "qiz",
+             "tts": "Muddati o‘tgan pasport bilan yursa-chi?",
+             "sub": "Muddati o‘tgan pasport bilan yursa-chi?"},
+            {"who": "yigit",
+             "tts": "Yaroqli pasport yoki ID-kartasiz yashash uchun bazaviy hisoblash miqdorining yarmi miqdorida jarima, bir yil ichida takrorlansa, uch baravar. Muddatini kuzatib, o‘z vaqtida almashtiring.",
+             "sub": "Yaroqli pasport yoki ID-kartasiz yashash uchun BHM ning yarmi miqdorida jarima, 1 yil ichida takrorlansa — 3 baravar. Muddatini kuzatib, o‘z vaqtida almashtiring.",
+             "card": {"pill": "223-modda · 1, 2-qism", "rows": [["Hujjatsiz", "1/2 BHM"], ["Takroran", "3 BHM"]], "note": "18 gacha va 60 dan katta — javobgar emas"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Pasportingiz yo‘qolib qoldimi? Buning uchun jarima bormi? 🪪\n\n"
+            "Pasport yoki ID-kartani yo‘qotish, yaroqsiz holga keltirish yoki yo‘q qilish uchun BHM ning 1 baravari miqdorida jarima solinadi (1 yil ichida takrorlansa — 5 baravar).\n"
+            "✅ Yaroqli pasport yoki ID-kartasiz yashash uchun — BHM ning yarmi miqdorida jarima, 1 yil ichida takrorlansa — 3 baravar.\n"
+            "✅ 18 yoshgacha va 60 yoshdan oshgan shaxslar bu modda bo‘yicha javobgarlikka tortilmaydi. Hujjat muddatini kuzatib, o‘z vaqtida almashtiring.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 223-modda") + "\n\n"
+            "Pasportingiz muddati qachon tugashini bilasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #pasport #idkarta #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261221_tamir",
+        "date": "2026-12-21", "slot": "1300",
+        "palette": "mint",
+        "hook": "Taʼmir sifatsiz\nchiqdimi?",
+        "topic": "XIZMAT SIFATI",
+        "law": "Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 19-modda",
+        "law_short": "Isteʼmolchilar huquqlari qonuni 19-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Telefoningizni ta’mirlashdi, lekin baribir buzuqmi?",
+             "sub": "Telefoningizni taʼmirlashdi, lekin baribir buzuqmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Iste’molchilar huquqlarini himoya qilish qonunining o‘n to‘qqizinchi moddasiga ko‘ra, kamchilikni bepul tuzatishni, narxni kamaytirishni yoki ishni qaytadan bajarishni talab qilishingiz mumkin.",
+             "sub": "Men Qonun sharhiman. Isteʼmolchilar huquqlari qonuni 19-modda: kamchilikni bepul tuzatishni, narxni kamaytirishni yoki ishni qaytadan bajarishni talab qilishingiz mumkin.",
+             "card": {"pill": "Isteʼmolchilar qonuni · 19-modda", "steps": ["Bepul tuzatish", "Narxni kamaytirish", "Qaytadan bajarish"]}},
+            {"who": "qiz",
+             "tts": "Ular cho‘zib yuborsa-chi?",
+             "sub": "Ular cho‘zib yuborsa-chi?"},
+            {"who": "yigit",
+             "tts": "Kamchilik talab qilingan kundan boshlab yigirma kun ichida tuzatilishi kerak. Kechiksa, har bir kun uchun xizmat narxining bir foizi miqdorida penya to‘lanadi. Talabni yozma bering.",
+             "sub": "Kamchilik talab qilingan kundan boshlab 20 kun ichida tuzatilishi kerak. Kechiksa, har bir kun uchun xizmat narxining 1 foizi miqdorida penya to‘lanadi. Talabni yozma bering.",
+             "card": {"pill": "19-modda · muddat", "rows": [["Tuzatish", "20 kun"], ["Har kuni kechiksa", "1%"]], "note": "xizmat narxidan penya"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Telefoningizni taʼmirlashdi, lekin baribir buzuqmi? 🔧\n\n"
+            "Ish yoki xizmatda jiddiy kamchilik bo‘lsa, isteʼmolchi kamchilikni bepul bartaraf etishni, narxni mutanosib kamaytirishni, ishni takroran bajarishni yoki shartnomani bekor qilib zararni qoplashni talab qilishi mumkin.\n"
+            "✅ Kamchilik isteʼmolchi talab qilgan kundan boshlab 20 kun ichida bartaraf etilishi kerak (shartnomada qisqaroq muddat bo‘lishi mumkin).\n"
+            "✅ Kechiktirilsa, ijrochi har bir kun uchun xizmat narxining 1 foizi miqdorida penya to‘laydi. Talabni yozma bering, chekni saqlang.\n\n"
+            + SRC.format(law="Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 19-modda") + "\n\n"
+            "Sizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #istemolchi #tamir #xizmat"
+        ),
+    },
+    {
+        "key": "hayot_20261221_maktab",
+        "date": "2026-12-21", "slot": "2100",
+        "palette": "teal",
+        "hook": "Bola maktabga\nbormayaptimi?",
+        "topic": "MAJBURIY TAʼLIM",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 47-modda",
+        "law_short": "MJtK 47-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Farzandingizni maktabga yubormayapsizmi? Buning jarimasi bor!",
+             "sub": "Farzandingizni maktabga yubormayapsizmi? Buning jarimasi bor!"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining qirq yettinchi moddasiga ko‘ra, bolaning majburiy ta’lim olishiga to‘sqinlik qilgan ota-onaga bazaviy hisoblash miqdorining o‘n besh baravaridan yigirma baravarigacha jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 47-modda: bolaning majburiy taʼlim olishiga to‘sqinlik qilgan ota-onaga BHM ning 15 baravaridan 20 baravarigacha jarima solinadi.",
+             "card": {"pill": "MJtK · 47-modda", "big": "15–20 BHM", "note": "majburiy taʼlimga to‘sqinlik uchun"}},
+            {"who": "qiz",
+             "tts": "Takrorlansa-chi?",
+             "sub": "Takrorlansa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yil ichida takrorlansa, yigirma baravaridan o‘ttiz baravarigacha jarima yoki o‘n besh sutkagacha ma’muriy qamoq. Farzandingiz ta’lim olishini ta’minlang.",
+             "sub": "1 yil ichida takrorlansa — BHM ning 20 baravaridan 30 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq. Farzandingiz taʼlim olishini taʼminlang.",
+             "card": {"pill": "47-modda · 7-qism", "rows": [["Ilk marta", "15–20 BHM"], ["Takroran", "20–30 BHM"]], "note": "yoki 15 sutkagacha qamoq (takror)"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ota-onalarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Farzandingizni maktabga yubormayapsizmi? Buning jarimasi bor! 🎒\n\n"
+            "Ota-ona yoki ularning o‘rnini bosuvchi shaxslar bolaning majburiy umumiy o‘rta, o‘rta maxsus yoki kasb-hunar taʼlimi olishiga to‘sqinlik qilsa, BHM ning 15 baravaridan 20 baravarigacha jarima solinadi.\n"
+            "✅ 1 yil ichida takrorlansa — BHM ning 20 baravaridan 30 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ Farzandingiz taʼlim olishini taʼminlang, muammo bo‘lsa maktab va mahalla bilan birga hal qiling.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 47-modda") + "\n\n"
+            "Sizningcha, bu jazo to‘g‘rimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #talim #maktab #otaona"
+        ),
+    },
 ]

@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Homiladorsiz, eringiz esa ta’minot bermayaptimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining bir yuz o‘n yettinchi moddasiga ko‘ra, xotin homiladorlik davrida va bola tug‘ilgandan keyin uch yil davomida imkoniyati bor eridan sud orqali aliment talab qilishi mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ajrashib ketgan bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yuz o‘n sakkizinchi moddaga ko‘ra, sobiq xotin ham shu muddatda aliment olish huquqiga ega. Kelishuv bo‘lmasa, sud har oy to‘lanadigan qat’iy summa belgilaydi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

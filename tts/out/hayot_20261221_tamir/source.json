@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Telefoningizni ta’mirlashdi, lekin baribir buzuqmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Iste’molchilar huquqlarini himoya qilish qonunining o‘n to‘qqizinchi moddasiga ko‘ra, kamchilikni bepul tuzatishni, narxni kamaytirishni yoki ishni qaytadan bajarishni talab qilishingiz mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ular cho‘zib yuborsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Kamchilik talab qilingan kundan boshlab yigirma kun ichida tuzatilishi kerak. Kechiksa, har bir kun uchun xizmat narxining bir foizi miqdorida penya to‘lanadi. Talabni yozma bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

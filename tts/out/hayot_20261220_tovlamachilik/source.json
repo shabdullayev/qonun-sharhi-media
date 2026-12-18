@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Sirni oshkor qilaman deb sizdan pul talab qilishyaptimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Bu tovlamachilik. Jinoyat kodeksining bir yuz oltmish beshinchi moddasiga ko‘ra, qo‘rqitib pul yoki mol-mulk talab qilish uch yildan besh yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish bilan jazolanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Guruh bo‘lib qilishsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Til biriktirgan guruh yoki takroran qilinsa, besh yildan o‘n yilgacha ozodlikdan mahrum qilinadi. Pul bermang, yozishmalarni saqlab, ichki ishlar organiga murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
