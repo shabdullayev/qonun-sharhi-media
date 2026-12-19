@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/11/rossiyada-jinoyatdagi-rolga-qarab-jazo-tavsiya-qiladigan-suniy-intellekt-yaratildi-64327",
-  "https://qalampir.uz/uz/news/khato-k-ilganim-uchun-ketdim-kuper-uzbekistondan-ketish-sababini-tushuntirdi-147893",
   "https://kun.uz/news/2026/12/11/toshkentda-labo-urib-yuborgan-2-sinf-oquvchisi-halok-boldi-64339",
   "https://daryo.uz/2026/12/11/yilning-eng-kulminatsion-nuqtasini-brilliant-oyin-bilan-yakunladi-shaxmat-yulduzlari-sindorovning-galabasini-qanday-kutib-oldi/",
   "https://qalampir.uz/uz/news/ma%D2%B3kumlar-bilan-uchrashuvlar-uchun-tulov-mik-dori-va-imtiyezlar-belgilandi-147894",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/19/putinda-trampga-oid-onlab-yillik-kompromat-bor-hillari-klinton/",
   "https://daryo.uz/2026/12/19/maduroning-qolga-olinishi-ortidan-400-ming-dollar-ishlab-topgan-aqsh-harbiysi-firibgarlikda-aybdor-deb-topildi/",
   "https://daryo.uz/2026/12/19/aqshdagi-yirik-sugurta-kompaniyasi-rahbarini-oldirgan-yigit-35-yilga-qamaldi/",
-  "https://qalampir.uz/uz/news/onaning-kungli-bolada-saida-mirziyeeva-uglining-bayramida-k-atnashdi-148413"
+  "https://qalampir.uz/uz/news/onaning-kungli-bolada-saida-mirziyeeva-uglining-bayramida-k-atnashdi-148413",
+  "https://daryo.uz/2026/12/19/instagram-tanqidga-uchragan-farrux-zokirov-nevarasini-uzatgan-zokir-almatov-feruza-jumaniyozova-turmushga-chiqdimi/",
+  "https://daryo.uz/2026/12/19/ozbekistonda-ishlab-chiqaruvchilar-mahsulotlarga-davlat-tilidagi-yoriqnomani-ilova-qilishi-shart-boladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4999,
-   "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi",
-   "at": "2026-11-27T10:27:48+05:00"
-  },
   {
    "message_id": 5000,
    "title": "Усиливается контроль за безопасностью аттракционов",
@@ -3809,6 +3803,12 @@
    "title": "“Uy qamog‘ida bo‘lgan”. Toshkent shahar sudlari IIBB sobiq tergovchisi bo‘yicha izoh berdi",
    "link": "https://daryo.uz/2026/12/19/uy-qamogida-bolgan-toshkent-shahar-sudlari-iibb-sobiq-tergovchisi-boyicha-izoh-berdi/",
    "at": "2026-12-19T11:24:36+05:00"
+  },
+  {
+   "message_id": 5354,
+   "title": "O‘zbekistonda ishlab chiqaruvchilar mahsulotlarga davlat tilidagi yo‘riqnomani ilova qilishi shart bo‘ladi",
+   "link": "https://daryo.uz/2026/12/19/ozbekistonda-ishlab-chiqaruvchilar-mahsulotlarga-davlat-tilidagi-yoriqnomani-ilova-qilishi-shart-boladi/",
+   "at": "2026-12-19T13:45:14+05:00"
   }
  ],
  "maxid": {
