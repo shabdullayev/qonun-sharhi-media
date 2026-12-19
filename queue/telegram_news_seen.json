@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/erdugan-rolini-uynagan-akter-%D2%B3ibsga-olindi-147931",
-  "https://daryo.uz/2026/12/11/benzin-narxining-asossiz-oshirilishi-yuzasidan-ozbekneftgazga-nisbatan-ish-qozgatildi/",
   "https://qalampir.uz/uz/news/tanik-li-zhurnalist-sergey-yezhkov-vafot-etdi-147934",
   "https://qalampir.uz/uz/news/superliga-klublariga-440-mlrd-sum-azhratiladi-147933",
   "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/prezident-masla%D2%B3atchisi-ishdan-ketdi-%D2%B3afta-zhinoyatlari-148443",
   "https://daryo.uz/2026/12/19/2027-yil-qozogiston-va-yevropa-ittifoqi-hamkorligi-yili-boladi-ursula-fon-der-lyayen/",
   "https://kun.uz/news/2026/12/19/zalujniy-istefoga-chiqishidan-oldin-uitkoff-bilan-muntazam-muloqotda-bolgan-oav-65655",
-  "https://daryo.uz/2026/12/19/samarqand-tramvaylarida-tashuvchilarga-yolovchi-soniga-emas-bosib-otilgan-kilometrga-qarab-haq-tolanadi/"
+  "https://daryo.uz/2026/12/19/samarqand-tramvaylarida-tashuvchilarga-yolovchi-soniga-emas-bosib-otilgan-kilometrga-qarab-haq-tolanadi/",
+  "https://daryo.uz/2026/12/19/toshkentda-ikki-ayolni-turkiyada-fohishalikka-jalb-qilmoqchi-bolgan-shaxslar-ushlandi/",
+  "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5001,
-   "title": "Нуждающиеся слои населения получат единовременную помощь",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/nujdayushchiesya_sloi_naseleniya_poluchat_edinovremennuyu_pomoshch",
-   "at": "2026-11-27T11:17:59+05:00"
-  },
   {
    "message_id": 5002,
    "title": "Uy-joyga majburiy kiritish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "Bir bola uchun qancha aliment to‘lanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi",
    "at": "2026-12-19T17:26:45+05:00"
+  },
+  {
+   "message_id": 5357,
+   "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
+   "at": "2026-12-19T23:38:34+05:00"
   }
  ],
  "maxid": {
