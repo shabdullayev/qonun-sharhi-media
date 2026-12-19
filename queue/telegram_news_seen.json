@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/superliga-klublariga-440-mlrd-sum-azhratiladi-147933",
   "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
   "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
   "https://daryo.uz/2026/12/11/ozbekistonda-dollar-kursi-ketma-ket-yettinchi-kun-kotarildi-2/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/19/samarqand-tramvaylarida-tashuvchilarga-yolovchi-soniga-emas-bosib-otilgan-kilometrga-qarab-haq-tolanadi/",
   "https://daryo.uz/2026/12/19/toshkentda-ikki-ayolni-turkiyada-fohishalikka-jalb-qilmoqchi-bolgan-shaxslar-ushlandi/",
   "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
-  "https://daryo.uz/2026/12/19/olmas-mavjudotlar-qaynagan-suv-zaharli-muhit-va-radiatsiyaga-dosh-beradigan-7-ta-organizm/"
+  "https://daryo.uz/2026/12/19/olmas-mavjudotlar-qaynagan-suv-zaharli-muhit-va-radiatsiyaga-dosh-beradigan-7-ta-organizm/",
+  "https://daryo.uz/2026/12/19/jizzaxdagi-mehmonxonada-qariyb-6-7-mlrd-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5002,
-   "title": "Uy-joyga majburiy kiritish tartibi",
-   "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
-   "at": "2026-11-27T12:38:16+05:00"
-  },
   {
    "message_id": 5003,
    "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
    "at": "2026-12-19T23:38:34+05:00"
+  },
+  {
+   "message_id": 5358,
+   "title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
+   "link": "https://daryo.uz/2026/12/19/jizzaxdagi-mehmonxonada-qariyb-6-7-mlrd-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/",
+   "at": "2026-12-20T00:08:34+05:00"
   }
  ],
  "maxid": {
