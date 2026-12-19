@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/330-mln-dollarlik-korruptsiya-ishida-ayblangan-amaldor-k-atl-etildi-147874",
-  "https://kun.uz/news/2026/12/10/shifokorlarga-uy-va-talim-uchun-tolov-ruhiy-salomatlikka-kuchaygan-etibor-prezidentga-nimalar-taqdim-etildi-64274",
-  "https://qalampir.uz/uz/news/u-bulmaganda-rossiya-%D2%B3am-bulmasdi-putin-stalinni-ulugladi-147875",
-  "https://daryo.uz/2026/12/10/ozbekistonda-tadbirkorlarga-mustaqil-bozor-ochishga-ruxsat-berilishi-mumkin/",
-  "https://qalampir.uz/uz/news/ddd-3-147871",
   "https://daryo.uz/2026/12/10/florentino-peres-vinisiusga-chiqish-eshigini-korsatdi-cope/",
   "https://daryo.uz/2026/12/10/ozbekistonda-har-bir-oilaning-yagona-ijtimoiy-profilini-shakllantirish-taklif-etilmoqda/",
   "https://kun.uz/news/2026/12/10/xitoyda-qiyofani-ijaraga-berish-bozori-paydo-boldi-64276",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/milliarder-40-mln-funtlik-yerni-tabiat-uchun-%D2%B3adya-k-ildi-148392",
   "https://kun.uz/news/2026/12/19/toshkentdan-bir-kunda-29-mingdan-ortiq-talaba-uyiga-jonab-ketdi-65532",
   "https://kun.uz/news/2026/12/19/ukraina-dronlari-rossiyaning-janubiy-hududlariga-hujum-qildi-65530",
-  "https://daryo.uz/2026/12/19/speed-chess-championship-nodirbek-abdusattorov-magnus-karlsenga-maglub-boldi/"
+  "https://daryo.uz/2026/12/19/speed-chess-championship-nodirbek-abdusattorov-magnus-karlsenga-maglub-boldi/",
+  "https://kun.uz/news/2026/12/19/nato-rossiya-chegarasiga-800-ming-harbiy-joylashtira-oladi-gerasimov-65538",
+  "https://kun.uz/news/2026/12/19/ozbekiston-tortta-yangi-mehnat-bozoriga-yol-ochdi-65536",
+  "https://kun.uz/news/2026/12/19/hakerlar-600-ming-belgiyalikning-shaxsiy-malumotlarini-ogirladi-65534",
+  "https://qalampir.uz/uz/news/bmtda-bosh-kotib-mozharosi-tashkilotni-vak-tincha-ayel-kishi-boshk-arishi-mumkin-148393",
+  "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4996,
-   "title": "Камеры частных предпринимателей будут фиксировать непристёгнутый ремень безопасности",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kamery_chastnyh_predprinimateley_budut_fiksirovat_nepristegnutyy_remen_bezopasnosti",
-   "at": "2026-11-27T00:05:45+05:00"
-  },
   {
    "message_id": 4997,
    "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
@@ -3809,6 +3803,12 @@
    "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
    "at": "2026-12-19T09:04:08+05:00"
+  },
+  {
+   "message_id": 5350,
+   "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
+   "at": "2026-12-19T09:44:10+05:00"
   }
  ],
  "maxid": {
