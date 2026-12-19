@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-19T13:00:01+05:00",
+ "last_sent": "2026-12-19T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1824,10 +1824,13 @@
    "due": "2026-12-19T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-19/2100_hayot_20261219_ishonchnoma_tg.mp4",
    "caption": "Ishonchnoma berdingizmi? U qachongacha amal qiladi? 📝\n\nIshonchnoma ko‘pi bilan 3 yil muddatga berilishi mumkin. Muddati ko‘rsatilmagan bo‘lsa, berilgan kundan boshlab 1 yil o‘z kuchini saqlaydi. Berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas.\n✅ Ishonchnoma bergan shaxs uni istagan vaqtda bekor qilishi mumkin.\n✅ Bekor qilganingiz haqida vakilga va ishonchnoma qaratilgan, sizga maʼlum uchinchi shaxslarga xabar bering.\n\n📚 Manba: Fuqarolik kodeksi, 139, 141 va 142-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz kimgadir ishonchnoma berganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #ishonchnoma #notarius #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-19T21:00:02+05:00",
+   "message_id": 5356,
+   "signed": true
   },
   {
    "id": "2026-12-20_hayot_20261220_ishvaqti",
