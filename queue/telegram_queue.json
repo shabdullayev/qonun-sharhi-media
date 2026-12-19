@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-18T21:00:04+05:00",
+ "last_sent": "2026-12-19T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1798,10 +1798,13 @@
    "due": "2026-12-19T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-19/0800_hayot_20261219_qisqartirish_tg.mp4",
    "caption": "Ishxonada shtat qisqaryaptimi? Sizga nima tegishli? 💼\n\nXodimlar soni yoki shtati o‘zgargani sababli mehnat shartnomasini bekor qilishdan oldin ish beruvchi xodimni kamida 2 oy oldin yozma ravishda (imzo qo‘ydirib) ogohlantirishi shart. Ish beruvchi bu muddatni unga mutanosib pulli kompensatsiya bilan almashtirishga haqli.\n✅ Ishdan bo‘shatish nafaqasi shu ish beruvchidagi stajga bog‘liq va o‘rtacha oylik ish haqining quyidagi miqdoridan kam bo‘lmaydi: 3 yilgacha — 50%, 3–5 yil — 75%, 5–10 yil — 100%, 10–15 yil — 150%, 15 yildan ortiq — 200%.\n✅ Ogohlantirish xatining nusxasini va buyruqni saqlab qo‘ying.\n\n📚 Manba: Mehnat kodeksi, 165 va 173-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizni ishdan bo‘shatishda oldindan ogohlantirishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #qisqartirish #ishchihuquqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-19T08:00:01+05:00",
+   "message_id": 5348,
+   "signed": true
   },
   {
    "id": "2026-12-19_hayot_20261219_qimor",
