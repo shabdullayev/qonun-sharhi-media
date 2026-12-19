@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/prezident-sindorovni-buyuk-khizmatlari-uchun-ordeni-bilan-mukofotladi-147881",
-  "https://kun.uz/news/2026/12/11/ozbekistonda-mahkumlar-bilan-uchrashuv-va-suhbatlar-uchun-yangi-tariflar-belgilandi-64296",
-  "https://kun.uz/news/2026/12/11/rossiya-ukrainaning-tortta-yirik-shahriga-zarba-berdi-64298",
-  "https://daryo.uz/2026/12/11/javohir-sindorov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi/",
-  "https://qalampir.uz/uz/news/isroil-madrimov-nokaut-evaziga-galaba-k-ozondi-147882",
   "https://kun.uz/news/2026/12/11/toshkentda-mahkumning-olimi-yuzasidan-tekshiruv-boshlandi-64302",
   "https://qalampir.uz/uz/news/isroilda-netan-yakhu-davri-tugadi-gadi-ayzenkot-yangi-bosh-vazir-buldi-147883",
   "https://kun.uz/news/2026/12/11/ozbekistonning-uchta-aeroportida-parvozlar-cheklandi-64307",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/19/yangi-yil-muhabbat-va-mojiza-bayram-kayfiyatini-kotaradigan-7-ta-romantik-film-treyler/",
   "https://qalampir.uz/uz/news/bu-khiyenat-zelenskiy-iste-foga-chik-ish-fikridan-k-aytdi-148403",
   "https://kun.uz/news/2026/12/19/onkologik-bemorlar-shifoxona-uchun-haftalab-navbat-kutayotgani-aytilmoqda-65114",
-  "https://qalampir.uz/uz/news/islom-makhachev-yana-bir-promoushen-bilan-shartnoma-imzoladi-148404"
+  "https://qalampir.uz/uz/news/islom-makhachev-yana-bir-promoushen-bilan-shartnoma-imzoladi-148404",
+  "https://kun.uz/news/2026/12/19/sherdan-sirtlongacha-yovvoyi-tabiatdagi-ona-mehri-10-ta-suratda-65566",
+  "https://kun.uz/news/2026/12/19/mars-tomon-uchgan-yapon-zondi-bir-oqshomda-uchta-sayyorani-suratga-oldi-65563",
+  "https://daryo.uz/2026/12/19/uy-qamogida-bolgan-toshkent-shahar-sudlari-iibb-sobiq-tergovchisi-boyicha-izoh-berdi/",
+  "https://qalampir.uz/uz/news/ak-l-bovar-k-ilmas-30-yil-ulim-zhazosini-kutgan-erkak-ozod-etildi-148406",
+  "https://qalampir.uz/uz/news/ukraina-rossiyaning-yirik-neft-zavodiga-zarba-berdi-148405"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4998,
-   "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
-   "at": "2026-11-27T09:37:38+05:00"
-  },
   {
    "message_id": 4999,
    "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
@@ -3809,6 +3803,12 @@
    "title": "«Ilgari biz haqimizda gapirishgan bo‘lsa, bugun biz bilan maslahatlashishmoqda» - Bobur Bekmurodov",
    "link": "https://kun.uz/news/2026/12/19/ilgari-biz-haqimizda-gapirishgan-bolsa-bugun-biz-bilan-maslahatlashishmoqda-bobur-bekmurodov-65562",
    "at": "2026-12-19T10:44:34+05:00"
+  },
+  {
+   "message_id": 5352,
+   "title": "“Uy qamog‘ida bo‘lgan”. Toshkent shahar sudlari IIBB sobiq tergovchisi bo‘yicha izoh berdi",
+   "link": "https://daryo.uz/2026/12/19/uy-qamogida-bolgan-toshkent-shahar-sudlari-iibb-sobiq-tergovchisi-boyicha-izoh-berdi/",
+   "at": "2026-12-19T11:24:36+05:00"
   }
  ],
  "maxid": {
