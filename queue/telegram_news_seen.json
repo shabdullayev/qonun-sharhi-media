@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/zhuda-kuchli-uyin-kasparov-sindorovning-galabasini-yuk-ori-ba%D2%B3oladi-147909",
-  "https://daryo.uz/2026/12/11/qozogiston-prezidenti-ham-javohir-sindorovning-galabasi-bilan-tabrikladi/",
-  "https://qalampir.uz/uz/news/yadro-k-ilichidan-dongacha-oav-putinning-zhonli-mulok-oti-%D2%B3ak-ida-nimalarni-yezdi-147912",
   "https://qalampir.uz/uz/news/ertaga-ob-%D2%B3avo-k-anday-buladi-34-147911",
   "https://daryo.uz/2026/12/11/maldivga-qariyb-150-yilda-ilk-bor-kuchli-siklon-yopirildi-video/",
   "https://daryo.uz/2026/12/11/qahramon-koshanov-qoraqalpogiston-qurilish-vaziri-v-b-etib-tayinlandi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/19/fargonada-tarix-fani-oqituvchisi-oyiga-30-million-som-maosh-olayotgani-malum-boldi/",
   "https://daryo.uz/2026/12/19/hech-qachon-taslim-bolmaymiz-husanovdan-uzoq-kutilgan-intervyu/",
   "https://daryo.uz/2026/12/19/zalujniy-ukrainaning-buyuk-britaniyadagi-elchisi-lavozimidan-istefoga-chiqdi/",
-  "https://qalampir.uz/uz/news/uz-ilon-maskimiz-k-achon-paydo-buladi-k-irgizistonda-fanlarni-yangilash-taklif-etildi-148431"
+  "https://qalampir.uz/uz/news/uz-ilon-maskimiz-k-achon-paydo-buladi-k-irgizistonda-fanlarni-yangilash-taklif-etildi-148431",
+  "https://qalampir.uz/uz/news/koreyadagi-kompaniya-uchta-robotni-k-pop-yulduziga-aylantirmok-chi-148433",
+  "https://qalampir.uz/uz/news/rossiyada-%D2%B3arbiy-gospital-yenib-ketdi-7-kishi-%D2%B3alok-buldi-148432",
+  "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5000,
-   "title": "Усиливается контроль за безопасностью аттракционов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/usilivaetsya_kontrol_za_bezopasnostyu_attrakcionov",
-   "at": "2026-11-27T11:17:56+05:00"
-  },
   {
    "message_id": 5001,
    "title": "Нуждающиеся слои населения получат единовременную помощь",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda ishlab chiqaruvchilar mahsulotlarga davlat tilidagi yo‘riqnomani ilova qilishi shart bo‘ladi",
    "link": "https://daryo.uz/2026/12/19/ozbekistonda-ishlab-chiqaruvchilar-mahsulotlarga-davlat-tilidagi-yoriqnomani-ilova-qilishi-shart-boladi/",
    "at": "2026-12-19T13:45:14+05:00"
+  },
+  {
+   "message_id": 5355,
+   "title": "Bir bola uchun qancha aliment to‘lanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi",
+   "at": "2026-12-19T17:26:45+05:00"
   }
  ],
  "maxid": {
