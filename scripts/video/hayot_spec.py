@@ -2066,4 +2066,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #talim #maktab #otaona"
         ),
     },
+    {
+        "key": "hayot_20261222_tungiish",
+        "date": "2026-12-22", "slot": "0800",
+        "palette": "lavender",
+        "hook": "Tungi ish uchun\nko‘proq to‘lanadimi?",
+        "topic": "TUNGI ISH",
+        "law": "Mehnat kodeksi, 188 va 264-moddalar",
+        "law_short": "Mehnat kodeksi 188, 264-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Tunda ishlayapsizmi? Buning uchun ko‘proq maosh berilishi kerakmi?",
+             "sub": "Tunda ishlayapsizmi? Buning uchun ko‘proq maosh berilishi kerakmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish to‘rtinchi moddasiga ko‘ra, tungi vaqtdagi mehnat uchun kamida bir yarim baravar miqdorida haq to‘lanadi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 264-modda: tungi vaqtdagi mehnat uchun kamida 1,5 baravar miqdorida haq to‘lanadi.",
+             "card": {"pill": "Mehnat kodeksi · 264-modda", "big": "1,5 baravar", "note": "tungi mehnat uchun kamida"}},
+            {"who": "qiz",
+             "tts": "Tungi vaqt qachondan boshlanadi?",
+             "sub": "Tungi vaqt qachondan boshlanadi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz sakson sakkizinchi moddaga ko‘ra, soat yigirma ikkidan oltigacha tungi vaqt hisoblanadi. Smenaning kamida yarmi tunga to‘g‘ri kelsa, ish odatda bir soatga qisqaradi. Hisob varag‘ingizni tekshiring.",
+             "sub": "188-modda: soat 22:00 dan 06:00 gacha tungi vaqt hisoblanadi. Smenaning kamida yarmi tunga to‘g‘ri kelsa, ish odatda 1 soatga qisqaradi. Hisob varag‘ingizni tekshiring.",
+             "card": {"pill": "188-modda · tungi vaqt", "rows": [["Tungi vaqt", "22:00–06:00"], ["Qisqarish", "1 soat"]], "note": "smenaning kamida yarmi tunda bo‘lsa"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Tunda ishlayapsizmi? Buning uchun ko‘proq maosh berilishi kerakmi? 🌙\n\n"
+            "Tungi vaqtdagi mehnat uchun haq kamida 1,5 baravar miqdorida to‘lanadi. Aniq qo‘shimcha jamoa shartnomasi yoki mehnat shartnomasida belgilanadi.\n"
+            "✅ Soat 22:00 dan 06:00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi. Smenaning kamida yarmi tunga to‘g‘ri kelsa, ish odatda 1 soatga qisqartiriladi.\n"
+            "✅ Hisob varag‘ingizni tekshiring, savol bo‘lsa ish beruvchidan yozma tushuntirish so‘rang.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 188 va 264-moddalar") + "\n\n"
+            "Siz tunda ishlaganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #tungiish #ishhaqi"
+        ),
+    },
+    {
+        "key": "hayot_20261222_bolazarar",
+        "date": "2026-12-22", "slot": "1300",
+        "palette": "sky",
+        "hook": "Bola sindirsa,\nkim to‘laydi?",
+        "topic": "BOLA ZARARI",
+        "law": "Fuqarolik kodeksi, 993 va 994-moddalar",
+        "law_short": "Fuqarolik kodeksi 993, 994-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Bolangiz qo‘shnining derazasini sindirdimi? Zararni kim to‘laydi?",
+             "sub": "Bolangiz qo‘shnining derazasini sindirdimi? Zararni kim to‘laydi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining to‘qqiz yuz to‘qson uchinchi moddasiga ko‘ra, o‘n to‘rt yoshgacha bo‘lgan bola yetkazgan zarar uchun ota-onasi javob beradi, agar o‘z aybi yo‘qligini isbotlay olmasa.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksi 993-modda: 14 yoshgacha bo‘lgan bola yetkazgan zarar uchun ota-onasi javob beradi, agar o‘z aybi yo‘qligini isbotlay olmasa.",
+             "card": {"pill": "Fuqarolik kodeksi · 993-modda", "big": "14 yoshgacha", "note": "zarar uchun ota-ona javob beradi"}},
+            {"who": "qiz",
+             "tts": "O‘n besh yoshli bo‘lsa-chi?",
+             "sub": "15 yoshli bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "To‘qqiz yuz to‘qson to‘rtinchi moddaga ko‘ra, o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lganlar o‘zi javob beradi. Mol-mulki yetmasa, qolganini ota-ona to‘laydi. Avval qo‘shni bilan kelishing.",
+             "sub": "994-modda: 14 yoshdan 18 yoshgacha bo‘lganlar o‘zi javob beradi. Mol-mulki yetmasa, qolganini ota-ona to‘laydi. Avval qo‘shni bilan kelishing.",
+             "card": {"pill": "994-modda · 14–18 yosh", "rows": [["14 yoshgacha", "ota-ona"], ["14–18 yosh", "o‘zi"]], "note": "mablag‘i yetmasa — ota-ona"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ota-onalarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Bolangiz qo‘shnining derazasini sindirdimi? Zararni kim to‘laydi? 🪟\n\n"
+            "14 yoshgacha bo‘lgan bola yetkazgan zarar uchun ota-onasi (farzandlikka oluvchilar) yoki vasiysi javob beradi, agar zarar ularning aybi bilan yetkazilmaganligini isbotlay olmasalar.\n"
+            "✅ 14 yoshdan 18 yoshgacha bo‘lganlar umumiy asoslarda o‘zi javob beradi. Mol-mulki yoki daromadi yetmasa, yetishmagan qismini ota-ona yoki homiy to‘laydi.\n"
+            "✅ Avval qo‘shni bilan tinch kelishishga harakat qiling, kelishilmasa masala sudda hal qilinadi.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 993 va 994-moddalar") + "\n\n"
+            "Sizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #otaona #fuqarolikkodeksi #farzand"
+        ),
+    },
+    {
+        "key": "hayot_20261222_chekish",
+        "date": "2026-12-22", "slot": "2100",
+        "palette": "peach",
+        "hook": "Avtobusda chekish\njarimasi bormi?",
+        "topic": "CHEKISH",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 56¹-modda",
+        "law_short": "MJtK 56¹-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Avtobusda yoki ish joyida sigaret chekyapsizmi? Buning jarimasi bor!",
+             "sub": "Avtobusda yoki ish joyida sigaret chekyapsizmi? Buning jarimasi bor!"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining ellik olti prim moddasiga ko‘ra, jamoat joylarida, jumladan jamoat transportida chekish uchun bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 56¹-modda: jamoat joylarida, jumladan jamoat transportida chekish uchun BHM ning 1/3 qismi miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 56¹-modda", "big": "1/3 BHM", "note": "jamoat joyida chekish uchun"}},
+            {"who": "qiz",
+             "tts": "Samolyotda chekilsa-chi?",
+             "sub": "Samolyotda chekilsa-chi?"},
+            {"who": "yigit",
+             "tts": "Havo kemasida chekish uchun esa bazaviy hisoblash miqdorining ikki baravari miqdorida jarima. Chekmoqchi bo‘lsangiz, faqat maxsus ajratilgan joydan foydalaning.",
+             "sub": "Havo kemasida chekish uchun esa BHM ning 2 baravari miqdorida jarima. Chekmoqchi bo‘lsangiz, faqat maxsus ajratilgan joydan foydalaning.",
+             "card": {"pill": "56¹-modda · 1, 2-qism", "rows": [["Jamoat joyi", "1/3 BHM"], ["Samolyot", "2 BHM"]], "note": "maxsus ajratilgan joylar bundan mustasno"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Avtobusda yoki ish joyida sigaret chekyapsizmi? Buning jarimasi bor! 🚭\n\n"
+            "Ish joylarida, sog‘liqni saqlash, taʼlim va sport muassasalarida, yoqilg‘i quyish shoxobchalarida va boshqa jamoat joylarida, jumladan jamoat transportida tamaki mahsulotini isteʼmol qilish uchun BHM ning 1/3 qismi miqdorida jarima solinadi.\n"
+            "✅ Havo kemalarida chekish uchun — BHM ning 2 baravari miqdorida jarima.\n"
+            "✅ Chekish uchun maxsus ajratilgan joylar bundan mustasno — faqat o‘sha joylardan foydalaning.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 56¹-modda") + "\n\n"
+            "Sizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #chekish #jarima #sogliq"
+        ),
+    },
 ]

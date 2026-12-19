@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Tunda ishlayapsizmi? Buning uchun ko‘proq maosh berilishi kerakmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish to‘rtinchi moddasiga ko‘ra, tungi vaqtdagi mehnat uchun kamida bir yarim baravar miqdorida haq to‘lanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Tungi vaqt qachondan boshlanadi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yuz sakson sakkizinchi moddaga ko‘ra, soat yigirma ikkidan oltigacha tungi vaqt hisoblanadi. Smenaning kamida yarmi tunga to‘g‘ri kelsa, ish odatda bir soatga qisqaradi. Hisob varag‘ingizni tekshiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

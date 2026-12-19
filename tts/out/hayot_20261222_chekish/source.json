@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Avtobusda yoki ish joyida sigaret chekyapsizmi? Buning jarimasi bor!",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining ellik olti prim moddasiga ko‘ra, jamoat joylarida, jumladan jamoat transportida chekish uchun bazaviy hisoblash miqdorining uchdan bir qismi miqdorida jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Samolyotda chekilsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Havo kemasida chekish uchun esa bazaviy hisoblash miqdorining ikki baravari miqdorida jarima. Chekmoqchi bo‘lsangiz, faqat maxsus ajratilgan joydan foydalaning.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

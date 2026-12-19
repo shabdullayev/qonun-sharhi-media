@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Bolangiz qo‘shnining derazasini sindirdimi? Zararni kim to‘laydi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Fuqarolik kodeksining to‘qqiz yuz to‘qson uchinchi moddasiga ko‘ra, o‘n to‘rt yoshgacha bo‘lgan bola yetkazgan zarar uchun ota-onasi javob beradi, agar o‘z aybi yo‘qligini isbotlay olmasa.",
+   "who": "yigit"
+  },
+  {
+   "text": "O‘n besh yoshli bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "To‘qqiz yuz to‘qson to‘rtinchi moddaga ko‘ra, o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lganlar o‘zi javob beradi. Mol-mulki yetmasa, qolganini ota-ona to‘laydi. Avval qo‘shni bilan kelishing.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
