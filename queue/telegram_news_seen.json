@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/10/bibisora-assaubayeva-ozbekiston-fuqaroligini-olishi-haqidagi-xabarlarga-munosabat-bildirdi/",
-  "https://qalampir.uz/uz/news/lokomotiv-uzbekiston-kubogini-k-ulga-kiritdi-147870",
-  "https://kun.uz/news/2026/12/10/lokomotiv-tortinchi-marta-ozbekiston-kubogi-sohibi-boldi-64270",
   "https://daryo.uz/2026/12/10/bir-shaharda-tog-sahro-va-qor-dubayda-oila-bilan-qishki-tatilni-qanday-otkazish-mumkin/",
   "https://daryo.uz/2026/12/10/lokomotiv-ozbekiston-kubogi-sohibiga-aylandi/",
   "https://daryo.uz/2026/12/10/ozbekistonda-283-ta-korxonaga-elektr-energiyasi-va-gaz-uchun-24-4-mlrd-som-ortiqcha-hisoblangani-aniqlandi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/tramp-zhanubiy-koreyaga-ak-sh-k-ushinlarini-olib-chik-ib-ketish-bilan-ta%D2%B3did-k-ildi-148389",
   "https://daryo.uz/2026/12/19/fargonada-ozbekiston-turkiya-maxsus-sanoat-zonasi-tashkil-etiladi/",
   "https://kun.uz/news/2026/12/19/estoniya-rossiya-bilan-chegarasini-167-mln-evroga-mustahkamladi-65518",
-  "https://qalampir.uz/uz/news/el-nin-o-balosi-peruda-21-kishi-%D2%B3alok-buldi-paragvay-suv-ostida-k-oldi-148390"
+  "https://qalampir.uz/uz/news/el-nin-o-balosi-peruda-21-kishi-%D2%B3alok-buldi-paragvay-suv-ostida-k-oldi-148390",
+  "https://kun.uz/news/2026/12/19/dronlar-qora-dengizda-uchta-savdo-kemasiga-zarba-berdi-65522",
+  "https://kun.uz/news/2026/12/19/bugun-toshkentdan-urganchga-talabalar-uchun-qoshimcha-poezd-jonaydi-65520",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4995,
-   "title": "Специалисты по кибербезопасности будут проходить повышение квалификации не реже одного раза в два года",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/specialisty_po_kiberbezopasnosti_budut_prohodit_povyshenie_kvalifikacii_ne_reje_odnogo_raza_v_dva_goda",
-   "at": "2026-11-27T00:05:43+05:00"
-  },
   {
    "message_id": 4996,
    "title": "Камеры частных предпринимателей будут фиксировать непристёгнутый ремень безопасности",
@@ -3809,6 +3803,12 @@
    "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
    "at": "2026-12-18T23:47:11+05:00"
+  },
+  {
+   "message_id": 5349,
+   "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
+   "at": "2026-12-19T09:04:08+05:00"
   }
  ],
  "maxid": {
