@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/10/buyuk-britaniya-ilk-bor-boshqa-mamlakatning-barcha-fuqarolariga-viza-berishni-toxtatdi/",
-  "https://qalampir.uz/uz/news/chempion-sindorov-shakhmat-tozhini-uziniki-k-ildi-147878",
-  "https://kun.uz/news/2026/12/11/javohir-sindorov-shaxmat-toji-sohibi-64280",
-  "https://daryo.uz/2026/12/11/windarov-ozbek-javohiri-shaxmat-boyicha-jahon-tojini-qolga-kiritdi/",
-  "https://kun.uz/news/2026/12/11/galabalaringiz-bardavom-bolsin-saida-mirziyoeva-javohir-sindarovni-tabrikladi-64282",
-  "https://daryo.uz/2026/12/11/saida-mirziyoyeva-javohir-sindorovni-jahon-chempionligi-bilan-tabrikladi/",
   "https://daryo.uz/2026/12/11/maqsadimga-yetdim-juda-baxtiyorman-javohir-sindorov-jahon-chempionligidan-keyin-nimalar-dedi/",
   "https://kun.uz/news/2026/12/11/javohir-sindarov-buyuk-xizmatlari-uchun-ordeni-bilan-mukofotlandi-64292",
   "https://kun.uz/news/2026/12/11/shavkat-mirziyoev-sindarovning-yurishlari-shaxmat-darsliklarida-organiladi-64290",
@@ -1999,7 +1993,13 @@
   "https://qalampir.uz/uz/news/mozharo-anchelotti-braziliyani-tark-etishi-mumkin-148398",
   "https://qalampir.uz/uz/news/ra%D2%B3imova-2027-yilgi-australian-open-da-ishtirok-etadi-148397",
   "https://daryo.uz/2026/12/19/fargonada-kuchli-tasir-qiluvchi-dori-vositalari-va-giyohvandlik-vositalari-aniqlandi/",
-  "https://qalampir.uz/uz/news/apple-ning-sobik-khodimlari-alo%D2%B3ida-kompaniya-tashkil-etdi-148399"
+  "https://qalampir.uz/uz/news/apple-ning-sobik-khodimlari-alo%D2%B3ida-kompaniya-tashkil-etdi-148399",
+  "https://kun.uz/news/2026/12/19/erda-122-daraja-issiqda-ham-kopayadigan-mavjudot-bor-65553",
+  "https://kun.uz/news/2026/12/19/ilgari-biz-haqimizda-gapirishgan-bolsa-bugun-biz-bilan-maslahatlashishmoqda-bobur-bekmurodov-65562",
+  "https://kun.uz/news/2026/12/19/aqshda-sugurta-kompaniyasi-rahbarining-qotili-35-yilga-qamaldi-65550",
+  "https://daryo.uz/2026/12/19/nodirbek-yoqubboyev-2027-yilgi-fristayl-shaxmat-boyicha-jahon-chempionatiga-yollanma-oldi/",
+  "https://qalampir.uz/uz/news/irok-turkmanlari-fronti-sobik-ra%D2%B3barining-ugli-ulik-%D2%B3olda-topildi-148401",
+  "https://qalampir.uz/uz/news/latviya-rossiya-bilan-chegarani-yepsa-uzbekiston-bilan-alok-alarga-%D2%B3am-zarar-yetadi-parlament-spikeri-148400"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 4997,
-   "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
-   "at": "2026-11-27T08:37:27+05:00"
-  },
   {
    "message_id": 4998,
    "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
@@ -3809,6 +3803,12 @@
    "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
    "at": "2026-12-19T09:44:10+05:00"
+  },
+  {
+   "message_id": 5351,
+   "title": "«Ilgari biz haqimizda gapirishgan bo‘lsa, bugun biz bilan maslahatlashishmoqda» - Bobur Bekmurodov",
+   "link": "https://kun.uz/news/2026/12/19/ilgari-biz-haqimizda-gapirishgan-bolsa-bugun-biz-bilan-maslahatlashishmoqda-bobur-bekmurodov-65562",
+   "at": "2026-12-19T10:44:34+05:00"
   }
  ],
  "maxid": {
