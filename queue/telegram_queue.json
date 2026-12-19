@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-19T08:00:01+05:00",
+ "last_sent": "2026-12-19T13:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1811,10 +1811,13 @@
    "due": "2026-12-19T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-19/1300_hayot_20261219_qimor_tg.mp4",
    "caption": "Noqonuniy qimorga pul tikyapsizmi? Jarimasi qancha? 🎰\n\nQimor va tavakkalchilikka asoslangan boshqa o‘yinlarda qonunga xilof ravishda ishtirok etganlik uchun BHM ning 3 baravaridan 5 baravarigacha jarima solinadi, o‘yin ashyolari, tikilgan pul va yutuq musodara qilinadi.\n✅ Jazo qo‘llanilganidan keyin 1 yil ichida takrorlansa yoki voyaga yetmagan shaxs o‘yinga jalb qilinsa — BHM ning 5 baravaridan 10 baravarigacha jarima.\n✅ Bunday o‘yinlardan uzoq turing.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 191-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qimor #jarima #mamuriyjavobgarlik",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-19T13:00:01+05:00",
+   "message_id": 5353,
+   "signed": true
   },
   {
    "id": "2026-12-19_hayot_20261219_ishonchnoma",
