@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/tank-idlari-meni-tobladi-komil-allamzhonov-sergey-yezhkovni-k-anday-eslaydi-147941",
-  "https://daryo.uz/2026/12/11/rossiya-zaporojyeda-avtobusga-zarba-berdi-20-kishi-halok-boldi-foto-video/",
   "https://daryo.uz/2026/12/11/yilning-eng-yaxshi-ozbekistonlik-murabbiyi-sovrini-uchun-nomzodlar-elon-qilindi-foto/",
   "https://kun.uz/news/2026/12/11/fifa-dubayda-otkaziladigan-the-best-mukofotlarini-topshirish-marosimini-bekor-qildi-64424",
   "https://kun.uz/news/2026/12/11/shaxmat-tojini-olgan-javohir-va-maktablarda-yagona-davlat-imtihoni-mahalliy-dayjest-64423",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/men-nachalnik-militsiyaman-iib-boshligi-k-urik-lash-khodimiga-ta%D2%B3did-k-ildi-148459",
   "https://daryo.uz/2026/12/20/real-endrikning-kelajagi-boyicha-qaror-qabul-qildi-globo/",
   "https://kun.uz/news/2026/12/20/ozbek-shaxmatining-afsonasi-birinchi-ozbek-grossmeysteri-georgiy-azamov-haqida-65663",
-  "https://daryo.uz/2026/12/20/mutaxassislar-uyda-yolgiz-filmidagi-ogrilar-olgan-jarohatlarni-baholadi/"
+  "https://daryo.uz/2026/12/20/mutaxassislar-uyda-yolgiz-filmidagi-ogrilar-olgan-jarohatlarni-baholadi/",
+  "https://kun.uz/news/2026/12/20/zalujniy-elchilikdan-istefo-berdi-bu-ukraina-rahbariyati-uchun-kutilmagan-hol-boldi-65665",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5005,
-   "title": "“Karimov Gdlyanni topshirishni so‘rab Armanistonga murojaat qilgan” — sobiq amaldor",
-   "link": "https://daryo.uz/2026/11/27/karimov-gdlyanni-topshirishni-sorab-armanistonga-murojaat-qilgan-sobiq-amaldor/",
-   "at": "2026-11-27T14:58:28+05:00"
-  },
   {
    "message_id": 5006,
    "title": "Argentinada Markaziy bankka davlat xarajatlarini qoplash uchun pul bosish taqiqlandi",
@@ -3809,6 +3803,12 @@
    "title": "Er-xotinning umumiy mulki qanday bo‘linadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
    "at": "2026-12-20T08:41:26+05:00"
+  },
+  {
+   "message_id": 5365,
+   "title": "Упрощаются процессы регистрации иностранных граждан",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
+   "at": "2026-12-20T14:22:54+05:00"
   }
  ],
  "maxid": {
