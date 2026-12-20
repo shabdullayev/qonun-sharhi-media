@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/ak-sh-yana-bir-davlat-ra%D2%B3barini-takhtdan-agdarmok-chi-oav-147951",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
   "https://kun.uz/news/2026/12/11/kannavaro-osiyo-kubogi-yakuniga-qadar-ozbekiston-milliy-jamoasida-qoladi-oav-64441",
   "https://daryo.uz/2026/12/11/fifa-2026-yilgi-the-best-taqdirlash-marosimini-dubayda-otkazmaslikka-qaror-qildi/",
   "https://daryo.uz/2026/12/11/chirchiqdagi-maktabda-oquvchi-qizga-nisbatan-zoravonlik-qilingani-bilan-bogliq-holat-organilmoqda/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/20/shavkat-mirziyoyev-amaliy-tashrif-bilan-rossiyaga-boradi-2/",
   "https://daryo.uz/2026/12/20/trampning-shimoliy-koreyaga-safari-va-naqd-pulga-qaytish-bloomberg-2027-yil-uchun-17-ta-noodatiy-prognoz-elon-qildi/",
   "https://kun.uz/news/2026/12/20/amerikalik-haker-samolyot-ogirlab-rossiyaga-qochib-ketdi-65676",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-ertaga-sankt-peterburgga-boradi-148465"
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-ertaga-sankt-peterburgga-boradi-148465",
+  "https://daryo.uz/2026/12/20/oltin-top-uchun-asosiy-davogarlar-reytingi-yangilandi-givemesport/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5006,
-   "title": "Argentinada Markaziy bankka davlat xarajatlarini qoplash uchun pul bosish taqiqlandi",
-   "link": "https://daryo.uz/2026/11/27/argentinada-markaziy-bankka-davlat-xarajatlarini-qoplash-uchun-pul-bosish-taqiqlandi/",
-   "at": "2026-11-27T15:58:50+05:00"
-  },
   {
    "message_id": 5007,
    "title": "Senat xorijlik fuqarolarni taqdirlash uchun ikkita yangi orden ta’sis etilishini ma’qulladi",
@@ -3809,6 +3803,12 @@
    "title": "Упрощаются процессы регистрации иностранных граждан",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
    "at": "2026-12-20T14:22:54+05:00"
+  },
+  {
+   "message_id": 5366,
+   "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
+   "at": "2026-12-20T19:04:29+05:00"
   }
  ],
  "maxid": {
