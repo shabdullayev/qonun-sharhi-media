@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-20T13:00:01+05:00",
+ "last_sent": "2026-12-20T21:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1863,10 +1863,13 @@
    "due": "2026-12-20T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-20/2100_hayot_20261220_tovlamachilik_tg.mp4",
    "caption": "Sirni oshkor qilaman deb sizdan pul talab qilishyaptimi? 🚨\n\nBu tovlamachilik: zo‘rlik ishlatish, mulkni yo‘q qilish, maxfiy maʼlumotni oshkor qilish yoki tuhmat tarqatish bilan qo‘rqitib mol-mulk yoki pul talab qilish 3 yildan 5 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish bilan jazolanadi.\n✅ Takroran, ko‘p miqdorda yoki oldindan til biriktirgan guruh tomonidan sodir etilsa — 5 yildan 10 yilgacha ozodlikdan mahrum qilish.\n✅ Pul bermang, yozishmalarni saqlang va ichki ishlar organiga murojaat qiling.\n\n📚 Manba: Jinoyat kodeksi, 165-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBunday holatga duch kelganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #tovlamachilik #jinoyatkodeksi #xavfsizlik",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-20T21:00:02+05:00",
+   "message_id": 5367,
+   "signed": true
   },
   {
    "id": "2026-12-21_hayot_20261221_pasport",
