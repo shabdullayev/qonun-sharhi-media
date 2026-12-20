@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ishlayapsiz-u, qo‘lingizda mehnat shartnomasi yo‘qmi? Bu qonuniymi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining bir yuz oltinchi moddasiga ko‘ra, mehnat shartnomasi yozma shaklda, kamida ikki nusxada tuziladi. Bir nusxasi xodimga beriladi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Shartnomasiz ishga qo‘yishgan bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yuz yigirma sakkizinchi moddaga ko‘ra, shartnoma ish boshlangan kundan tuzilgan hisoblanadi. Ish beruvchi uni uch kun ichida rasmiylashtirishi shart. Nusxangizni talab qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ishlayotgan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

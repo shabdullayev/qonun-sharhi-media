@@ -2180,4 +2180,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #chekish #jarima #sogliq"
         ),
     },
+    {
+        "key": "hayot_20261223_shartnoma",
+        "date": "2026-12-23", "slot": "0800",
+        "palette": "mint",
+        "hook": "Shartnomasiz\nishlayapsizmi?",
+        "topic": "SHARTNOMA",
+        "law": "Mehnat kodeksi, 106 va 128-moddalar",
+        "law_short": "Mehnat kodeksi 106, 128-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishlayapsiz-u, qo‘lingizda mehnat shartnomasi yo‘qmi? Bu qonuniymi?",
+             "sub": "Ishlayapsiz-u, qo‘lingizda mehnat shartnomasi yo‘qmi? Bu qonuniymi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining bir yuz oltinchi moddasiga ko‘ra, mehnat shartnomasi yozma shaklda, kamida ikki nusxada tuziladi. Bir nusxasi xodimga beriladi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 106-modda: mehnat shartnomasi yozma shaklda, kamida 2 nusxada tuziladi. Bir nusxasi xodimga beriladi.",
+             "card": {"pill": "Mehnat kodeksi · 106-modda", "big": "2 nusxa", "note": "yozma shaklda, biri — xodimga"}},
+            {"who": "qiz",
+             "tts": "Shartnomasiz ishga qo‘yishgan bo‘lsa-chi?",
+             "sub": "Shartnomasiz ishga qo‘yishgan bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz yigirma sakkizinchi moddaga ko‘ra, shartnoma ish boshlangan kundan tuzilgan hisoblanadi. Ish beruvchi uni uch kun ichida rasmiylashtirishi shart. Nusxangizni talab qiling.",
+             "sub": "128-modda: shartnoma ish boshlangan kundan tuzilgan hisoblanadi. Ish beruvchi uni 3 kun ichida rasmiylashtirishi shart. Nusxangizni talab qiling.",
+             "card": {"pill": "128-modda · haqiqatda ishga qo‘yish", "rows": [["Tuzilgan", "1-kundan"], ["Muddat", "3 kun"]], "note": "ish boshlangan kundan eʼtiboran"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ishlayotgan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ishlayotgan do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ishlayapsiz-u, qo‘lingizda mehnat shartnomasi yo‘qmi? 📝\n\n"
+            "Mehnat shartnomasi yozma shaklda (qog‘ozda yoki elektron), kamida 2 nusxada tuziladi, bir nusxasi xodimga beriladi.\n"
+            "✅ Agar sizni shartnomasiz ishga qo‘yishgan bo‘lsa, shartnoma ish boshlangan kundan tuzilgan hisoblanadi.\n"
+            "✅ Ish beruvchi mehnat munosabatlarini ish boshlangan kundan 3 kun ichida rasmiylashtirishi shart — shartnoma nusxangizni talab qiling.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 106 va 128-moddalar") + "\n\n"
+            "Sizda yozma shartnoma bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ish #shartnoma"
+        ),
+    },
+    {
+        "key": "hayot_20261223_otalik",
+        "date": "2026-12-23", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Nikohsiz bola\notasiz qoladimi?",
+        "topic": "OTALIK",
+        "law": "Oila kodeksi, 61, 62 va 64-moddalar",
+        "law_short": "Oila kodeksi 61, 62, 64-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi?",
+             "sub": "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining oltmish birinchi moddasiga ko‘ra, ota va ona fuqarolik holati dalolatnomalarini qayd qilish organiga birgalikda ariza berishadi.",
+             "sub": "Men Qonun sharhiman. Oila kodeksi 61-modda: ota va ona FHDYo organiga birgalikda ariza berishadi.",
+             "card": {"pill": "Oila kodeksi · 61-modda", "big": "Birgalikda ariza", "note": "ota va ona — FHDYo organiga"}},
+            {"who": "qiz",
+             "tts": "Ota rozi bo‘lmasa-chi?",
+             "sub": "Ota rozi bo‘lmasa-chi?"},
+            {"who": "yigit",
+             "tts": "Oltmish ikkinchi moddaga ko‘ra, otalik sudda belgilanadi. Arizani ota-onadan biri yoki vasiy beradi. Shunda bola nikohdagi bolalar bilan teng huquqli bo‘ladi. Dalillarni to‘plang.",
+             "sub": "62-modda: otalik sudda belgilanadi. Arizani ota-onadan biri yoki vasiy beradi. Shunda bola nikohdagi bolalar bilan teng huquqli bo‘ladi. Dalillarni to‘plang.",
+             "card": {"pill": "62 va 64-moddalar", "rows": [["Qayerda", "sudda"], ["Huquqi", "teng"]], "note": "otalik sud tartibida belgilansa"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va kerakli insonga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va kerakli insonga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi? 👶\n\n"
+            "Ota va ona FHDYo organiga birgalikda ariza berishsa, otalik shu ariza asosida belgilanadi.\n"
+            "✅ Birgalikda ariza bo‘lmasa, otalik sud tartibida belgilanadi: arizani ota-onadan biri, vasiy (homiy) yoki bola voyaga yetgach o‘zi beradi. Sud birga yashash, umumiy ro‘zg‘or, bolani birga tarbiyalash kabi dalillarni inobatga oladi.\n"
+            "✅ Otalik belgilangach, bola nikohdagi bolalar bilan teng huquq va majburiyatlarga ega bo‘ladi.\n\n"
+            + SRC.format(law="Oila kodeksi, 61, 62 va 64-moddalar") + "\n\n"
+            "Bu haqda savolingiz bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otalik #farzand"
+        ),
+    },
+    {
+        "key": "hayot_20261223_svetofor",
+        "date": "2026-12-23", "slot": "2100",
+        "palette": "peach",
+        "hook": "Qizil chiroqqa\no‘tdingizmi?",
+        "topic": "SVETOFOR",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128⁴-modda",
+        "law_short": "MJtK 128⁴-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha?",
+             "sub": "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz yigirma sakkiz to‘rt prim moddasiga ko‘ra, taqiqlovchi signalga bo‘ysunmasdan o‘tish uchun bazaviy hisoblash miqdorining uch baravari miqdorida jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 128⁴-modda: taqiqlovchi signalga bo‘ysunmasdan o‘tish uchun BHM ning 3 baravari miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 128⁴-modda", "big": "3 BHM", "note": "qizil chiroqqa o‘tish uchun"}},
+            {"who": "qiz",
+             "tts": "Faqat to‘xtash chizig‘ini bosib o‘tsa-chi?",
+             "sub": "Faqat to‘xtash chizig‘ini bosib o‘tsa-chi?"},
+            {"who": "yigit",
+             "tts": "Moddaning birinchi qismiga ko‘ra, bunga bazaviy hisoblash miqdorining yarmi miqdorida jarima solinadi. Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.",
+             "sub": "Moddaning 1-qismiga ko‘ra, bunga BHM ning 1/2 qismi miqdorida jarima solinadi. Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.",
+             "card": {"pill": "128⁴-modda · 1, 2-qism", "rows": [["Stop chiziq", "1/2 BHM"], ["Qizil chiroq", "3 BHM"]], "note": "taqiqlovchi signalda"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha? 🚦\n\n"
+            "Svetoforning taqiqlovchi signaliga yoki tartibga soluvchining taqiqlovchi ishorasiga bo‘ysunmasdan o‘tish uchun BHM ning 3 baravari miqdorida jarima solinadi.\n"
+            "✅ Taqiqlovchi signalda to‘xtash chizig‘ini bosib kirish uchun — BHM ning 1/2 qismi miqdorida jarima.\n"
+            "✅ Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128⁴-modda") + "\n\n"
+            "Sizningcha, bu jarima to‘g‘rimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #yhq #svetofor #jarima"
+        ),
+    },
 ]

@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz yigirma sakkiz to‘rt prim moddasiga ko‘ra, taqiqlovchi signalga bo‘ysunmasdan o‘tish uchun bazaviy hisoblash miqdorining uch baravari miqdorida jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Faqat to‘xtash chizig‘ini bosib o‘tsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Moddaning birinchi qismiga ko‘ra, bunga bazaviy hisoblash miqdorining yarmi miqdorida jarima solinadi. Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

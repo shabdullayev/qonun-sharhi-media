@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining oltmish birinchi moddasiga ko‘ra, ota va ona fuqarolik holati dalolatnomalarini qayd qilish organiga birgalikda ariza berishadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ota rozi bo‘lmasa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Oltmish ikkinchi moddaga ko‘ra, otalik sudda belgilanadi. Arizani ota-onadan biri yoki vasiy beradi. Shunda bola nikohdagi bolalar bilan teng huquqli bo‘ladi. Dalillarni to‘plang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va kerakli insonga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
