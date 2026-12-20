@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-19T21:00:02+05:00",
+ "last_sent": "2026-12-20T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1837,10 +1837,13 @@
    "due": "2026-12-20T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-20/0800_hayot_20261220_ishvaqti_tg.mp4",
    "caption": "Kuniga 10 soatdan ishlayapsizmi? Qonun bo‘yicha qancha bo‘lishi kerak? ⏰\n\nIsh vaqtining normal davomiyligi besh yoki olti kunlik ish haftasida haftasiga 40 soatdan ortiq bo‘lishi mumkin emas.\n✅ 16 yoshdan 18 yoshgacha bo‘lgan xodimlar uchun — haftasiga ko‘pi bilan 36 soat, 15 yoshdan 16 yoshgacha — 24 soat.\n✅ Qonundan ortiq ishlatishsa, mehnat inspeksiyasiga murojaat qiling.\n\n📚 Manba: Mehnat kodeksi, 182 va 415-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz haftasiga necha soat ishlaysiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishvaqti #ishchihuquqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-20T08:00:02+05:00",
+   "message_id": 5361,
+   "signed": true
   },
   {
    "id": "2026-12-20_hayot_20261220_homilador",
