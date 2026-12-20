@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-20T08:00:02+05:00",
+ "last_sent": "2026-12-20T13:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1850,10 +1850,13 @@
    "due": "2026-12-20T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-20/1300_hayot_20261220_homilador_tg.mp4",
    "caption": "Homiladorsiz, eringiz esa taʼminot bermayaptimi? 🤰\n\nXotin homiladorlik davrida va bola tug‘ilgan kundan boshlab 3 yil davomida yetarli mablag‘i bor eridan sud orqali taʼminot (aliment) talab qilishga haqli.\n✅ Nikohdan ajralganidan keyin ham sobiq xotin shu muddatda aliment talab qilishi mumkin.\n✅ Kelishuv bo‘lmasa, sud alimentni har oy pul bilan to‘lanadigan qatʼiy summada belgilaydi.\n\n📚 Manba: Oila kodeksi, 117, 118 va 119-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu huquq haqida bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #aliment #oilakodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-20T13:00:01+05:00",
+   "message_id": 5364,
+   "signed": true
   },
   {
    "id": "2026-12-20_hayot_20261220_tovlamachilik",
