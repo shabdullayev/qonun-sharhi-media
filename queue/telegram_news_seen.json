@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
   "https://daryo.uz/2026/12/11/ozbekistonda-dollar-kursi-ketma-ket-yettinchi-kun-kotarildi-2/",
   "https://daryo.uz/2026/12/11/tramp-kuba-rahbariyatiga-shart-qoydi-turkiyaga-surgun-yoki-maduro-ssenariysi/",
   "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-yettinchi-kun-kutarildi-2-147936",
@@ -1999,7 +1998,8 @@
   "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
   "https://daryo.uz/2026/12/19/olmas-mavjudotlar-qaynagan-suv-zaharli-muhit-va-radiatsiyaga-dosh-beradigan-7-ta-organizm/",
   "https://daryo.uz/2026/12/19/jizzaxdagi-mehmonxonada-qariyb-6-7-mlrd-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/",
-  "https://daryo.uz/2026/12/20/toshkentda-uyidagi-yashirin-xonada-22-tup-nasha-yetishtirgan-fuqaro-aniqlandi/"
+  "https://daryo.uz/2026/12/20/toshkentda-uyidagi-yashirin-xonada-22-tup-nasha-yetishtirgan-fuqaro-aniqlandi/",
+  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5003,
-   "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
-   "at": "2026-11-27T14:38:41+05:00"
-  },
   {
    "message_id": 5004,
    "title": "Reklama ovozi teledasturnikidan baland bo‘lishi mumkin emas - Raqobat qo‘mitasi",
@@ -3809,6 +3803,12 @@
    "title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
    "link": "https://daryo.uz/2026/12/19/jizzaxdagi-mehmonxonada-qariyb-6-7-mlrd-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/",
    "at": "2026-12-20T00:08:34+05:00"
+  },
+  {
+   "message_id": 5362,
+   "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
+   "at": "2026-12-20T08:31:28+05:00"
   }
  ],
  "maxid": {
