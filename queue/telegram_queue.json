@@ -1924,6 +1924,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-23_hayot_20261223_shartnoma",
+   "due": "2026-12-23T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3c7fd4c38a59dbe5e5a04f81ecb0f476b3e0725d/videos/2026-12-23/0800_hayot_20261223_shartnoma_tg.mp4",
+   "caption": "Ishlayapsiz-u, qo‘lingizda mehnat shartnomasi yo‘qmi? 📝\n\nMehnat shartnomasi yozma shaklda (qog‘ozda yoki elektron), kamida 2 nusxada tuziladi, bir nusxasi xodimga beriladi.\n✅ Agar sizni shartnomasiz ishga qo‘yishgan bo‘lsa, shartnoma ish boshlangan kundan tuzilgan hisoblanadi.\n✅ Ish beruvchi mehnat munosabatlarini ish boshlangan kundan 3 kun ichida rasmiylashtirishi shart — shartnoma nusxangizni talab qiling.\n\n📚 Manba: Mehnat kodeksi, 106 va 128-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda yozma shartnoma bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ish #shartnoma",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-23_hayot_20261223_otalik",
+   "due": "2026-12-23T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3c7fd4c38a59dbe5e5a04f81ecb0f476b3e0725d/videos/2026-12-23/1300_hayot_20261223_otalik_tg.mp4",
+   "caption": "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi? 👶\n\nOta va ona FHDYo organiga birgalikda ariza berishsa, otalik shu ariza asosida belgilanadi.\n✅ Birgalikda ariza bo‘lmasa, otalik sud tartibida belgilanadi: arizani ota-onadan biri, vasiy (homiy) yoki bola voyaga yetgach o‘zi beradi. Sud birga yashash, umumiy ro‘zg‘or, bolani birga tarbiyalash kabi dalillarni inobatga oladi.\n✅ Otalik belgilangach, bola nikohdagi bolalar bilan teng huquq va majburiyatlarga ega bo‘ladi.\n\n📚 Manba: Oila kodeksi, 61, 62 va 64-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu haqda savolingiz bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otalik #farzand",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-23_hayot_20261223_svetofor",
+   "due": "2026-12-23T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3c7fd4c38a59dbe5e5a04f81ecb0f476b3e0725d/videos/2026-12-23/2100_hayot_20261223_svetofor_tg.mp4",
+   "caption": "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha? 🚦\n\nSvetoforning taqiqlovchi signaliga yoki tartibga soluvchining taqiqlovchi ishorasiga bo‘ysunmasdan o‘tish uchun BHM ning 3 baravari miqdorida jarima solinadi.\n✅ Taqiqlovchi signalda to‘xtash chizig‘ini bosib kirish uchun — BHM ning 1/2 qismi miqdorida jarima.\n✅ Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128⁴-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima to‘g‘rimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yhq #svetofor #jarima",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
