@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/zhavo%D2%B3ir-bilan-fakhrlanaman-bibisora-148005",
-  "https://daryo.uz/2026/12/12/surxon-olimpik-mobiuzni-yengib-superligada-qolish-vazifasini-uddaladi/",
   "https://qalampir.uz/uz/news/somalida-%D2%B3arbiy-samolet-k-ulab-13-kishi-%D2%B3alok-buldi-148008",
   "https://qalampir.uz/uz/news/serbiyadagi-da%D2%B3shatli-portlash-k-urbonlari-soni-kupaydi-148007",
   "https://kun.uz/news/2026/12/12/davlat-va-din-hokimiyat-kimning-qolida-maydon-64551",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/antarktidaning-eng-olis-nuk-tasidan-leninning-byusti-topildi-148505",
   "https://daryo.uz/2026/12/21/misrda-3500-yillik-hukmdor-mumiyasi-topildi-foto/",
   "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/",
-  "https://qalampir.uz/uz/news/uzcard-talaba-kartalari-isic-bilan-kuprok-imkoniyatlar-148503"
+  "https://qalampir.uz/uz/news/uzcard-talaba-kartalari-isic-bilan-kuprok-imkoniyatlar-148503",
+  "https://daryo.uz/2026/12/21/samarqandda-aholi-uchun-moljallangan-komirni-ustama-narxda-sotib-kelgan-shaxs-ushlandi/",
+  "https://yuridikmaslahat.uz/maqolalar/pensiya-stajini-ishlamaydigan-ota-onaga-qanday-yozdirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5016,
-   "title": "Xorijliklarga JSHSHIRni onlayn berish platformasi bir yildan ortiq vaqtdan beri ishga tushirilmagan — Senat",
-   "link": "https://daryo.uz/2026/11/28/xorijliklarga-jshshirni-onlayn-berish-platformasi-bir-yildan-ortiq-vaqtdan-beri-ishga-tushirilmagan-senat/",
-   "at": "2026-11-28T16:03:15+05:00"
-  },
   {
    "message_id": 5017,
    "title": "Как организуют тендеры для крупных проектов градостроительства",
@@ -3809,6 +3803,12 @@
    "title": "Учреждены новые государственные награды",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
    "at": "2026-12-21T12:50:05+05:00"
+  },
+  {
+   "message_id": 5378,
+   "title": "Pensiya stajini ishlamaydigan ota-onaga qanday yozdirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/pensiya-stajini-ishlamaydigan-ota-onaga-qanday-yozdirish-mumkin",
+   "at": "2026-12-21T16:21:52+05:00"
   }
  ],
  "maxid": {
