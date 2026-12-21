@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Yo‘lda sizni mashina urib ketdimi? Zararni kim to‘laydi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Fuqarolik kodeksining to‘qqiz yuz to‘qson to‘qqizinchi moddasiga ko‘ra, zararni mashina egasi to‘laydi. U faqat yengib bo‘lmas kuch yoki jabrlanuvchining qasdini isbotlasa, ozod bo‘ladi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ma’naviy zarar-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir ming yigirma birinchi moddaga ko‘ra, sog‘liqqa zarar yetsa, ma’naviy zarar ham aybidan qat’i nazar qoplanadi. Miqdorini sud belgilaydi. Shifokor hujjatlari va cheklarni saqlang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

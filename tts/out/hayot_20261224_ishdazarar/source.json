@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ishda qimmat jihozni buzib qo‘ydingizmi? Hammasini to‘laysizmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining uch yuz qirqinchi moddasiga ko‘ra, xodim zarar uchun odatda o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Qachon to‘liq to‘lanadi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Masalan, zarar qasddan yoki mast holda yetkazilgan bo‘lsa. Undirishdan oldin ish beruvchi tekshiruv o‘tkazib, sizdan yozma tushuntirish so‘rashi shart. Tushuntirishda hammasini aniq yozing.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

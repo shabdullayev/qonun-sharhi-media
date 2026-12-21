@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Yangi yilda petarda otmoqchimisiz? Jarimasini bilasizmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz sakson besh prim moddasiga ko‘ra, pirotexnikadan qonunga xilof foydalanganga bazaviy hisoblash miqdorining o‘n besh baravaridan yigirma besh baravarigacha jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Uyda saqlasa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Qonunga xilof saqlash yoki tashish uchun o‘ttiz baravarigacha, chetdan olib kirish uchun ellik baravarigacha jarima. Buyumlar musodara qilinadi. Bolalaringizga ham tushuntiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

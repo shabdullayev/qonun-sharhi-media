@@ -2294,4 +2294,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #yhq #svetofor #jarima"
         ),
     },
+    {
+        "key": "hayot_20261224_ishdazarar",
+        "date": "2026-12-24", "slot": "0800",
+        "palette": "teal",
+        "hook": "Ishda jihozni\nbuzdingizmi?",
+        "topic": "ISHDA ZARAR",
+        "law": "Mehnat kodeksi, 340, 342 va 344-moddalar",
+        "law_short": "Mehnat kodeksi 340, 342, 344-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishda qimmat jihozni buzib qo‘ydingizmi? Hammasini to‘laysizmi?",
+             "sub": "Ishda qimmat jihozni buzib qo‘ydingizmi? Hammasini to‘laysizmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining uch yuz qirqinchi moddasiga ko‘ra, xodim zarar uchun odatda o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 340-modda: xodim zarar uchun odatda o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.",
+             "card": {"pill": "Mehnat kodeksi · 340-modda", "big": "1 oylik maosh", "note": "odatda javobgarlik chegarasi"}},
+            {"who": "qiz",
+             "tts": "Qachon to‘liq to‘lanadi?",
+             "sub": "Qachon to‘liq to‘lanadi?"},
+            {"who": "yigit",
+             "tts": "Masalan, zarar qasddan yoki mast holda yetkazilgan bo‘lsa. Undirishdan oldin ish beruvchi tekshiruv o‘tkazib, sizdan yozma tushuntirish so‘rashi shart. Tushuntirishda hammasini aniq yozing.",
+             "sub": "Masalan, zarar qasddan yoki mast holda yetkazilgan bo‘lsa. Undirishdan oldin ish beruvchi tekshiruv o‘tkazib, sizdan yozma tushuntirish so‘rashi shart. Tushuntirishda hammasini aniq yozing.",
+             "card": {"pill": "342 va 344-moddalar", "rows": [["Qasddan", "to‘liq"], ["Mast holda", "to‘liq"]], "note": "avval tekshiruv va tushuntirish xati"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ishda qimmat jihozni buzib qo‘ydingizmi? Hammasini to‘laysizmi? 🛠️\n\n"
+            "Umumiy qoidaga ko‘ra, xodim ish beruvchiga yetkazgan zarar uchun o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.\n"
+            "✅ Qonunda belgilangan hollarda zarar to‘liq qoplanadi: masalan, qasddan yoki mast holda yetkazilganda, to‘liq moddiy javobgarlik shartnomasi bo‘yicha kamomad chiqqanda.\n"
+            "✅ Ish beruvchi avval xizmat tekshiruvi o‘tkazishi va sizdan yozma tushuntirish so‘rashi shart — unda vaziyatni aniq yozing.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 340, 342 va 344-moddalar") + "\n\n"
+            "Sizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ish #maosh"
+        ),
+    },
+    {
+        "key": "hayot_20261224_avariya",
+        "date": "2026-12-24", "slot": "1300",
+        "palette": "sky",
+        "hook": "Mashina urib ketsa,\nkim to‘laydi?",
+        "topic": "AVARIYA",
+        "law": "Fuqarolik kodeksi, 999 va 1021-moddalar",
+        "law_short": "Fuqarolik kodeksi 999, 1021-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yo‘lda sizni mashina urib ketdimi? Zararni kim to‘laydi?",
+             "sub": "Yo‘lda sizni mashina urib ketdimi? Zararni kim to‘laydi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining to‘qqiz yuz to‘qson to‘qqizinchi moddasiga ko‘ra, zararni mashina egasi to‘laydi. U faqat yengib bo‘lmas kuch yoki jabrlanuvchining qasdini isbotlasa, ozod bo‘ladi.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksi 999-modda: zararni mashina egasi to‘laydi. U faqat yengib bo‘lmas kuch yoki jabrlanuvchining qasdini isbotlasa, ozod bo‘ladi.",
+             "card": {"pill": "Fuqarolik kodeksi · 999-modda", "big": "Mashina egasi", "note": "yetkazilgan zararni to‘laydi"}},
+            {"who": "qiz",
+             "tts": "Ma’naviy zarar-chi?",
+             "sub": "Maʼnaviy zarar-chi?"},
+            {"who": "yigit",
+             "tts": "Bir ming yigirma birinchi moddaga ko‘ra, sog‘liqqa zarar yetsa, ma’naviy zarar ham aybidan qat’i nazar qoplanadi. Miqdorini sud belgilaydi. Shifokor hujjatlari va cheklarni saqlang.",
+             "sub": "1021-modda: sog‘liqqa zarar yetsa, maʼnaviy zarar ham aybidan qatʼi nazar qoplanadi. Miqdorini sud belgilaydi. Shifokor hujjatlari va cheklarni saqlang.",
+             "card": {"pill": "1021-modda · maʼnaviy zarar", "rows": [["Asos", "sog‘liqqa zarar"], ["Miqdori", "sud belgilaydi"]], "note": "aybidan qatʼi nazar qoplanadi"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Yo‘lda sizni mashina urib ketdimi? Zararni kim to‘laydi? 🚗\n\n"
+            "Transport vositasi oshiqcha xavf manbai hisoblanadi: u yetkazgan zararni mashinaning qonuniy egasi to‘laydi. U zarar yengib bo‘lmas kuch yoki jabrlanuvchining qasdi oqibatida yuz berganini isbotlasagina, javobgarlikdan ozod bo‘ladi.\n"
+            "✅ Sog‘liqqa zarar yetgan bo‘lsa, maʼnaviy zarar ham aybidan qatʼi nazar pul bilan qoplanadi, miqdorini sud belgilaydi.\n"
+            "✅ Hodisani YHXBga rasmiylashtiring, shifokor hujjatlari va xarajat cheklarini saqlang.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 999 va 1021-moddalar") + "\n\n"
+            "Sizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #avariya #fuqarolikkodeksi #piyoda"
+        ),
+    },
+    {
+        "key": "hayot_20261224_petarda",
+        "date": "2026-12-24", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Petarda otsangiz,\njarima bormi?",
+        "topic": "PETARDA",
+        "law": "Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 185¹-modda",
+        "law_short": "MJtK 185¹-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yangi yilda petarda otmoqchimisiz? Jarimasini bilasizmi?",
+             "sub": "Yangi yilda petarda otmoqchimisiz? Jarimasini bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz sakson besh prim moddasiga ko‘ra, pirotexnikadan qonunga xilof foydalanganga bazaviy hisoblash miqdorining o‘n besh baravaridan yigirma besh baravarigacha jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 185¹-modda: pirotexnikadan qonunga xilof foydalanganga BHM ning 15 baravaridan 25 baravarigacha jarima solinadi.",
+             "card": {"pill": "MJtK · 185¹-modda", "big": "15–25 BHM", "note": "qonunga xilof foydalanish uchun"}},
+            {"who": "qiz",
+             "tts": "Uyda saqlasa-chi?",
+             "sub": "Uyda saqlasa-chi?"},
+            {"who": "yigit",
+             "tts": "Qonunga xilof saqlash yoki tashish uchun o‘ttiz baravarigacha, chetdan olib kirish uchun ellik baravarigacha jarima. Buyumlar musodara qilinadi. Bolalaringizga ham tushuntiring.",
+             "sub": "Qonunga xilof saqlash yoki tashish uchun 30 baravarigacha, chetdan olib kirish uchun 50 baravarigacha jarima. Buyumlar musodara qilinadi. Bolalaringizga ham tushuntiring.",
+             "card": {"pill": "185¹-modda · 2, 3-qism", "rows": [["Saqlash", "15–30 BHM"], ["Olib kirish", "25–50 BHM"]], "note": "buyumlar musodara qilinadi"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ota-onalarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Yangi yilda petarda otmoqchimisiz? Jarimasini bilasizmi? 🎆\n\n"
+            "Pirotexnika buyumlaridan qonunga xilof foydalanganlik uchun BHM ning 15 baravaridan 25 baravarigacha jarima solinadi va buyumlar musodara qilinadi.\n"
+            "✅ Qonunga xilof tayyorlash, saqlash yoki tashish uchun — 15 baravaridan 30 baravarigacha jarima.\n"
+            "✅ O‘zbekistonga qonunga xilof olib kirish uchun — 25 baravaridan 50 baravarigacha jarima.\n"
+            "✅ Bayram oldidan bolalaringizga ham tushuntiring.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 185¹-modda") + "\n\n"
+            "Sizningcha, bu jarima to‘g‘rimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #yangiyil #petarda #jarima"
+        ),
+    },
 ]
