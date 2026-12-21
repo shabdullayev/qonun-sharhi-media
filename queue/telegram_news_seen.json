@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/13/ortiqcha-suyuqlikdan-xalos-bolish-shishlarni-kamaytirishga-yordam-beradigan-9-ta-mahsulot/",
-  "https://daryo.uz/2026/12/13/vinisiusning-yaqinlari-uni-realdan-ketishga-kondirmoqchi-marca/",
-  "https://kun.uz/news/2026/12/13/siti-yana-ochko-yoqotdi-barsa-oyinida-tennischa-hisob-64590",
   "https://daryo.uz/2026/12/13/tramp-ukrainaga-qachon-borishini-ochiqladi/",
   "https://daryo.uz/2026/12/13/ozbekistonda-2027-yilda-bolalar-nafaqasi-va-moddiy-yordam-oluvchi-oilalar-soni-qisqartiriladimi/",
   "https://kun.uz/news/2026/12/13/serbiyadagi-zavodda-kuchli-portlash-11-kishi-halok-bolib-18-ming-kishi-yaralangan-64595",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/21/ozbekistonda-1-yanvardan-xayriya-mablaglarini-yigish-boyicha-milliy-platforma-ishga-tushirilishi-mumkin/",
   "https://kun.uz/news/2026/12/21/shavkat-mirziyoev-va-vladimir-putin-yil-yakunlarini-sarhisob-qildilar-65852",
   "https://daryo.uz/2026/12/21/sankt-peterburgda-shavkat-mirziyoyev-va-vladimir-putinning-uchrashuvi-bolib-otdi-2/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-vladimir-putin-bilan-uchrashdi-video-148529"
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-vladimir-putin-bilan-uchrashdi-video-148529",
+  "https://qalampir.uz/uz/news/blogerlar-britaniya-aviatashuvchisiga-yashirincha-kuzatuv-k-urilmasini-urnatdi-148530",
+  "https://qalampir.uz/uz/news/sssss-2-148525",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5021,
-   "title": "Senat safarbarlik tayyorgarligi to‘g‘risidagi qonunni ma’qulladi",
-   "link": "https://qalampir.uz/uz/news/senat-safarbarlik-tayyergarligi-tugrisidagi-k-onunni-ma-k-ulladi-147173",
-   "at": "2026-11-28T18:54:00+05:00"
-  },
   {
    "message_id": 5022,
    "title": "Harbiy xizmatga chaqirilgan fuqarolar safarbarlik davrida soliqlar va boshqa majburiy to‘lovlarni to‘lashdan ozod etilad",
@@ -3809,6 +3803,12 @@
    "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
    "at": "2026-12-21T20:22:54+05:00"
+  },
+  {
+   "message_id": 5384,
+   "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
+   "at": "2026-12-21T22:23:31+05:00"
   }
  ],
  "maxid": {
