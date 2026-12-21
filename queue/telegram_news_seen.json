@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/13/yangi-toshkentda-aqshning-pittsburg-universiteti-filiali-tashkil-etilishi-mumkin/",
-  "https://daryo.uz/2026/12/13/agrobankda-korrupsiyaga-qarshi-kurashish-tizimi-2026-yil-9-oylik-natijalari-va-ustuvor-vazifalar/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-ak-shdagi-uzbekistonliklar-bilan-uchrashdi-2-148023",
-  "https://qalampir.uz/uz/news/samark-anddagi-uyga-ut-ketdi-148024",
   "https://daryo.uz/2026/12/13/belgiyada-bosh-vazir-byudjet-masalasida-kelishuvga-erishilmagach-istefoga-chiqdi/",
   "https://daryo.uz/2026/12/13/abduqodir-husanovning-chelsiga-qarshi-oyini-qanday-baholandi-2/",
   "https://daryo.uz/2026/12/13/ozbekistonlik-fermer-va-agronomlar-kaliforniyaga-malaka-oshirishga-yuboriladi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/21/dunyoning-eng-boy-tadbirkorlarini-qoriqlash-qanchaga-tushishi-malum-boldi/",
   "https://daryo.uz/2026/12/21/samarqandga-kochalarni-supuruvchi-va-yuvuvchi-10-ta-maxsus-texnika-olib-kelindi/",
   "https://qalampir.uz/uz/news/2026-yilning-eng-mu%D2%B3im-10-ta-kashfiyeti-e-lon-k-ilindi-148524",
-  "https://daryo.uz/2026/12/21/ozbekistonda-yil-boshidan-buyon-4-milliard-somlik-noqonuniy-pirotexnika-vositalari-olib-qoyildi/"
+  "https://daryo.uz/2026/12/21/ozbekistonda-yil-boshidan-buyon-4-milliard-somlik-noqonuniy-pirotexnika-vositalari-olib-qoyildi/",
+  "https://kun.uz/news/2026/12/21/si-agentlar-nazoratdan-chiqib-virtual-toy-otkazishdi-va-qiz-modelini-yaratishdi-65842",
+  "https://kun.uz/news/2026/12/21/evropaning-rossiya-hujumi-haqidagi-xavotirlari-nimalar-malum-65840",
+  "https://daryo.uz/2026/12/21/putin-natoni-zabt-eta-olmaydi-vahimani-toxtating-polsha-tiv-rossiya-bilan-ehtimoliy-urush-haqida/",
+  "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5020,
-   "title": "General-leytenant G‘ayratullo Yoziev 15 yilga qamaldi",
-   "link": "https://kun.uz/news/2026/11/28/general-leytenant-gayratullo-yoziev-15-yilga-qamaldi-62684",
-   "at": "2026-11-28T17:53:43+05:00"
-  },
   {
    "message_id": 5021,
    "title": "Senat safarbarlik tayyorgarligi to‘g‘risidagi qonunni ma’qulladi",
@@ -3809,6 +3803,12 @@
    "title": "MIB qarzdorligini qanday tekshirish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
    "at": "2026-12-21T19:02:43+05:00"
+  },
+  {
+   "message_id": 5382,
+   "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
+   "at": "2026-12-21T20:22:54+05:00"
   }
  ],
  "maxid": {
