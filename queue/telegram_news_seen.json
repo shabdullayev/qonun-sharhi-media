@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/samsung-ning-81-ming-dollarlik-oltin-smartfoni-yasaldi-147985",
   "https://qalampir.uz/uz/news/navoiyda-sud-ya-yt%D2%B3-ok-ibatida-fozhiali-%D2%B3alok-buldi-147987",
   "https://daryo.uz/2026/12/12/uchquduq-tumani-sudining-tergov-sudyasi-yth-oqibatida-halok-boldi/",
   "https://qalampir.uz/uz/news/toshkentda-benzin-narkhini-pasaytirish-buyicha-kelishuvga-erishildi-147988",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/21/myu-20-oringa-tushib-ketdi-vinisius-yana-tomosha-korsatdi-65780",
   "https://kun.uz/news/2026/12/21/atom-energetikasi-suverenitet-g20-va-tripp-yolagi-aqsh-davlat-departamenti-rasmiy-vakili-bilan-intervyu-65781",
   "https://daryo.uz/2026/12/21/rossiyada-alisher-navoiy-sherlarining-qariyb-200-yillik-qolyozmasi-aniqlandi/",
-  "https://daryo.uz/2026/12/21/bahodir-jalolov-fransiyalik-olimpiada-chempionini-jangga-chaqirdi/"
+  "https://daryo.uz/2026/12/21/bahodir-jalolov-fransiyalik-olimpiada-chempionini-jangga-chaqirdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5015,
-   "title": "Masofadan ishlovchi xodimlarni SMS orqali ishdan bo‘shatish mumkin bo‘ladi",
-   "link": "https://kun.uz/news/2026/11/28/masofadan-ishlovchi-xodimlarni-sms-orqali-ishdan-boshatish-mumkin-boladi-62662",
-   "at": "2026-11-28T14:02:56+05:00"
-  },
   {
    "message_id": 5016,
    "title": "Xorijliklarga JSHSHIRni onlayn berish platformasi bir yildan ortiq vaqtdan beri ishga tushirilmagan — Senat",
@@ -3809,6 +3803,12 @@
    "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
    "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
    "at": "2026-12-21T12:30:06+05:00"
+  },
+  {
+   "message_id": 5376,
+   "title": "Учреждены новые государственные награды",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
+   "at": "2026-12-21T12:50:05+05:00"
   }
  ],
  "maxid": {
