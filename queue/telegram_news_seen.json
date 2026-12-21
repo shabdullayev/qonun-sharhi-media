@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/12/shaffof-suv-ham-zaharli-bolishi-mumkin-ozbek-olimlari-suvdagi-qorgoshinni-aniqlash-usulini-yaratdi-64546",
-  "https://qalampir.uz/uz/news/ukrainadagi-portlashlar-zarari-10-mlrd-dollarga-yetdi-148015",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
   "https://kun.uz/news/2026/12/12/oquvchi-va-talabalarga-qishki-tatil-28-dekabrdan-boshlanadi-64553",
   "https://daryo.uz/2026/12/12/qozogistonda-yth-oqibatida-ikki-nafar-ozbekistonlik-halok-boldi/",
   "https://daryo.uz/2026/12/12/aqsh-vakillar-palatasi-eronga-qarshi-urushni-toxtatishga-qaratilgan-rezolyutsiyani-maqulladi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/rasman-zhaparovning-saylovdagi-8-rak-ibi-ma-lum-buldi-148510",
   "https://qalampir.uz/uz/news/endi-ishlatilgan-va-onlayn-sotiladigan-tovarlarga-%D2%B3am-k-at-iy-talab-k-uyiladi-148509",
   "https://kun.uz/news/2026/12/21/kia-k3-oyiga-12-mln-somdan-yillik-0-foizdan-boshlanadigan-foiz-stavkasi-asosida-qulay-xarid-shartlari-65801",
-  "https://daryo.uz/2026/12/21/eski-tilla-taqinchoqlarni-maxsus-korxonalarga-sotgan-fuqarolar-1-foiz-daromad-soligi-tolaydi/"
+  "https://daryo.uz/2026/12/21/eski-tilla-taqinchoqlarni-maxsus-korxonalarga-sotgan-fuqarolar-1-foiz-daromad-soligi-tolaydi/",
+  "https://kun.uz/news/2026/12/21/yosh-konservatorlar-vensni-hushtakbozlik-bilan-qarshiladi-ong-qanotdagi-bolinish-kuchaymoqda-65811",
+  "https://daryo.uz/2026/12/21/eronda-energiya-tanqisligi-sabab-davlat-idoralari-va-maktablar-yana-yopiladi/",
+  "https://qalampir.uz/uz/news/toshkentdan-3-kunda-100-mingdan-ortik-talaba-chik-ib-ketdi-148511"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5017,
-   "title": "Как организуют тендеры для крупных проектов градостроительства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
-   "at": "2026-11-28T16:43:37+05:00"
-  },
   {
    "message_id": 5018,
    "title": "O‘zbekistonda safarbarlik davrida harbiy xizmatga chaqirilgan fuqarolarga soliq va kredit imtiyozlari berilishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Pensiya stajini ishlamaydigan ota-onaga qanday yozdirish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/pensiya-stajini-ishlamaydigan-ota-onaga-qanday-yozdirish-mumkin",
    "at": "2026-12-21T16:21:52+05:00"
+  },
+  {
+   "message_id": 5379,
+   "title": "Yosh konservatorlar Vensni hushtakbozlik bilan qarshiladi. O‘ng qanotdagi bo‘linish kuchaymoqda",
+   "link": "https://kun.uz/news/2026/12/21/yosh-konservatorlar-vensni-hushtakbozlik-bilan-qarshiladi-ong-qanotdagi-bolinish-kuchaymoqda-65811",
+   "at": "2026-12-21T17:21:48+05:00"
   }
  ],
  "maxid": {
