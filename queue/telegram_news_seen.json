@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/13/islom-tsivilizatsiyasi-markazi-dunyoning-eng-gozal-muzeylaridan-biri-deb-topildi-64578",
   "https://kun.uz/news/2026/12/13/tramp-zelenskiydan-moskvaga-borishni-talab-qildi-oav-64580",
   "https://kun.uz/news/2026/12/13/shavkat-mirziyoevga-doral-shahrining-kaliti-topshirildi-64582",
   "https://qalampir.uz/uz/news/shavkat-mirziyeevga-doral-sha%D2%B3rining-kaliti-topshirildi-148022",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/21/science-jurnali-2026-yilning-eng-muhim-ilmiy-kashfiyotlarini-elon-qildi-65832",
   "https://daryo.uz/2026/12/21/milliarderga-aylangan-norvegiyalik-baliqchi-bitta-sarmoya-tufayli-4-2-mlrd-dollar-yoqotdi/",
   "https://qalampir.uz/uz/news/zurlashda-gumonlanayetgan-saudiyalik-diplomatlar-britaniyadan-k-ochib-ketdi-148521",
-  "https://qalampir.uz/uz/news/a%D2%B3oliga-azhratilgan-kumirni-ustiga-pul-k-uyib-sotayetgan-shakhs-ushlandi-video-148520"
+  "https://qalampir.uz/uz/news/a%D2%B3oliga-azhratilgan-kumirni-ustiga-pul-k-uyib-sotayetgan-shakhs-ushlandi-video-148520",
+  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5019,
-   "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
-   "at": "2026-11-28T17:23:49+05:00"
-  },
   {
    "message_id": 5020,
    "title": "General-leytenant G‘ayratullo Yoziev 15 yilga qamaldi",
@@ -3809,6 +3803,12 @@
    "title": "Rossiyalik jinoiy avtoritetlar Axtam Samarkandskiyni «qonundagi o‘g‘ri» maqomiga ko‘tardi - OAV",
    "link": "https://kun.uz/news/2026/12/21/rossiyalik-jinoiy-avtoritetlar-axtam-samarkandskiyni-qonundagi-ogri-maqomiga-kotardi-oav-65819",
    "at": "2026-12-21T17:51:49+05:00"
+  },
+  {
+   "message_id": 5381,
+   "title": "MIB qarzdorligini qanday tekshirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
+   "at": "2026-12-21T19:02:43+05:00"
   }
  ],
  "maxid": {
