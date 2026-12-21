@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-20T21:00:02+05:00",
+ "last_sent": "2026-12-21T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1876,10 +1876,13 @@
    "due": "2026-12-21T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-21/0800_hayot_20261221_pasport_tg.mp4",
    "caption": "Pasportingiz yo‘qolib qoldimi? Buning uchun jarima bormi? 🪪\n\nPasport yoki ID-kartani yo‘qotish, yaroqsiz holga keltirish yoki yo‘q qilish uchun BHM ning 1 baravari miqdorida jarima solinadi (1 yil ichida takrorlansa — 5 baravar).\n✅ Yaroqli pasport yoki ID-kartasiz yashash uchun — BHM ning yarmi miqdorida jarima, 1 yil ichida takrorlansa — 3 baravar.\n✅ 18 yoshgacha va 60 yoshdan oshgan shaxslar bu modda bo‘yicha javobgarlikka tortilmaydi. Hujjat muddatini kuzatib, o‘z vaqtida almashtiring.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 223-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nPasportingiz muddati qachon tugashini bilasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #pasport #idkarta #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-21T08:00:02+05:00",
+   "message_id": 5368,
+   "signed": true
   },
   {
    "id": "2026-12-21_hayot_20261221_tamir",
