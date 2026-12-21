@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/12/u-na-kema-na-samolyot-edi-kaspiyda-mudrayotgan-sovet-maxluqi-haqida-nimalar-malum/",
-  "https://daryo.uz/2026/12/12/ozbekistonlik-hakamlar-ispaniya-va-italiya-ortasidagi-u-17-jahon-chempionati-finalida-ishlaydi/",
-  "https://qalampir.uz/uz/news/ak-shda-257-ming-bolaning-ota-onasi-%D2%B3ibsga-tushdi-147970",
   "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
   "https://kun.uz/news/2026/12/12/nasa-quyosh-shamolini-40-kun-davomida-uch-olchamda-kuzatdi-64509",
   "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/21/le-pen-ukrainaga-qurol-etkazib-berishni-davom-ettirishga-vada-berdi-65743",
   "https://kun.uz/news/2026/12/21/xitoyda-besh-qavatli-uydek-ulkan-mashina-dengiz-ostida-tunnel-qaziydi-65747",
   "https://daryo.uz/2026/12/21/ozbekistonda-mobil-aloqa-daqiqalari-va-internet-hajmini-mustaqil-tanlash-imkoni-berilishi-mumkin/",
-  "https://daryo.uz/2026/12/21/bloomberg-ozbekistonni-2027-yilda-sayohat-qilish-uchun-eng-yaxshi-27-ta-yonalish-qatoriga-kiritdi/"
+  "https://daryo.uz/2026/12/21/bloomberg-ozbekistonni-2027-yilda-sayohat-qilish-uchun-eng-yaxshi-27-ta-yonalish-qatoriga-kiritdi/",
+  "https://kun.uz/news/2026/12/21/shvetsiyada-daraxtlarni-kesib-olib-ketadigan-ulkan-dron-yaratildi-65751",
+  "https://daryo.uz/2026/12/21/britaniya-kutubxonasida-shekspirning-asaridan-olingan-xvi-asrga-oid-nomalum-kochirmalar-topildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_ferganskoy_oblasti_sozdaetsya_specialnaya_promzona_uzbekistan-turciya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5009,
-   "title": "O‘zbekistonda yangi alifboga o‘tish tartibi belgilanmoqda",
-   "link": "https://kun.uz/news/2026/11/28/ozbekistonda-yangi-alifboga-otish-tartibi-belgilanmoqda-62610",
-   "at": "2026-11-28T09:32:09+05:00"
-  },
   {
    "message_id": 5010,
    "title": "Telekanallardagi reklama ovozidan shikoyat qilinmoqda, Raqobat qo‘mitasi o‘rganish o‘tkazadi",
@@ -3809,6 +3803,12 @@
    "title": "Donbass rejasi: navbatdagi muddat va konstitutsiyaviy qopqon",
    "link": "https://kun.uz/news/2026/12/21/donbass-rejasi-navbatdagi-muddat-va-konstitutsiyaviy-qopqon-65556",
    "at": "2026-12-21T10:29:22+05:00"
+  },
+  {
+   "message_id": 5371,
+   "title": "В Ферганской области создается специальная промзона «Узбекистан-Турция»",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_ferganskoy_oblasti_sozdaetsya_specialnaya_promzona_uzbekistan-turciya",
+   "at": "2026-12-21T10:59:39+05:00"
   }
  ],
  "maxid": {
