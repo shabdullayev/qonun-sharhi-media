@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-21T08:00:02+05:00",
+ "last_sent": "2026-12-21T13:00:24+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1889,10 +1889,13 @@
    "due": "2026-12-21T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/e6702b00dbdd6d617199684ecaa922e7d78921c1/videos/2026-12-21/1300_hayot_20261221_tamir_tg.mp4",
    "caption": "Telefoningizni taʼmirlashdi, lekin baribir buzuqmi? 🔧\n\nIsh yoki xizmatda jiddiy kamchilik bo‘lsa, isteʼmolchi kamchilikni bepul bartaraf etishni, narxni mutanosib kamaytirishni, ishni takroran bajarishni yoki shartnomani bekor qilib zararni qoplashni talab qilishi mumkin.\n✅ Kamchilik isteʼmolchi talab qilgan kundan boshlab 20 kun ichida bartaraf etilishi kerak (shartnomada qisqaroq muddat bo‘lishi mumkin).\n✅ Kechiktirilsa, ijrochi har bir kun uchun xizmat narxining 1 foizi miqdorida penya to‘laydi. Talabni yozma bering, chekni saqlang.\n\n📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 19-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #tamir #xizmat",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-21T13:00:24+05:00",
+   "message_id": 5377,
+   "signed": true
   },
   {
    "id": "2026-12-21_hayot_20261221_maktab",
