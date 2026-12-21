@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/dunedagi-eng-k-ari-ayel-vafot-etdi-147963",
-  "https://qalampir.uz/uz/news/ak-shdagi-maszhidga-%D2%B3uzhum-k-ilindi-k-urbonlar-bor-147962",
-  "https://kun.uz/news/2026/12/12/toshkentda-7566-million-somlik-benzin-talon-toroj-qilindi-64501",
-  "https://daryo.uz/2026/12/12/wba-superogir-vazn-toifasidagi-chempionlik-kamari-uchun-jangda-entoni-joshua-tayson-fyurini-maglub-etdi/",
-  "https://qalampir.uz/uz/news/gitler-k-ulga-olindi-147964",
-  "https://kun.uz/news/2026/12/12/ozbekiston-va-keniya-ortasida-togridan-togri-aviaqatnovlar-ochilishi-mumkin-64503",
   "https://qalampir.uz/uz/news/isroilning-yangi-bosh-vaziri-gazoni-bombaladi-k-urbonlar-bor-147966",
   "https://qalampir.uz/uz/news/messi-menda-%D2%B3alol-va-yakhshi-inson-sifatida-taassurot-k-oldirdi-badzho-147965",
   "https://kun.uz/news/2026/12/12/eronda-4-ming-yil-avval-uloqchani-odamdek-dafn-etishgan-64499",
@@ -1999,7 +1993,13 @@
   "https://daryo.uz/2026/12/21/ozbekistonda-jac-elektromobillarini-ishlab-chiqarish-yolga-qoyilishi-mumkin/",
   "https://qalampir.uz/uz/news/yunayted-apl-turnir-zhadvalida-okhirgi-uringa-tushib-ketdi-148472",
   "https://kun.uz/news/2026/12/21/yangi-toshkent-bosh-rejasini-yaratgan-kompaniya-gulistonga-ham-jalb-etiladi-65732",
-  "https://qalampir.uz/uz/news/ukraina-k-rim-kuprigini-yarok-siz-%D2%B3olga-kelganini-ma-lum-k-ildi-148473"
+  "https://qalampir.uz/uz/news/ukraina-k-rim-kuprigini-yarok-siz-%D2%B3olga-kelganini-ma-lum-k-ildi-148473",
+  "https://kun.uz/news/2026/12/21/erda-dinozavrlardan-ham-garoyib-7-ta-jonzot-yashagan-65734",
+  "https://daryo.uz/2026/12/21/oyoq-kiyimdagi-noxush-hiddan-qanday-qutulish-mumkin/",
+  "https://daryo.uz/2026/12/21/qirgiziston-prezidentligi-uchun-9-nafar-nomzod-kurashadi/",
+  "https://qalampir.uz/uz/news/tramp-ak-shdagi-saylovlar-sokhtalashtirilganini-aytdi-148475",
+  "https://qalampir.uz/uz/news/ronaldu-bosh-chiligidagi-al-nasr-saudiya-superkubogi-finaliga-chik-di-148474",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_pravila_kontrolya_kachestva_neprodovolstvennyh_tovarov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5007,
-   "title": "Senat xorijlik fuqarolarni taqdirlash uchun ikkita yangi orden ta’sis etilishini ma’qulladi",
-   "link": "https://daryo.uz/2026/11/27/senat-xorijlik-fuqarolarni-taqdirlash-uchun-ikkita-yangi-orden-tasis-etilishini-maqulladi/",
-   "at": "2026-11-27T18:29:21+05:00"
-  },
   {
    "message_id": 5008,
    "title": "Xorijliklar uchun ikki darajali «O‘zbekiston ehtiromi» ordeni ta’sis etiladi",
@@ -3809,6 +3803,12 @@
    "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
    "at": "2026-12-20T19:04:29+05:00"
+  },
+  {
+   "message_id": 5369,
+   "title": "Вводятся новые правила контроля качества непродовольственных товаров",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_pravila_kontrolya_kachestva_neprodovolstvennyh_tovarov",
+   "at": "2026-12-21T09:59:14+05:00"
   }
  ],
  "maxid": {
