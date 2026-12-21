@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/12/saudiyalik-shahzoda-bir-kilometrlik-minorani-reklama-uchun-qurdirmoqda-64505",
-  "https://kun.uz/news/2026/12/12/8-yil-birga-parvoz-qilgan-ikki-kosmik-apparat-merkuriy-orbitasida-ajraldi-64513",
-  "https://daryo.uz/2026/12/12/eron-aqshning-gumanitar-yordam-taklifini-rad-etdi-axios/",
-  "https://qalampir.uz/uz/news/sovuk-va-k-uruk-kunlar-toshkentda-%D2%B3avo-sifati-yemonlashadi-147971",
-  "https://kun.uz/news/2026/12/12/nasaning-30-kilogrammli-roboti-oyda-10-tonnagacha-grunt-qaziy-oladi-64515",
   "https://daryo.uz/2026/12/12/youtube-bepul-audiokitoblarga-oid-kontent-uchun-maxsus-sahifa-yaratdi/",
   "https://qalampir.uz/uz/news/chirchik-da-maktab-uk-uvchisi-zuravonlikka-uchragani-aytilmok-da-147972",
   "https://kun.uz/news/2026/12/12/bulutlar-hyuston-osmoniga-yol-xaritasini-chizdi-64517",
@@ -1999,7 +1994,12 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_ferganskoy_oblasti_sozdaetsya_specialnaya_promzona_uzbekistan-turciya",
   "https://kun.uz/news/2026/12/21/nasa-marsga-birdaniga-uchta-vertolyot-yubormoqchi-65753",
   "https://daryo.uz/2026/12/21/qirgiziston-prezidenti-elektrni-tejamagan-amaldorlar-haydalishi-haqida-ogohlantirdi/",
-  "https://qalampir.uz/uz/news/%D2%B3usanov-manchester-siti-da-eng-tezkor-futbolchi-buldi-148480"
+  "https://qalampir.uz/uz/news/%D2%B3usanov-manchester-siti-da-eng-tezkor-futbolchi-buldi-148480",
+  "https://kun.uz/news/2026/12/21/andijonda-aholiga-ajratilgan-qariyb-100-tonna-gaz-noqonuniy-sotilgan-65761",
+  "https://daryo.uz/2026/12/21/qimmatbaho-metallar-va-qimmatbaho-toshlar-bozorini-nazorat-qilish-agentligi-tashkil-etiladi/",
+  "https://qalampir.uz/uz/news/kanada-ukrainaga-navbatdagi-yirik-moliyaviy-yerdamni-e-lon-k-ildi-148481",
+  "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+  "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,24 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5010,
-   "title": "Telekanallardagi reklama ovozidan shikoyat qilinmoqda, Raqobat qo‘mitasi o‘rganish o‘tkazadi",
-   "link": "https://daryo.uz/2026/11/28/telekanallardagi-reklama-ovozidan-shikoyat-qilinmoqda-raqobat-qomitasi-organish-otkazadi/",
-   "at": "2026-11-28T09:42:10+05:00"
-  },
-  {
-   "message_id": 5012,
-   "title": "O‘zbekistonda mast holda takroran avtomobil boshqarganlik uchun ikki yilgacha ozodlikdan mahrum qilish jazosi belgilanmo",
-   "link": "https://daryo.uz/2026/11/28/ozbekistonda-mast-holda-takroran-avtomobil-boshqarganlik-uchun-ikki-yilgacha-ozodlikdan-mahrum-qilish-jazosi-belgilanmoqda/",
-   "at": "2026-11-28T12:52:48+05:00"
-  },
-  {
-   "message_id": 5013,
-   "title": "Mast holatda takroran mashina boshqargan haydovchilar ikki yilgacha qamaladi",
-   "link": "https://kun.uz/news/2026/11/28/mast-holatda-takroran-mashina-boshqargan-haydovchilar-ikki-yilgacha-qamaladi-62658",
-   "at": "2026-11-28T13:42:56+05:00"
-  },
   {
    "message_id": 5014,
    "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
@@ -3809,6 +3791,24 @@
    "title": "В Ферганской области создается специальная промзона «Узбекистан-Турция»",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_ferganskoy_oblasti_sozdaetsya_specialnaya_promzona_uzbekistan-turciya",
    "at": "2026-12-21T10:59:39+05:00"
+  },
+  {
+   "message_id": 5372,
+   "title": "Andijonda aholiga ajratilgan qariyb 100 tonna gaz noqonuniy sotilgan",
+   "link": "https://kun.uz/news/2026/12/21/andijonda-aholiga-ajratilgan-qariyb-100-tonna-gaz-noqonuniy-sotilgan-65761",
+   "at": "2026-12-21T11:19:38+05:00"
+  },
+  {
+   "message_id": 5373,
+   "title": "O‘tgan yilgi foydalanilmagan ta’tildan foydalanish mumkinmi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+   "at": "2026-12-21T11:20:01+05:00"
+  },
+  {
+   "message_id": 5374,
+   "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
+   "at": "2026-12-21T11:20:03+05:00"
   }
  ],
  "maxid": {
