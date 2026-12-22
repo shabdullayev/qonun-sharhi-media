@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/yaponiyada-ayel-kishining-takht-vorisi-bulishi-talab-k-ilinmok-da-148059",
-  "https://qalampir.uz/uz/news/%D2%B3usniddin-alik-ulov-328-kunlik-tanaffusdan-sung-maydonga-k-aytdi-148060",
-  "https://kun.uz/news/2026/12/14/qadimgi-kit-ozi-chiqargan-ultratovushni-eshitmagan-bolishi-mumkin-64688",
-  "https://kun.uz/news/2026/12/14/bogchadan-oliy-talimgacha-yagona-tarbiya-tizimi-joriy-etiladi-64695",
-  "https://daryo.uz/2026/12/14/eng-kuchli-shaxmatchi-kim-karlsen-va-sindorov-ortasida-50-mln-dollarlik-supermatch-otkazish-taklif-qilindi/",
-  "https://daryo.uz/2026/12/14/isroil-tashqi-ishlar-vaziri-bolalar-kattalarning-urushlarida-qurbon-bolmasligi-kerakligini-aytdi-biroq-falastin-davlati-yaqin-yillarda-tashkil-etilmasligini-takidladi/",
   "https://daryo.uz/2026/12/14/svet-qachon-yonsa-ishni-oshanda-davom-ettiramiz-gazsiz-mahallada-pechka-yasayotgan-margilonlik-payvandchi-hikoyasi/",
   "https://qalampir.uz/uz/news/meta-da-global-uzilish-facebook-instagram-va-whatsapp-ishlamay-k-oldi-148061",
   "https://qalampir.uz/uz/news/gollivudning-mash%D2%B3ur-yevuz-k-a%D2%B3ramonlaridan-biri-vafot-etdi-148062",
@@ -1999,7 +1993,13 @@
   "https://daryo.uz/2026/12/22/ozbekistonda-har-yili-1-5-ming-nafar-tibbiyot-xodimiga-uy-joy-uchun-dastlabki-badalning-bir-qismi-qoplab-beriladi/",
   "https://qalampir.uz/uz/news/barselona-%D2%B3oland-uchun-300-mln-yevro-sarflashi-mumkin-148566",
   "https://qalampir.uz/uz/news/m-39-ning-chinozdan-utgan-k-ismi-yepildi-148565",
-  "https://kun.uz/news/2026/12/22/chinozda-oqituvchi-va-oquvchilar-archa-bayramida-ishtirok-etishga-majburlanayotgani-aytilmoqda-65943"
+  "https://kun.uz/news/2026/12/22/chinozda-oqituvchi-va-oquvchilar-archa-bayramida-ishtirok-etishga-majburlanayotgani-aytilmoqda-65943",
+  "https://kun.uz/news/2026/12/22/uzcard-talaba-kartalari-isic-bilan-koproq-imkoniyatlar-65949",
+  "https://daryo.uz/2026/12/22/apokalipsisga-tayyorgarlik-sem-altman-xavfsiz-boshpana-qurishga-30-mln-dollar-sarfladi/",
+  "https://daryo.uz/2026/12/22/santos-neymar-bilan-shartnomani-uzaytirdi/",
+  "https://daryo.uz/2026/12/22/ozbekistonda-yaylovlarni-ijaraga-olmasdan-qisqa-muddat-foydalanish-mumkin-boladi/",
+  "https://qalampir.uz/uz/news/mukholif-zhurnalist-tergov-%D2%B3ibskhonasida-vafot-etdi-148567",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_edinaya_cifrovaya_sistema_ucheta_dragocennyh_metallov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5025,
-   "title": "O‘zbekistonda bojxona bojlarini to‘lashdan bo‘yin tovlaganlik uchun jinoiy javobgarlik belgilanishi mumkin",
-   "link": "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
-   "at": "2026-11-28T20:54:22+05:00"
-  },
-  {
-   "message_id": 5026,
-   "title": "Haqorat uchun jarima qancha va jabrlanuvchi qayerga murojaat qiladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
-   "at": "2026-11-28T20:54:37+05:00"
-  },
   {
    "message_id": 5027,
    "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
@@ -3809,6 +3797,18 @@
    "title": "Дети, нуждающиеся в социальной защите, получат к Новому году по 500 долларов на вклады",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady",
    "at": "2026-12-22T10:37:22+05:00"
+  },
+  {
+   "message_id": 5393,
+   "title": "O‘zbekistonda yaylovlarni ijaraga olmasdan qisqa muddat foydalanish mumkin bo‘ladi",
+   "link": "https://daryo.uz/2026/12/22/ozbekistonda-yaylovlarni-ijaraga-olmasdan-qisqa-muddat-foydalanish-mumkin-boladi/",
+   "at": "2026-12-22T14:58:52+05:00"
+  },
+  {
+   "message_id": 5394,
+   "title": "Создается единая цифровая система учета драгоценных металлов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_edinaya_cifrovaya_sistema_ucheta_dragocennyh_metallov",
+   "at": "2026-12-22T14:59:06+05:00"
   }
  ],
  "maxid": {
