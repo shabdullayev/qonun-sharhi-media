@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/14/katta-xarajat-qilmasdan-archani-qanday-bezash-mumkin-yangi-yil-uchun-eng-chiroyli-goyalar/",
-  "https://kun.uz/news/2026/12/14/tarix-yaratgan-oldnotni-qollab-quvvatlaylik-ular-pubg-mobile-jahon-grand-finaliga-yollanma-olgan-ilk-ozbekiston-jamoasi-64745",
-  "https://daryo.uz/2026/12/14/sida-yasalgan-medvedev-makron-va-zelenskiyni-otib-oldirgani-aks-etgan-videoni-ulashdi/",
-  "https://qalampir.uz/uz/news/sha%D2%B3zoda-endryu-kaddafiyni-epshteyn-bilan-uchrashtirmok-chi-bulgan-oav-148080",
-  "https://qalampir.uz/uz/news/k-or-va-yemgir-%D2%B3afta-davomida-k-anday-ob-%D2%B3avo-bulishi-aytildi-148081",
   "https://qalampir.uz/uz/news/arkadag-ning-galabali-seriyasi-145-ta-uyinga-yetdi-148083",
   "https://qalampir.uz/uz/news/karlsen-sindorov-bilan-tarikhiy-duelga-chorlandi-148082",
   "https://kun.uz/news/2026/12/14/ozbekiston-52-ta-boeing-samolyotiga-buyurtma-berdi-64752",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/22/tabibning-ozi-bemor-iib-va-bojxona-shaxsga-doir-malumotlarni-tarqatmoqda-65991",
   "https://daryo.uz/2026/12/22/ozbekistonda-farzandli-bolgan-otalarga-ish-haqi-saqlanadigan-5-kunlik-tatil-beriladi/",
   "https://qalampir.uz/uz/news/senator-davlat-k-arzi-tulovlari-ortishidan-khavotir-bildirdi-148583",
-  "https://qalampir.uz/uz/news/endi-otalar-%D2%B3am-dekret-ga-chik-adi-148582"
+  "https://qalampir.uz/uz/news/endi-otalar-%D2%B3am-dekret-ga-chik-adi-148582",
+  "https://kun.uz/news/2026/12/22/2027-yildagi-byudjet-daromadlari-prognozida-oltin-narxi-3050-dollardan-hisoblandi-jamshid-qochqorov-65996",
+  "https://kun.uz/news/2026/12/22/andijonda-oqituvchilarga-topshiriq-yosh-xodimlar-qorbobo-va-qorqiz-qiyofasiga-kirishi-kerak-65993",
+  "https://daryo.uz/2026/12/22/ronaldu-2026-yilda-internetda-eng-kop-qidirilgan-futbolchi-boldi/",
+  "https://daryo.uz/2026/12/22/oshadigan-soliqlar-11-mlrd-dollargacha-qarz-olish-limiti-senat-2027-yilgi-byudjet-qonunini-maqulladi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5037,
-   "title": "Yo‘l harakati qoidalarini buzganlik uchun jarima yuzasidan shikoyat berish",
-   "link": "https://yuridikmaslahat.uz/maqolalar/yol-harakati-qoidalarini-buzganlik-uchun-jarima-yuzasidan-shikoyat-berish",
-   "at": "2026-11-28T23:55:07+05:00"
-  },
-  {
-   "message_id": 5038,
-   "title": "Aliment sabab chet elga chiqish taqiqini olib tashlashning 5 yo‘li",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sabab-chet-elga-chiqish-taqiqini-olib-tashlashning-5-yoli",
-   "at": "2026-11-28T23:55:10+05:00"
-  },
   {
    "message_id": 5039,
    "title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
@@ -3809,6 +3797,18 @@
    "title": "Senator davlat qarzi to‘lovlari ortishidan xavotir bildirdi",
    "link": "https://qalampir.uz/uz/news/senator-davlat-k-arzi-tulovlari-ortishidan-khavotir-bildirdi-148583",
    "at": "2026-12-22T19:20:18+05:00"
+  },
+  {
+   "message_id": 5405,
+   "title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
+   "link": "https://daryo.uz/2026/12/22/oshadigan-soliqlar-11-mlrd-dollargacha-qarz-olish-limiti-senat-2027-yilgi-byudjet-qonunini-maqulladi/",
+   "at": "2026-12-22T19:30:17+05:00"
+  },
+  {
+   "message_id": 5406,
+   "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
+   "at": "2026-12-22T19:30:32+05:00"
   }
  ],
  "maxid": {
