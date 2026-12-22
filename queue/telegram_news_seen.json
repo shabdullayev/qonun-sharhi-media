@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/14/rossiyada-kaptar-miyasiga-chip-ornatib-uni-dronday-boshqarishmoqchi-olimlar-qanday-fikrda/",
-  "https://qalampir.uz/uz/news/keyn-2026-yilning-eng-yakhshi-sportchisi-deb-topildi-148092",
   "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-tuk-k-izinchi-kun-oshdi-148093",
   "https://kun.uz/news/2026/12/14/jahon-tillari-universitetiga-yangi-rektor-tayinlandi-64772",
   "https://kun.uz/news/2026/12/14/ozbekiston-va-ozarboyjon-zangezur-yolagi-boyicha-memorandum-imzoladi-64771",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/prezident-uzbekiston-va-yeoii-urtasida-k-ogozsiz-savdoni-boshlashni-taklif-k-ildi-148591",
   "https://kun.uz/news/2026/12/22/shavkat-mirziyoev-eoii-davlatlari-bilan-qogozsiz-savdoga-otishni-taklif-qildi-66019",
   "https://daryo.uz/2026/12/22/maradona-olimi-boyicha-olti-nafar-tibbiyot-xodimi-qamoq-jazosiga-hukm-qilindi/",
-  "https://daryo.uz/2026/12/22/shavkat-mirziyoyev-yoii-sammitida-marketpleyslar-va-logistika-markazlarini-yagona-tarmoqqa-birlashtirishni-taklif-qildi/"
+  "https://daryo.uz/2026/12/22/shavkat-mirziyoyev-yoii-sammitida-marketpleyslar-va-logistika-markazlarini-yagona-tarmoqqa-birlashtirishni-taklif-qildi/",
+  "https://kun.uz/news/2026/12/22/aqsh-ehtimoliy-harbiy-operatsiya-doirasida-kuba-yaqinida-harbiy-mashgulotlar-boshladi-66023",
+  "https://qalampir.uz/uz/news/sssssssssssss-148584"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5040,
-   "title": "Mehnat ta’tilini boshqa vaqtga ko‘chirish: ta’tilda vaqtida kasal bo‘lsa ta’til kuyadimi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/mehnat-tatilini-boshqa-vaqtga-kochirish-tatilda-vaqtida-kasal-bolsa-tatil-kuyadimi",
-   "at": "2026-11-29T00:05:08+05:00"
-  },
   {
    "message_id": 5041,
    "title": "Bir oylik armiya bepul: kimlar pul to‘lamasdan armiyaga bora oladi?",
@@ -3809,6 +3803,12 @@
    "title": "O‘zini o‘zi band qilgan shaxsga ijtimoiy soliq to‘lash majburiyati yuklatiladi",
    "link": "https://kun.uz/news/2026/12/22/ozini-ozi-band-qilgan-shaxsga-ijtimoiy-soliq-tolash-majburiyati-yuklatiladi-66011",
    "at": "2026-12-22T21:11:03+05:00"
+  },
+  {
+   "message_id": 5409,
+   "title": "Yangi “qonundagi o‘g‘ri”. Mirziyoyev Rossiyada. Bozorga o‘t ketdi – Qalampir.uz dayjesti",
+   "link": "https://qalampir.uz/uz/news/sssssssssssss-148584",
+   "at": "2026-12-22T22:11:19+05:00"
   }
  ],
  "maxid": {
