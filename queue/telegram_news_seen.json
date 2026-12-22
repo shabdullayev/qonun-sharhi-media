@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/saida-mirziyeeva-ak-shdagi-tantanali-k-abulda-ishtirok-etdi-148044",
-  "https://daryo.uz/2026/12/13/saida-mirziyoyeva-mayamida-shavkat-mirziyoyev-sharafiga-tashkil-etilgan-tantanali-qabulda-ishtirok-etdi/",
-  "https://qalampir.uz/uz/news/ark-adag-shavkat-mirziyeevni-sindorovning-galabasi-bilan-tabrikladi-148045",
   "https://daryo.uz/2026/12/13/gurbanguli-berdimuhamedov-sindorovning-galabasi-munosabati-bilan-shavkat-mirziyoyevga-tabrik-yolladi/",
   "https://daryo.uz/2026/12/13/sud-trampga-vashingtondagi-tarixiy-parkni-yopish-evaziga-golf-maydoni-qurishni-taqiqladi/",
   "https://daryo.uz/2026/12/13/apl-arsenal-oz-maydonida-bornmutni-yirik-hisobda-maglub-etdi/",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/ak-sh-saudiyaga-raketa-ogo%D2%B3lantirish-tizimini-yetkazib-beradi-148542",
   "https://kun.uz/news/2026/12/22/aqshda-ulkan-qanot-shaklidagi-250-kishilik-samolyot-yaratilmoqda-65897",
   "https://daryo.uz/2026/12/22/ozbekiston-u-20-jamoasi-yaponiyadagi-turnirda-ishtirok-etadi/",
-  "https://qalampir.uz/uz/news/samark-andda-kadastr-palatasi-mulozimi-3000-pora-bilan-ushlandi-148544"
+  "https://qalampir.uz/uz/news/samark-andda-kadastr-palatasi-mulozimi-3000-pora-bilan-ushlandi-148544",
+  "https://kun.uz/news/2026/12/22/xitoyda-uch-kishiga-yuqqan-koronavirusning-manbai-topilmadi-65900",
+  "https://daryo.uz/2026/12/22/bor-budidan-ayrilgan-ozjan-deniz-oyinga-aylangan-serial-va-muddatidan-oldin-tugatilayotgan-loyihalar-turk-kinosi-yangiliklari/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5024,
-   "title": "Yengil sanoat korxonalarining ayrim xarajatlari qoplab beriladi",
-   "link": "https://kun.uz/news/2026/11/28/engil-sanoat-korxonalarining-ayrim-xarajatlari-qoplab-beriladi-62702",
-   "at": "2026-11-28T20:54:18+05:00"
-  },
   {
    "message_id": 5025,
    "title": "O‘zbekistonda bojxona bojlarini to‘lashdan bo‘yin tovlaganlik uchun jinoiy javobgarlik belgilanishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
    "at": "2026-12-22T09:47:08+05:00"
+  },
+  {
+   "message_id": 5391,
+   "title": "Дети, нуждающиеся в социальной защите, получат к Новому году по 500 долларов на вклады",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady",
+   "at": "2026-12-22T10:37:22+05:00"
   }
  ],
  "maxid": {
