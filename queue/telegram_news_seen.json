@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
-  "https://kun.uz/news/2026/12/13/birorta-butun-bino-qolmagan-belgrad-yaqinidagi-portlash-oqibatlari-suratlarda-64610",
-  "https://daryo.uz/2026/12/13/ozbekistonda-avtosport-akademiyasini-tashkil-etish-taklif-etildi/",
-  "https://daryo.uz/2026/12/13/ukrainaning-2023-yilda-lugansk-viloyatiga-hujumi-oqibatida-86-nafar-rossiyalik-harbiy-halok-bolgani-aniqlandi/",
   "https://daryo.uz/2026/12/13/navoiyda-oltin-tarkibli-tosh-qumlarni-qazib-olayotgan-jinoiy-guruh-qolga-olindi/",
   "https://daryo.uz/2026/12/13/ozbekistonda-motosiklli-ot-ochiruvchilar-faoliyati-yolga-qoyiladi/",
   "https://daryo.uz/2026/12/13/maykl-olise-qaysi-klubga-otishni-istayotgani-malum-boldi-bild/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/22/namangandagi-savdo-kompleksida-yongin-yuz-berdi/",
   "https://qalampir.uz/uz/news/sindorov-speed-chess-turniri-yarim-finaliga-chik-di-148534",
   "https://kun.uz/news/2026/12/22/rossiyada-mehnat-qobiliyatini-yoqotgan-ozbekistonlikka-1-million-rubl-kompensatsiya-undirildi-65881",
-  "https://daryo.uz/2026/12/22/speed-chess-championship-javohir-sindorov-firuzjani-yengib-yarim-finalga-chiqdi/"
+  "https://daryo.uz/2026/12/22/speed-chess-championship-javohir-sindorov-firuzjani-yengib-yarim-finalga-chiqdi/",
+  "https://kun.uz/news/2026/12/22/aqshning-suniy-intellekt-chiplariga-oid-yangi-cheklovlari-evropa-va-xitoy-noroziligiga-sabab-boldi-65883",
+  "https://qalampir.uz/uz/news/kannavaro-italiya-zhamoasi-taklifiga-rozi-buldi-148535",
+  "https://qalampir.uz/uz/news/bmt-tarikhida-ilk-bor-ayel-kishi-ra%D2%B3bar-etib-tayinlandi-148536",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5022,
-   "title": "Harbiy xizmatga chaqirilgan fuqarolar safarbarlik davrida soliqlar va boshqa majburiy to‘lovlarni to‘lashdan ozod etilad",
-   "link": "https://kun.uz/news/2026/11/28/harbiy-xizmatga-chaqirilgan-fuqarolar-safarbarlik-davrida-soliqlar-va-boshqa-majburiy-tolovlarni-tolashdan-ozod-etiladi-62693",
-   "at": "2026-11-28T19:44:08+05:00"
-  },
   {
    "message_id": 5023,
    "title": "Toshkent viloyatida sifatsiz benzin sotgan AYQSH faoliyati to‘xtatildi",
@@ -3809,6 +3803,12 @@
    "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
    "at": "2026-12-21T22:23:31+05:00"
+  },
+  {
+   "message_id": 5389,
+   "title": "Производители, импортеры и маркетплейсы будут отвечать за безопасность продукции",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
+   "at": "2026-12-22T09:37:09+05:00"
   }
  ],
  "maxid": {
