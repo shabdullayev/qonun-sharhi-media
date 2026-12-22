@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/14/olimpiada-goliblarini-tayyorlagan-boshlangich-sinf-oqituvchilari-100-mln-somgacha-mukofot-oladi/",
   "https://qalampir.uz/uz/news/isroilning-yangi-bosh-vaziri-trampning-%D2%B3uzuriga-boradi-148067",
   "https://qalampir.uz/uz/news/uzbekistonda-ayrim-uk-ituvchilarga-30-mln-sumdan-mukofot-beriladi-148066",
   "https://kun.uz/news/2026/12/14/arsenal-sitidan-uzoqlashmoqda-real-oyinida-hokkeycha-hisob-64721",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/22/senat-2026-yilgi-davlat-byudjetiga-kiritilgan-ozgartirishlarni-maqulladi/",
   "https://daryo.uz/2026/12/22/oltin-globus-mehmonlari-uchun-million-dollarlik-qimmatbaho-sovgalar-tayyorlandi/",
   "https://daryo.uz/2026/12/22/islandiyada-aholi-xavfsizligini-taminlash-uchun-adashib-kelib-qolgan-oq-ayiqlar-oldirildi/",
-  "https://daryo.uz/2026/12/22/ucell-ozining-birinchi-malumotlarni-qayta-ishlash-markazini-ishga-tushirmoqda/"
+  "https://daryo.uz/2026/12/22/ucell-ozining-birinchi-malumotlarni-qayta-ishlash-markazini-ishga-tushirmoqda/",
+  "https://daryo.uz/2026/12/22/ozbekiston-yoqilgi-bozorida-narxlar-oshirilishiga-qarshi-nazorat-kuchaytirildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5029,
-   "title": "Волонтерство поможет попасть в кадровый резерв и на работу",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/volonterstvo_pomojet_popast_v_kadrovyy_rezerv_i_na_rabotu",
-   "at": "2026-11-28T21:14:38+05:00"
-  },
   {
    "message_id": 5030,
    "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
@@ -3809,6 +3803,12 @@
    "title": "Senat 2026-yilgi davlat byudjetiga kiritilgan o‘zgartirishlarni ma’qulladi",
    "link": "https://daryo.uz/2026/12/22/senat-2026-yilgi-davlat-byudjetiga-kiritilgan-ozgartirishlarni-maqulladi/",
    "at": "2026-12-22T16:39:20+05:00"
+  },
+  {
+   "message_id": 5397,
+   "title": "O‘zbekiston yoqilg‘i bozorida narxlar oshirilishiga qarshi nazorat kuchaytirildi",
+   "link": "https://daryo.uz/2026/12/22/ozbekiston-yoqilgi-bozorida-narxlar-oshirilishiga-qarshi-nazorat-kuchaytirildi/",
+   "at": "2026-12-22T16:49:21+05:00"
   }
  ],
  "maxid": {
