@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/14/mayamidagi-g20-sammiti-tramp-jahon-davlatlari-rahbarlarini-ozining-golf-klubida-qabul-qilmoqda-64758",
-  "https://daryo.uz/2026/12/14/muhammad-al-xorazmiy-nomli-davlat-stipendiyasi-tasis-etiladi/",
   "https://daryo.uz/2026/12/14/pulini-tolang-xitoylik-qurol-savdogari-rossiya-dronlarda-qollangan-1600-ta-dvigatel-uchun-qarzdorligini-aytdi/",
   "https://qalampir.uz/uz/news/yevpora-grandlari-dunening-eng-yirik-stadioni-ochib-beradi-148090",
   "https://qalampir.uz/uz/news/uzbekistonda-maktablar-uch-toifaga-azhratiladi-148089",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/uzbekiston-2027-yilda-85-trln-sumgacha-k-arz-olishi-mumkin-148586",
   "https://daryo.uz/2026/12/22/tadbirbozlik-sindromi-sindorovni-sindirib-qoymaylik/",
   "https://daryo.uz/2026/12/22/ozbekistonga-mandarin-importi-10-oyda-40-foizga-oshdi/",
-  "https://qalampir.uz/uz/news/byudzhet-daromadlari-prognozida-oltin-3050-dollardan-%D2%B3isoblandi-zhamshid-k-uchk-orov-148587"
+  "https://qalampir.uz/uz/news/byudzhet-daromadlari-prognozida-oltin-3050-dollardan-%D2%B3isoblandi-zhamshid-k-uchk-orov-148587",
+  "https://kun.uz/news/2026/12/22/ozini-ozi-band-qilgan-shaxsga-ijtimoiy-soliq-tolash-majburiyati-yuklatiladi-66011",
+  "https://qalampir.uz/uz/news/davlat-%D2%B3ar-yili-1500-nafar-shifokorga-uy-olishi-uchun-pul-azhratadi-148589"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5039,
-   "title": "Foydalanishga topshirilmagan uylarga ko‘chib kirishga yo‘l qo‘yganlik uchun jinoiy javobgarlik belgilanishi mumkin",
-   "link": "https://daryo.uz/2026/11/29/foydalanishga-topshirilmagan-uylarga-kochib-kirishga-yol-qoyganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
-   "at": "2026-11-29T00:04:54+05:00"
-  },
   {
    "message_id": 5040,
    "title": "Mehnat ta’tilini boshqa vaqtga ko‘chirish: ta’tilda vaqtida kasal bo‘lsa ta’til kuyadimi?",
@@ -3809,6 +3803,12 @@
    "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
    "at": "2026-12-22T19:30:32+05:00"
+  },
+  {
+   "message_id": 5408,
+   "title": "O‘zini o‘zi band qilgan shaxsga ijtimoiy soliq to‘lash majburiyati yuklatiladi",
+   "link": "https://kun.uz/news/2026/12/22/ozini-ozi-band-qilgan-shaxsga-ijtimoiy-soliq-tolash-majburiyati-yuklatiladi-66011",
+   "at": "2026-12-22T21:11:03+05:00"
   }
  ],
  "maxid": {
