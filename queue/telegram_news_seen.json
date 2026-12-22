@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/14/eron-kuvaytdagi-amerika-dron-markaziga-hujum-qildi/",
-  "https://qalampir.uz/uz/news/surkhon-bosh-murabbiyi-prezidentdan-yerdam-suradi-148073",
-  "https://daryo.uz/2026/12/14/barselona-futbolchilariga-tilla-suvi-yuritilgan-iphone-18-smartfonlari-sovga-qilindi/",
-  "https://daryo.uz/2026/12/14/ozbekistonning-ayrim-hududlarida-hafta-davomida-13-darajagacha-sovuq-bolishi-kutilmoqda/",
   "https://daryo.uz/2026/12/14/kaliforniyada-yuqoriga-multfilmidagidek-yuzlab-havo-sharlari-yordamida-uyni-osmonga-kotarishdi/",
   "https://qalampir.uz/uz/news/gazoda-vafot-etgan-ayelning-k-ornidan-chak-alok-tirik-k-utk-arib-olindi-148075",
   "https://qalampir.uz/uz/news/uzbekistonda-mu%D2%B3ammad-al-khorazmiy-nomli-stipendiya-ta-sis-etiladi-148074",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/22/xitoyda-ota-ona-qizining-toyiga-5-ta-uy-3-kg-oltin-va-2-ta-avtomobil-sovga-qildi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
   "https://daryo.uz/2026/12/22/dunyoning-eng-badavlat-20-ta-oilasi-ular-kimlar/",
-  "https://daryo.uz/2026/12/22/kia-k5-va-sportage-uchun-cheklangan-taklif-15-gacha-foydaga-ega-bolish-imkoniyati-va-5-yilgacha-muddatli-tolov/"
+  "https://daryo.uz/2026/12/22/kia-k5-va-sportage-uchun-cheklangan-taklif-15-gacha-foydaga-ega-bolish-imkoniyati-va-5-yilgacha-muddatli-tolov/",
+  "https://daryo.uz/2026/12/22/oston-orunov-persepolisdan-ketishi-mumkin/",
+  "https://daryo.uz/2026/12/22/chinozda-oqituvchi-va-oquvchilarni-archa-bayramiga-jalb-etish-boyicha-topshiriq-bergan-xodimga-hayfsan-berildi/",
+  "https://daryo.uz/2026/12/22/ozbekistonda-qamoqqa-olish-va-uy-qamogini-bekor-qilish-vakolati-faqat-sudga-beriladi/",
+  "https://qalampir.uz/uz/news/bts-express-uzbekistonda-400-filialini-ochdi-148564"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5035,
-   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
-   "at": "2026-11-28T23:34:57+05:00"
-  },
   {
    "message_id": 5036,
    "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
@@ -3809,6 +3803,12 @@
    "title": "В медицинских учреждениях внедряются аутсорсинговые услуги",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
    "at": "2026-12-22T17:59:44+05:00"
+  },
+  {
+   "message_id": 5403,
+   "title": "O‘zbekistonda qamoqqa olish va uy qamog‘ini bekor qilish vakolati faqat sudga beriladi",
+   "link": "https://daryo.uz/2026/12/22/ozbekistonda-qamoqqa-olish-va-uy-qamogini-bekor-qilish-vakolati-faqat-sudga-beriladi/",
+   "at": "2026-12-22T18:19:46+05:00"
   }
  ],
  "maxid": {
