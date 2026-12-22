@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/kannavaro-italiya-u-17-terma-zhamoasini-zha%D2%B3on-chempionligi-bilan-tabrikladi-148072",
-  "https://qalampir.uz/uz/news/olimpiada-goliblarini-tayyerlagan-uk-ituvchilar-100-mln-sumgacha-mukofot-oladi-148071",
-  "https://kun.uz/news/2026/12/14/the-guardian-sindorov-va-karlsenni-tarixiy-duelga-chorladi-64728",
-  "https://kun.uz/news/2026/12/14/yangi-gaz-konlari-eski-konlardagi-pasayishni-qoplay-olmayapti-energetika-vaziri-64724",
   "https://kun.uz/news/2026/12/14/oramizda-temir-parda-bor-edi-aqsh-davlat-kotibi-orinbosari-64732",
   "https://daryo.uz/2026/12/14/mukofot-352-mln-som-ozbekistonda-informatika-oqituvchilari-ortasida-tanlov-otkaziladi/",
   "https://daryo.uz/2026/12/14/eron-kuvaytdagi-amerika-dron-markaziga-hujum-qildi/",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/uzbekistonda-k-idiruvda-bulgan-k-ozogistonlik-rossiyada-ushlandi-148575",
   "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-beshinchi-kun-arzonladi-148576",
   "https://qalampir.uz/uz/news/uzbekistonda-gripp-va-urvi-kupaydi-eng-kup-bolalar-kasallanmok-da-148577",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
+  "https://kun.uz/news/2026/12/22/elektromobil-egalariga-quvvatlash-uchun-keshbek-berilishi-mumkin-65981",
+  "https://daryo.uz/2026/12/22/issiq-choy-shokolad-va-yaqinlar-suhbati-sovuq-kunlarda-kayfiyat-tushib-ketmasligi-uchun-nima-qilish-kerak/",
+  "https://daryo.uz/2026/12/22/xitoyda-ota-ona-qizining-toyiga-5-ta-uy-3-kg-oltin-va-2-ta-avtomobil-sovga-qildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5034,
-   "title": "Изменена ответственность за экстремизм",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenena_otvetstvennost_za_ekstremizm",
-   "at": "2026-11-28T21:44:40+05:00"
-  },
   {
    "message_id": 5035,
    "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Выплата Героям Узбекистана увеличена в 10 раз",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
    "at": "2026-12-22T17:49:43+05:00"
+  },
+  {
+   "message_id": 5402,
+   "title": "В медицинских учреждениях внедряются аутсорсинговые услуги",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
+   "at": "2026-12-22T17:59:44+05:00"
   }
  ],
  "maxid": {
