@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/14/bennu-asteroidida-hayot-uchun-zarur-molekulaning-uchala-qismi-ham-topildi-64716",
-  "https://daryo.uz/2026/12/14/manchester-yunayted-egalari-klubni-qaysi-holatda-sotishi-mumkinligi-malum-qilindi/",
   "https://qalampir.uz/uz/news/portlash-ok-ibatida-53-ish-chini-kon-bosib-k-oldi-148069",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
   "https://kun.uz/news/2026/12/14/xitoy-dronlarga-qarshi-420-tonnali-uchar-tig-kemasini-namoyish-etdi-64718",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/korruptsiya-uchun-sudlanganlarga-yangi-cheklovlar-zhoriy-etiladi-148572",
   "https://kun.uz/news/2026/12/22/byd-ozbekistonda-yuan-up-modelini-ckd-usulida-ishlab-chiqarishni-boshladi-65963",
   "https://daryo.uz/2026/12/22/barselona-holand-uchun-qancha-sarflashi-mumkinligi-malum-boldi-oav/",
-  "https://daryo.uz/2026/12/22/toshkentning-rohat-kochasida-avtomobillar-harakati-vaqtincha-cheklanadi/"
+  "https://daryo.uz/2026/12/22/toshkentning-rohat-kochasida-avtomobillar-harakati-vaqtincha-cheklanadi/",
+  "https://kun.uz/news/2026/12/22/senat-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-maqulladi-65966",
+  "https://qalampir.uz/uz/news/khitoylik-ayelning-boyligi-bir-kunda-1-2-mlrd-dollarga-kupaydi-148574"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5030,
-   "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
-   "at": "2026-11-28T21:24:37+05:00"
-  },
   {
    "message_id": 5031,
    "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekiston yoqilg‘i bozorida narxlar oshirilishiga qarshi nazorat kuchaytirildi",
    "link": "https://daryo.uz/2026/12/22/ozbekiston-yoqilgi-bozorida-narxlar-oshirilishiga-qarshi-nazorat-kuchaytirildi/",
    "at": "2026-12-22T16:49:21+05:00"
+  },
+  {
+   "message_id": 5398,
+   "title": "Senat 2027-yilgi davlat byudjeti to‘g‘risidagi qonunni ma’qulladi",
+   "link": "https://kun.uz/news/2026/12/22/senat-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-maqulladi-65966",
+   "at": "2026-12-22T17:29:31+05:00"
   }
  ],
  "maxid": {
