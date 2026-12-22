@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/13/navoiyda-oltin-tarkibli-tosh-qumlarni-qazib-olayotgan-jinoiy-guruh-qolga-olindi/",
-  "https://daryo.uz/2026/12/13/ozbekistonda-motosiklli-ot-ochiruvchilar-faoliyati-yolga-qoyiladi/",
-  "https://daryo.uz/2026/12/13/maykl-olise-qaysi-klubga-otishni-istayotgani-malum-boldi-bild/",
-  "https://kun.uz/news/2026/12/13/qozogistondagi-ythda-kunuz-sobiq-xodimi-vafot-etdi-64612",
   "https://daryo.uz/2026/12/13/tbilisida-bosh-kocha-tamirlanganidan-song-orta-asrlarga-oid-qochqor-haykali-goyib-boldi/",
   "https://kun.uz/news/2026/12/13/istanbul-aeroportida-ozbekistonlik-ayol-farzandli-boldi-64614",
   "https://daryo.uz/2026/12/13/ozbekistonda-benzin-eksporti-1-aprelgacha-toliq-taqiqlanadi-import-esa-yengillashtiriladi/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/22/aqshning-suniy-intellekt-chiplariga-oid-yangi-cheklovlari-evropa-va-xitoy-noroziligiga-sabab-boldi-65883",
   "https://qalampir.uz/uz/news/kannavaro-italiya-zhamoasi-taklifiga-rozi-buldi-148535",
   "https://qalampir.uz/uz/news/bmt-tarikhida-ilk-bor-ayel-kishi-ra%D2%B3bar-etib-tayinlandi-148536",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
+  "https://kun.uz/news/2026/12/22/shveytsariya-jon-boshiga-oltin-xaridida-aqshni-15-karra-ortda-qoldirdi-65887",
+  "https://daryo.uz/2026/12/22/ozbekistonda-dendrologiya-boglari-muhofaza-etiladigan-tabiiy-hududlar-toifasiga-kiritiladi/",
+  "https://daryo.uz/2026/12/22/turkiyada-ikki-kun-ketma-ket-kuchli-zilzila-yuz-berdi-video/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5023,
-   "title": "Toshkent viloyatida sifatsiz benzin sotgan AYQSH faoliyati to‘xtatildi",
-   "link": "https://daryo.uz/2026/11/28/toshkent-viloyatida-sifatsiz-benzin-sotgan-ayqsh-faoliyati-toxtatildi/",
-   "at": "2026-11-28T20:04:10+05:00"
-  },
   {
    "message_id": 5024,
    "title": "Yengil sanoat korxonalarining ayrim xarajatlari qoplab beriladi",
@@ -3809,6 +3803,12 @@
    "title": "Производители, импортеры и маркетплейсы будут отвечать за безопасность продукции",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
    "at": "2026-12-22T09:37:09+05:00"
+  },
+  {
+   "message_id": 5390,
+   "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
+   "at": "2026-12-22T09:47:08+05:00"
   }
  ],
  "maxid": {
