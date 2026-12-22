@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Qo‘shnining iti qopdimi? Egasi javob beradimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz o‘ninchi moddasiga ko‘ra, hayvon saqlash qoidalarini buzganga bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima. Zarar yetsa, o‘n besh baravarigacha.",
+   "who": "yigit"
+  },
+  {
+   "text": "Hayvonni qiynasa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yuz o‘n birinchi moddaga ko‘ra, qiynaganga yetti baravaridan o‘n baravarigacha jarima. Hayvon o‘lsa, o‘n besh sutkagacha qamoq mumkin. Videoga olib, ichki ishlar organiga ariza bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

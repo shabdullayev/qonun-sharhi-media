@@ -2409,4 +2409,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #yangiyil #petarda #jarima"
         ),
     },
+    {
+        "key": "hayot_20261225_otabola",
+        "date": "2026-12-25", "slot": "0800",
+        "palette": "mint",
+        "hook": "Ajrashgan ota\nbolani ko‘ra oladimi?",
+        "topic": "OTA VA BOLA",
+        "law": "Oila kodeksi, 76-modda",
+        "law_short": "Oila kodeksi 76-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi?",
+             "sub": "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining yetmish oltinchi moddasiga ko‘ra, alohida yashayotgan ota yoki ona bola bilan ko‘rishish va tarbiyasida qatnashish huquqiga ega. Bu bolaga zarar keltirmasa, ikkinchi tomon to‘sqinlik qilmasligi kerak.",
+             "sub": "Men Qonun sharhiman. Oila kodeksi 76-modda: alohida yashayotgan ota yoki ona bola bilan ko‘rishish va tarbiyasida qatnashish huquqiga ega. Bu bolaga zarar keltirmasa, ikkinchi tomon to‘sqinlik qilmasligi kerak.",
+             "card": {"pill": "Oila kodeksi · 76-modda", "big": "Ko‘rishish", "note": "alohida yashayotgan ota-onaning huquqi"}},
+            {"who": "qiz",
+             "tts": "Kelisha olmasak-chi?",
+             "sub": "Kelisha olmasak-chi?"},
+            {"who": "yigit",
+             "tts": "Yozma kelishuv tuzish mumkin. Bo‘lmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi. Maktab va shifoxonadan bola haqida ma’lumot olishga haqlisiz.",
+             "sub": "Yozma kelishuv tuzish mumkin. Bo‘lmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi. Maktab va shifoxonadan bola haqida maʼlumot olishga haqlisiz.",
+             "card": {"pill": "76-modda · 3–5-qismlar", "steps": ["Yozma kelishuv", "Kelishuv bo‘lmasa — sud", "Bola haqida maʼlumot olish"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va kerakli odamga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi? 👨‍👧\n\n"
+            "Boladan alohida yashayotgan ota yoki ona bola bilan ko‘rishish, uning tarbiyasida va taʼlimi masalalarini hal etishda qatnashish huquqiga ega. Ko‘rishish bolaga zarar keltirmasa, bola bilan yashayotgan ota-ona bunga to‘sqinlik qilmasligi kerak.\n"
+            "✅ Ota-ona bu masalada yozma kelishuv tuzishi mumkin; kelisha olmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi.\n"
+            "✅ Alohida yashayotgan ota-ona tarbiya, davolash va boshqa muassasalardan bola haqida maʼlumot olishga haqli.\n\n"
+            + SRC.format(law="Oila kodeksi, 76-modda") + "\n\n"
+            "Bu huquq haqida bilarmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oila #oilakodeksi #ajrashish"
+        ),
+    },
+    {
+        "key": "hayot_20261225_qurilish",
+        "date": "2026-12-25", "slot": "1300",
+        "palette": "peach",
+        "hook": "Ruxsatsiz qurilgan uy\nkimniki?",
+        "topic": "QURILISH",
+        "law": "Fuqarolik kodeksi, 212-modda",
+        "law_short": "Fuqarolik kodeksi 212-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ruxsatnomasiz uy qurdingizmi? Uni sotsa bo‘ladimi?",
+             "sub": "Ruxsatnomasiz uy qurdingizmi? Uni sotsa bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining ikki yuz o‘n ikkinchi moddasiga ko‘ra, ajratilmagan yerda yoki ruxsatnomasiz qurilgan imoratga quruvchi mulk huquqini ololmaydi. Uni sotish, hadya qilish va ijaraga berish mumkin emas.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksi 212-modda: ajratilmagan yerda yoki ruxsatnomasiz qurilgan imoratga quruvchi mulk huquqini ololmaydi. Uni sotish, hadya qilish va ijaraga berish mumkin emas.",
+             "card": {"pill": "Fuqarolik kodeksi · 212-modda", "rows": [["Sotish", "mumkin emas"], ["Hadya", "mumkin emas"], ["Ijara", "mumkin emas"]], "note": "mulk huquqi vujudga kelmaydi"}},
+            {"who": "qiz",
+             "tts": "Buzib tashlashlari mumkinmi?",
+             "sub": "Buzib tashlashlari mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Ha, sud buzishga qaror qilishi mumkin, xarajat quruvchining hisobidan. Yer o‘zingizniki bo‘lsa, sud mulk huquqini tan olishi mumkin. Qurishdan oldin ruxsatnoma oling.",
+             "sub": "Ha, sud buzishga qaror qilishi mumkin, xarajat quruvchining hisobidan. Yer o‘zingizniki bo‘lsa, sud mulk huquqini tan olishi mumkin. Qurishdan oldin ruxsatnoma oling.",
+             "card": {"pill": "212-modda · 3, 4-qismlar", "steps": ["Buzish — quruvchi hisobidan", "Yer egasi — sud orqali", "Avval ruxsatnoma oling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va uy quruvchilarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va uy quruvchilarga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Ruxsatnomasiz uy qurdingizmi? Uni sotsa bo‘ladimi? 🏠\n\n"
+            "Qurilish uchun ajratilmagan yerda, zarur ruxsatnomasiz yoki qurilish normalarini jiddiy buzib qurilgan imorat o‘zboshimchalik bilan qurilgan hisoblanadi. Quruvchi unga mulk huquqini ololmaydi va uni sotish, hadya qilish, ijaraga berishga haqli emas.\n"
+            "✅ Sud bunday imoratni quruvchi tomonidan yoki uning hisobidan buzish haqida qaror chiqarishi mumkin.\n"
+            "✅ Yer uchastkasi egasiga sud mulk huquqini tan olishi mumkin, lekin imorat boshqalarning huquqini buzsa yoki hayotga xavf tug‘dirsa — yo‘q. Qurishdan oldin ruxsatnoma oling.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 212-modda") + "\n\n"
+            "Uy qurishda ruxsatnoma olganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #qurilish #uyjoy #fuqarolikkodeksi"
+        ),
+    },
+    {
+        "key": "hayot_20261225_hayvon",
+        "date": "2026-12-25", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Qo‘shnining iti\nqopdimi?",
+        "topic": "UY HAYVONI",
+        "law": "MJtK, 110 va 111-moddalar",
+        "law_short": "MJtK 110, 111-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Qo‘shnining iti qopdimi? Egasi javob beradimi?",
+             "sub": "Qo‘shnining iti qopdimi? Egasi javob beradimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz o‘ninchi moddasiga ko‘ra, hayvon saqlash qoidalarini buzganga bazaviy hisoblash miqdorining uch baravaridan besh baravarigacha jarima. Zarar yetsa, o‘n besh baravarigacha.",
+             "sub": "Men Qonun sharhiman. MJtK 110-modda: hayvon saqlash qoidalarini buzganga BHM ning 3 baravaridan 5 baravarigacha jarima. Zarar yetsa, 15 baravarigacha.",
+             "card": {"pill": "MJtK · 110-modda", "rows": [["Qoida buzilsa", "3–5 BHM"], ["Zarar yetsa", "10–15 BHM"]], "note": "fuqarolar uchun jarima"}},
+            {"who": "qiz",
+             "tts": "Hayvonni qiynasa-chi?",
+             "sub": "Hayvonni qiynasa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yuz o‘n birinchi moddaga ko‘ra, qiynaganga yetti baravaridan o‘n baravarigacha jarima. Hayvon o‘lsa, o‘n besh sutkagacha qamoq mumkin. Videoga olib, ichki ishlar organiga ariza bering.",
+             "sub": "111-modda: qiynaganga 7 baravaridan 10 baravarigacha jarima. Hayvon o‘lsa, 15 sutkagacha qamoq mumkin. Videoga olib, ichki ishlar organiga ariza bering.",
+             "card": {"pill": "MJtK · 111-modda", "rows": [["Qiynash", "7–10 BHM"], ["Hayvon o‘lsa", "15–25 BHM"]], "note": "yoki 15 sutkagacha qamoq"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va qo‘shnilaringizga yuboring!",
+             "end": True},
+        ],
+        "caption": (
+            "Qo‘shnining iti bolangizni qopib oldimi? Egasi javob beradimi? 🐕\n\n"
+            "Shahar va boshqa aholi punktlarida hayvon saqlash qoidalarini buzgan fuqaroga BHM ning 3 baravaridan 5 baravarigacha jarima solinadi. Bu odamlar sog‘lig‘iga yoki mol-mulkiga zarar yetkazsa — 10 baravaridan 15 baravarigacha.\n"
+            "✅ Hayvonlarni qiynash — 7–10 BHM jarima; takroran, voyaga yetmagan bola oldida yoki hayvon o‘lsa yoki mayib bo‘lsa — 15–25 BHM yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ It qopsa, darhol shifokorga boring, holatni qayd eting va ichki ishlar organiga ariza bering.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 110 va 111-moddalar") + "\n\n"
+            "Mahallangizda daydi itlar muammosi bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #itlar #hayvonlar #jarima"
+        ),
+    },
 ]

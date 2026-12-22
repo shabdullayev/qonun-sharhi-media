@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining yetmish oltinchi moddasiga ko‘ra, alohida yashayotgan ota yoki ona bola bilan ko‘rishish va tarbiyasida qatnashish huquqiga ega. Bu bolaga zarar keltirmasa, ikkinchi tomon to‘sqinlik qilmasligi kerak.",
+   "who": "yigit"
+  },
+  {
+   "text": "Kelisha olmasak-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Yozma kelishuv tuzish mumkin. Bo‘lmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi. Maktab va shifoxonadan bola haqida ma’lumot olishga haqlisiz.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
