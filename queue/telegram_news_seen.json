@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/superliga-2027-kelasi-mavsum-ishtirokchilari-tulik-anik-landi-148064",
-  "https://kun.uz/news/2026/12/14/ayiq-boynidagi-kamera-uning-borilar-bilan-uchrashuvini-tasvirga-oldi-64709",
-  "https://daryo.uz/2026/12/14/instagram-kasallik-bilan-kurashayotgan-sharof-muqimov-dubayda-taqdirlangan-durdona-qurbonova-ijodga-qaytgan-muborak-jamolxonova/",
-  "https://qalampir.uz/uz/news/lukashenko-afgonistonga-taklif-k-ilindi-148065",
-  "https://kun.uz/news/2026/12/14/baa-sayyohlar-uchun-eng-xavfsiz-15-davlat-qatoridan-chiqib-ketdi-64711",
   "https://daryo.uz/2026/12/14/olimpiada-goliblarini-tayyorlagan-boshlangich-sinf-oqituvchilari-100-mln-somgacha-mukofot-oladi/",
   "https://qalampir.uz/uz/news/isroilning-yangi-bosh-vaziri-trampning-%D2%B3uzuriga-boradi-148067",
   "https://qalampir.uz/uz/news/uzbekistonda-ayrim-uk-ituvchilarga-30-mln-sumdan-mukofot-beriladi-148066",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/80-foiz-oshiriladi-pashinyan-k-ancha-maosh-olishi-ma-lum-buldi-148569",
   "https://qalampir.uz/uz/news/de-bryuyne-yangi-klub-bilan-shartnoma-imzolashga-yak-in-romano-148571",
   "https://qalampir.uz/uz/news/pochettino-yunayted-bosh-murabbiyligidan-ketishi-mumkin-148570",
-  "https://daryo.uz/2026/12/22/ozbekistonda-gripp-va-orvi-bilan-kasallanish-epidemiya-darajasiga-yaqinlashdi/"
+  "https://daryo.uz/2026/12/22/ozbekistonda-gripp-va-orvi-bilan-kasallanish-epidemiya-darajasiga-yaqinlashdi/",
+  "https://kun.uz/news/2026/12/22/toy-qilgan-suniy-intellekt-va-gazni-tejayotgan-eron-kun-dayjesti-65953",
+  "https://daryo.uz/2026/12/22/senat-2026-yilgi-davlat-byudjetiga-kiritilgan-ozgartirishlarni-maqulladi/",
+  "https://daryo.uz/2026/12/22/oltin-globus-mehmonlari-uchun-million-dollarlik-qimmatbaho-sovgalar-tayyorlandi/",
+  "https://daryo.uz/2026/12/22/islandiyada-aholi-xavfsizligini-taminlash-uchun-adashib-kelib-qolgan-oq-ayiqlar-oldirildi/",
+  "https://daryo.uz/2026/12/22/ucell-ozining-birinchi-malumotlarni-qayta-ishlash-markazini-ishga-tushirmoqda/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5028,
-   "title": "Вводится цифровой контроль криминогенной ситуации",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvoditsya_cifrovoy_kontrol_kriminogennoy_situacii",
-   "at": "2026-11-28T21:14:36+05:00"
-  },
   {
    "message_id": 5029,
    "title": "Волонтерство поможет попасть в кадровый резерв и на работу",
@@ -3809,6 +3803,12 @@
    "title": "Tibbiyot xodimlariga 2027-yildan qanday yangi imtiyozlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tibbiyot-xodimlariga-2027-yildan-qanday-yangi-imtiyozlar-beriladi",
    "at": "2026-12-22T15:39:09+05:00"
+  },
+  {
+   "message_id": 5396,
+   "title": "Senat 2026-yilgi davlat byudjetiga kiritilgan o‘zgartirishlarni ma’qulladi",
+   "link": "https://daryo.uz/2026/12/22/senat-2026-yilgi-davlat-byudjetiga-kiritilgan-ozgartirishlarni-maqulladi/",
+   "at": "2026-12-22T16:39:20+05:00"
   }
  ],
  "maxid": {
