@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-22T08:00:01+05:00",
+ "last_sent": "2026-12-22T13:00:03+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1928,10 +1928,13 @@
    "due": "2026-12-22T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/da4003a2aeefc92993a6fd9ed06584eaccc568f9/videos/2026-12-22/1300_hayot_20261222_bolazarar_tg.mp4",
    "caption": "Bolangiz qo‘shnining derazasini sindirdimi? Zararni kim to‘laydi? 🪟\n\n14 yoshgacha bo‘lgan bola yetkazgan zarar uchun ota-onasi (farzandlikka oluvchilar) yoki vasiysi javob beradi, agar zarar ularning aybi bilan yetkazilmaganligini isbotlay olmasalar.\n✅ 14 yoshdan 18 yoshgacha bo‘lganlar umumiy asoslarda o‘zi javob beradi. Mol-mulki yoki daromadi yetmasa, yetishmagan qismini ota-ona yoki homiy to‘laydi.\n✅ Avval qo‘shni bilan tinch kelishishga harakat qiling, kelishilmasa masala sudda hal qilinadi.\n\n📚 Manba: Fuqarolik kodeksi, 993 va 994-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #otaona #fuqarolikkodeksi #farzand",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-22T13:00:03+05:00",
+   "message_id": 5392,
+   "signed": true
   },
   {
    "id": "2026-12-22_hayot_20261222_chekish",
