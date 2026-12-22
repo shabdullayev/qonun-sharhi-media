@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/portlash-ok-ibatida-53-ish-chini-kon-bosib-k-oldi-148069",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
-  "https://kun.uz/news/2026/12/14/xitoy-dronlarga-qarshi-420-tonnali-uchar-tig-kemasini-namoyish-etdi-64718",
-  "https://daryo.uz/2026/12/14/germaniyada-chet-ellik-yolovchilar-bolgan-avtobus-agdarilib-ketdi/",
-  "https://daryo.uz/2026/12/14/tarix-yaratgan-oldnotni-qollab-quvvatlaylik-ular-pubg-mobile-jahon-grand-finaliga-yollanma-olgan-ilk-ozbekiston-jamoasi/",
   "https://qalampir.uz/uz/news/%D2%B3arbiy-mashgulotlar-vak-tida-vertolet-k-ulab-6-%D2%B3arbiy-%D2%B3alok-buldi-148070",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
   "https://kun.uz/news/2026/12/14/yangi-yilda-kimlar-4-kun-dam-oladi-kimlar-2-yanvardayoq-ishga-chiqadi-64722",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/22/barselona-holand-uchun-qancha-sarflashi-mumkinligi-malum-boldi-oav/",
   "https://daryo.uz/2026/12/22/toshkentning-rohat-kochasida-avtomobillar-harakati-vaqtincha-cheklanadi/",
   "https://kun.uz/news/2026/12/22/senat-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-maqulladi-65966",
-  "https://qalampir.uz/uz/news/khitoylik-ayelning-boyligi-bir-kunda-1-2-mlrd-dollarga-kupaydi-148574"
+  "https://qalampir.uz/uz/news/khitoylik-ayelning-boyligi-bir-kunda-1-2-mlrd-dollarga-kupaydi-148574",
+  "https://kun.uz/news/2026/12/22/spacex-va-mask-amerikalik-bolalarga-kompaniya-aktsiyalarini-sovga-qilmoqda-65975",
+  "https://daryo.uz/2026/12/22/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-pasaydi-2/",
+  "https://daryo.uz/2026/12/22/senat-shaxsning-tasvirga-bolgan-huquqlarini-himoya-qilishga-oid-qonunni-rad-etdi/",
+  "https://daryo.uz/2026/12/22/qqs-tolash-chegarasi-1-mlrd-somdan-5-28-mlrd-somga-oshiriladi-senat-qonunni-maqulladi/",
+  "https://qalampir.uz/uz/news/uzbekistonda-k-idiruvda-bulgan-k-ozogistonlik-rossiyada-ushlandi-148575"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5031,
-   "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
-   "at": "2026-11-28T21:24:39+05:00"
-  },
-  {
-   "message_id": 5032,
-   "title": "Пожарный аудит вместо проверок: ТЦ и рынки обяжут страховаться от пожаров",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pojarnyy_audit_vmesto_proverok_tc_i_rynki_obyajut_strahovatsya_ot_pojarov",
-   "at": "2026-11-28T21:34:37+05:00"
-  },
   {
    "message_id": 5033,
    "title": "Частный сектор начнут привлекать в медицину на основе аутсорсинга",
@@ -3809,6 +3797,18 @@
    "title": "Senat 2027-yilgi davlat byudjeti to‘g‘risidagi qonunni ma’qulladi",
    "link": "https://kun.uz/news/2026/12/22/senat-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-maqulladi-65966",
    "at": "2026-12-22T17:29:31+05:00"
+  },
+  {
+   "message_id": 5399,
+   "title": "Senat shaxsning tasvirga bo‘lgan huquqlarini himoya qilishga oid qonunni rad etdi",
+   "link": "https://daryo.uz/2026/12/22/senat-shaxsning-tasvirga-bolgan-huquqlarini-himoya-qilishga-oid-qonunni-rad-etdi/",
+   "at": "2026-12-22T17:39:33+05:00"
+  },
+  {
+   "message_id": 5400,
+   "title": "QQS to‘lash chegarasi 1 mlrd so‘mdan 5,28 mlrd so‘mga oshiriladi: Senat qonunni ma’qulladi",
+   "link": "https://daryo.uz/2026/12/22/qqs-tolash-chegarasi-1-mlrd-somdan-5-28-mlrd-somga-oshiriladi-senat-qonunni-maqulladi/",
+   "at": "2026-12-22T17:39:35+05:00"
   }
  ],
  "maxid": {
