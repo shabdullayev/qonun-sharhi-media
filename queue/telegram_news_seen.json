@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3arbiy-mashgulotlar-vak-tida-vertolet-k-ulab-6-%D2%B3arbiy-%D2%B3alok-buldi-148070",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_medicinskih_uchrejdeniyah_vnedryayutsya_autsorsingovye_uslugi",
-  "https://kun.uz/news/2026/12/14/yangi-yilda-kimlar-4-kun-dam-oladi-kimlar-2-yanvardayoq-ishga-chiqadi-64722",
   "https://qalampir.uz/uz/news/kannavaro-italiya-u-17-terma-zhamoasini-zha%D2%B3on-chempionligi-bilan-tabrikladi-148072",
   "https://qalampir.uz/uz/news/olimpiada-goliblarini-tayyerlagan-uk-ituvchilar-100-mln-sumgacha-mukofot-oladi-148071",
   "https://kun.uz/news/2026/12/14/the-guardian-sindorov-va-karlsenni-tarixiy-duelga-chorladi-64728",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/22/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-pasaydi-2/",
   "https://daryo.uz/2026/12/22/senat-shaxsning-tasvirga-bolgan-huquqlarini-himoya-qilishga-oid-qonunni-rad-etdi/",
   "https://daryo.uz/2026/12/22/qqs-tolash-chegarasi-1-mlrd-somdan-5-28-mlrd-somga-oshiriladi-senat-qonunni-maqulladi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-k-idiruvda-bulgan-k-ozogistonlik-rossiyada-ushlandi-148575"
+  "https://qalampir.uz/uz/news/uzbekistonda-k-idiruvda-bulgan-k-ozogistonlik-rossiyada-ushlandi-148575",
+  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-beshinchi-kun-arzonladi-148576",
+  "https://qalampir.uz/uz/news/uzbekistonda-gripp-va-urvi-kupaydi-eng-kup-bolalar-kasallanmok-da-148577",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5033,
-   "title": "Частный сектор начнут привлекать в медицину на основе аутсорсинга",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/chastnyy_sektor_nachnut_privlekat_v_medicinu_na_osnove_autsorsinga",
-   "at": "2026-11-28T21:44:37+05:00"
-  },
   {
    "message_id": 5034,
    "title": "Изменена ответственность за экстремизм",
@@ -3809,6 +3803,12 @@
    "title": "QQS to‘lash chegarasi 1 mlrd so‘mdan 5,28 mlrd so‘mga oshiriladi: Senat qonunni ma’qulladi",
    "link": "https://daryo.uz/2026/12/22/qqs-tolash-chegarasi-1-mlrd-somdan-5-28-mlrd-somga-oshiriladi-senat-qonunni-maqulladi/",
    "at": "2026-12-22T17:39:35+05:00"
+  },
+  {
+   "message_id": 5401,
+   "title": "Выплата Героям Узбекистана увеличена в 10 раз",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vyplata_geroyam_uzbekistana_uvelichena_v_10_raz",
+   "at": "2026-12-22T17:49:43+05:00"
   }
  ],
  "maxid": {
