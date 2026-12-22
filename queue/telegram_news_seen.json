@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3ar-kuni-vak-t-topib-gaplashaman-prezident-chet-elda-uk-iyetgan-ugli-%D2%B3ak-ida-gapirdi-148077",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
-  "https://qalampir.uz/uz/news/uran-uzbekistonning-asosiy-eksport-ma%D2%B3sulotlaridan-biriga-aylanadi-latnik-video-148079",
-  "https://qalampir.uz/uz/news/gaz-uchadimi-toshkent-viloyatida-a%D2%B3oliga-kumir-gamlash-tavsiya-etildi-148078",
   "https://daryo.uz/2026/12/14/katta-xarajat-qilmasdan-archani-qanday-bezash-mumkin-yangi-yil-uchun-eng-chiroyli-goyalar/",
   "https://kun.uz/news/2026/12/14/tarix-yaratgan-oldnotni-qollab-quvvatlaylik-ular-pubg-mobile-jahon-grand-finaliga-yollanma-olgan-ilk-ozbekiston-jamoasi-64745",
   "https://daryo.uz/2026/12/14/sida-yasalgan-medvedev-makron-va-zelenskiyni-otib-oldirgani-aks-etgan-videoni-ulashdi/",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/ikki-ok-ayik-grenlandiyadan-islandiyaga-borib-k-oldi-148579",
   "https://kun.uz/news/2026/12/22/bts-express-ozbekistondagi-400-filialini-ochdi-65970",
   "https://daryo.uz/2026/12/22/mubashshir-ahmad-ishi-advokat-ogohlantirildi-sud-tergovi-yakunlandi/",
-  "https://qalampir.uz/uz/news/30-ming-oilaga-kumir-uchun-kompensatsiya-tulandi-148580"
+  "https://qalampir.uz/uz/news/30-ming-oilaga-kumir-uchun-kompensatsiya-tulandi-148580",
+  "https://kun.uz/news/2026/12/22/tabibning-ozi-bemor-iib-va-bojxona-shaxsga-doir-malumotlarni-tarqatmoqda-65991",
+  "https://daryo.uz/2026/12/22/ozbekistonda-farzandli-bolgan-otalarga-ish-haqi-saqlanadigan-5-kunlik-tatil-beriladi/",
+  "https://qalampir.uz/uz/news/senator-davlat-k-arzi-tulovlari-ortishidan-khavotir-bildirdi-148583",
+  "https://qalampir.uz/uz/news/endi-otalar-%D2%B3am-dekret-ga-chik-adi-148582"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5036,
-   "title": "Aliment sababli chet elga chiqish taqiqi qanday bekor qilinadi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-sababli-chet-elga-chiqish-taqiqi-qanday-bekor-qilinadi",
-   "at": "2026-11-28T23:34:59+05:00"
-  },
   {
    "message_id": 5037,
    "title": "Yo‘l harakati qoidalarini buzganlik uchun jarima yuzasidan shikoyat berish",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda qamoqqa olish va uy qamog‘ini bekor qilish vakolati faqat sudga beriladi",
    "link": "https://daryo.uz/2026/12/22/ozbekistonda-qamoqqa-olish-va-uy-qamogini-bekor-qilish-vakolati-faqat-sudga-beriladi/",
    "at": "2026-12-22T18:19:46+05:00"
+  },
+  {
+   "message_id": 5404,
+   "title": "Senator davlat qarzi to‘lovlari ortishidan xavotir bildirdi",
+   "link": "https://qalampir.uz/uz/news/senator-davlat-k-arzi-tulovlari-ortishidan-khavotir-bildirdi-148583",
+   "at": "2026-12-22T19:20:18+05:00"
   }
  ],
  "maxid": {
