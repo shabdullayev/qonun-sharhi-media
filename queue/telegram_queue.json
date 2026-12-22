@@ -2002,6 +2002,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-25_hayot_20261225_otabola",
+   "due": "2026-12-25T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/0800_hayot_20261225_otabola_tg.mp4",
+   "caption": "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi? 👨‍👧\n\nBoladan alohida yashayotgan ota yoki ona bola bilan ko‘rishish, uning tarbiyasida va taʼlimi masalalarini hal etishda qatnashish huquqiga ega. Ko‘rishish bolaga zarar keltirmasa, bola bilan yashayotgan ota-ona bunga to‘sqinlik qilmasligi kerak.\n✅ Ota-ona bu masalada yozma kelishuv tuzishi mumkin; kelisha olmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi.\n✅ Alohida yashayotgan ota-ona tarbiya, davolash va boshqa muassasalardan bola haqida maʼlumot olishga haqli.\n\n📚 Manba: Oila kodeksi, 76-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu huquq haqida bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #oilakodeksi #ajrashish",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-25_hayot_20261225_qurilish",
+   "due": "2026-12-25T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/1300_hayot_20261225_qurilish_tg.mp4",
+   "caption": "Ruxsatnomasiz uy qurdingizmi? Uni sotsa bo‘ladimi? 🏠\n\nQurilish uchun ajratilmagan yerda, zarur ruxsatnomasiz yoki qurilish normalarini jiddiy buzib qurilgan imorat o‘zboshimchalik bilan qurilgan hisoblanadi. Quruvchi unga mulk huquqini ololmaydi va uni sotish, hadya qilish, ijaraga berishga haqli emas.\n✅ Sud bunday imoratni quruvchi tomonidan yoki uning hisobidan buzish haqida qaror chiqarishi mumkin.\n✅ Yer uchastkasi egasiga sud mulk huquqini tan olishi mumkin, lekin imorat boshqalarning huquqini buzsa yoki hayotga xavf tug‘dirsa — yo‘q. Qurishdan oldin ruxsatnoma oling.\n\n📚 Manba: Fuqarolik kodeksi, 212-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nUy qurishda ruxsatnoma olganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qurilish #uyjoy #fuqarolikkodeksi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-25_hayot_20261225_hayvon",
+   "due": "2026-12-25T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/2100_hayot_20261225_hayvon_tg.mp4",
+   "caption": "Qo‘shnining iti bolangizni qopib oldimi? Egasi javob beradimi? 🐕\n\nShahar va boshqa aholi punktlarida hayvon saqlash qoidalarini buzgan fuqaroga BHM ning 3 baravaridan 5 baravarigacha jarima solinadi. Bu odamlar sog‘lig‘iga yoki mol-mulkiga zarar yetkazsa — 10 baravaridan 15 baravarigacha.\n✅ Hayvonlarni qiynash — 7–10 BHM jarima; takroran, voyaga yetmagan bola oldida yoki hayvon o‘lsa yoki mayib bo‘lsa — 15–25 BHM yoki 15 sutkagacha maʼmuriy qamoq.\n✅ It qopsa, darhol shifokorga boring, holatni qayd eting va ichki ishlar organiga ariza bering.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 110 va 111-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMahallangizda daydi itlar muammosi bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #itlar #hayvonlar #jarima",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
