@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-22T13:00:03+05:00",
+ "last_sent": "2026-12-22T21:00:04+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1941,10 +1941,13 @@
    "due": "2026-12-22T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/da4003a2aeefc92993a6fd9ed06584eaccc568f9/videos/2026-12-22/2100_hayot_20261222_chekish_tg.mp4",
    "caption": "Avtobusda yoki ish joyida sigaret chekyapsizmi? Buning jarimasi bor! 🚭\n\nIsh joylarida, sog‘liqni saqlash, taʼlim va sport muassasalarida, yoqilg‘i quyish shoxobchalarida va boshqa jamoat joylarida, jumladan jamoat transportida tamaki mahsulotini isteʼmol qilish uchun BHM ning 1/3 qismi miqdorida jarima solinadi.\n✅ Havo kemalarida chekish uchun — BHM ning 2 baravari miqdorida jarima.\n✅ Chekish uchun maxsus ajratilgan joylar bundan mustasno — faqat o‘sha joylardan foydalaning.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 56¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #chekish #jarima #sogliq",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-22T21:00:04+05:00",
+   "message_id": 5407,
+   "signed": true
   },
   {
    "id": "2026-12-23_hayot_20261223_shartnoma",
