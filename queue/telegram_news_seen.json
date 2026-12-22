@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/14/timsohning-mushukdek-keladigan-qadimgi-qarindoshi-topildi-64697",
-  "https://kun.uz/news/2026/12/14/ayrim-oqituvchilarga-30-mln-somdan-mukofot-beriladi-64702",
   "https://daryo.uz/2026/12/14/hindistondagi-shaxtada-portlash-odamlar-kon-ichida-qolib-ketdi-video/",
   "https://qalampir.uz/uz/news/makron-va-bern-em-trampning-kurortida-yashashdan-bosh-tortdi-148063",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/22/xitoyda-ommalashayotgan-koreys-seriali-pe-su-jining-erkaklar-harami-va-2026-yilning-xalq-tanlagan-aktyorlari-koreys-kinosi-yangiliklari/",
   "https://qalampir.uz/uz/news/toshkent-%D2%B3okimligi-yangi-yil-bezaklari-uchun-2-1-mlrd-sum-sarflaydi-148568",
   "https://daryo.uz/2026/12/22/iqtisodiyot-va-moliya-vazirligining-yuqori-lavozimli-amaldori-xizmat-xonasida-giyohvand-modda-bilan-ushlangani-aytilmoqda/",
-  "https://daryo.uz/2026/12/22/aqsh-meni-maduro-kabi-ogirlab-ketishiga-tayyorlangandik-grenlandiya-bosh-vaziri/"
+  "https://daryo.uz/2026/12/22/aqsh-meni-maduro-kabi-ogirlab-ketishiga-tayyorlangandik-grenlandiya-bosh-vaziri/",
+  "https://daryo.uz/2026/12/22/real-madrid-mbappe-bilan-shartnomani-uzaytirish-boyicha-muzokaralarni-vaqtincha-toxtatdi/",
+  "https://yuridikmaslahat.uz/maqolalar/tibbiyot-xodimlariga-2027-yildan-qanday-yangi-imtiyozlar-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5027,
-   "title": "Вводятся новые требования к рекламе кредитов и микрозаймов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_trebovaniya_k_reklame_kreditov_i_mikrozaymov",
-   "at": "2026-11-28T21:04:31+05:00"
-  },
   {
    "message_id": 5028,
    "title": "Вводится цифровой контроль криминогенной ситуации",
@@ -3809,6 +3803,12 @@
    "title": "Создается единая цифровая система учета драгоценных металлов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_edinaya_cifrovaya_sistema_ucheta_dragocennyh_metallov",
    "at": "2026-12-22T14:59:06+05:00"
+  },
+  {
+   "message_id": 5395,
+   "title": "Tibbiyot xodimlariga 2027-yildan qanday yangi imtiyozlar beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tibbiyot-xodimlariga-2027-yildan-qanday-yangi-imtiyozlar-beriladi",
+   "at": "2026-12-22T15:39:09+05:00"
   }
  ],
  "maxid": {
