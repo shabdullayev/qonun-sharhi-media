@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/15/yamal-transfermarkt-tarixidagi-eng-qimmat-futbolchiga-aylandi-64970",
-  "https://daryo.uz/2026/12/15/chatgptga-kompyuterni-ovozli-buyruqlar-bilan-boshqarish-funksiyasi-qoshildi/",
-  "https://daryo.uz/2026/12/15/click-pul-otkazmalari-uchun-beshta-sayohat-yollanmasini-oynaydi/",
   "https://daryo.uz/2026/12/15/the-new-yorker-jurnali-2026-yilning-eng-yaxshi-seriallarini-elon-qildi/",
   "https://qalampir.uz/uz/news/yer-a%D2%B3olisi-keyingi-yillarda-keskin-k-ariydi-bmt-148167",
   "https://daryo.uz/2026/12/15/toshkentda-yangi-yil-bayrami-munosabati-bilan-uchta-avtobus-yonalishi-vaqtincha-ozgartirildi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/23/ozbekiston-va-saudiya-arabistoni-yana-20-mlrd-dollarlik-investitsiya-loyihalarini-amalga-oshirish-masalasini-muhokama-qildi/",
   "https://qalampir.uz/uz/news/prezidentga-yek-ilgi-energetika-masalalari-buyicha-masla%D2%B3atchi-tayinlandi-148661",
   "https://daryo.uz/2026/12/23/otashkesim-arafasida-rossiya-ukrainani-kun-boyi-bombardimon-qildi-kamida-9-kishi-halok-boldi-foto/",
-  "https://qalampir.uz/uz/news/%D2%B3isob-palatasiga-yangi-rais-tayinlandi-2-148662"
+  "https://qalampir.uz/uz/news/%D2%B3isob-palatasiga-yangi-rais-tayinlandi-2-148662",
+  "https://kun.uz/news/2026/12/23/alisher-samadov-prezident-maslahatchisi-aydos-qoshanov-hisob-palatasi-raisi-boldi-66180",
+  "https://daryo.uz/2026/12/23/jch-2030-saralash-bosqichi-qachon-boshlanishi-malum-boldi/",
+  "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5047,
-   "title": "Yer ijarasi muddatini 49 yilgacha uzaytirish ko‘zda tutilgan qonun Senatda ma’qullandi",
-   "link": "https://daryo.uz/2026/11/29/yer-ijarasi-muddatini-49-yilgacha-uzaytirish-kozda-tutilgan-qonun-senatda-maqullandi/",
-   "at": "2026-11-29T17:07:52+05:00"
-  },
   {
    "message_id": 5048,
    "title": "Toshkentda bir skuterda uch kishi bo‘lib harakatlangan yigitlar javobgarlikka tortildi",
@@ -3809,6 +3803,12 @@
    "title": "Mashinasi bor oilalar ham bola puli olishi mumkinmi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mashinasi-bor-oilalar-ham-bola-puli-olishi-mumkinmi",
    "at": "2026-12-23T15:17:35+05:00"
+  },
+  {
+   "message_id": 5419,
+   "title": "Prezident Oliy Majlis palatalari va siyosiy partiyalar rahbarlari bilan uchrashdi",
+   "link": "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663",
+   "at": "2026-12-23T23:29:42+05:00"
   }
  ],
  "maxid": {
