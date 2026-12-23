@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-23T08:00:03+05:00",
+ "last_sent": "2026-12-23T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1967,10 +1967,13 @@
    "due": "2026-12-23T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3c7fd4c38a59dbe5e5a04f81ecb0f476b3e0725d/videos/2026-12-23/1300_hayot_20261223_otalik_tg.mp4",
    "caption": "Ota-ona nikohdan o‘tmagan bo‘lsa, bolaning otasi qanday belgilanadi? 👶\n\nOta va ona FHDYo organiga birgalikda ariza berishsa, otalik shu ariza asosida belgilanadi.\n✅ Birgalikda ariza bo‘lmasa, otalik sud tartibida belgilanadi: arizani ota-onadan biri, vasiy (homiy) yoki bola voyaga yetgach o‘zi beradi. Sud birga yashash, umumiy ro‘zg‘or, bolani birga tarbiyalash kabi dalillarni inobatga oladi.\n✅ Otalik belgilangach, bola nikohdagi bolalar bilan teng huquq va majburiyatlarga ega bo‘ladi.\n\n📚 Manba: Oila kodeksi, 61, 62 va 64-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu haqda savolingiz bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otalik #farzand",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-23T13:00:02+05:00",
+   "message_id": 5414,
+   "signed": true
   },
   {
    "id": "2026-12-23_hayot_20261223_svetofor",
