@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-23T13:00:02+05:00",
+ "last_sent": "2026-12-23T21:00:08+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -1980,10 +1980,13 @@
    "due": "2026-12-23T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/3c7fd4c38a59dbe5e5a04f81ecb0f476b3e0725d/videos/2026-12-23/2100_hayot_20261223_svetofor_tg.mp4",
    "caption": "Svetoforning qizil chirog‘ida o‘tib ketdingizmi? Jarimasi qancha? 🚦\n\nSvetoforning taqiqlovchi signaliga yoki tartibga soluvchining taqiqlovchi ishorasiga bo‘ysunmasdan o‘tish uchun BHM ning 3 baravari miqdorida jarima solinadi.\n✅ Taqiqlovchi signalda to‘xtash chizig‘ini bosib kirish uchun — BHM ning 1/2 qismi miqdorida jarima.\n✅ Sariq chiroqdayoq sekinlang va to‘xtash chizig‘idan oldin to‘xtang.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128⁴-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima to‘g‘rimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yhq #svetofor #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-23T21:00:08+05:00",
+   "message_id": 5418,
+   "signed": true
   },
   {
    "id": "2026-12-24_hayot_20261224_ishdazarar",
