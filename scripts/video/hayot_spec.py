@@ -2523,4 +2523,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #itlar #hayvonlar #jarima"
         ),
     },
+    {
+        "key": "hayot_20261226_bayramish",
+        "date": "2026-12-26", "slot": "0800",
+        "palette": "teal",
+        "hook": "Bayramda ishlasangiz\nqancha olasiz?",
+        "topic": "BAYRAMDA ISH",
+        "law": "Mehnat kodeksi, 210 va 263-moddalar",
+        "law_short": "Mehnat kodeksi 210, 263-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yangi yil kuni ishga chaqirishdimi? Qancha haq olishingizni bilasizmi?",
+             "sub": "Yangi yil kuni ishga chaqirishdimi? Qancha haq olishingizni bilasizmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish uchinchi moddasiga ko‘ra, dam olish va ishlanmaydigan bayram kunlaridagi ish uchun kamida ikki hissa haq to‘lanadi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 263-modda: dam olish va ishlanmaydigan bayram kunlaridagi ish uchun kamida ikki hissa haq to‘lanadi.",
+             "card": {"pill": "Mehnat kodeksi · 263-modda", "big": "×2 haq", "note": "bayram va dam olish kunidagi ish uchun"}},
+            {"who": "qiz",
+             "tts": "Ishlashga majburmanmi?",
+             "sub": "Ishlashga majburmanmi?"},
+            {"who": "yigit",
+             "tts": "Ikki yuz o‘ninchi moddaga ko‘ra, qonundagi favqulodda holatlardan tashqari, roziligingizsiz jalb etilmaysiz. Xohlasangiz, boshqa dam olish kuni olasiz, unda ish bir hissa to‘lanadi.",
+             "sub": "210-modda: qonundagi favqulodda holatlardan tashqari, roziligingizsiz jalb etilmaysiz. Xohlasangiz, boshqa dam olish kuni olasiz, unda ish 1 hissa to‘lanadi.",
+             "card": {"pill": "210 va 263-moddalar", "steps": ["Roziligingiz — shart", "Haq — kamida 2 hissa", "Yoki dam kuni + 1 hissa"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Yangi yil kuni ishga chaqirishdimi? Qancha haq olishingiz kerak? 🎄\n\n"
+            "Dam olish kunlari va ishlanmaydigan bayram kunlaridagi (masalan, 1-yanvar) ish uchun kamida ikki hissa miqdorida haq to‘lanadi.\n"
+            "✅ Qonunda sanab o‘tilgan favqulodda holatlardan tashqari, bu kunlarda xodim roziligisiz ishga jalb etilmaydi.\n"
+            "✅ Xodim xohlasa, boshqa dam olish kuni beriladi — bunda ish kamida bir hissa to‘lanadi, dam olish kuni uchun esa haq to‘lanmaydi.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 210 va 263-moddalar") + "\n\n"
+            "Siz bayramda ishlaysizmi yoki dam olasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #yangiyil #ishhaqi"
+        ),
+    },
+    {
+        "key": "hayot_20261226_tezlik",
+        "date": "2026-12-26", "slot": "1300",
+        "palette": "peach",
+        "hook": "Tezlikni oshirdingizmi?\nJarima qancha?",
+        "topic": "TEZLIK",
+        "law": "MJtK, 128³-modda",
+        "law_short": "MJtK 128³-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kamera tezlikni oshirganingizni yozib oldimi? Jarimasi qancha bo‘ladi?",
+             "sub": "Kamera tezlikni oshirganingizni yozib oldimi? Jarimasi qancha bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz yigirma sakkiz uch prim moddasiga ko‘ra, yigirma kilometrgacha oshirsangiz bir, qirq kilometrgacha besh bazaviy hisoblash miqdori jarima.",
+             "sub": "Men Qonun sharhiman. MJtK 128³-modda: 20 km/soatgacha oshirsangiz 1, 40 km/soatgacha 5 BHM jarima.",
+             "card": {"pill": "MJtK · 128³-modda", "rows": [["20 gacha", "1 BHM"], ["20–40", "5 BHM"]], "note": "km/soat oshirilsa"}},
+            {"who": "qiz",
+             "tts": "Undan ham tez haydasa-chi?",
+             "sub": "Undan ham tez haydasa-chi?"},
+            {"who": "yigit",
+             "tts": "Oltmish kilometrgacha to‘qqiz, undan ortiq bo‘lsa o‘n besh baravar jarima. Kamera ko‘rsatgan tezlikdan besh kilometr chegirib hisoblanadi. Belgilarga qarab haydang.",
+             "sub": "60 km/soatgacha 9, undan ortiq bo‘lsa 15 baravar jarima. Kamera ko‘rsatgan tezlikdan 5 km/soat chegirib hisoblanadi. Belgilarga qarab haydang.",
+             "card": {"pill": "MJtK · 128³-modda", "rows": [["40–60", "9 BHM"], ["60 dan ortiq", "15 BHM"]], "note": "5 km/soat xatolik chegiriladi"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Kamera tezlikni oshirganingizni yozib oldimi? Jarimasi qancha? 🚗\n\n"
+            "Belgilangan tezlikni 20 km/soatgacha oshirish — BHM ning 1 baravari, 20 dan 40 km/soatgacha — 5 baravari, 40 dan 60 km/soatgacha — 9 baravari, 60 km/soatdan ortiq — 15 baravari miqdorida jarima.\n"
+            "✅ Qayd etilgan tezlikdan 5 km/soat (o‘lchash xatoligi) chegirib hisoblanadi.\n"
+            "✅ Yo‘l belgilariga qarang — ayniqsa aholi punktlari va maktablar yonida.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128³-modda") + "\n\n"
+            "Sizning shahringizda tezlik kameralari ko‘pmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #jarima #haydovchi #yhxx"
+        ),
+    },
+    {
+        "key": "hayot_20261226_bankilova",
+        "date": "2026-12-26", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Kartangizdan pul\no‘g‘irlandimi?",
+        "topic": "O‘G‘RILIK",
+        "law": "Jinoyat kodeksi, 169-modda",
+        "law_short": "Jinoyat kodeksi 169-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Telefoningizni olib, bank ilovasidan pul o‘tkazib olishdimi? Bu qanday jinoyat?",
+             "sub": "Telefoningizni olib, bank ilovasidan pul o‘tkazib olishdimi? Bu qanday jinoyat?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Jinoyat kodeksining bir yuz oltmish to‘qqizinchi moddasiga ko‘ra, bu o‘g‘rilik. Axborot tizimiga ruxsatsiz kirib qilinsa, besh yildan sakkiz yilgacha ozodlikdan mahrum qilinadi.",
+             "sub": "Men Qonun sharhiman. Jinoyat kodeksi 169-modda: bu o‘g‘rilik. Axborot tizimiga ruxsatsiz kirib qilinsa, 5 yildan 8 yilgacha ozodlikdan mahrum qilinadi.",
+             "card": {"pill": "JK · 169-modda, 3-qism", "big": "5–8 yil", "note": "axborot tizimiga ruxsatsiz kirib o‘g‘irlik"}},
+            {"who": "qiz",
+             "tts": "Pul yechilsa, nima qilay?",
+             "sub": "Pul yechilsa, nima qilay?"},
+            {"who": "yigit",
+             "tts": "Darhol bankka qo‘ng‘iroq qilib, kartani bloklang. Keyin ichki ishlar organiga ariza bering. Oddiy o‘g‘rilik uchun ham uch yilgacha ozodlikdan mahrum qilish mumkin.",
+             "sub": "Darhol bankka qo‘ng‘iroq qilib, kartani bloklang. Keyin ichki ishlar organiga ariza bering. Oddiy o‘g‘rilik uchun ham 3 yilgacha ozodlikdan mahrum qilish mumkin.",
+             "card": {"pill": "Amaliy qadamlar", "steps": ["Kartani bloklang", "Bankka xabar bering", "IIOga ariza bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onangizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ota-onangizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Telefoningizni olib, bank ilovasidan pul o‘tkazib olishdimi? Bu — jinoyat! 💳\n\n"
+            "O‘zganing mol-mulkini yashirin talon-toroj qilish — o‘g‘rilik. Axborot tizimiga qonunga xilof (ruxsatsiz) kirib yoki undan foydalanib sodir etilsa — 5 yildan 8 yilgacha ozodlikdan mahrum qilish.\n"
+            "✅ Oddiy o‘g‘rilik uchun ham BHM ning 50 baravarigacha jarima yoki 3 yilgacha ozodlikdan mahrum qilish nazarda tutilgan.\n"
+            "✅ Pul yechilsa — darhol bankka qo‘ng‘iroq qilib kartani bloklang va ichki ishlar organiga ariza bering. Telefoningizga parol qo‘ying.\n\n"
+            + SRC.format(law="Jinoyat kodeksi, 169-modda") + "\n\n"
+            "Telefoningizda bank ilovasi parol bilan himoyalanganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #ogrilik #bankkarta #xavfsizlik"
+        ),
+    },
 ]

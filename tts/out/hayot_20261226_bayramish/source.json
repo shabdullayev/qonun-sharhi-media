@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Yangi yil kuni ishga chaqirishdimi? Qancha haq olishingizni bilasizmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish uchinchi moddasiga ko‘ra, dam olish va ishlanmaydigan bayram kunlaridagi ish uchun kamida ikki hissa haq to‘lanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ishlashga majburmanmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ikki yuz o‘ninchi moddaga ko‘ra, qonundagi favqulodda holatlardan tashqari, roziligingizsiz jalb etilmaysiz. Xohlasangiz, boshqa dam olish kuni olasiz, unda ish bir hissa to‘lanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Kamera tezlikni oshirganingizni yozib oldimi? Jarimasi qancha bo‘ladi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz yigirma sakkiz uch prim moddasiga ko‘ra, yigirma kilometrgacha oshirsangiz bir, qirq kilometrgacha besh bazaviy hisoblash miqdori jarima.",
+   "who": "yigit"
+  },
+  {
+   "text": "Undan ham tez haydasa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Oltmish kilometrgacha to‘qqiz, undan ortiq bo‘lsa o‘n besh baravar jarima. Kamera ko‘rsatgan tezlikdan besh kilometr chegirib hisoblanadi. Belgilarga qarab haydang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Telefoningizni olib, bank ilovasidan pul o‘tkazib olishdimi? Bu qanday jinoyat?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Jinoyat kodeksining bir yuz oltmish to‘qqizinchi moddasiga ko‘ra, bu o‘g‘rilik. Axborot tizimiga ruxsatsiz kirib qilinsa, besh yildan sakkiz yilgacha ozodlikdan mahrum qilinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Pul yechilsa, nima qilay?",
+   "who": "qiz"
+  },
+  {
+   "text": "Darhol bankka qo‘ng‘iroq qilib, kartani bloklang. Keyin ichki ishlar organiga ariza bering. Oddiy o‘g‘rilik uchun ham uch yilgacha ozodlikdan mahrum qilish mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ota-onangizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
