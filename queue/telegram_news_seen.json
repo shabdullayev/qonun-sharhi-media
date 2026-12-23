@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/15/the-new-yorker-jurnali-2026-yilning-eng-yaxshi-seriallarini-elon-qildi/",
-  "https://qalampir.uz/uz/news/yer-a%D2%B3olisi-keyingi-yillarda-keskin-k-ariydi-bmt-148167",
-  "https://daryo.uz/2026/12/15/toshkentda-yangi-yil-bayrami-munosabati-bilan-uchta-avtobus-yonalishi-vaqtincha-ozgartirildi/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
   "https://kun.uz/news/2026/12/15/janubiy-koreya-barcha-fuqarolari-uchun-bepul-milliy-suniy-intellektni-ishga-tushirdi-64972",
   "https://kun.uz/news/2026/12/15/toshkentda-chiqindi-tariflari-333-foizga-oshadi-64974",
   "https://daryo.uz/2026/12/15/suniy-intellekt-inqilobi-qaysi-kasb-egalari-ishsiz-qolishi-mumkin-u-kimning-ornini-robot-bosa-olmaydi/",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/%D2%B3isob-palatasiga-yangi-rais-tayinlandi-2-148662",
   "https://kun.uz/news/2026/12/23/alisher-samadov-prezident-maslahatchisi-aydos-qoshanov-hisob-palatasi-raisi-boldi-66180",
   "https://daryo.uz/2026/12/23/jch-2030-saralash-bosqichi-qachon-boshlanishi-malum-boldi/",
-  "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663"
+  "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663",
+  "https://kun.uz/news/2026/12/23/ozbekneftgaz-raisi-abdugani-sanginov-lavozimidan-ozod-etildi-66182",
+  "https://daryo.uz/2026/12/23/abdugani-sanginov-ozbekneftgaz-aksiyadorlik-jamiyati-boshqaruvi-raisi-lavozimidan-ozod-etildi/",
+  "https://daryo.uz/2026/12/23/prezident-oliy-majlis-palatalari-va-siyosiy-partiyalar-rahbarlari-bilan-uchrashdi/",
+  "https://qalampir.uz/uz/news/abdugani-sanginov-lavozimidan-ozod-etildi-148664"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5048,
-   "title": "Toshkentda bir skuterda uch kishi bo‘lib harakatlangan yigitlar javobgarlikka tortildi",
-   "link": "https://daryo.uz/2026/11/29/toshkentda-bir-skuterda-uch-kishi-bolib-harakatlangan-yigitlar-javobgarlikka-tortildi/",
-   "at": "2026-11-29T18:28:07+05:00"
-  },
   {
    "message_id": 5050,
    "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
@@ -3809,6 +3803,12 @@
    "title": "Prezident Oliy Majlis palatalari va siyosiy partiyalar rahbarlari bilan uchrashdi",
    "link": "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663",
    "at": "2026-12-23T23:29:42+05:00"
+  },
+  {
+   "message_id": 5420,
+   "title": "Prezident Oliy Majlis palatalari va siyosiy partiyalar rahbarlari bilan uchrashdi",
+   "link": "https://daryo.uz/2026/12/23/prezident-oliy-majlis-palatalari-va-siyosiy-partiyalar-rahbarlari-bilan-uchrashdi/",
+   "at": "2026-12-23T23:39:53+05:00"
   }
  ],
  "maxid": {
