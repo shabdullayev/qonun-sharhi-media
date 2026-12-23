@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-endi-bern-em-bilan-uchrashdi-148118",
-  "https://qalampir.uz/uz/news/putin-urushni-davom-ettirish-uchun-ba%D2%B3ona-izlayapti-merts-148117",
-  "https://qalampir.uz/uz/news/tramp-marshruti-dan-sigacha-tuk-ayev-g20-sammitida-nimalar-dedi-148119",
-  "https://kun.uz/news/2026/12/15/shavkat-mirziyoev-britaniya-bosh-vaziri-endi-byornem-bilan-uchrashuv-otkazdi-64832",
   "https://kun.uz/news/2026/12/15/shavkat-mirziyoev-singapur-bosh-vaziri-lourens-vong-bilan-uchrashdi-64834",
   "https://daryo.uz/2026/12/15/ozbekiston-prezidenti-singapur-bosh-vaziri-bilan-uchrashdi/",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-singapur-bosh-vaziri-bilan-uchrashdi-148120",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/23/balida-tashlandiq-boeing-737-samolyoti-hashamatli-villaga-aylantirildi-foto/",
   "https://kun.uz/news/2026/12/23/xabbl-koinotni-olchashga-yordam-beradigan-yulduz-portlashini-suratga-oldi-66085",
   "https://kun.uz/news/2026/12/23/rossiyaning-xususiy-voronej-raketasi-ilk-bor-kosmosga-uchiriladi-66088",
-  "https://daryo.uz/2026/12/23/singapurda-samolyot-orindigini-yotqizgan-yolovchini-urgan-erkak-qamaldi/"
+  "https://daryo.uz/2026/12/23/singapurda-samolyot-orindigini-yotqizgan-yolovchini-urgan-erkak-qamaldi/",
+  "https://kun.uz/news/2026/12/23/rossiyada-insult-otkazgan-bemorlar-virtual-bogda-olma-termoqda-66092",
+  "https://daryo.uz/2026/12/23/12-yoshimda-uydan-chiqib-ketganman-gattuzo-italiya-superkubogidagi-galabaga-munosabat-bildirdi/",
+  "https://qalampir.uz/uz/news/bayramoldi-chegirmalarning-56-foizida-k-onunbuzilish-anik-landi-148615",
+  "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5042,
-   "title": "Bola 3 yoshga to‘lguncha ona ta’minoti uchun aliment undirish",
-   "link": "https://yuridikmaslahat.uz/maqolalar/bola-3-yoshga-tolguncha-ona-taminoti-uchun-aliment-undirish",
-   "at": "2026-11-29T00:05:13+05:00"
-  },
-  {
-   "message_id": 5043,
-   "title": "Prezidentning maktubi, “Tolibon”ning raddiyasi va poyabzalga tamg‘a - hafta dayjesti",
-   "link": "https://kun.uz/news/2026/11/29/prezidentning-maktubi-tolibonning-raddiyasi-va-poyabzalga-tamga-hafta-dayjesti-62720",
-   "at": "2026-11-29T08:46:21+05:00"
-  },
   {
    "message_id": 5044,
    "title": "Netanyaxu Ayzenkotga navbatma navbat bosh vazir bo‘lishni taklif qildi",
@@ -3809,6 +3797,18 @@
    "title": "Расширяются меры социальной и финансовой поддержки медицинских и фармацевтических работников",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mery_socialnoy_i_finansovoy_podderjki_medicinskih_i_farmacevticheskih_rabotnikov",
    "at": "2026-12-23T10:25:42+05:00"
+  },
+  {
+   "message_id": 5412,
+   "title": "Bayramoldi chegirmalarning 56 foizida qonunbuzilish aniqlandi",
+   "link": "https://qalampir.uz/uz/news/bayramoldi-chegirmalarning-56-foizida-k-onunbuzilish-anik-landi-148615",
+   "at": "2026-12-23T12:16:00+05:00"
+  },
+  {
+   "message_id": 5413,
+   "title": "Uy-joyga majburiy kiritish tartibi",
+   "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
+   "at": "2026-12-23T12:16:14+05:00"
   }
  ],
  "maxid": {
