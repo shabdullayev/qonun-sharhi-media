@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/15/bayram-yaqin-yangi-yil-kayfiyatini-ulashuvchi-7-ta-koreys-doramasi/",
-  "https://qalampir.uz/uz/news/sindorov-va-karlsen-urtasida-50-mln-dollarlik-uchrashuv-tashkil-etilishi-mumkin-148130",
-  "https://kun.uz/news/2026/12/15/dron-ilk-bor-f-15ex-uchuvchisining-buyrugi-bilan-haqiqiy-nishonga-raketa-uchirdi-64884",
-  "https://kun.uz/news/2026/12/15/birgina-yotaldan-qariyb-500-litrlik-aerozol-buluti-hosil-boldi-64880",
-  "https://daryo.uz/2026/12/15/yangi-ozbekiston-partiyasi-azolari-bokadagi-muammolarni-organdi/",
   "https://daryo.uz/2026/12/15/ufc-2027-yilda-ilk-bor-qozogistonda-turnir-otkazadi/",
   "https://kun.uz/news/2026/12/15/afrikadagi-3-kilometrlik-yoriq-siriga-10-yildan-song-oydinlik-kiritildi-64886",
   "https://kun.uz/news/2026/12/15/nega-dunyo-mamlakatlari-qarzga-botib-boryapti-64747",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/aliyev-yana-putin-bilan-uchrashuvga-bormadi-baku-va-moskva-orasida-nima-gap-148630",
   "https://kun.uz/news/2026/12/23/registon-xususiy-maktabi-uzcard-kids-loyihasini-ishga-tushirdi-66114",
   "https://kun.uz/news/2026/12/23/ozbekiston-va-aqsh-neft-gaz-sohasidagi-hamkorlikni-kengaytiradi-66115",
-  "https://daryo.uz/2026/12/23/mobiuz-cheksiz-barakali-yil-tarifi-va-yangi-yil-omadi-aksiyasini-ishga-tushirdi/"
+  "https://daryo.uz/2026/12/23/mobiuz-cheksiz-barakali-yil-tarifi-va-yangi-yil-omadi-aksiyasini-ishga-tushirdi/",
+  "https://daryo.uz/2026/12/23/ozdiruvchi-ukolni-toxtatgandan-keyin-organizmda-nimalar-sodir-boladi/",
+  "https://qalampir.uz/uz/news/chelsi-yulduzining-uyi-talon-torozh-k-ilindi-148633",
+  "https://qalampir.uz/uz/news/argentina-prezidenti-mukholifatchilarni-maskhara-k-ildi-video-148632",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshcheny_procedury_vvoza_benzina_i_sjijennogo_gaza",
+  "https://yuridikmaslahat.uz/maqolalar/mashinasi-bor-oilalar-ham-bola-puli-olishi-mumkinmi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5046,
-   "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_vodu_-_tolko_beznalichno_a_spravki_o_shtrafah_i_vyezdah_-_onlayn_besplatno",
-   "at": "2026-11-29T14:07:30+05:00"
-  },
   {
    "message_id": 5047,
    "title": "Yer ijarasi muddatini 49 yilgacha uzaytirish ko‘zda tutilgan qonun Senatda ma’qullandi",
@@ -3809,6 +3803,12 @@
    "title": "Такси, курьерам и грузоперевозчикам вернут НДС на топливо",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/taksi_kureram_i_gruzoperevozchikam_vernut_nds_na_toplivo",
    "at": "2026-12-23T14:27:24+05:00"
+  },
+  {
+   "message_id": 5417,
+   "title": "Mashinasi bor oilalar ham bola puli olishi mumkinmi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mashinasi-bor-oilalar-ham-bola-puli-olishi-mumkinmi",
+   "at": "2026-12-23T15:17:35+05:00"
   }
  ],
  "maxid": {
