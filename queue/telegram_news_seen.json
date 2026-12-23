@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/zhurnalistlar-olib-ketadi-tramp-g20-yetakchilarini-kulgili-tarzda-ogo%D2%B3lantirdi-148127",
-  "https://qalampir.uz/uz/news/peres-uch-divizionli-yangi-superligani-tashkil-etmok-chi-148126",
-  "https://kun.uz/news/2026/12/15/xitoyda-dunyodagi-eng-baland-togonli-ges-toliq-ishga-tushdi-64872",
   "https://daryo.uz/2026/12/15/ozbekiston-zangezur-koridoridagi-temiryol-loyihalarida-ishtirok-etishi-mumkin/",
   "https://daryo.uz/2026/12/15/shaxrillo-mahmudov-osiyo-ogir-atletika-federatsiyasi-vitse-prezidenti-lavozimiga-qayta-saylandi/",
   "https://qalampir.uz/uz/news/ufc-2027-yilda-k-ozogistonda-ilk-turnirini-utkazadi-148128",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/23/toshkentda-starlink-qurilmasini-2-3-ming-dollarga-sotmoqchi-bolgan-xorijlik-ushlandi/",
   "https://qalampir.uz/uz/news/ok-tov-zhozhiasi-buyicha-%D2%B3isobot-k-achon-e-lon-k-ilinishi-aytildi-148629",
   "https://kun.uz/news/2026/12/23/ukrainaning-ballistik-raketa-zarbasi-va-eronning-qasos-vadasi-kun-dayjesti-66107",
-  "https://daryo.uz/2026/12/23/maqsadim-italiya-a-seriyasiga-qaytish-fabio-kannavaro/"
+  "https://daryo.uz/2026/12/23/maqsadim-italiya-a-seriyasiga-qaytish-fabio-kannavaro/",
+  "https://daryo.uz/2026/12/23/pashinyanning-maoshi-salkam-80-foizga-oshishi-kutilmoqda/",
+  "https://daryo.uz/2026/12/23/deniel-redkliff-garri-potter-obrazini-qayta-ijro-etishi-mumkinligi-haqidagi-savolga-javob-berdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/taksi_kureram_i_gruzoperevozchikam_vernut_nds_na_toplivo"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5044,
-   "title": "Netanyaxu Ayzenkotga navbatma navbat bosh vazir bo‘lishni taklif qildi",
-   "link": "https://daryo.uz/2026/11/29/netanyaxu-ayzenkotga-navbatma-navbat-bosh-vazir-bolishni-taklif-qildi/",
-   "at": "2026-11-29T10:46:46+05:00"
-  },
-  {
-   "message_id": 5045,
-   "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
-   "at": "2026-11-29T13:57:30+05:00"
-  },
   {
    "message_id": 5046,
    "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
@@ -3809,6 +3797,18 @@
    "title": "Uy-joyga majburiy kiritish tartibi",
    "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
    "at": "2026-12-23T12:16:14+05:00"
+  },
+  {
+   "message_id": 5415,
+   "title": "Pashinyanning maoshi salkam 80 foizga oshishi kutilmoqda",
+   "link": "https://daryo.uz/2026/12/23/pashinyanning-maoshi-salkam-80-foizga-oshishi-kutilmoqda/",
+   "at": "2026-12-23T14:27:09+05:00"
+  },
+  {
+   "message_id": 5416,
+   "title": "Такси, курьерам и грузоперевозчикам вернут НДС на топливо",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/taksi_kureram_i_gruzoperevozchikam_vernut_nds_na_toplivo",
+   "at": "2026-12-23T14:27:24+05:00"
   }
  ],
  "maxid": {
