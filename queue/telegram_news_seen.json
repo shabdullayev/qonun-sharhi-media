@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/15/janubiy-koreya-barcha-fuqarolari-uchun-bepul-milliy-suniy-intellektni-ishga-tushirdi-64972",
-  "https://kun.uz/news/2026/12/15/toshkentda-chiqindi-tariflari-333-foizga-oshadi-64974",
-  "https://daryo.uz/2026/12/15/suniy-intellekt-inqilobi-qaysi-kasb-egalari-ishsiz-qolishi-mumkin-u-kimning-ornini-robot-bosa-olmaydi/",
-  "https://qalampir.uz/uz/news/toshkentda-chik-indi-olib-chik-ish-narkhi-oshadi-148169",
-  "https://qalampir.uz/uz/news/siyesat-odamlari-va-khonimlar-trampning-ziyefatiga-k-anday-kiyimda-bordi-fotoreportazh-148168",
   "https://kun.uz/news/2026/12/15/tailandda-13-dollarli-sayyohlik-yigimi-joriy-etiladi-64976",
   "https://daryo.uz/2026/12/15/senimi-shoshmay-tur-quvnoq-karusel-sovet-davrining-eng-uzoq-davom-etgan-5-ta-multseriali/",
   "https://daryo.uz/2026/12/15/toshkentda-1-yanvardan-chiqindi-olib-chiqish-tarifi-11-2-ming-somga-oshiriladi/",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/23/ozbekneftgaz-raisi-abdugani-sanginov-lavozimidan-ozod-etildi-66182",
   "https://daryo.uz/2026/12/23/abdugani-sanginov-ozbekneftgaz-aksiyadorlik-jamiyati-boshqaruvi-raisi-lavozimidan-ozod-etildi/",
   "https://daryo.uz/2026/12/23/prezident-oliy-majlis-palatalari-va-siyosiy-partiyalar-rahbarlari-bilan-uchrashdi/",
-  "https://qalampir.uz/uz/news/abdugani-sanginov-lavozimidan-ozod-etildi-148664"
+  "https://qalampir.uz/uz/news/abdugani-sanginov-lavozimidan-ozod-etildi-148664",
+  "https://daryo.uz/2026/12/23/aydos-qoshanov-hisob-palatasi-raisi-lavozimiga-tayinlandi/",
+  "https://daryo.uz/2026/12/23/nodir-agzamov-ozbekneftgaz-boshqaruvi-raisi-v-b-etib-tayinlandi/",
+  "https://daryo.uz/2026/12/23/yoqutiston-qahratoni-50-darajali-sovuqda-hayot-qanday-kechmoqda-foto/",
+  "https://qalampir.uz/uz/news/uzbekneftgaz-ga-yangi-ra%D2%B3bar-tayinlandi-148665",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5050,
-   "title": "Определены целевые ориентиры семи Национальных пятилетних программ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_celevye_orientiry_semi_nacionalnyh_pyatiletnih_programm",
-   "at": "2026-11-29T21:08:48+05:00"
-  },
-  {
-   "message_id": 5051,
-   "title": "Toshkentda bir oilaning sirlarini oshkor etish bilan qo‘rqitib, ulardan 40 ming dollar talab qilgan er-xotin ushlandi",
-   "link": "https://kun.uz/news/2026/11/29/toshkentda-bir-oilaning-sirlarini-oshkor-etish-bilan-qorqitib-ulardan-40-ming-dollar-talab-qilgan-er-xotin-ushlandi-62758",
-   "at": "2026-11-29T21:38:46+05:00"
-  },
   {
    "message_id": 5052,
    "title": "Крупные градостроительные проекты получат дополнительные льготы",
@@ -3809,6 +3797,18 @@
    "title": "Prezident Oliy Majlis palatalari va siyosiy partiyalar rahbarlari bilan uchrashdi",
    "link": "https://daryo.uz/2026/12/23/prezident-oliy-majlis-palatalari-va-siyosiy-partiyalar-rahbarlari-bilan-uchrashdi/",
    "at": "2026-12-23T23:39:53+05:00"
+  },
+  {
+   "message_id": 5421,
+   "title": "Aydos Qoshanov Hisob palatasi raisi lavozimiga tayinlandi",
+   "link": "https://daryo.uz/2026/12/23/aydos-qoshanov-hisob-palatasi-raisi-lavozimiga-tayinlandi/",
+   "at": "2026-12-23T23:49:53+05:00"
+  },
+  {
+   "message_id": 5422,
+   "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
+   "at": "2026-12-23T23:50:06+05:00"
   }
  ],
  "maxid": {
