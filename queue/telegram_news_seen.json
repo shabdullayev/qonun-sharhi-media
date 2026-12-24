@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/uzbekistonda-dollar-kursi-pasaydi-8-148238",
   "https://kun.uz/news/2026/12/16/tramp-qozogiston-ozbekiston-armaniston-va-ozarboyjon-mukofotlarini-oldi-65136",
   "https://daryo.uz/2026/12/16/tubdan-uch-metr-pastda-chempionship-manchester-yunaytedni-qutqaradimi/",
   "https://daryo.uz/2026/12/16/britaniyada-barcha-xonadonlardan-bbc-uchun-majburiy-tolov-undiriladi/",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2026/12/24/curiosity-mars-yuzasida-ishlash-boyicha-rekordni-yangiladi-66344",
   "https://daryo.uz/2026/12/24/niderlandiyada-metaning-kamerali-kozoynaklarini-sotish-taqiqlandi/",
   "https://daryo.uz/2026/12/24/ozbekistonda-kuz-qish-mavsumida-qoshimcha-1-8-mlrd-kvt-soat-elektr-energiyasi-ishlab-chiqariladi/",
-  "https://daryo.uz/2026/12/24/vinisius-tarixdagi-eng-buyuk-futbolchi-kimligini-aytdi/"
+  "https://daryo.uz/2026/12/24/vinisius-tarixdagi-eng-buyuk-futbolchi-kimligini-aytdi/",
+  "https://kun.uz/news/2026/12/24/dxx-energetika-resurslari-taminotining-uzluksizligini-nazorat-qiladi-66346"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5066,
-   "title": "Расширяются механизмы поддержки сферы культуры и искусства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mehanizmy_podderjki_sfery_kultury_i_iskusstva",
-   "at": "2026-11-30T21:53:53+05:00"
-  },
   {
    "message_id": 5067,
    "title": "Нуждающимся семьям выплатят по 1 млн сумов",
@@ -3809,6 +3803,12 @@
    "title": "Pensiya tayinlashda Qirg‘iziston va O‘zbekistondagi mehnat staji qo‘shib hisoblanishi mumkin",
    "link": "https://kun.uz/news/2026/12/24/pensiya-tayinlashda-qirgiziston-va-ozbekistondagi-mehnat-staji-qoshib-hisoblanishi-mumkin-66316",
    "at": "2026-12-24T18:32:12+05:00"
+  },
+  {
+   "message_id": 5437,
+   "title": "DXX energetika resurslari ta’minotining uzluksizligini nazorat qiladi",
+   "link": "https://kun.uz/news/2026/12/24/dxx-energetika-resurslari-taminotining-uzluksizligini-nazorat-qiladi-66346",
+   "at": "2026-12-24T23:23:50+05:00"
   }
  ],
  "maxid": {
