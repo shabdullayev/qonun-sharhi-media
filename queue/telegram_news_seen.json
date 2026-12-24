@@ -1,19 +1,5 @@
 {
  "links": [
-  "https://www.advice.uz/oz/document/4624",
-  "https://www.advice.uz/oz/document/4626",
-  "https://www.advice.uz/oz/document/4627",
-  "https://www.advice.uz/oz/document/4628",
-  "https://www.advice.uz/oz/document/4629",
-  "https://www.advice.uz/oz/document/4630",
-  "https://www.advice.uz/oz/document/4631",
-  "https://www.advice.uz/oz/document/4633",
-  "https://www.advice.uz/oz/document/4655",
-  "https://www.advice.uz/oz/document/4657",
-  "https://www.advice.uz/oz/document/4658",
-  "https://www.advice.uz/oz/document/4659",
-  "https://www.advice.uz/oz/document/4660",
-  "https://www.advice.uz/oz/document/4661",
   "https://www.advice.uz/oz/document/4663",
   "https://www.advice.uz/oz/document/4664",
   "https://www.advice.uz/oz/document/4665",
@@ -1999,7 +1985,21 @@
   "https://www.advice.uz/oz/document/4605",
   "https://www.advice.uz/oz/document/4606",
   "https://www.advice.uz/oz/document/4612",
-  "https://www.advice.uz/oz/document/4613"
+  "https://www.advice.uz/oz/document/4613",
+  "https://kun.uz/news/2026/12/24/birjaga-chiqarilayotgan-ai-92-benzinining-boshlangich-narxiga-nisbatan-cheklov-ornatildi-66297",
+  "https://daryo.uz/2026/12/24/kaspiyda-halok-bolgan-qozogistonlik-harbiylarning-yaqinlari-ochiq-sud-otkazishni-talab-qildi/",
+  "https://qalampir.uz/uz/news/n-yu-yorkda-uzbekistonlik-shovvoz-yirik-yt%D2%B3-sodir-etdi-148707",
+  "https://www.advice.uz/oz/document/4614",
+  "https://www.advice.uz/oz/document/4615",
+  "https://www.advice.uz/oz/document/4616",
+  "https://www.advice.uz/oz/document/4617",
+  "https://www.advice.uz/oz/document/4618",
+  "https://www.advice.uz/oz/document/4619",
+  "https://www.advice.uz/oz/document/4620",
+  "https://www.advice.uz/oz/document/4621",
+  "https://www.advice.uz/oz/document/4622",
+  "https://www.advice.uz/oz/document/4623",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenen_poryadok_rassmotreniya_besspornyh_trebovaniy_o_vzyskanii_zadoljennosti"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5062,
-   "title": "Andijondagi “G‘amxo‘rlik” markazida tarbiyalanuvchilarga qo‘pol munosabatda bo‘lingani ortidan jinoyat ishi ochildi",
-   "link": "https://daryo.uz/2026/11/30/andijondagi-gamxorlik-markazida-tarbiyalanuvchilarga-qopol-munosabatda-bolingani-ortidan-jinoyat-ishi-ochildi/",
-   "at": "2026-11-30T19:53:15+05:00"
-  },
   {
    "message_id": 5063,
    "title": "Bo‘ston tumani hokimligida fuqarolarga baxila sotilayotgani yuzasidan xizmat tekshiruvi tayinlandi",
@@ -3809,6 +3803,12 @@
    "title": "Mashinangiz jarima maydonchasiga olib ketilsa, qanday qaytarib olasiz?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mashinangiz-jarima-maydonchasiga-olib-ketilsa-qanday-qaytarib-olasiz",
    "at": "2026-12-24T16:01:31+05:00"
+  },
+  {
+   "message_id": 5433,
+   "title": "Изменен порядок рассмотрения бесспорных требований о взыскании задолженности",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenen_poryadok_rassmotreniya_besspornyh_trebovaniy_o_vzyskanii_zadoljennosti",
+   "at": "2026-12-24T16:51:48+05:00"
   }
  ],
  "maxid": {
