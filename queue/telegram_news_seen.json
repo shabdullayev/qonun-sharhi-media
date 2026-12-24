@@ -1,17 +1,5 @@
 {
  "links": [
-  "https://www.advice.uz/oz/document/4489",
-  "https://www.advice.uz/oz/document/4490",
-  "https://www.advice.uz/oz/document/4486",
-  "https://www.advice.uz/oz/document/4491",
-  "https://www.advice.uz/oz/document/4495",
-  "https://www.advice.uz/oz/document/4496",
-  "https://www.advice.uz/oz/document/4494",
-  "https://kun.uz/news/2026/12/16/vnukovo-aeroportida-narkotik-bilan-ushlangan-ikki-amerikalik-105-yilgacha-qamaldi-65051",
-  "https://daryo.uz/2026/12/16/kimdir-polni-isitadi-kimdir-stol-ostida-isinadi-dunyo-xalqlarining-sovuqdan-himoyalanish-usullari/",
-  "https://qalampir.uz/uz/news/130-dan-ortik-dengiz-toshbak-asi-sirli-ravishda-nobud-buldi-148203",
-  "https://qalampir.uz/uz/news/putin-donbassni-egallash-uchun-yangi-muddat-belgiladi-bloomberg-148202",
-  "https://www.advice.uz/oz/document/4493",
   "https://www.advice.uz/oz/document/4492",
   "https://www.advice.uz/oz/document/4516",
   "https://www.advice.uz/oz/document/4524",
@@ -1999,7 +1987,19 @@
   "https://www.advice.uz/oz/document/4462",
   "https://www.advice.uz/oz/document/4464",
   "https://www.advice.uz/oz/document/4465",
-  "https://www.advice.uz/oz/document/4466"
+  "https://www.advice.uz/oz/document/4466",
+  "https://kun.uz/news/2026/12/24/2027-yil-bayram-va-dam-olish-kunlarining-toliq-taqvimi-64945",
+  "https://daryo.uz/2026/12/24/amazonkada-uill-smit-ishtirokida-yangi-turdagi-ulkan-anakonda-kashf-etildi-video/",
+  "https://www.advice.uz/oz/document/4478",
+  "https://www.advice.uz/oz/document/4479",
+  "https://www.advice.uz/oz/document/4480",
+  "https://www.advice.uz/oz/document/4481",
+  "https://www.advice.uz/oz/document/4482",
+  "https://www.advice.uz/oz/document/4483",
+  "https://www.advice.uz/oz/document/4484",
+  "https://www.advice.uz/oz/document/4485",
+  "https://www.advice.uz/oz/document/4487",
+  "https://www.advice.uz/oz/document/4488"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5059,
-   "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
-   "at": "2026-11-30T16:32:25+05:00"
-  },
   {
    "message_id": 5061,
    "title": "Himoya orderini berish va uning amal qilish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi",
    "at": "2026-12-24T11:20:00+05:00"
+  },
+  {
+   "message_id": 5431,
+   "title": "2027-yil bayram va dam olish kunlarining to‘liq taqvimi",
+   "link": "https://kun.uz/news/2026/12/24/2027-yil-bayram-va-dam-olish-kunlarining-toliq-taqvimi-64945",
+   "at": "2026-12-24T15:40:54+05:00"
   }
  ],
  "maxid": {
