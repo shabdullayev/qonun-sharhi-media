@@ -1,17 +1,5 @@
 {
  "links": [
-  "https://www.advice.uz/oz/document/4537",
-  "https://www.advice.uz/oz/document/4539",
-  "https://www.advice.uz/oz/document/4540",
-  "https://www.advice.uz/oz/document/4542",
-  "https://www.advice.uz/oz/document/4543",
-  "https://www.advice.uz/oz/document/4544",
-  "https://www.advice.uz/oz/document/4545",
-  "https://www.advice.uz/oz/document/4546",
-  "https://www.advice.uz/oz/document/4547",
-  "https://www.advice.uz/oz/document/4549",
-  "https://www.advice.uz/oz/document/4551",
-  "https://kun.uz/news/2026/12/16/yaqin-sharq-bozorlarida-qizil-royxatga-kiritilgan-436-ta-qush-topildi-65053",
   "https://daryo.uz/2026/12/16/ehtiyojmand-oilaga-yordam-uchun-yigilgan-550-mln-som-ozlashtirilgani-aniqlandi/",
   "https://daryo.uz/2026/12/16/tenge-bank-ozbekiston-va-qozogiston-ortasida-moliyaviy-koprik-barpo-etmoqda/",
   "https://www.advice.uz/oz/document/4553",
@@ -1999,7 +1987,19 @@
   "https://www.advice.uz/oz/document/4495",
   "https://www.advice.uz/oz/document/4496",
   "https://www.advice.uz/oz/document/4494",
-  "https://www.advice.uz/oz/document/4493"
+  "https://www.advice.uz/oz/document/4493",
+  "https://kun.uz/news/2026/12/24/rossiya-va-ukraina-ortasida-vaqtinchalik-sulh-boshlandi-66293",
+  "https://daryo.uz/2026/12/24/burak-ozchivit-42-yoshda-syomka-maydonchasida-baxtini-topgan-va-eng-kop-tanqid-qilinadigan-turk-aktyori-haqida-foto-video/",
+  "https://www.advice.uz/oz/document/4492",
+  "https://www.advice.uz/oz/document/4516",
+  "https://www.advice.uz/oz/document/4524",
+  "https://www.advice.uz/oz/document/4525",
+  "https://www.advice.uz/oz/document/4527",
+  "https://www.advice.uz/oz/document/4528",
+  "https://www.advice.uz/oz/document/4530",
+  "https://www.advice.uz/oz/document/4531",
+  "https://www.advice.uz/oz/document/4536",
+  "https://yuridikmaslahat.uz/maqolalar/mashinangiz-jarima-maydonchasiga-olib-ketilsa-qanday-qaytarib-olasiz"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5061,
-   "title": "Himoya orderini berish va uning amal qilish tartibi",
-   "link": "https://yuridikmaslahat.uz/maqolalar/himoya-orderini-berish-va-uning-amal-qilish-tartibi",
-   "at": "2026-11-30T18:33:15+05:00"
-  },
   {
    "message_id": 5062,
    "title": "Andijondagi “G‘amxo‘rlik” markazida tarbiyalanuvchilarga qo‘pol munosabatda bo‘lingani ortidan jinoyat ishi ochildi",
@@ -3809,6 +3803,12 @@
    "title": "2027-yil bayram va dam olish kunlarining to‘liq taqvimi",
    "link": "https://kun.uz/news/2026/12/24/2027-yil-bayram-va-dam-olish-kunlarining-toliq-taqvimi-64945",
    "at": "2026-12-24T15:40:54+05:00"
+  },
+  {
+   "message_id": 5432,
+   "title": "Mashinangiz jarima maydonchasiga olib ketilsa, qanday qaytarib olasiz?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mashinangiz-jarima-maydonchasiga-olib-ketilsa-qanday-qaytarib-olasiz",
+   "at": "2026-12-24T16:01:31+05:00"
   }
  ],
  "maxid": {
