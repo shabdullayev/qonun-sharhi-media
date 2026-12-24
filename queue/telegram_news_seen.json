@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/16/katta-yigirmatalik-sammiti-deklaratsiyasiz-tugashiga-bir-baxya-qoldi-65101",
-  "https://daryo.uz/2026/12/16/turkiya-1-300-ga-yaqin-xorijlikni-fuqarolikdan-mahrum-qiladi/",
-  "https://qalampir.uz/uz/news/mbappe-atrofidagi-mozharo-real-khitoy-bilan-kelishuvga-erishdi-148218",
   "https://qalampir.uz/uz/news/10-soatlik-parvozni-2-soatda-bosib-utadigan-samolet-yaratilmok-da-148217",
   "https://daryo.uz/2026/12/16/qishki-yollarda-eng-tajribali-haydovchilar-ham-yol-qoyishi-mumkin-bolgan-xatolar/",
   "https://qalampir.uz/uz/news/e%D2%B3tiyezhmand-oilaga-pul-yigib-550-mln-sumni-zhigildoniga-urgan-shakhs-anik-landi-148219",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/24/turkmaniston-ozbekistonga-qoshimcha-energiya-resurslari-yetkazib-berishga-tayyorligini-bildirdi/",
   "https://qalampir.uz/uz/news/turkiya-klubi-pakhtakor-%D2%B3imoyachisini-sotib-olmok-chi-148714",
   "https://qalampir.uz/uz/news/saida-mirziyeeva-umra-amallarini-bazhardi-148713",
-  "https://daryo.uz/2026/12/24/hindistonda-dunyodagi-eng-qimmat-yangi-yil-archasi-ornatildi/"
+  "https://daryo.uz/2026/12/24/hindistonda-dunyodagi-eng-qimmat-yangi-yil-archasi-ornatildi/",
+  "https://kun.uz/news/2026/12/24/saida-mirziyoeva-umra-amallarini-bajardi-fotolar-66310",
+  "https://kun.uz/news/2026/12/24/pensiya-tayinlashda-qirgiziston-va-ozbekistondagi-mehnat-staji-qoshib-hisoblanishi-mumkin-66316",
+  "https://daryo.uz/2026/12/24/saida-mirziyoyeva-umra-amallarini-bajardi-foto/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5064,
-   "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pobediteli_prestijnyh_konkursov_v_oblasti_kultury_i_iskusstva_poluchat_nagrady",
-   "at": "2026-11-30T20:43:36+05:00"
-  },
   {
    "message_id": 5066,
    "title": "Расширяются механизмы поддержки сферы культуры и искусства",
@@ -3809,6 +3803,12 @@
    "title": "Haqorat uchun qanday javobgarlik bor?",
    "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
    "at": "2026-12-24T17:52:06+05:00"
+  },
+  {
+   "message_id": 5435,
+   "title": "Pensiya tayinlashda Qirg‘iziston va O‘zbekistondagi mehnat staji qo‘shib hisoblanishi mumkin",
+   "link": "https://kun.uz/news/2026/12/24/pensiya-tayinlashda-qirgiziston-va-ozbekistondagi-mehnat-staji-qoshib-hisoblanishi-mumkin-66316",
+   "at": "2026-12-24T18:32:12+05:00"
   }
  ],
  "maxid": {
