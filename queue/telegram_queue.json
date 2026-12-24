@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-24T08:00:02+05:00",
+ "last_sent": "2026-12-24T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2006,10 +2006,13 @@
    "due": "2026-12-24T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/fdac2a2407594847669a56e72dc104da252fdae5/videos/2026-12-24/1300_hayot_20261224_avariya_tg.mp4",
    "caption": "Yo‘lda sizni mashina urib ketdimi? Zararni kim to‘laydi? 🚗\n\nTransport vositasi oshiqcha xavf manbai hisoblanadi: u yetkazgan zararni mashinaning qonuniy egasi to‘laydi. U zarar yengib bo‘lmas kuch yoki jabrlanuvchining qasdi oqibatida yuz berganini isbotlasagina, javobgarlikdan ozod bo‘ladi.\n✅ Sog‘liqqa zarar yetgan bo‘lsa, maʼnaviy zarar ham aybidan qatʼi nazar pul bilan qoplanadi, miqdorini sud belgilaydi.\n✅ Hodisani YHXBga rasmiylashtiring, shifokor hujjatlari va xarajat cheklarini saqlang.\n\n📚 Manba: Fuqarolik kodeksi, 999 va 1021-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #avariya #fuqarolikkodeksi #piyoda",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-24T13:00:02+05:00",
+   "message_id": 5430,
+   "signed": true
   },
   {
    "id": "2026-12-24_hayot_20261224_petarda",
