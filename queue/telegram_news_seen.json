@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/15/shavkat-mirziyoev-g20-sammiti-ishtirokchilari-uchun-rasmiy-qabul-marosimida-ishtirok-etdi-64999",
-  "https://daryo.uz/2026/12/15/javohir-sindorov-magnus-karlsenga-qarshi-supermatch-otkazishga-tayyorligini-bildirdi/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-rafik-asi-bilan-tramp-tashkil-k-ilgan-ziyefatda-k-atnashdi-148179",
-  "https://daryo.uz/2026/12/15/shavkat-mirziyoyev-g20-sammiti-ishtirokchilari-uchun-rasmiy-qabul-marosimida-ishtirok-etdi/",
-  "https://kun.uz/news/2026/12/15/benzin-taqchilligiga-qarshi-choralar-importda-byurokratiya-qisqaradi-64768",
   "https://daryo.uz/2026/12/15/qum-mafiyasi-oddiy-qum-qanday-qilib-daromadli-biznes-va-global-muammoga-aylandi/",
   "https://kun.uz/news/2026/12/15/qozogiston-va-ozbekiston-tripp-infratuzilmasiga-350-million-dollar-investitsiya-kiritadi-tramp-65002",
   "https://daryo.uz/2026/12/15/chelsi-manchester-sitining-3-nafar-futbolchisiga-qiziqish-bildirmoqda/",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/24/serbiyada-talabalar-qollab-quvvatlagan-professorga-hukumat-tuzish-topshirildi-66228",
   "https://daryo.uz/2026/12/24/qoqon-xonining-8-avlodi-bolgan-ozbek-billi-aylishi-deya-tariflanadigan-poliglot-xonanda-sevara-nazarxon-50-yoshda/",
   "https://qalampir.uz/uz/news/uefa-turtinchi-turnir-tashkil-etilishini-rad-etdi-148673",
-  "https://kun.uz/news/2026/12/24/ilon-maskning-kompaniyasi-ukrainaga-jiddiy-ayblov-qoydi-66209"
+  "https://kun.uz/news/2026/12/24/ilon-maskning-kompaniyasi-ukrainaga-jiddiy-ayblov-qoydi-66209",
+  "https://kun.uz/news/2026/12/24/istanbul-va-madinadan-uchgan-samolyotlar-tuman-sabab-toshkentga-qona-olmadi-66237",
+  "https://kun.uz/news/2026/12/24/prezidentning-energetika-masalalari-boyicha-yangi-maslahatchisi-tayinlandi-66234",
+  "https://kun.uz/news/2026/12/24/sherzod-xojaev-bosh-vazir-orinbosari-ham-boldi-66235",
+  "https://daryo.uz/2026/12/24/sherzod-xojayev-bosh-vazir-orinbosari-boldi/",
+  "https://qalampir.uz/uz/news/sherzod-khuzhayev-bosh-vazir-urinbosari-buldi-148674"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5055,
-   "title": "Soliq qo‘mitasi «26 ta somsa» mojarosiga munosabat bildirdi",
-   "link": "https://kun.uz/news/2026/11/30/soliq-qomitasi-26-ta-somsa-mojarosiga-munosabat-bildirdi-62786",
-   "at": "2026-11-30T08:40:40+05:00"
-  },
-  {
-   "message_id": 5056,
-   "title": "Квоты на экспорт и импорт: новые правила их распределения",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kvoty_na_eksport_i_import_novye_pravila_ih_raspredeleniya",
-   "at": "2026-11-30T09:00:51+05:00"
-  },
   {
    "message_id": 5057,
    "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
@@ -3809,6 +3797,18 @@
    "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
    "at": "2026-12-24T09:49:13+05:00"
+  },
+  {
+   "message_id": 5426,
+   "title": "Energetika vaziri Sherzod Xo‘jayev bosh vazir o‘rinbosari maqomini oldi",
+   "link": "https://kun.uz/news/2026/12/24/sherzod-xojaev-bosh-vazir-orinbosari-ham-boldi-66235",
+   "at": "2026-12-24T10:19:29+05:00"
+  },
+  {
+   "message_id": 5427,
+   "title": "Sherzod Xo‘jayev bosh vazir o‘rinbosari bo‘ldi",
+   "link": "https://daryo.uz/2026/12/24/sherzod-xojayev-bosh-vazir-orinbosari-boldi/",
+   "at": "2026-12-24T10:19:32+05:00"
   }
  ],
  "maxid": {
