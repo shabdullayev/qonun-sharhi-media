@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-24T13:00:02+05:00",
+ "last_sent": "2026-12-24T21:00:06+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2019,10 +2019,13 @@
    "due": "2026-12-24T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/fdac2a2407594847669a56e72dc104da252fdae5/videos/2026-12-24/2100_hayot_20261224_petarda_tg.mp4",
    "caption": "Yangi yilda petarda otmoqchimisiz? Jarimasini bilasizmi? 🎆\n\nPirotexnika buyumlaridan qonunga xilof foydalanganlik uchun BHM ning 15 baravaridan 25 baravarigacha jarima solinadi va buyumlar musodara qilinadi.\n✅ Qonunga xilof tayyorlash, saqlash yoki tashish uchun — 15 baravaridan 30 baravarigacha jarima.\n✅ O‘zbekistonga qonunga xilof olib kirish uchun — 25 baravaridan 50 baravarigacha jarima.\n✅ Bayram oldidan bolalaringizga ham tushuntiring.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 185¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, bu jarima to‘g‘rimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yangiyil #petarda #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-24T21:00:06+05:00",
+   "message_id": 5436,
+   "signed": true
   },
   {
    "id": "2026-12-25_hayot_20261225_otabola",
