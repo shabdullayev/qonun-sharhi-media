@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? Bunga haqqi bormi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish to‘qqizinchi moddasiga ko‘ra, ushlab qolish umumiy qoidaga ko‘ra yozma roziligingiz bilan bo‘ladi. Soliq, sud qarori kabi qonundagi hollar bundan mustasno.",
+   "who": "yigit"
+  },
+  {
+   "text": "Qancha ushlab qolishi mumkin?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ikki yuz yetmishinchi moddaga ko‘ra, jami ushlab qolish ish haqining ellik foizidan, aliment bo‘yicha esa yetmish foizidan oshmaydi. Hisob-kitob varaqangizni so‘rab, tekshiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ishlaydigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

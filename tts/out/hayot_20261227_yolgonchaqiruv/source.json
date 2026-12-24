@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Hazil uchun yuz ikkiga yoki yuz birga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz to‘qson to‘qqizinchi moddasiga ko‘ra, maxsus xizmatlarni qasddan aldab chaqirganlik uchun bir baravardan uch baravargacha bazaviy hisoblash miqdorida jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Qaysi xizmatlar kiradi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Ichki ishlar, yong‘in, tez yordam va boshqa maxsus xizmatlar. Soxta chaqiruv yordamni kechiktiradi, bolalarga ham tushuntiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va farzandli do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

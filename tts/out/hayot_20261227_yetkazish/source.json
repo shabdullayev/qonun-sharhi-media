@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? Sotuvchi javob beradimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Iste’molchilar huquqlari qonunining o‘n ikki prim moddasiga ko‘ra, tovarni topshirish muddati buzilsa, sotuvchi kechikkan har bir kun uchun yarim foiz penya to‘laydi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Penya qanchagacha o‘sadi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Penya jami tovar bahosidan oshmaydi va sotuvchini tovarni topshirishdan ozod qilmaydi. Sotuvchiga yozma talab yuboring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va onlayn xarid qiladigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

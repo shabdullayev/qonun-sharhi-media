@@ -2637,4 +2637,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #ogrilik #bankkarta #xavfsizlik"
         ),
     },
+    {
+        "key": "hayot_20261227_ushlab",
+        "date": "2026-12-27", "slot": "0800",
+        "palette": "sky",
+        "hook": "Maoshdan pul\nushlab qolishdimi?",
+        "topic": "MAOSH",
+        "law": "Mehnat kodeksi, 269 va 270-moddalar",
+        "law_short": "Mehnat kodeksi 269, 270-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? Bunga haqqi bormi?",
+             "sub": "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? Bunga haqqi bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining ikki yuz oltmish to‘qqizinchi moddasiga ko‘ra, ushlab qolish umumiy qoidaga ko‘ra yozma roziligingiz bilan bo‘ladi. Soliq, sud qarori kabi qonundagi hollar bundan mustasno.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksi 269-modda: ushlab qolish umumiy qoidaga ko‘ra yozma roziligingiz bilan bo‘ladi. Soliq, sud qarori kabi qonundagi hollar bundan mustasno.",
+             "card": {"pill": "Mehnat kodeksi · 269-modda", "big": "Yozma rozilik", "note": "roziliksiz — faqat qonunda sanalgan hollarda"}},
+            {"who": "qiz",
+             "tts": "Qancha ushlab qolishi mumkin?",
+             "sub": "Qancha ushlab qolishi mumkin?"},
+            {"who": "yigit",
+             "tts": "Ikki yuz yetmishinchi moddaga ko‘ra, jami ushlab qolish ish haqining ellik foizidan, aliment bo‘yicha esa yetmish foizidan oshmaydi. Hisob-kitob varaqangizni so‘rab, tekshiring.",
+             "sub": "270-modda: jami ushlab qolish ish haqining 50 foizidan, aliment bo‘yicha esa 70 foizidan oshmaydi. Hisob-kitob varaqangizni so‘rab, tekshiring.",
+             "card": {"pill": "Mehnat kodeksi · 270-modda", "rows": [["Umumiy", "50%"], ["Aliment", "70%"]], "note": "hisoblangan ish haqidan ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ishlaydigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ishlaydigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? 💸\n\n"
+            "Umumiy qoidaga ko‘ra, ish haqidan ushlab qolish xodimning yozma roziligi bilan amalga oshiriladi. Roziliksiz — faqat qonunda sanalgan hollarda (soliqlar, sud qarorlari va ijro hujjatlari, qaytarilmagan bo‘nak, o‘rtacha oylik ish haqidan oshmaydigan zarar va boshqalar).\n"
+            "✅ Har bir to‘lovda jami ushlab qolish hisoblangan ish haqining 50 foizidan, aliment bo‘yicha esa 70 foizidan oshmasligi kerak.\n"
+            "✅ Hisob-kitob varaqangizni so‘rang va har bir ushlab qolish asosini tekshiring.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 269 va 270-moddalar") + "\n\n"
+            "Sizning maoshingizdan ham ushlab qolishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishhaqi #maosh"
+        ),
+    },
+    {
+        "key": "hayot_20261227_yetkazish",
+        "date": "2026-12-27", "slot": "1300",
+        "palette": "peach",
+        "hook": "Buyurtma\nkechikdimi?",
+        "topic": "KECHIKKAN TOVAR",
+        "law": "Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 12¹-modda",
+        "law_short": "Isteʼmolchilar huquqlari qonuni 12¹-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? Sotuvchi javob beradimi?",
+             "sub": "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? Sotuvchi javob beradimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Iste’molchilar huquqlari qonunining o‘n ikki prim moddasiga ko‘ra, tovarni topshirish muddati buzilsa, sotuvchi kechikkan har bir kun uchun yarim foiz penya to‘laydi.",
+             "sub": "Men Qonun sharhiman. Isteʼmolchilar huquqlari qonuni 12¹-modda: tovarni topshirish muddati buzilsa, sotuvchi kechikkan har bir kun uchun 0,5 foiz penya to‘laydi.",
+             "card": {"pill": "Qonun · 12¹-modda", "big": "0,5%", "note": "har bir kechikkan kun uchun"}},
+            {"who": "qiz",
+             "tts": "Penya qanchagacha o‘sadi?",
+             "sub": "Penya qanchagacha o‘sadi?"},
+            {"who": "yigit",
+             "tts": "Penya jami tovar bahosidan oshmaydi va sotuvchini tovarni topshirishdan ozod qilmaydi. Sotuvchiga yozma talab yuboring.",
+             "sub": "Penya jami tovar bahosidan oshmaydi va sotuvchini tovarni topshirishdan ozod qilmaydi. Sotuvchiga yozma talab yuboring.",
+             "card": {"pill": "12¹-modda", "steps": ["Penya ≤ tovar bahosi", "Tovar baribir topshiriladi", "Yozma talab yuboring"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va onlayn xarid qiladigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va onlayn xarid qiladigan do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? 📦\n\n"
+            "Oldi-sotdi shartnomasi bo‘yicha tovarni topshirish muddati buzilsa, sotuvchi har bir kechikkan vaqt birligi (shartnomaga qarab kun yoki soat) uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida isteʼmolchiga penya to‘laydi.\n"
+            "✅ Penyaning umumiy summasi topshirilmagan tovar bahosidan oshmaydi; shartnomada bu foizni kamaytirib bo‘lmaydi.\n"
+            "✅ Penya to‘lash sotuvchini tovarni topshirishdan va zararni qoplashdan ozod qilmaydi. Sotuvchiga yozma talab yuboring, chek va yozishmalarni saqlang.\n\n"
+            + SRC.format(law="Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 12¹-modda") + "\n\n"
+            "Sizning buyurtmangiz ham kechikkanmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #isteʼmolchi #onlaynxarid #penya"
+        ),
+    },
+    {
+        "key": "hayot_20261227_yolgonchaqiruv",
+        "date": "2026-12-27", "slot": "2100",
+        "palette": "mint",
+        "hook": "Yolg‘on qo‘ng‘iroq\njarimasi qancha?",
+        "topic": "YOLG‘ON CHAQIRUV",
+        "law": "MJtK, 199-modda",
+        "law_short": "MJtK 199-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Hazil uchun yuz ikkiga yoki yuz birga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi?",
+             "sub": "Hazil uchun 102 ga yoki 101 ga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz to‘qson to‘qqizinchi moddasiga ko‘ra, maxsus xizmatlarni qasddan aldab chaqirganlik uchun bir baravardan uch baravargacha bazaviy hisoblash miqdorida jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 199-modda: maxsus xizmatlarni qasddan aldab chaqirganlik uchun 1 baravardan 3 baravargacha BHM miqdorida jarima solinadi.",
+             "card": {"pill": "MJtK · 199-modda", "big": "1–3 BHM", "note": "maxsus xizmatlarni qasddan aldab chaqirganlik uchun"}},
+            {"who": "qiz",
+             "tts": "Qaysi xizmatlar kiradi?",
+             "sub": "Qaysi xizmatlar kiradi?"},
+            {"who": "yigit",
+             "tts": "Ichki ishlar, yong‘in, tez yordam va boshqa maxsus xizmatlar. Soxta chaqiruv yordamni kechiktiradi, bolalarga ham tushuntiring.",
+             "sub": "Ichki ishlar, yong‘in, tez yordam va boshqa maxsus xizmatlar. Soxta chaqiruv yordamni kechiktiradi, bolalarga ham tushuntiring.",
+             "card": {"pill": "Maxsus xizmatlar", "rows": [["Yong‘in", "101"], ["Ichki ishlar", "102"], ["Tez yordam", "103"]], "note": "faqat zarurat bo‘lsa qo‘ng‘iroq qiling"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va farzandli do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va farzandli do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Hazil uchun 102 ga yoki 101 ga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi? 🚨\n\n"
+            "Ichki ishlar organi, yong‘inga qarshi xizmat, tez tibbiy yordam va boshqa maxsus xizmatlarni qasddan aldab chaqirganlik uchun BHM ning 1 baravaridan 3 baravarigacha miqdorda jarima solinadi.\n"
+            "✅ Soxta chaqiruv tufayli haqiqiy yordamga muhtoj odam kutib qoladi.\n"
+            "✅ Bolalarga favqulodda raqamlar o‘yin emasligini tushuntiring.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 199-modda") + "\n\n"
+            "Farzandlaringiz favqulodda raqamlarni bilishadimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #yolgonchaqiruv #favqulodda #jarima"
+        ),
+    },
 ]
