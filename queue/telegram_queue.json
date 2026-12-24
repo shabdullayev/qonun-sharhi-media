@@ -2080,6 +2080,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-27_hayot_20261227_ushlab",
+   "due": "2026-12-27T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/0800_hayot_20261227_ushlab_tg.mp4",
+   "caption": "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? 💸\n\nUmumiy qoidaga ko‘ra, ish haqidan ushlab qolish xodimning yozma roziligi bilan amalga oshiriladi. Roziliksiz — faqat qonunda sanalgan hollarda (soliqlar, sud qarorlari va ijro hujjatlari, qaytarilmagan bo‘nak, o‘rtacha oylik ish haqidan oshmaydigan zarar va boshqalar).\n✅ Har bir to‘lovda jami ushlab qolish hisoblangan ish haqining 50 foizidan, aliment bo‘yicha esa 70 foizidan oshmasligi kerak.\n✅ Hisob-kitob varaqangizni so‘rang va har bir ushlab qolish asosini tekshiring.\n\n📚 Manba: Mehnat kodeksi, 269 va 270-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizning maoshingizdan ham ushlab qolishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishhaqi #maosh",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-27_hayot_20261227_yetkazish",
+   "due": "2026-12-27T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/1300_hayot_20261227_yetkazish_tg.mp4",
+   "caption": "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? 📦\n\nOldi-sotdi shartnomasi bo‘yicha tovarni topshirish muddati buzilsa, sotuvchi har bir kechikkan vaqt birligi (shartnomaga qarab kun yoki soat) uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida isteʼmolchiga penya to‘laydi.\n✅ Penyaning umumiy summasi topshirilmagan tovar bahosidan oshmaydi; shartnomada bu foizni kamaytirib bo‘lmaydi.\n✅ Penya to‘lash sotuvchini tovarni topshirishdan va zararni qoplashdan ozod qilmaydi. Sotuvchiga yozma talab yuboring, chek va yozishmalarni saqlang.\n\n📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 12¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizning buyurtmangiz ham kechikkanmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #isteʼmolchi #onlaynxarid #penya",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-27_hayot_20261227_yolgonchaqiruv",
+   "due": "2026-12-27T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/2100_hayot_20261227_yolgonchaqiruv_tg.mp4",
+   "caption": "Hazil uchun 102 ga yoki 101 ga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi? 🚨\n\nIchki ishlar organi, yong‘inga qarshi xizmat, tez tibbiy yordam va boshqa maxsus xizmatlarni qasddan aldab chaqirganlik uchun BHM ning 1 baravaridan 3 baravarigacha miqdorda jarima solinadi.\n✅ Soxta chaqiruv tufayli haqiqiy yordamga muhtoj odam kutib qoladi.\n✅ Bolalarga favqulodda raqamlar o‘yin emasligini tushuntiring.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 199-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nFarzandlaringiz favqulodda raqamlarni bilishadimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yolgonchaqiruv #favqulodda #jarima",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
