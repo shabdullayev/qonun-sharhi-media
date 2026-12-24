@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/tailandda-sayye%D2%B3lar-uchun-yigim-zhoriy-etiladi-148183",
-  "https://www.advice.uz/oz/document/4180",
-  "https://www.advice.uz/oz/document/4182",
-  "https://daryo.uz/2026/12/15/afgonistonda-xavfsizlik-bilan-bogliq-hodisalar-21-foizga-oshdi-bmt/",
   "https://www.advice.uz/oz/document/4183",
   "https://www.advice.uz/oz/document/4184",
   "https://qalampir.uz/uz/news/gaz-bulmaydi-kumir-gamlang-netan-yakhu-tarafdorlari-bosh-kutardi-qalampir-uz-dayzhesti-148182",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/24/2026-yilning-songgi-va-eng-yirik-superoyi-kuzatildi-foto/",
   "https://qalampir.uz/uz/news/niderlandiyaning-sobik-futbolchisi-8-yilga-k-amaldi-148677",
   "https://qalampir.uz/uz/news/5-yashar-bola-pechen-ye-pishirib-khayriya-uchun-70-ming-yevro-yigdi-148676",
-  "https://qalampir.uz/uz/news/tuman-sabab-5-ta-reysning-yunalishi-uzgardi-148675"
+  "https://qalampir.uz/uz/news/tuman-sabab-5-ta-reysning-yunalishi-uzgardi-148675",
+  "https://kun.uz/news/2026/12/24/olimlar-arktikadagi-gaz-platformalarini-halokatdan-asrash-yolini-topdi-66221",
+  "https://daryo.uz/2026/12/24/luis-enrike-barselonaga-qaytadimi-mutaxassis-javob-berdi/",
+  "https://qalampir.uz/uz/news/istanbul-sobik-m-eri-377-yilga-k-amalishi-mumkin-148678",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_zadachi_i_funkcii_agentstva_po_razvitiyu_medicinskoy_i_farmacevticheskoy_otrasli"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5057,
-   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
-   "at": "2026-11-30T15:12:13+05:00"
-  },
   {
    "message_id": 5058,
    "title": "В Ташкенте создается филиал Курчатовского института",
@@ -3809,6 +3803,12 @@
    "title": "Sherzod Xo‘jayev bosh vazir o‘rinbosari bo‘ldi",
    "link": "https://daryo.uz/2026/12/24/sherzod-xojayev-bosh-vazir-orinbosari-boldi/",
    "at": "2026-12-24T10:19:32+05:00"
+  },
+  {
+   "message_id": 5428,
+   "title": "Определены задачи и функции Агентства по развитию медицинской и фармацевтической отрасли",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_zadachi_i_funkcii_agentstva_po_razvitiyu_medicinskoy_i_farmacevticheskoy_otrasli",
+   "at": "2026-12-24T10:39:41+05:00"
   }
  ],
  "maxid": {
