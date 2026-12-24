@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/15/toshkentda-xorijliklar-tashkil-etgan-yashirin-koll-markaz-aniqlandi-64991",
-  "https://daryo.uz/2026/12/15/ozbekistonda-ip-manzil-joylashuv-va-shaxsiy-yozishmalar-shaxsga-doir-malumot-sifatida-belgilanishi-mumkin/",
-  "https://qalampir.uz/uz/news/toshkent-markazidagi-vazirlik-binosi-k-ariyb-240-mlrd-sumga-sotildi-148176",
-  "https://kun.uz/news/2026/12/15/toshkentda-ayollar-tinchlik-va-xavfsizlik-mavzusida-mintaqaviy-konferentsiya-otkazildi-64996",
-  "https://daryo.uz/2026/12/15/urushning-korinmas-tovoni-rossiya-va-ukraina-mehnat-bozoridagi-qiyinchiliklar/",
-  "https://qalampir.uz/uz/news/guterrish-bosh-assambleya-oldida-sunggi-bor-nutk-k-ildi-148177",
   "https://kun.uz/news/2026/12/15/isroilning-yangi-hukumati-asosiy-vazirlar-kimlar-va-ular-qanday-siyosat-yuritadi-64995",
   "https://daryo.uz/2026/12/15/suriyada-starlink-ishga-tushiriladi/",
   "https://daryo.uz/2026/12/15/norvegiya-ukrainada-yadroviy-xavfsizlikni-taminlash-uchun-20-mln-dollar-ajratadi/",
@@ -1999,7 +1993,13 @@
   "https://qalampir.uz/uz/news/toshkentdan-istanbulga-uchgan-uzbekistonlik-shifokhonada-vafot-etdi-148670",
   "https://kun.uz/news/2026/12/24/toshkent-istanbul-reysining-ozbekistonlik-yolovchisi-shifoxonada-vafot-etdi-66203",
   "https://daryo.uz/2026/12/24/qirgizistonda-bogcha-bolalari-sovuqda-ustki-kiyimsiz-archa-atrofida-aylantirildi-video/",
-  "https://qalampir.uz/uz/news/neymar-suv-toshk-inidan-zhabrlanganlarga-700-ming-dollar-khayriya-k-ildi-148671"
+  "https://qalampir.uz/uz/news/neymar-suv-toshk-inidan-zhabrlanganlarga-700-ming-dollar-khayriya-k-ildi-148671",
+  "https://kun.uz/news/2026/12/24/kievda-garb-diplomatlari-yashaydigan-uy-ham-rossiya-zarbasi-ostida-qoldi-66205",
+  "https://daryo.uz/2026/12/24/tuman-sabab-5-ta-samolyot-toshkent-va-buxoroga-qonolmadi/",
+  "https://daryo.uz/2026/12/24/ozbekistonda-mavsumiy-yuqumli-infeksiyalar-tarqalishi-bilan-bogliq-epidemiologik-vaziyat-barqaror-ssv/",
+  "https://qalampir.uz/uz/news/bolgariyadagi-uzbekistonliklar-ogo%D2%B3lantirildi-148672",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/standarty_stanut_dobrovolnymi_a_poverku_sredstv_izmereniy_provedut_avtorizovannye_organizacii",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5052,
-   "title": "Крупные градостроительные проекты получат дополнительные льготы",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/krupnye_gradostroitelnye_proekty_poluchat_dopolnitelnye_lgoty",
-   "at": "2026-11-29T23:39:18+05:00"
-  },
-  {
-   "message_id": 5053,
-   "title": "Shveysariyada qurol eksportiga qo‘yilgan cheklovlarni yumshatish ma’qullandi",
-   "link": "https://daryo.uz/2026/11/29/shveysariyada-qurol-eksportiga-qoyilgan-cheklovlarni-yumshatish-maqullandi/",
-   "at": "2026-11-29T23:59:12+05:00"
-  },
   {
    "message_id": 5055,
    "title": "Soliq qo‘mitasi «26 ta somsa» mojarosiga munosabat bildirdi",
@@ -3809,6 +3797,18 @@
    "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
    "at": "2026-12-23T23:50:06+05:00"
+  },
+  {
+   "message_id": 5424,
+   "title": "Стандарты станут добровольными, а поверку средств измерений проведут авторизованные организации",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/standarty_stanut_dobrovolnymi_a_poverku_sredstv_izmereniy_provedut_avtorizovannye_organizacii",
+   "at": "2026-12-24T09:49:11+05:00"
+  },
+  {
+   "message_id": 5425,
+   "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
+   "at": "2026-12-24T09:49:13+05:00"
   }
  ],
  "maxid": {
