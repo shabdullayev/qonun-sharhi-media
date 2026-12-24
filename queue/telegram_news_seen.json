@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://www.advice.uz/oz/document/4215",
-  "https://www.advice.uz/oz/document/4219",
-  "https://www.advice.uz/oz/document/4220",
-  "https://www.advice.uz/oz/document/4221",
-  "https://www.advice.uz/oz/document/4222",
-  "https://www.advice.uz/oz/document/4223",
-  "https://www.advice.uz/oz/document/4224",
   "https://www.advice.uz/oz/document/4227",
   "https://www.advice.uz/oz/document/4228",
   "https://www.advice.uz/oz/document/4229",
@@ -1999,7 +1992,14 @@
   "https://www.advice.uz/oz/document/4196",
   "https://www.advice.uz/oz/document/4197",
   "https://www.advice.uz/oz/document/4203",
-  "https://www.advice.uz/oz/document/4207"
+  "https://www.advice.uz/oz/document/4207",
+  "https://kun.uz/news/2026/12/24/nasaning-soatiga-1800-kilometrdan-tez-uchadigan-samolyoti-50-bor-osmonga-kotarildi-66231",
+  "https://qalampir.uz/uz/news/rossiya-va-ukraina-urtasida-ilk-rozhdestvo-sul%D2%B3i-kuchga-kirdi-148683",
+  "https://www.advice.uz/oz/document/4210",
+  "https://www.advice.uz/oz/document/4211",
+  "https://www.advice.uz/oz/document/4212",
+  "https://www.advice.uz/oz/document/4213",
+  "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5058,
-   "title": "В Ташкенте создается филиал Курчатовского института",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
-   "at": "2026-11-30T15:22:12+05:00"
-  },
   {
    "message_id": 5059,
    "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
@@ -3809,6 +3803,12 @@
    "title": "Определены задачи и функции Агентства по развитию медицинской и фармацевтической отрасли",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_zadachi_i_funkcii_agentstva_po_razvitiyu_medicinskoy_i_farmacevticheskoy_otrasli",
    "at": "2026-12-24T10:39:41+05:00"
+  },
+  {
+   "message_id": 5429,
+   "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi",
+   "at": "2026-12-24T11:20:00+05:00"
   }
  ],
  "maxid": {
