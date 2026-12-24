@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/tuman-va-yakhmalak-ertaga-k-anday-ob-%D2%B3avo-bulishi-aytildi-148213",
-  "https://kun.uz/news/2026/12/16/ayollarning-ortacha-boyi-100-yilda-20-santimetrga-osgan-mamlakat-malum-boldi-65091",
-  "https://daryo.uz/2026/12/16/oquv-yili-ortasida-maktabni-ozgartirish-tavakkalchilikmi-yoki-yangi-imkoniyat/",
   "https://daryo.uz/2026/12/16/majlisbozlikka-barham-berilishi-uchun-yana-qancha-qurbon-kerak/",
   "https://daryo.uz/2026/12/16/zelenskiy-rossiya-urushni-toxtatsa-istefoga-chiqishga-tayyorligini-aytdi/",
   "https://qalampir.uz/uz/news/kiyev-ak-sh-bilan-belarus-chegarasida-muzokara-utkazmok-chi-148215",
@@ -1999,7 +1996,10 @@
   "https://www.advice.uz/oz/document/4800",
   "https://www.advice.uz/oz/document/4801",
   "https://www.advice.uz/oz/document/4802",
-  "https://www.advice.uz/oz/document/4803"
+  "https://www.advice.uz/oz/document/4803",
+  "https://daryo.uz/2026/12/24/ozbekistonda-dollar-kursi-yana-kotarildi-11/",
+  "https://qalampir.uz/uz/news/vinisius-yanvarda-arsenal-ga-utishi-mumkin-148711",
+  "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5063,
-   "title": "Bo‘ston tumani hokimligida fuqarolarga baxila sotilayotgani yuzasidan xizmat tekshiruvi tayinlandi",
-   "link": "https://daryo.uz/2026/11/30/boston-tumani-hokimligida-fuqarolarga-baxila-sotilayotgani-yuzasidan-xizmat-tekshiruvi-tayinlandi/",
-   "at": "2026-11-30T20:03:25+05:00"
-  },
   {
    "message_id": 5064,
    "title": "Победители престижных конкурсов в области культуры и искусства получат награды",
@@ -3809,6 +3803,12 @@
    "title": "Изменен порядок рассмотрения бесспорных требований о взыскании задолженности",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenen_poryadok_rassmotreniya_besspornyh_trebovaniy_o_vzyskanii_zadoljennosti",
    "at": "2026-12-24T16:51:48+05:00"
+  },
+  {
+   "message_id": 5434,
+   "title": "Haqorat uchun qanday javobgarlik bor?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/haqorat-uchun-jarima-qancha-va-jabrlanuvchi-qayerga-murojaat-qiladi",
+   "at": "2026-12-24T17:52:06+05:00"
   }
  ],
  "maxid": {
