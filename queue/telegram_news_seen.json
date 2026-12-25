@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
-  "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
-  "https://daryo.uz/2026/12/17/futbolchilarning-agenti-faqat-moddiy-manfaatni-oylaydi-joze-mourinyo/",
-  "https://kun.uz/news/2026/12/17/bmt-rahbarsiz-qolishi-mumkin-aqsh-xitoy-avtomobillarini-taqiqlamoqchi-kun-dayjesti-65265",
   "https://daryo.uz/2026/12/17/ozbekistonda-mental-salomatlik-milliy-tibbiyot-markazi-tashkil-etiladi/",
   "https://daryo.uz/2026/12/17/rossiyadagi-har-bir-maktabda-kadet-sinflari-ochiladi/",
   "https://qalampir.uz/uz/news/google-uz-tarikhidagi-eng-katta-zharimani-tulaydi-148291",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/25/toshkent-viloyatining-bir-qismi-turon-viloyatiga-otkazilishi-rejalashtirilmoqda-66525",
   "https://kun.uz/news/2026/12/25/s-400lardan-voz-kechayotgan-turkiya-va-kuba-atrofidagi-keskinlik-kun-dayjesti-66521",
   "https://qalampir.uz/uz/news/odamlar-menga-khat-yezyapti-prezident-ogir-bemorlar-%D2%B3ak-ida-gapirdi-148781",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
+  "https://kun.uz/news/2026/12/25/live-sulhdan-avvalgi-zarbalar-va-zalujniy-istefosi-geosiyosat-66299",
+  "https://daryo.uz/2026/12/25/ilon-mask-si-qachon-insoniyatni-ortda-qoldirishini-aytdi/",
+  "https://qalampir.uz/uz/news/uzbekiston-khalk-aro-maydondagi-4-ta-yirik-tashkilotga-raislik-k-iladi-148783",
+  "https://qalampir.uz/uz/news/kongressmen-uzbek-bulmaguncha-sizlarni-k-uymayman-shavkat-mirziyeev-148782"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5080,
-   "title": "Elektr poyezdidan metro va avtobusga bepul o‘tish mumkin bo‘ldi",
-   "link": "https://kun.uz/news/2026/12/01/elektr-poezdidan-metro-va-avtobusga-bepul-otish-mumkin-boldi-63012",
-   "at": "2026-12-01T15:07:14+05:00"
-  },
   {
    "message_id": 5081,
    "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "В Ташкенте создается филиал Курчатовского института",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
    "at": "2026-12-25T15:18:59+05:00"
+  },
+  {
+   "message_id": 5452,
+   "title": "🔴LIVE: Sulhdan avvalgi zarbalar va Zalujniy iste’fosi | “Geosiyosat”",
+   "link": "https://kun.uz/news/2026/12/25/live-sulhdan-avvalgi-zarbalar-va-zalujniy-istefosi-geosiyosat-66299",
+   "at": "2026-12-25T15:28:46+05:00"
   }
  ],
  "maxid": {
