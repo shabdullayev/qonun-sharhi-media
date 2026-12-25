@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/17/chorvoq-sohilida-yangi-turar-joylar-sea-breeze-uzbekistan-ikkita-loyiha-sotuvini-boshladi-65270",
-  "https://daryo.uz/2026/12/17/maymuncha-panchning-olimidan-song-ikeada-oyinchiq-orangutanlar-savdosi-286-foizga-oshdi/",
-  "https://daryo.uz/2026/12/17/yevropa-chempionati-va-chempionlar-ligasi-golibi-jorjinyo-doping-sababli-diskvalifikatsiya-qilindi/",
   "https://qalampir.uz/uz/news/taekvondo-uzbekiston-zha%D2%B3on-reytingida-birinchi-urinni-egalladi-148296",
   "https://kun.uz/news/2026/12/17/tramp-ukrainadagi-urushni-chozmoqda-jahon-nashrlari-g20-sammiti-yakunlari-haqida-nimalar-yozdi-65269",
   "https://kun.uz/news/2026/12/17/toshkent-iesda-mazut-yoqish-boshlandi-65276",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/25/real-franko-mastantuononing-fiorentinadagi-ijarasini-muddatidan-oldin-bekor-qilish-boyicha-muzokaralarni-boshladi/",
   "https://kun.uz/news/2026/12/25/hafta-oxirida-quruq-va-sovuq-ob-havo-saqlanib-turadi-66535",
   "https://daryo.uz/2026/12/25/ozbekistonda-korrupsiyaviy-xavflarni-bartaraf-etishda-sustkashlikka-yol-qoygan-mansabdorlar-uchun-javobgarlik-belgilanadi/",
-  "https://qalampir.uz/uz/news/uzbekistonda-9-yilda-armiyaga-5-mlrd-dollar-azhratildi-148788"
+  "https://qalampir.uz/uz/news/uzbekistonda-9-yilda-armiyaga-5-mlrd-dollar-azhratildi-148788",
+  "https://daryo.uz/2026/12/25/prezident-har-yili-siyosiy-partiyalar-raislari-bilan-uchrashuv-otkazishni-taklif-qildi/",
+  "https://daryo.uz/2026/12/25/dam-olish-kunlari-ozbekistonda-qanday-ob-havo-bolishi-malum-qilindi-2/",
+  "https://daryo.uz/2026/12/25/ozbekistonda-2027-yilda-qonunchilik-palatasining-har-bir-deputati-va-senatorga-6-5-mlrd-somdan-ajratiladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5084,
-   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
-   "at": "2026-12-01T22:29:10+05:00"
-  },
   {
    "message_id": 5086,
    "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
@@ -3809,6 +3803,12 @@
    "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
    "at": "2026-12-25T15:39:03+05:00"
+  },
+  {
+   "message_id": 5455,
+   "title": "O‘zbekistonda 2027-yilda Qonunchilik palatasining har bir deputati va senatorga 6,5 mlrd so‘mdan ajratiladi",
+   "link": "https://daryo.uz/2026/12/25/ozbekistonda-2027-yilda-qonunchilik-palatasining-har-bir-deputati-va-senatorga-6-5-mlrd-somdan-ajratiladi/",
+   "at": "2026-12-25T16:09:15+05:00"
   }
  ],
  "maxid": {
