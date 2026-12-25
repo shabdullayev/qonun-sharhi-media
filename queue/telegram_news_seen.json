@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/17/yangi-yil-arafasida-restoranlardagi-majburiy-tolovlar-nazoratga-olindi-65217",
-  "https://kun.uz/news/2026/12/17/aqsh-gipertovushli-darkhorse-harbiy-dronini-yaratishga-yaqinlashdi-65208",
-  "https://daryo.uz/2026/12/17/jetour-ozbekistonda-coca-colaning-yangi-yil-kampaniyasi-rasmiy-hamkoriga-aylandi/",
-  "https://qalampir.uz/uz/news/uzbekiston-klublari-fifa-dan-k-ushimcha-mablag-oladi-148272",
-  "https://kun.uz/news/2026/12/17/ozbekistonda-psixiatriya-va-narkologiya-tizimi-ozgaradi-65219",
-  "https://kun.uz/news/2026/12/17/olimlar-billi-aylishning-qoshigini-bakteriya-orqali-uzatdi-65212",
-  "https://kun.uz/news/2026/12/17/samsung-whatsapp-va-telegram-qongiroqlarini-yozib-olish-funktsiyasini-sinovdan-otkazyapti-65106",
   "https://kun.uz/news/2026/12/17/rossiya-suzuvchi-atom-elektr-stantsiyalari-flotini-yaratmoqchi-65227",
   "https://kun.uz/news/2026/12/17/xitoy-hujumdan-song-bazaga-qaytadigan-dron-ovchisini-namoyish-etdi-65215",
   "https://daryo.uz/2026/12/17/ozbekistonda-yolgon-axborotlarni-aniqlash-hamda-shaxsiy-malumotlarni-himoya-qilish-orgatiladi/",
@@ -1999,7 +1992,14 @@
   "https://kun.uz/news/2026/12/25/maktab-baholari-asosida-oliygohga-imtihonsiz-kirish-tizimi-joriy-etiladi-66465",
   "https://kun.uz/news/2026/12/25/sirdaryo-tumanida-yuk-tushirishga-jalb-qilingan-15-yoshli-talaba-vafot-etdi-66417",
   "https://kun.uz/news/2026/12/25/ozbekistonda-bolalarning-ijtimoiy-tarmoqlardan-foydalanishi-tartibga-solinadi-66461",
-  "https://daryo.uz/2026/12/25/ozbekistonda-bolalarning-ijtimoiy-tarmoqlar-va-onlayn-oyinlardan-foydalanishi-cheklanadi/"
+  "https://daryo.uz/2026/12/25/ozbekistonda-bolalarning-ijtimoiy-tarmoqlar-va-onlayn-oyinlardan-foydalanishi-cheklanadi/",
+  "https://kun.uz/news/2026/12/25/yoshlarning-startap-goyalariga-50-million-somgacha-grant-beriladi-66476",
+  "https://kun.uz/news/2026/12/25/millat-muallimi-va-millat-professori-unvonlari-joriy-etilishi-taklif-qilindi-66474",
+  "https://kun.uz/news/2026/12/25/samara-bermayotgan-ilmiy-tadqiqotlarni-moliyalashtirish-toxtatiladi-66472",
+  "https://daryo.uz/2026/12/25/oquvchilar-maktabdagi-natijalariga-qarab-oliygohda-qoshimcha-imtihonlarsiz-oqishni-davom-ettirishi-mumkin-boladi/",
+  "https://daryo.uz/2026/12/25/aqsh-grenlandiyani-abadiy-nazorat-qiladi-tramp/",
+  "https://qalampir.uz/uz/news/upkangizni-bosib-oling-prezident-valyuta-islo%D2%B3oti-k-anchalik-ogir-kechganini-esladi-148758",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5075,
-   "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
-   "at": "2026-12-01T11:16:49+05:00"
-  },
   {
    "message_id": 5076,
    "title": "Uch oygacha ish haqi to‘lanmaydigan stajyorlik tizimini joriy etish taklif qilinmoqda",
@@ -3809,6 +3803,12 @@
    "title": "Shavkat Mirziyoyev 2027-yilni “Sifatli ta’lim va ilg‘or ilm-fan yili” deb e’lon qildi",
    "link": "https://daryo.uz/2026/12/25/shavkat-mirziyoyev-2027-yilni-sifatli-talim-va-ilgor-ilm-fan-yili-deb-elon-qildi/",
    "at": "2026-12-25T12:27:23+05:00"
+  },
+  {
+   "message_id": 5447,
+   "title": "Перерегистрировать номер мобильного телефона на имя другого человека можно будет через my.gov.uz",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz",
+   "at": "2026-12-25T12:58:02+05:00"
   }
  ],
  "maxid": {
