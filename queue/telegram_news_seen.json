@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/17/er-okeanlari-ozga-sayyoralarda-suv-topish-yolini-korsatdi-65190",
-  "https://qalampir.uz/uz/news/ronaldu-faoliyatidagi-gollari-sonini-991-taga-yetdi-148266",
-  "https://qalampir.uz/uz/news/men-%D2%B3ali-tukhtaganim-yuk-99-yeshli-otakhon-bakalavr-diplomini-oldi-148265",
-  "https://kun.uz/news/2026/12/17/antarktida-muzlari-ostidagi-teleskop-100-baravar-sezgirroq-bolishi-mumkin-65192",
-  "https://daryo.uz/2026/12/17/toychi-hofizning-avlodiman-ammo-qoshiqchi-bolish-nasib-qilmadi-ahmad-temurov-ilk-katta-gonorari-uyida-otkazgan-toyi-va-bugungi-bizneslari-haqida/",
   "https://kun.uz/news/2026/12/17/astronavt-koinotdan-ikki-noyob-hodisani-bir-kadrga-muhrladi-65195",
   "https://kun.uz/news/2026/12/17/vengriya-va-slovakiya-ukrainaning-eiga-azo-bolishi-boyicha-muzokaralarga-yol-ochdi-65205",
   "https://daryo.uz/2026/12/17/qirgizistonda-milliy-xavfsizlik-qomitasining-besh-xodimi-qolga-olindi/",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/sindorov-buyuk-khizmatlari-uchun-ordeni-bilan-tak-dirlandi-148754",
   "https://daryo.uz/2026/12/25/ozbekiston-yalpi-ichki-mahsuloti-2026-yil-yakunida-206-mlrd-dollardan-oshmoqda/",
   "https://daryo.uz/2026/12/25/ayollar-jamoasi-barchani-yakson-qilayotganini-korib-bu-jamoaga-otishim-kerak-deb-oyladim-rodri/",
-  "https://daryo.uz/2026/12/25/javohir-sindorov-uning-onasi-va-bobosi-davlat-ordenlari-bilan-taqdirlandi/"
+  "https://daryo.uz/2026/12/25/javohir-sindorov-uning-onasi-va-bobosi-davlat-ordenlari-bilan-taqdirlandi/",
+  "https://kun.uz/news/2026/12/25/ozbekistonga-jahonning-eng-nufuzli-universitetlarini-jalb-qilish-vazifasi-qoyildi-66445",
+  "https://kun.uz/news/2026/12/25/prezident-11-million-ozbekistonlik-kambagallikni-engganini-malum-qildi-66443",
+  "https://kun.uz/news/2026/12/25/ozbekiston-iqtisodiyoti-hajmi-206-milliard-dollardan-oshmoqda-66441",
+  "https://daryo.uz/2026/12/25/shavkat-mirziyoyev-2027-yilni-sifatli-talim-va-ilgor-ilm-fan-yili-deb-elon-qildi/",
+  "https://qalampir.uz/uz/news/prezident-2027-yil-nomini-e-lon-k-ildi-video-148755"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5073,
-   "title": "Migrantning o‘zi kerak, oilasi kerakmasmi?",
-   "link": "https://daryo.uz/2026/12/01/migrantning-ozi-kerak-oilasi-kerakmasmi/",
-   "at": "2026-12-01T10:56:24+05:00"
-  },
-  {
-   "message_id": 5074,
-   "title": "Xalqaro qidiruvdagi «Roxa» AQShdan O‘zbekistonga olib kelindi",
-   "link": "https://kun.uz/news/2026/12/01/xalqaro-qidiruvdagi-roxa-aqshdan-ozbekistonga-olib-kelindi-62983",
-   "at": "2026-12-01T11:16:32+05:00"
-  },
   {
    "message_id": 5075,
    "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
@@ -3809,6 +3797,18 @@
    "title": "Shavkat Mirziyoyevning Oliy Majlis va O‘zbekiston xalqiga Murojaatnomasi boshlandi",
    "link": "https://daryo.uz/2026/12/25/shavkat-mirziyoyevning-oliy-majlis-va-ozbekiston-xalqiga-murojaatnomasi-boshlandi/",
    "at": "2026-12-25T11:47:07+05:00"
+  },
+  {
+   "message_id": 5445,
+   "title": "Prezident 11 million o‘zbekistonlik kambag‘allikni yengganini ma’lum qildi",
+   "link": "https://kun.uz/news/2026/12/25/prezident-11-million-ozbekistonlik-kambagallikni-engganini-malum-qildi-66443",
+   "at": "2026-12-25T12:27:20+05:00"
+  },
+  {
+   "message_id": 5446,
+   "title": "Shavkat Mirziyoyev 2027-yilni “Sifatli ta’lim va ilg‘or ilm-fan yili” deb e’lon qildi",
+   "link": "https://daryo.uz/2026/12/25/shavkat-mirziyoyev-2027-yilni-sifatli-talim-va-ilgor-ilm-fan-yili-deb-elon-qildi/",
+   "at": "2026-12-25T12:27:23+05:00"
   }
  ],
  "maxid": {
