@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-24T21:00:06+05:00",
+ "last_sent": "2026-12-25T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2032,10 +2032,13 @@
    "due": "2026-12-25T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/0800_hayot_20261225_otabola_tg.mp4",
    "caption": "Ajrashgandan keyin bolangizni ko‘rsatishmayaptimi? 👨‍👧\n\nBoladan alohida yashayotgan ota yoki ona bola bilan ko‘rishish, uning tarbiyasida va taʼlimi masalalarini hal etishda qatnashish huquqiga ega. Ko‘rishish bolaga zarar keltirmasa, bola bilan yashayotgan ota-ona bunga to‘sqinlik qilmasligi kerak.\n✅ Ota-ona bu masalada yozma kelishuv tuzishi mumkin; kelisha olmasa, nizoni sud vasiylik va homiylik organi ishtirokida hal qiladi.\n✅ Alohida yashayotgan ota-ona tarbiya, davolash va boshqa muassasalardan bola haqida maʼlumot olishga haqli.\n\n📚 Manba: Oila kodeksi, 76-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu huquq haqida bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oila #oilakodeksi #ajrashish",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-25T08:00:01+05:00",
+   "message_id": 5439,
+   "signed": true
   },
   {
    "id": "2026-12-25_hayot_20261225_qurilish",
