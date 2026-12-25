@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/16/toshkent-iibb-tergovchi-tomonidan-zorlanganini-aytgan-ayolning-murojaatiga-munosabat-bildirdi/",
-  "https://daryo.uz/2026/12/16/shaharlarni-kokalamzorlashtirish-jinoyatchilikni-kamaytirishi-aniqlandi/",
-  "https://daryo.uz/2026/12/16/norvegiya-milliy-jamoasining-jchdagi-shiori-mamlakatda-yil-sozi-deb-topildi/",
-  "https://kun.uz/news/2026/12/17/tramp-evropaliklarga-putinni-eshittirdi-65167",
   "https://qalampir.uz/uz/news/oldindan-ishk-iy-munosabatda-bulgan-sobik-tergovchi-ishi-buyicha-raddiya-berildi-148260",
   "https://kun.uz/news/2026/12/17/zelenskiy-trampni-putinga-yon-bosishda-aybladi-65169",
   "https://daryo.uz/2026/12/17/speed-chess-championship-javohir-sindorov-fabiano-karuanani-yengib-chorak-finalga-chiqdi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/25/asr-ajrimi-yakunlandi-janubiy-koreya-sobiq-prezidentining-qizi-706-mln-dollar-oladi/",
   "https://qalampir.uz/uz/news/u-20-zhch-finali-ozarbayzhonda-utkazilishi-mumkin-148749",
   "https://qalampir.uz/uz/news/uzbekistonda-yangi-khavfli-virus-anik-lanmagan-san-epidk-umita-148750",
-  "https://kun.uz/news/2026/12/25/xitoy-dronlarni-birorta-ham-oq-sarflamay-yoq-qiladigan-qurolni-namoyish-etdi-66406"
+  "https://kun.uz/news/2026/12/25/xitoy-dronlarni-birorta-ham-oq-sarflamay-yoq-qiladigan-qurolni-namoyish-etdi-66406",
+  "https://kun.uz/news/2026/12/25/23-oyga-moljallangan-curiosity-marsda-14-yildan-beri-ishlamoqda-66410",
+  "https://kun.uz/news/2026/12/25/shoir-rahimjon-rahmat-vafot-etdi-66415",
+  "https://kun.uz/news/2026/12/25/deputat-va-senatorlar-qayta-tayyorlov-kursisiz-ham-sudya-bolishi-mumkin-66416",
+  "https://daryo.uz/2026/12/25/qozogiston-ozbekistonga-benzin-eksportini-ikki-baravar-qisqartirdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5070,
-   "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
-   "at": "2026-12-01T09:16:20+05:00"
-  },
   {
    "message_id": 5071,
    "title": "Dekret puli qachon to‘lab beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Создается Фонд по финансированию внедрения передовой международной практики в области технического регулирования и станд",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_fond_po_finansirovaniyu_vnedreniya_peredovoy_mejdunarodnoy_praktiki_v_oblasti_tehnicheskogo_regulirovaniya_i_standartizacii",
    "at": "2026-12-25T10:27:03+05:00"
+  },
+  {
+   "message_id": 5442,
+   "title": "Deputat va senatorlar qayta tayyorlov kursisiz ham sudya bo‘lishi mumkin",
+   "link": "https://kun.uz/news/2026/12/25/deputat-va-senatorlar-qayta-tayyorlov-kursisiz-ham-sudya-bolishi-mumkin-66416",
+   "at": "2026-12-25T11:07:05+05:00"
   }
  ],
  "maxid": {
