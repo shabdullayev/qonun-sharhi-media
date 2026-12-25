@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Hisoblagichni to‘xtatsangiz yoki tokka o‘zboshimcha ulansangiz, nima bo‘ladi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz birinchi moddasiga ko‘ra, tarmoqqa o‘zboshimcha ulanish yoki hisoblagich ko‘rsatkichini o‘zgartirish uchun fuqarolarga o‘n beshdan yigirma baravargacha bazaviy hisoblash miqdorida jarima.",
+   "who": "yigit"
+  },
+  {
+   "text": "Plombasi uzilgan bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Plombani qasddan buzish ham shu moddaga kiradi. Hisoblagich nosoz bo‘lsa, o‘zingiz tegmang, korxonaga yozma murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

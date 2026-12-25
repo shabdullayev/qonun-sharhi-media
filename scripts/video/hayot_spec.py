@@ -2751,4 +2751,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #yolgonchaqiruv #favqulodda #jarima"
         ),
     },
+    {
+        "key": "hayot_20261228_nikohyoshi",
+        "date": "2026-12-28", "slot": "0800",
+        "palette": "teal",
+        "hook": "17 yoshda\nnikoh mumkinmi?",
+        "topic": "NIKOH YOSHI",
+        "law": "Oila kodeksi, 15 va 16-moddalar",
+        "law_short": "Oila kodeksi 15, 16-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Qizingizni o‘n yetti yoshda turmushga bermoqchimisiz? Bu mumkinmi?",
+             "sub": "Qizingizni 17 yoshda turmushga bermoqchimisiz? Bu mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining o‘n beshinchi moddasiga ko‘ra, nikoh yoshi erkak va ayol uchun o‘n sakkiz yosh. Uzrli sabab bo‘lsa, hokim uni ko‘pi bilan bir yilga kamaytirishi mumkin.",
+             "sub": "Men Qonun sharhiman. Oila kodeksi 15-modda: nikoh yoshi erkak va ayol uchun 18 yosh. Uzrli sabab bo‘lsa, hokim uni ko‘pi bilan 1 yilga kamaytirishi mumkin.",
+             "card": {"pill": "Oila kodeksi · 15-modda", "big": "18 yosh", "note": "uzrli sabab bilan hokim ko‘pi bilan 1 yilga kamaytiradi"}},
+            {"who": "qiz",
+             "tts": "Yana qanday hollarda nikoh tuzilmaydi?",
+             "sub": "Yana qanday hollarda nikoh tuzilmaydi?"},
+            {"who": "yigit",
+             "tts": "O‘n oltinchi moddaga ko‘ra, boshqa nikohda turgan, yaqin qon qarindoshlar yoki sud layoqatsiz deb topgan shaxslar nikohlana olmaydi. Nikohni davlat ro‘yxatidan o‘tkazing.",
+             "sub": "16-modda: boshqa nikohda turgan, yaqin qon qarindoshlar yoki sud layoqatsiz deb topgan shaxslar nikohlana olmaydi. Nikohni davlat ro‘yxatidan o‘tkazing.",
+             "card": {"pill": "Oila kodeksi · 16-modda", "steps": ["Boshqa nikohda turgan", "Yaqin qon qarindoshlar", "Sud layoqatsiz deb topgan"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va farzandi bor do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va farzandi bor do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Qizingizni 17 yoshda turmushga bermoqchimisiz? Bu mumkinmi? 💍\n\n"
+            "Nikoh yoshi erkaklar va ayollar uchun 18 yosh. Uzrli sabablar va alohida hollarda (homiladorlik, farzand tug‘ilishi, voyaga yetmaganning to‘liq muomalaga layoqatli deb e’lon qilinishi) nikoh ro‘yxatga olinadigan joydagi tuman yoki shahar hokimi bu yoshni ko‘pi bilan 1 yilga kamaytirishi mumkin.\n"
+            "✅ Boshqa ro‘yxatdan o‘tgan nikohda turgan shaxslar, to‘g‘ri shajara bo‘yicha qon qarindoshlar, tug‘ishgan va o‘gay aka-uka, opa-singillar, farzandlikka oluvchi va olinganlar hamda sud muomalaga layoqatsiz deb topgan shaxslar o‘rtasida nikoh tuzilmaydi.\n"
+            "✅ Nikohni albatta davlat ro‘yxatidan o‘tkazing.\n\n"
+            + SRC.format(law="Oila kodeksi, 15 va 16-moddalar") + "\n\n"
+            "Sizningcha, 18 yosh nikoh uchun to‘g‘ri yoshmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #nikoh #nikohyoshi"
+        ),
+    },
+    {
+        "key": "hayot_20261228_shikast",
+        "date": "2026-12-28", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Urib jarohat\nyetkazsa — jazo?",
+        "topic": "YENGIL SHIKAST",
+        "law": "Jinoyat kodeksi, 109-modda",
+        "law_short": "Jinoyat kodeksi 109-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Janjalda urib jarohat yetkazsa, qanday jazo bor?",
+             "sub": "Janjalda urib, jarohat yetkazsa, qanday jazo bor?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Jinoyat kodeksining bir yuz to‘qqizinchi moddasiga ko‘ra, sog‘liq olti kundan ortiq, yigirma bir kungacha buzilsa, bu yengil shikast. Jazo — katta jarimadan bir yilgacha ozodlikdan mahrum qilishgacha.",
+             "sub": "Men Qonun sharhiman. Jinoyat kodeksi 109-modda: sog‘liq 6 kundan ortiq, 21 kungacha buzilsa, bu yengil shikast. Jazo — katta jarimadan 1 yilgacha ozodlikdan mahrum qilishgacha.",
+             "card": {"pill": "Jinoyat kodeksi · 109-modda", "rows": [["Sog‘liq", "6–21 kun"], ["Jarima", "25–50 BHM"], ["Ozodlik", "1 yilgacha"]], "note": "ozodlikdan mahrum qilish"}},
+            {"who": "qiz",
+             "tts": "Guruh bo‘lib urishsa-chi?",
+             "sub": "Guruh bo‘lib urishsa-chi?"},
+            {"who": "yigit",
+             "tts": "Guruh bo‘lib yoki qurol bilan bo‘lsa, jazo ikki yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish. Jabrlansangiz, tibbiy ko‘rikdan o‘tib, ichki ishlar organiga ariza bering.",
+             "sub": "Guruh bo‘lib yoki qurol bilan bo‘lsa, jazo 2 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish. Jabrlansangiz, tibbiy ko‘rikdan o‘tib, ichki ishlar organiga ariza bering.",
+             "card": {"pill": "Jabrlansangiz", "steps": ["Tibbiy ko‘rikdan o‘ting", "Guvohlarni yozib oling", "IIBga ariza bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Janjalda urib, jarohat yetkazsa, qanday jazo bor? 🥊\n\n"
+            "Sog‘liqning 6 kundan ortiq, ammo 21 kundan ko‘p bo‘lmagan muddatga buzilishiga olib kelgan qasddan shikast — badanga yengil shikast. Jazo: BHM ning 25 baravaridan 50 baravarigacha jarima yoki 2 yilgacha axloq tuzatish ishlari, yoki 1 yilgacha ozodlikni cheklash, yoki 1 yilgacha ozodlikdan mahrum qilish.\n"
+            "✅ Guruh bo‘lib, qurol yoki sovuq qurol sifatida ishlatiladigan narsa bilan yoxud diniy taassub zamirida sodir etilsa — 1 yildan 2 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish.\n"
+            "✅ Jabrlansangiz, darhol tibbiy ko‘rikdan o‘ting, guvohlarni yozib oling va ichki ishlar organiga ariza bering.\n\n"
+            + SRC.format(law="Jinoyat kodeksi, 109-modda") + "\n\n"
+            "Janjalni tinch hal qilishning eng yaxshi yo‘li nima deb o‘ylaysiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #janjal #jarohat"
+        ),
+    },
+    {
+        "key": "hayot_20261228_hisoblagich",
+        "date": "2026-12-28", "slot": "2100",
+        "palette": "sky",
+        "hook": "Hisoblagichga\ntegsangiz — jarima?",
+        "topic": "HISOBLAGICH",
+        "law": "MJtK, 101-modda",
+        "law_short": "MJtK 101-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Hisoblagichni to‘xtatsangiz yoki tokka o‘zboshimcha ulansangiz, nima bo‘ladi?",
+             "sub": "Hisoblagichni to‘xtatsangiz yoki tokka o‘zboshimcha ulansangiz, nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz birinchi moddasiga ko‘ra, tarmoqqa o‘zboshimcha ulanish yoki hisoblagich ko‘rsatkichini o‘zgartirish uchun fuqarolarga o‘n beshdan yigirma baravargacha bazaviy hisoblash miqdorida jarima.",
+             "sub": "Men Qonun sharhiman. MJtK 101-modda: tarmoqqa o‘zboshimcha ulanish yoki hisoblagich ko‘rsatkichini o‘zgartirish uchun fuqarolarga 15 baravardan 20 baravargacha BHM jarima.",
+             "card": {"pill": "MJtK · 101-modda", "rows": [["Fuqaro", "15–20 BHM"], ["Mansabdor", "25–30 BHM"]], "note": "o‘zboshimcha ulanish uchun"}},
+            {"who": "qiz",
+             "tts": "Plombasi uzilgan bo‘lsa-chi?",
+             "sub": "Plombasi uzilgan bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Plombani qasddan buzish ham shu moddaga kiradi. Hisoblagich nosoz bo‘lsa, o‘zingiz tegmang, korxonaga yozma murojaat qiling.",
+             "sub": "Plombani qasddan buzish ham shu moddaga kiradi. Hisoblagich nosoz bo‘lsa, o‘zingiz tegmang, korxonaga yozma murojaat qiling.",
+             "card": {"pill": "Hisoblagich nosoz bo‘lsa", "steps": ["O‘zingiz tegmang", "Korxonaga yozma murojaat", "Dalolatnoma oling"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Hisoblagichni to‘xtatsangiz yoki tokka o‘zboshimcha ulansangiz, nima bo‘ladi? ⚡\n\n"
+            "Elektr, issiqlik energiyasi va gaz tarmoqlariga o‘zboshimchalik bilan ulanish, hisoblagich yoki uning plombasini qasddan shikastlash, hisoblagich ko‘rsatkichini o‘zgartirish uchun fuqarolarga BHM ning 15 baravaridan 20 baravarigacha, mansabdor shaxslarga 25 baravaridan 30 baravarigacha jarima solinadi.\n"
+            "✅ Tijorat maqsadida ulanib oz miqdorda talon-toroj qilish esa MJtK 61-moddasi bo‘yicha alohida javobgarlikka sabab bo‘ladi.\n"
+            "✅ Hisoblagich nosoz bo‘lsa, o‘zingiz tegmang — taʼminot korxonasiga yozma murojaat qiling.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 101-modda") + "\n\n"
+            "Hisoblagichingiz to‘g‘ri ishlayaptimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #elektr #hisoblagich #jarima"
+        ),
+    },
 ]

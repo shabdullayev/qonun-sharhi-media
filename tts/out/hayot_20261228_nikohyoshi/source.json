@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Qizingizni o‘n yetti yoshda turmushga bermoqchimisiz? Bu mumkinmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining o‘n beshinchi moddasiga ko‘ra, nikoh yoshi erkak va ayol uchun o‘n sakkiz yosh. Uzrli sabab bo‘lsa, hokim uni ko‘pi bilan bir yilga kamaytirishi mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Yana qanday hollarda nikoh tuzilmaydi?",
+   "who": "qiz"
+  },
+  {
+   "text": "O‘n oltinchi moddaga ko‘ra, boshqa nikohda turgan, yaqin qon qarindoshlar yoki sud layoqatsiz deb topgan shaxslar nikohlana olmaydi. Nikohni davlat ro‘yxatidan o‘tkazing.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va farzandi bor do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
