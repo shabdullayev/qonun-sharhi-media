@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/17/aqsh-generali-er-orbitasida-urush-chiqishi-xavfidan-ogohlantirdi-65237",
-  "https://daryo.uz/2026/12/17/oskar-2027-mukofotining-12-ta-nominatsiya-boyicha-qisqa-royxati-elon-qilindi/",
-  "https://kun.uz/news/2026/12/17/titanda-kassini-aniqlay-olmagan-gaz-erdan-turib-topildi-65241",
-  "https://kun.uz/news/2026/12/17/2026-yilning-eng-hayratlanarli-10-ta-osmonopar-binosi-tanlandi-65239",
-  "https://qalampir.uz/uz/news/khakerlar-si-yerdamida-ak-sh-adliya-vazirligi-tizimiga-%D2%B3uzhum-k-ildi-148279",
-  "https://kun.uz/news/2026/12/17/atabek-kamalov-qamoqqa-olindi-65244",
-  "https://kun.uz/news/2026/12/17/qishki-tatil-oldidan-qoshimcha-poezd-qatnovlari-yolga-qoyiladi-65243",
   "https://daryo.uz/2026/12/17/yangi-yil-oldidan-restoran-va-kafelar-istemolchilar-huquqlarini-buzmaslik-boyicha-ogohlantirildi/",
   "https://qalampir.uz/uz/news/duneda-341-zhurnalist-k-amok-da-khitoy-isroil-va-rossiya-yetakchi-148280",
   "https://daryo.uz/2026/12/17/tramp-epshteyn-fayllari-haqidagi-qonun-loyihasiga-veto-qoydi/",
@@ -1999,7 +1992,14 @@
   "https://kun.uz/news/2026/12/25/ustav-kapitali-1-milliard-dollarlik-taraqqiyot-banki-tashkil-etiladi-66493",
   "https://kun.uz/news/2026/12/25/ozbekiston-xorijda-ishlayotgan-mutaxassislarga-chet-eldagidan-kam-bolmagan-maosh-taklif-qiladi-66491",
   "https://daryo.uz/2026/12/25/xitoydagi-restoranlar-tarmogi-egasi-xodimlariga-15-million-dollarlik-oltin-tangalar-tarqatdi/",
-  "https://qalampir.uz/uz/news/ayrim-elektromobillarga-utilizatsiya-yigimi-bekor-k-ilinadi-148764"
+  "https://qalampir.uz/uz/news/ayrim-elektromobillarga-utilizatsiya-yigimi-bekor-k-ilinadi-148764",
+  "https://kun.uz/news/2026/12/25/elektromobillar-uchun-utilizatsiya-yigimi-bekor-qilinadi-66500",
+  "https://kun.uz/news/2026/12/25/ozbekistonda-yiliga-35-million-tonna-chiqindidan-elektr-energiyasi-olinadi-66499",
+  "https://kun.uz/news/2026/12/25/rossiyadan-ozbekistonga-yirik-neft-quvurini-tortish-rejalashtirilmoqda-66497",
+  "https://daryo.uz/2026/12/25/toshkent-viloyatining-ayrim-hududlari-yangi-turon-viloyati-tarkibiga-otkaziladi/",
+  "https://qalampir.uz/uz/news/toshkent-khalk-aro-oltin-birzhasi-tashkil-etiladi-148767",
+  "https://qalampir.uz/uz/news/ik-tisodiyetimizni-460-mlrd-dollarga-yetkazamiz-prezident-148766",
+  "https://qalampir.uz/uz/news/omskdan-bukhorogacha-neft-k-uvuri-tortiladi-148765"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5076,
-   "title": "Uch oygacha ish haqi to‘lanmaydigan stajyorlik tizimini joriy etish taklif qilinmoqda",
-   "link": "https://kun.uz/news/2026/12/01/uch-oygacha-ish-haqi-tolanmaydigan-stajyorlik-tizimini-joriy-etish-taklif-qilinmoqda-62958",
-   "at": "2026-12-01T11:36:32+05:00"
-  },
   {
    "message_id": 5077,
    "title": "Germaniyaning yirik konserni o‘zbekistonlik yoshlarni ishga jalb etadi",
@@ -3809,6 +3803,12 @@
    "title": "Перерегистрировать номер мобильного телефона на имя другого человека можно будет через my.gov.uz",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/pereregistrirovat_nomer_mobilnogo_telefona_na_imya_drugogo_cheloveka_mojno_budet_cherez_my_gov_uz",
    "at": "2026-12-25T12:58:02+05:00"
+  },
+  {
+   "message_id": 5449,
+   "title": "Toshkent viloyatining ayrim hududlari yangi Turon viloyati tarkibiga o‘tkaziladi",
+   "link": "https://daryo.uz/2026/12/25/toshkent-viloyatining-ayrim-hududlari-yangi-turon-viloyati-tarkibiga-otkaziladi/",
+   "at": "2026-12-25T13:48:06+05:00"
   }
  ],
  "maxid": {
