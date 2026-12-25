@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/ssssss-148251",
-  "https://daryo.uz/2026/12/16/tramp-yolagi-bu-shunchaki-infratuzilma-loyihasi-emas-balki-siyosiy-iroda-galabasi-shavkat-mirziyoyev/",
   "https://qalampir.uz/uz/news/tramp-yulagi-bu-siyesiy-iroda-galabasi-shavkat-mirziyeev-video-148257",
   "https://daryo.uz/2026/12/16/intensiv-jismoniy-mashqlar-organlarning-qarishini-tezlashtiradi-tadqiqot/",
   "https://qalampir.uz/uz/news/chik-indidan-k-arzdorlarni-svet-ga-tulov-k-ilishin-cheklash-tukhtatiladi-148258",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/rossiya-va-ukraina-bir-birini-sul%D2%B3ni-buzishda-aybladi-148747",
   "https://qalampir.uz/uz/news/zhuda-k-attik-mu%D2%B3tozh-tramp-ukrainaga-patriot-yetkazib-berishini-aytdi-148746",
   "https://qalampir.uz/uz/news/n-yu-yorkning-tank-idga-uchragan-eski-avtovokzali-yangilanadi-148745",
-  "https://qalampir.uz/uz/news/k-ish-yana-ra%D2%B3barlarni-uchirdi-endi-gaz-va-svet-buladimi-148736"
+  "https://qalampir.uz/uz/news/k-ish-yana-ra%D2%B3barlarni-uchirdi-endi-gaz-va-svet-buladimi-148736",
+  "https://kun.uz/news/2026/12/25/ochiq-kosmosda-birgina-naycha-ikki-astronavtni-qariyb-uch-soat-ovora-qildi-66390",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_fond_po_finansirovaniyu_vnedreniya_peredovoy_mejdunarodnoy_praktiki_v_oblasti_tehnicheskogo_regulirovaniya_i_standartizacii"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5069,
-   "title": "Ayrim fuqarolarga pensiya ikki yil oldin tayinlanadi",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ayrim-fuqarolarga-pensiya-ikki-yil-oldin-tayinlanadi",
-   "at": "2026-11-30T22:34:11+05:00"
-  },
   {
    "message_id": 5070,
    "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
@@ -3809,6 +3803,12 @@
    "title": "Xalqaro korrupsiya uchun xorijda qamalganlar ham O‘zbekistonda maxsus reyestrga kiritiladi",
    "link": "https://kun.uz/news/2026/12/25/xalqaro-korruptsiya-uchun-xorijda-qamalganlar-ham-ozbekistonda-maxsus-reestrga-kiritiladi-66400",
    "at": "2026-12-25T10:16:52+05:00"
+  },
+  {
+   "message_id": 5441,
+   "title": "Создается Фонд по финансированию внедрения передовой международной практики в области технического регулирования и станд",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_fond_po_finansirovaniyu_vnedreniya_peredovoy_mejdunarodnoy_praktiki_v_oblasti_tehnicheskogo_regulirovaniya_i_standartizacii",
+   "at": "2026-12-25T10:27:03+05:00"
   }
  ],
  "maxid": {
