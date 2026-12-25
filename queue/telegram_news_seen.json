@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
-  "https://qalampir.uz/uz/news/uzbekistondagi-restoran-va-kafelar-ogo%D2%B3lantirildi-148287",
-  "https://qalampir.uz/uz/news/uchinchi-zha%D2%B3on-urushi-insoniyat-uchun-sunggisi-buladi-lukashenko-148288",
-  "https://kun.uz/news/2026/12/17/talabalar-uchun-poezd-chiptalariga-50-foiz-chegirma-elon-qilindi-65258",
   "https://daryo.uz/2026/12/17/isitish-tizimisiz-yashaydigan-va-qishni-tabassum-bilan-qarshilaydigan-xitoyliklarning-sovuqdan-saqlanishga-yordam-beradigan-8-odati/",
   "https://daryo.uz/2026/12/17/mogulistondan-yana-1-3-ming-bosh-bayat-zotli-qoylar-olib-kelindi/",
   "https://daryo.uz/2026/12/17/kattalar-zoravonlikni-tarbiya-usuli-deb-biladi-bogchalarda-bolalar-nega-zoravonlikka-uchraydi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/25/psj-turkiyalik-futbolchini-oz-safiga-qoshib-olmoqchi/",
   "https://qalampir.uz/uz/news/tergov-vak-tida-tadbirkorlar-faoliyati-tukhtatilmaydi-148779",
   "https://qalampir.uz/uz/news/izhtimoiy-%D2%B3imoyada-oilaning-daromadi-emas-sharoiti-%D2%B3am-%D2%B3isobga-olinadi-148778",
-  "https://qalampir.uz/uz/news/eski-zamonlar-utib-ketdi-ushlanganlarni-yashirishga-yul-k-uyilmaydi-prezident-148777"
+  "https://qalampir.uz/uz/news/eski-zamonlar-utib-ketdi-ushlanganlarni-yashirishga-yul-k-uyilmaydi-prezident-148777",
+  "https://daryo.uz/2026/12/25/huquq-tartibot-idoralariga-olib-kelinganlarni-elektron-bazada-qayd-etish-majburiy-boladi/",
+  "https://daryo.uz/2026/12/25/toshkentda-lipton-qishki-xursandchiliklar-hududi-ochiladi/",
+  "https://qalampir.uz/uz/news/mirzama%D2%B3mudov-va-siddik-ov-siyesatimizga-khiyenat-k-ildi-prezident-148780",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5077,
-   "title": "Germaniyaning yirik konserni o‘zbekistonlik yoshlarni ishga jalb etadi",
-   "link": "https://kun.uz/news/2026/12/01/germaniyaning-yirik-kontserni-ozbekistonlik-yoshlarni-ishga-jalb-etadi-62948",
-   "at": "2026-12-01T12:06:41+05:00"
-  },
   {
    "message_id": 5078,
    "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "Toshkent viloyatining ayrim hududlari yangi Turon viloyati tarkibiga o‘tkaziladi",
    "link": "https://daryo.uz/2026/12/25/toshkent-viloyatining-ayrim-hududlari-yangi-turon-viloyati-tarkibiga-otkaziladi/",
    "at": "2026-12-25T13:48:06+05:00"
+  },
+  {
+   "message_id": 5450,
+   "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
+   "at": "2026-12-25T15:08:46+05:00"
   }
  ],
  "maxid": {
