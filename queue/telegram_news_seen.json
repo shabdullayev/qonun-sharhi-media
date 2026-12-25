@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/askarlar-uzimizga-kerak-pol-sha-ukrainaga-k-ushin-yubormaydi-148262",
-  "https://kun.uz/news/2026/12/17/dunyoning-qarz-yuki-eng-ogir-davlatlari-malum-boldi-65185",
   "https://kun.uz/news/2026/12/17/qoraqalpogistonga-samolyotda-1-300-bosh-qoy-olib-kelindi-65183",
   "https://daryo.uz/2026/12/17/kichkina-va-semiz-ronaldu-al-fayhaga-qarshi-oyin-oldidan-yosh-styuardni-masxara-qildi/",
   "https://kun.uz/news/2026/12/17/qadimgi-misrliklar-tasviriy-sanatning-asosiy-qoidasini-buzgani-aniqlandi-65187",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/25/jim-kerri-ishtirokidagi-film-interstellarni-82-pogonaga-ortda-qoldirdi-66424",
   "https://kun.uz/news/2026/12/25/qishki-tatilning-uzaytirilishi-hisobiga-qancha-elektr-va-gaz-tejaladi-66428",
   "https://daryo.uz/2026/12/25/mixael-shumaxerning-noyob-bugattisi-parijdagi-auksionda-sotuvga-qoyiladi/",
-  "https://qalampir.uz/uz/news/yangi-toshkentda-zhavo%D2%B3ir-sindorov-nomidagi-maktab-tashkil-etiladi-148753"
+  "https://qalampir.uz/uz/news/yangi-toshkentda-zhavo%D2%B3ir-sindorov-nomidagi-maktab-tashkil-etiladi-148753",
+  "https://daryo.uz/2026/12/25/shavkat-mirziyoyevning-oliy-majlis-va-ozbekiston-xalqiga-murojaatnomasi-boshlandi/",
+  "https://daryo.uz/2026/12/25/yaponiya-aqsh-harbiylari-uchun-10-mlrd-dollar-ajratishga-rozi-boldi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5072,
-   "title": "Утверждены новые тарифы на централизованное теплоснабжение",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
-   "at": "2026-12-01T10:46:36+05:00"
-  },
   {
    "message_id": 5073,
    "title": "Migrantning o‘zi kerak, oilasi kerakmasmi?",
@@ -3809,6 +3803,12 @@
    "title": "Yangi Toshkentda Javohir Sindorov nomidagi shaxmat maktabi barpo etiladi",
    "link": "https://kun.uz/news/2026/12/25/yangi-toshkentda-javohir-sindorov-nomidagi-shaxmat-maktabi-barpo-etiladi-66431",
    "at": "2026-12-25T11:37:06+05:00"
+  },
+  {
+   "message_id": 5444,
+   "title": "Shavkat Mirziyoyevning Oliy Majlis va O‘zbekiston xalqiga Murojaatnomasi boshlandi",
+   "link": "https://daryo.uz/2026/12/25/shavkat-mirziyoyevning-oliy-majlis-va-ozbekiston-xalqiga-murojaatnomasi-boshlandi/",
+   "at": "2026-12-25T11:47:07+05:00"
   }
  ],
  "maxid": {
