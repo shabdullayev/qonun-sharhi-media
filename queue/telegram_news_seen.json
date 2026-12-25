@@ -1,11 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/17/ozbekistonda-mental-salomatlik-milliy-tibbiyot-markazi-tashkil-etiladi/",
-  "https://daryo.uz/2026/12/17/rossiyadagi-har-bir-maktabda-kadet-sinflari-ochiladi/",
-  "https://qalampir.uz/uz/news/google-uz-tarikhidagi-eng-katta-zharimani-tulaydi-148291",
-  "https://qalampir.uz/uz/news/rossiya-foydasiga-zhosuslik-k-ilgan-latviyalik-k-urik-chi-k-amaldi-148290",
-  "https://daryo.uz/2026/12/17/mashhur-hind-aktyori-govindaning-ogli-yashvardxan-kinoda-debyut-qiladi/",
-  "https://qalampir.uz/uz/news/katanets-makhsus-mukofoti-bilan-tak-dirlandi-148292",
   "https://daryo.uz/2026/12/17/kaliforniyada-ogirlangan-yuk-mashinalaridan-200-mln-dollarlik-nvidia-chiplari-topildi/",
   "https://qalampir.uz/uz/news/londonda-kuchaga-chik-k-an-%D2%B3ar-bir-odam-kameralar-nazoratida-buladi-148293",
   "https://daryo.uz/2026/12/17/toshkent-viloyatida-13-yoshli-farzandiga-avtomobil-boshqaruvini-topshirgan-otaga-chora-korildi/",
@@ -1999,7 +1993,13 @@
   "https://kun.uz/news/2026/12/25/live-sulhdan-avvalgi-zarbalar-va-zalujniy-istefosi-geosiyosat-66299",
   "https://daryo.uz/2026/12/25/ilon-mask-si-qachon-insoniyatni-ortda-qoldirishini-aytdi/",
   "https://qalampir.uz/uz/news/uzbekiston-khalk-aro-maydondagi-4-ta-yirik-tashkilotga-raislik-k-iladi-148783",
-  "https://qalampir.uz/uz/news/kongressmen-uzbek-bulmaguncha-sizlarni-k-uymayman-shavkat-mirziyeev-148782"
+  "https://qalampir.uz/uz/news/kongressmen-uzbek-bulmaguncha-sizlarni-k-uymayman-shavkat-mirziyeev-148782",
+  "https://qalampir.uz/uz/news/zhavo%D2%B3ir-sindorovning-murabbiylari-tak-dirlandi-148787",
+  "https://qalampir.uz/uz/news/tashabbusli-byudzhet-da-endi-a%D2%B3oli-kamrok-pul-k-ushadi-148785",
+  "https://qalampir.uz/uz/news/tibbiyetga-6-mlrd-dollar-khususiy-investitsiya-zhalb-k-ilinadi-148786",
+  "https://qalampir.uz/uz/news/yeshlar-teatr-va-muzeylarga-bepul-borish-mumkin-buladi-148784",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
+  "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5081,
-   "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
-   "at": "2026-12-01T19:48:24+05:00"
-  },
-  {
-   "message_id": 5082,
-   "title": "Ota-onalik huquqidan mahrum qilish qanday tartibda amalga oshiriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ota-onalik-huquqidan-mahrum-qilish-qanday-tartibda-amalga-oshiriladi",
-   "at": "2026-12-01T19:58:25+05:00"
-  },
   {
    "message_id": 5084,
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
@@ -3809,6 +3797,18 @@
    "title": "🔴LIVE: Sulhdan avvalgi zarbalar va Zalujniy iste’fosi | “Geosiyosat”",
    "link": "https://kun.uz/news/2026/12/25/live-sulhdan-avvalgi-zarbalar-va-zalujniy-istefosi-geosiyosat-66299",
    "at": "2026-12-25T15:28:46+05:00"
+  },
+  {
+   "message_id": 5453,
+   "title": "Реформируется система оказания наркологических и психиатрических услуг",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
+   "at": "2026-12-25T15:38:59+05:00"
+  },
+  {
+   "message_id": 5454,
+   "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
+   "at": "2026-12-25T15:39:03+05:00"
   }
  ],
  "maxid": {
