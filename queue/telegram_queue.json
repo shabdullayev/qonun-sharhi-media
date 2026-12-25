@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-25T08:00:01+05:00",
+ "last_sent": "2026-12-25T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2045,10 +2045,13 @@
    "due": "2026-12-25T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/1300_hayot_20261225_qurilish_tg.mp4",
    "caption": "Ruxsatnomasiz uy qurdingizmi? Uni sotsa bo‘ladimi? 🏠\n\nQurilish uchun ajratilmagan yerda, zarur ruxsatnomasiz yoki qurilish normalarini jiddiy buzib qurilgan imorat o‘zboshimchalik bilan qurilgan hisoblanadi. Quruvchi unga mulk huquqini ololmaydi va uni sotish, hadya qilish, ijaraga berishga haqli emas.\n✅ Sud bunday imoratni quruvchi tomonidan yoki uning hisobidan buzish haqida qaror chiqarishi mumkin.\n✅ Yer uchastkasi egasiga sud mulk huquqini tan olishi mumkin, lekin imorat boshqalarning huquqini buzsa yoki hayotga xavf tug‘dirsa — yo‘q. Qurishdan oldin ruxsatnoma oling.\n\n📚 Manba: Fuqarolik kodeksi, 212-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nUy qurishda ruxsatnoma olganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #qurilish #uyjoy #fuqarolikkodeksi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-25T13:00:02+05:00",
+   "message_id": 5448,
+   "signed": true
   },
   {
    "id": "2026-12-25_hayot_20261225_hayvon",
