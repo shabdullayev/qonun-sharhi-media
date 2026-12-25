@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/17/isitish-tizimisiz-yashaydigan-va-qishni-tabassum-bilan-qarshilaydigan-xitoyliklarning-sovuqdan-saqlanishga-yordam-beradigan-8-odati/",
-  "https://daryo.uz/2026/12/17/mogulistondan-yana-1-3-ming-bosh-bayat-zotli-qoylar-olib-kelindi/",
-  "https://daryo.uz/2026/12/17/kattalar-zoravonlikni-tarbiya-usuli-deb-biladi-bogchalarda-bolalar-nega-zoravonlikka-uchraydi/",
-  "https://qalampir.uz/uz/news/psikhiatr-va-narkologlarning-makhsus-tibbiy-brigadalari-tuziladi-148289",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_okazaniya_narkologicheskih_i_psihiatricheskih_uslug",
   "https://yuridikmaslahat.uz/maqolalar/ijtimoiy-reyestr-yuritishda-qaysi-daromadlar-hisobga-olinmaydi",
   "https://daryo.uz/2026/12/17/futbolchilarning-agenti-faqat-moddiy-manfaatni-oylaydi-joze-mourinyo/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/25/huquq-tartibot-idoralariga-olib-kelinganlarni-elektron-bazada-qayd-etish-majburiy-boladi/",
   "https://daryo.uz/2026/12/25/toshkentda-lipton-qishki-xursandchiliklar-hududi-ochiladi/",
   "https://qalampir.uz/uz/news/mirzama%D2%B3mudov-va-siddik-ov-siyesatimizga-khiyenat-k-ildi-prezident-148780",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
+  "https://kun.uz/news/2026/12/25/toshkent-viloyatining-bir-qismi-turon-viloyatiga-otkazilishi-rejalashtirilmoqda-66525",
+  "https://kun.uz/news/2026/12/25/s-400lardan-voz-kechayotgan-turkiya-va-kuba-atrofidagi-keskinlik-kun-dayjesti-66521",
+  "https://qalampir.uz/uz/news/odamlar-menga-khat-yezyapti-prezident-ogir-bemorlar-%D2%B3ak-ida-gapirdi-148781",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5078,
-   "title": "Kredit ta’tili: qaysi holatda to‘lovni 6–10 oyga kechiktirish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/kredit-tatili-qaysi-holatda-tolovni-610-oyga-kechiktirish-mumkin",
-   "at": "2026-12-01T12:27:19+05:00"
-  },
   {
    "message_id": 5080,
    "title": "Elektr poyezdidan metro va avtobusga bepul o‘tish mumkin bo‘ldi",
@@ -3809,6 +3803,12 @@
    "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
    "at": "2026-12-25T15:08:46+05:00"
+  },
+  {
+   "message_id": 5451,
+   "title": "В Ташкенте создается филиал Курчатовского института",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
+   "at": "2026-12-25T15:18:59+05:00"
   }
  ],
  "maxid": {
