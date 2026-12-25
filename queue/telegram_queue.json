@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-25T13:00:02+05:00",
+ "last_sent": "2026-12-25T21:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2058,10 +2058,13 @@
    "due": "2026-12-25T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/079125a3d53ec6b89c4f43e72f84a3a4fad9d7c4/videos/2026-12-25/2100_hayot_20261225_hayvon_tg.mp4",
    "caption": "Qo‘shnining iti bolangizni qopib oldimi? Egasi javob beradimi? 🐕\n\nShahar va boshqa aholi punktlarida hayvon saqlash qoidalarini buzgan fuqaroga BHM ning 3 baravaridan 5 baravarigacha jarima solinadi. Bu odamlar sog‘lig‘iga yoki mol-mulkiga zarar yetkazsa — 10 baravaridan 15 baravarigacha.\n✅ Hayvonlarni qiynash — 7–10 BHM jarima; takroran, voyaga yetmagan bola oldida yoki hayvon o‘lsa yoki mayib bo‘lsa — 15–25 BHM yoki 15 sutkagacha maʼmuriy qamoq.\n✅ It qopsa, darhol shifokorga boring, holatni qayd eting va ichki ishlar organiga ariza bering.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 110 va 111-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMahallangizda daydi itlar muammosi bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #itlar #hayvonlar #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-25T21:00:01+05:00",
+   "message_id": 5457,
+   "signed": true
   },
   {
    "id": "2026-12-26_hayot_20261226_bayramish",
