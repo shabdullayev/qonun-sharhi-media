@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/17/energetika-vazirligi-toshkent-iesda-mazutdan-foydalanish-jarayoni-ekologik-talablarga-muvofiq-tashkil-etilganini-bildirdi/",
-  "https://kun.uz/news/2026/12/17/talabalar-uchun-maxsus-avtobus-qatnovlari-tashkil-qilinadi-65303",
   "https://daryo.uz/2026/12/17/qishki-tatil-davrida-talabalar-uchun-maxsus-avtobus-qatnovlari-yolga-qoyiladi/",
   "https://qalampir.uz/uz/news/yer-yuzidagi-eng-guzal-k-iz-anik-landi-148309",
   "https://qalampir.uz/uz/news/avtomobil-kanalga-k-ulab-bir-oiladan-10-kishi-%D2%B3alok-buldi-video-148305",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/25/har-birimiz-qorbobo-bola-olamiz-clickning-yangi-yil-hikoyasi/",
   "https://qalampir.uz/uz/news/k-orak-alpogistondagi-omborkhonaga-ut-ketdi-148802",
   "https://qalampir.uz/uz/news/namangan-a%D2%B3olisi-gaz-pasayishidan-ogo%D2%B3lantirildi-148800",
-  "https://qalampir.uz/uz/news/uzbekistonda-200-mlrd-dollarlik-sanoat-loyi%D2%B3alari-amalga-oshiriladi-148801"
+  "https://qalampir.uz/uz/news/uzbekistonda-200-mlrd-dollarlik-sanoat-loyi%D2%B3alari-amalga-oshiriladi-148801",
+  "https://daryo.uz/2026/12/25/masjid-yonida-xorozqand-sotgan-50-dollarlik-qoshiq-bilan-mashhurlikka-erishgan-ogir-damlarda-oilasini-saqlab-qololgan-samandar-hamroqulov-48-yoshda/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5086,
-   "title": "Больницы, школы и махалли обязаны сообщать о насилии, ранних браках и беременности до 16 лет",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/bolnicy_shkoly_i_mahalli_obyazany_soobshchat_o_nasilii_rannih_brakah_i_beremennosti_do_16_let",
-   "at": "2026-12-02T09:31:21+05:00"
-  },
   {
    "message_id": 5087,
    "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda 2027-yilda Qonunchilik palatasining har bir deputati va senatorga 6,5 mlrd so‘mdan ajratiladi",
    "link": "https://daryo.uz/2026/12/25/ozbekistonda-2027-yilda-qonunchilik-palatasining-har-bir-deputati-va-senatorga-6-5-mlrd-somdan-ajratiladi/",
    "at": "2026-12-25T16:09:15+05:00"
+  },
+  {
+   "message_id": 5456,
+   "title": "Создаются фонды для развития общественных зеленых зон",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon",
+   "at": "2026-12-25T18:20:01+05:00"
   }
  ],
  "maxid": {
