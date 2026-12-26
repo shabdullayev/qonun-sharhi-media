@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/germaniya-isroildan-5-mlrd-dollarlik-raketa-qurollarini-xarid-qiladi-65363",
-  "https://kun.uz/news/2026/12/18/xitoy-qirgiziston-ozbekiston-temiryolida-poezdlar-2031-yilda-qatnay-boshlaydi-65361",
-  "https://kun.uz/news/2026/12/18/rossiya-va-ukraina-ortasidagi-sulh-qora-dengizni-ham-qamrab-oladi-65359",
-  "https://daryo.uz/2026/12/18/speed-chess-championship-nodirbek-abdusattorov-keymerni-maglub-etib-chorak-finalga-chiqdi/",
   "https://qalampir.uz/uz/news/real-ispaniya-kubogining-1-8-finaliga-chik-di-148328",
   "https://kun.uz/news/2026/12/18/xitoydagi-16-qatorli-koprik-beshta-jahon-rekordini-yangilashi-mumkin-65369",
   "https://kun.uz/news/2026/12/18/ozbekistonda-ov-qilishning-yangi-qoidalari-belgilandi-65366",
@@ -1999,7 +1995,11 @@
   "https://qalampir.uz/uz/news/ak-shda-buron-sabab-bir-nechta-aeroport-faoliyati-tukhtatildi-148824",
   "https://kun.uz/news/2026/12/26/suniy-intellekt-javoblariga-qachon-ishonib-bolmasligini-korsatuvchi-tizim-yaratildi-66611",
   "https://daryo.uz/2026/12/26/toshkentda-ikki-kun-havo-harorati-kechasi-10-darajagacha-sovuq-boladi/",
-  "https://qalampir.uz/uz/news/neft-buyicha-kelishuv-k-aramlikdan-k-utulish-va-alamli-khotiralar-148825"
+  "https://qalampir.uz/uz/news/neft-buyicha-kelishuv-k-aramlikdan-k-utulish-va-alamli-khotiralar-148825",
+  "https://kun.uz/news/2026/12/26/somon-yolida-etim-sayyoralar-yulduzlardan-ham-kop-bolishi-mumkin-66617",
+  "https://kun.uz/news/2026/12/26/yapon-fiziklari-tort-bogizli-kosmik-tunnel-modelini-yaratdi-66615",
+  "https://qalampir.uz/uz/news/sobik-tergovchi-600-dollar-pora-olgani-uchun-4-5-yilga-k-amaldi-148826",
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5088,
-   "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
-   "at": "2026-12-02T10:11:34+05:00"
-  },
   {
    "message_id": 5089,
    "title": "O‘zbekistonda loyihadan ortiqcha qavat qurish muammosi Senatda ko‘tarildi",
@@ -3809,6 +3803,12 @@
    "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
    "at": "2026-12-26T09:54:51+05:00"
+  },
+  {
+   "message_id": 5460,
+   "title": "Dekret puli qachon to‘lab beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qachon-tolab-beriladi",
+   "at": "2026-12-26T11:25:26+05:00"
   }
  ],
  "maxid": {
