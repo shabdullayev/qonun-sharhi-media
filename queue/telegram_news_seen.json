@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/amerika-xitoy-avtomobillarini-2042-yilgacha-taqiqlamoqchi-ular-nimadan-xavotirda-65370",
-  "https://kun.uz/news/2026/12/18/amazoniya-ormonlaridagi-korinmas-yonginlar-kosmosdan-aniqlandi-65384",
   "https://daryo.uz/2026/12/18/angliya-milliy-jamoasining-sobiq-sardori-politsiya-xodimiga-hujum-qilishda-ayblanmoqda/",
   "https://daryo.uz/2026/12/18/aqsh-kongressi-epshteyn-fayllari-boyicha-tramp-vetosini-bekor-qildi/",
   "https://qalampir.uz/uz/news/netan-yakhu-tarafdorlari-yana-namoyishga-chik-di-25-kishi-k-ulga-olindi-148333",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/26/xitoy-cholida-orta-asrlarga-oid-243-kilometrlik-kanallar-tarmogi-topildi-66632",
   "https://daryo.uz/2026/12/26/gozallligi-bilan-jahon-sahnasini-zabt-etgan-hind-aktrisalari/",
   "https://qalampir.uz/uz/news/k-ariyalar-uyida-yengin-14-kishi-%D2%B3alok-buldi-video-148830",
-  "https://qalampir.uz/uz/news/uzbekistonliklar-banklardan-k-ariyb-14-mlrd-dollar-sotib-oldi-148831"
+  "https://qalampir.uz/uz/news/uzbekistonliklar-banklardan-k-ariyb-14-mlrd-dollar-sotib-oldi-148831",
+  "https://daryo.uz/2026/12/26/istanbulda-rapid-boyicha-jahon-chempionati-26-dekabr-kuni-boshlanadi/",
+  "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5092,
-   "title": "Sirdaryo viloyatiga Turon nomini berish taklif qilindi",
-   "link": "https://kun.uz/news/2026/12/02/sirdaryo-viloyatiga-turon-nomini-berish-taklif-qilindi-63199",
-   "at": "2026-12-02T15:42:31+05:00"
-  },
   {
    "message_id": 5093,
    "title": "Adabiyot muzeyining eski binosida O‘zbek tili va yozuvi tarixi muzeyi tashkil etiladi",
@@ -3809,6 +3803,12 @@
    "title": "Утверждены новые тарифы на централизованное теплоснабжение",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_tarify_na_centralizovannoe_teplosnabjenie",
    "at": "2026-12-26T11:55:23+05:00"
+  },
+  {
+   "message_id": 5463,
+   "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
+   "at": "2026-12-26T12:55:49+05:00"
   }
  ],
  "maxid": {
