@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/17/behzod-normatov-prezidentning-yoqilgi-energetika-masalalari-boyicha-maslahatchisi-lavozimidan-ozod-etildi/",
-  "https://daryo.uz/2026/12/17/barselona-futbolchisining-uyini-tonab-ketishdi/",
-  "https://daryo.uz/2026/12/17/samarqandda-2027-yilda-1-2-mln-kishining-ortacha-daromadini-ikki-barobar-oshirish-rejalashtirilmoqda/",
   "https://kun.uz/news/2026/12/17/prezident-huzurida-samarqandda-iqtisodiy-osishni-jadallashtirish-va-aholi-daromadlarini-oshirish-choralari-korib-chiqildi-65343",
   "https://daryo.uz/2026/12/17/putin-natoga-yangi-azolar-qoshilgani-sabab-rossiya-armiyasi-soni-oshirilganini-aytdi/",
   "https://qalampir.uz/uz/news/category/madaniyat-sanat",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/virtual-suv-va-suv-izi-ni-%D2%B3isoblash-tizimi-zhoriy-etiladi-148820",
   "https://kun.uz/news/2026/12/26/ozbekiston-aholisi-banklarga-23-mlrd-dollar-sotdi-66592",
   "https://daryo.uz/2026/12/26/mahorat-borasida-krishtianu-ronaldudan-kam-emasdim-eden-azar/",
-  "https://qalampir.uz/uz/news/si-inson-sogligini-khavf-ostiga-k-uyishi-mumkin-148821"
+  "https://qalampir.uz/uz/news/si-inson-sogligini-khavf-ostiga-k-uyishi-mumkin-148821",
+  "https://kun.uz/news/2026/12/26/kuchli-boron-aqshda-minglab-aviareyslarni-izdan-chiqardi-66594",
+  "https://daryo.uz/2026/12/26/eron-tomonidan-qollab-quvvatlanadigan-iroqdagi-guruh-kuvaytdagi-aqsh-harbiy-bazasiga-hujum-qildi/",
+  "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5087,
-   "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
-   "at": "2026-12-02T09:51:31+05:00"
-  },
   {
    "message_id": 5088,
    "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Создаются фонды для развития общественных зеленых зон",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_fondy_dlya_razvitiya_obshchestvennyh_zelenyh_zon",
    "at": "2026-12-25T18:20:01+05:00"
+  },
+  {
+   "message_id": 5459,
+   "title": "Ajrimdan keyin farzand bilan ko‘rishish tartibi qanday belgilanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ajrimdan-keyin-farzand-bilan-korishish-tartibi-qanday-belgilanadi",
+   "at": "2026-12-26T09:54:51+05:00"
   }
  ],
  "maxid": {
