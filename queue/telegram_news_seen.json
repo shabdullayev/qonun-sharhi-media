@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/chigirtkaning-oyoqlarida-ham-hid-bilish-azolari-topildi-65428",
-  "https://kun.uz/news/2026/12/18/dyunadagi-arrakis-sayyorasida-yarim-million-ulkan-chuvalchang-yashashi-mumkin-65424",
-  "https://daryo.uz/2026/12/18/meksika-prezidenti-g20-sammitiga-ekonom-klassda-uchib-3-yulduzli-mehmonxonada-turdi/",
   "https://qalampir.uz/uz/news/karlsen-sindorovga-k-arshi-ba%D2%B3sni-rad-etdi-148341",
   "https://kun.uz/news/2026/12/18/yaponiyalik-olimlar-osmaga-qarshi-tabiiy-moddaning-99-ta-analogini-yaratdi-65433",
   "https://kun.uz/news/2026/12/18/bogoz-yaguar-ozidan-yirik-27-metrlik-kayman-bilan-olishdi-65430",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/ak-sh-%D2%B3arbiy-dengiz-kuchlari-kemasi-kuba-tomon-yul-oldi-oav-148845",
   "https://daryo.uz/2026/12/26/ozbekistonda-dekabr-oyida-tez-tibbiy-yordamga-chaqiruvlar-soni-3-4-foizga-kamaydi/",
   "https://qalampir.uz/uz/news/yangi-yil-bayrami-kunlari-k-or-yegadimi-148846",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
+  "https://daryo.uz/2026/12/26/qozogistonliklarning-qariyb-40-foizi-2026-yilda-turmush-darajasi-yomonlashganini-aytdi-sorovnoma/",
+  "https://qalampir.uz/uz/news/indoneziya-turkiyadan-s-400-mazhmualarini-olayetganini-rad-etdi-148847",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5096,
-   "title": "XVJ O‘zbekistonni davlat xizmatchilari daromadlarini deklaratsiyalashga yana bir bor chaqirdi",
-   "link": "https://daryo.uz/2026/12/02/xvj-ozbekistonni-davlat-xizmatchilari-daromadlarini-deklaratsiyalashga-yana-bir-bor-chaqirdi/",
-   "at": "2026-12-02T17:13:06+05:00"
-  },
   {
    "message_id": 5097,
    "title": "Banklarga o‘z mijozining kartasini to‘ldirish uchun komissiya olish taqiqlanishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Как организуют деятельность высших школ музыки и искусства",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
    "at": "2026-12-26T16:46:54+05:00"
+  },
+  {
+   "message_id": 5468,
+   "title": "2027 год – Год цифровизации в водном хозяйстве",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
+   "at": "2026-12-26T16:56:54+05:00"
   }
  ],
  "maxid": {
