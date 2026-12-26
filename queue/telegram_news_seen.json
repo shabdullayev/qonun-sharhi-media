@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ohotnichi_putevki_budut_oformlyatsya_tolko_onlayn",
-  "https://kun.uz/news/2026/12/18/hafta-oxirida-qor-yogishi-kutilmoqda-65450",
   "https://kun.uz/news/2026/12/18/tramp-vetosini-enggan-kongress-va-yadroviy-zarba-haqida-soralayotgan-rossiyaliklar-kun-dayjesti-65451",
   "https://daryo.uz/2026/12/18/2026-yilning-tanqidchilar-tomonidan-eng-yomon-deb-topilgan-10-ta-filmi/",
   "https://daryo.uz/2026/12/18/ozbekistonda-dam-olish-kuni-harorat-yana-pasayib-qator-hududlarda-qor-yogishi-mumkin/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/kkhdrda-sayye%D2%B3lar-uchun-tog-changi-kurorti-ochildi-video-148861",
   "https://kun.uz/news/2026/12/26/fargonada-250-mln-dollarlik-kriptoaktivlar-aylanmasini-amalga-oshirgan-jinoiy-guruh-fosh-etildi-66664",
   "https://daryo.uz/2026/12/26/suniy-intellekt-barcha-kasblarni-tortib-olsa-odamlar-nima-qiladi/",
-  "https://qalampir.uz/uz/news/britaniya-1-4-mlrd-dollarlik-khazinani-dengiz-tubidan-olib-chik-mok-chi-148862"
+  "https://qalampir.uz/uz/news/britaniya-1-4-mlrd-dollarlik-khazinani-dengiz-tubidan-olib-chik-mok-chi-148862",
+  "https://kun.uz/news/2026/12/26/afgonistonda-ozbekiston-tomonidan-barpo-etilgan-imom-buxoriy-madrasasi-ochildi-66666",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5097,
-   "title": "Banklarga o‘z mijozining kartasini to‘ldirish uchun komissiya olish taqiqlanishi mumkin",
-   "link": "https://kun.uz/news/2026/12/02/banklarga-oz-mijozining-kartasini-toldirish-uchun-komissiya-olish-taqiqlanishi-mumkin-63205",
-   "at": "2026-12-02T18:33:14+05:00"
-  },
   {
    "message_id": 5098,
    "title": "Norvegiyada erkak talabalar yetishmasligi sabab universitetlarga gender kvotalari joriy etishga ruxsat berildi",
@@ -3809,6 +3803,12 @@
    "title": "2027 год – Год цифровизации в водном хозяйстве",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
    "at": "2026-12-26T16:56:54+05:00"
+  },
+  {
+   "message_id": 5470,
+   "title": "Спортивные школы-интернаты станут школами мастерства по олимпийским видам спорта",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta",
+   "at": "2026-12-26T22:08:25+05:00"
   }
  ],
  "maxid": {
