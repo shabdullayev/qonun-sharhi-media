@@ -2865,4 +2865,121 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #elektr #hisoblagich #jarima"
         ),
     },
+    {
+        "key": "hayot_20261229_uskuna",
+        "date": "2026-12-29", "slot": "0800",
+        "palette": "peach",
+        "hook": "Ishda narsa\nbuzib qo‘ydingizmi?",
+        "topic": "MODDIY JAVOBGARLIK",
+        "law": "Mehnat kodeksi, 340, 342, 347-moddalar",
+        "law_short": "Mehnat kodeksi 340, 342, 347-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishda kompyuter yoki uskunani bilmasdan buzib qo‘ysangiz, butun narxini to‘laysizmi?",
+             "sub": "Ishda kompyuter yoki uskunani bilmasdan buzib qo‘ysangiz, butun narxini to‘laysizmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining uch yuz qirqinchi moddasiga ko‘ra, odatda xodim o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksining 340-moddasiga ko‘ra, odatda xodim o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.",
+             "card": {"pill": "Mehnat kodeksi · 340-modda", "big": "1 oylik", "note": "o‘rtacha oylik ish haqi doirasida"}},
+            {"who": "qiz",
+             "tts": "Qachon to‘liq to‘lanadi?",
+             "sub": "Qachon to‘liq to‘lanadi?"},
+            {"who": "yigit",
+             "tts": "Qasddan yoki mast holda zarar yetkazilsa, to‘liq to‘lanadi. Zarar oylikdan ko‘p bo‘lsa yoki bir oy o‘tsa, faqat sud orqali undiriladi. Avval yozma tushuntirish bering.",
+             "sub": "Qasddan yoki mast holda zarar yetkazilsa, to‘liq to‘lanadi. Zarar oylikdan ko‘p bo‘lsa yoki 1 oy o‘tsa, faqat sud orqali undiriladi. Avval yozma tushuntirish bering.",
+             "card": {"pill": "342, 347-moddalar", "rows": [["Qasddan", "to‘liq"], ["Mast holda", "to‘liq"], ["Oylikdan ko‘p", "sudda"]], "note": "buyruq bilan — 1 oy ichida"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ishda uskunani bilmasdan buzib qo‘ysangiz, butun narxini to‘laysizmi? 🛠️\n\n"
+            "Odatda xodim yetkazilgan to‘g‘ridan-to‘g‘ri haqiqiy zarar uchun o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.\n"
+            "✅ Qasddan, mast holda yoki jinoyat natijasida zarar yetkazilsa — to‘liq miqdorda.\n"
+            "✅ Zarar o‘rtacha oylikdan oshsa yoki aniqlanganiga 1 oy o‘tgan bo‘lsa — faqat sud orqali undiriladi.\n"
+            "✅ Ish beruvchi qaror qilishdan oldin xizmat tekshiruvi o‘tkazib, sizdan yozma tushuntirish oladi.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 340, 342, 347-moddalar") + "\n\n"
+            "Ishda shunday holatga tushganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnat #ishhaqi #xodim"
+        ),
+    },
+    {
+        "key": "hayot_20261229_tirnash",
+        "date": "2026-12-29", "slot": "1300",
+        "palette": "teal",
+        "hook": "Mashinangizni\ntirnab ketishdimi?",
+        "topic": "MULKKA ZARAR",
+        "law": "MJtK, 61²-modda",
+        "law_short": "MJtK 61²-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi?",
+             "sub": "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining oltmish bir ikki prim moddasiga ko‘ra, zarar o‘ttiz bazaviy hisoblash miqdorigacha bo‘lsa, besh baravargacha jarima solinadi.",
+             "sub": "Men Qonun sharhiman. MJtK 61²-moddasiga ko‘ra, zarar 30 BHMgacha bo‘lsa, 5 baravargacha BHM jarima solinadi.",
+             "card": {"pill": "MJtK · 61²-modda", "rows": [["30 BHMgacha", "≤5 BHM"], ["30–100 BHM", "5–10 BHM"]], "note": "jarima zarar miqdoriga bog‘liq"}},
+            {"who": "qiz",
+             "tts": "Zarar kattaroq bo‘lsa-chi?",
+             "sub": "Zarar kattaroq bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Zarar o‘ttizdan yuz bazaviy miqdorgacha bo‘lsa, besh baravardan o‘n baravargacha jarima yoki o‘n besh sutkagacha qamoq. Videoni saqlang va ichki ishlar organiga ariza bering.",
+             "sub": "Zarar 30 dan 100 BHMgacha bo‘lsa, 5 baravardan 10 baravargacha jarima yoki 15 sutkagacha qamoq. Videoni saqlang va ichki ishlar organiga ariza bering.",
+             "card": {"pill": "Zarar ko‘rsangiz", "steps": ["Videoni saqlang", "Zararni suratga oling", "IIBga ariza bering"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi? 🚗\n\n"
+            "Birovning mulkini qasddan nobud qilish yoki unga zarar yetkazish uchun ma’muriy javobgarlik bor.\n"
+            "✅ Zarar 30 BHMgacha bo‘lsa — BHM ning 5 baravarigacha jarima.\n"
+            "✅ Zarar 30 dan 100 BHMgacha bo‘lsa — 5 baravaridan 10 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n"
+            "✅ Kamera yozuvini saqlang, zararni suratga oling va ichki ishlar organiga ariza bering.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 61²-modda") + "\n\n"
+            "Mashinangizga shunday zarar yetganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mashina #haydovchi #jarima"
+        ),
+    },
+    {
+        "key": "hayot_20261229_ushlangan",
+        "date": "2026-12-29", "slot": "2100",
+        "palette": "lavender",
+        "hook": "Ushlab qolishsa —\nhuquqingiz nima?",
+        "topic": "USHLANGANDA",
+        "law": "Jinoyat-protsessual kodeksi, 48, 226-moddalar",
+        "law_short": "JPK 48, 226-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor?",
+             "sub": "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Jinoyat-protsessual kodeksining qirq sakkizinchi moddasiga ko‘ra, nimada gumon qilinayotganingizni bilish, himoyachi olish va advokat yoki yaqin qarindoshga qo‘ng‘iroq qilish huquqingiz bor.",
+             "sub": "Men Qonun sharhiman. JPK 48-moddasiga ko‘ra, nimada gumon qilinayotganingizni bilish, himoyachi olish va advokat yoki yaqin qarindoshga qo‘ng‘iroq qilish huquqingiz bor.",
+             "card": {"pill": "JPK · 48-modda", "steps": ["Gumonni bilish", "Himoyachi olish", "Qarindoshga qo‘ng‘iroq"]}},
+            {"who": "qiz",
+             "tts": "Ko‘rsatuv berishga majburmanmi?",
+             "sub": "Ko‘rsatuv berishga majburmanmi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q, ko‘rsatuv berishdan bosh tortishingiz mumkin. Ushlab turish ko‘pi bilan qirq sakkiz soat, uni faqat sud uzaytira oladi. Avval himoyachi talab qiling.",
+             "sub": "Yo‘q, ko‘rsatuv berishdan bosh tortishingiz mumkin. Ushlab turish ko‘pi bilan 48 soat, uni faqat sud uzaytira oladi. Avval himoyachi talab qiling.",
+             "card": {"pill": "JPK · 226-modda", "big": "48 soat", "note": "ko‘pi bilan; sud yana 48 soatga uzaytirishi mumkin"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor? ⚖️\n\n"
+            "Gumon qilinuvchi nimada gumon qilinayotganini bilish, ushlangan paytdan himoyachiga ega bo‘lish va advokat yoki yaqin qarindoshiga qo‘ng‘iroq qilish huquqiga ega.\n"
+            "✅ Ko‘rsatuv berish majburiy emas — undan bosh tortish mumkin.\n"
+            "✅ Ushlab turish ko‘pi bilan 48 soat; uni faqat sud yana 48 soatga uzaytirishi mumkin.\n"
+            "✅ So‘roqdan oldin himoyachi bilan uchrashishni talab qiling.\n\n"
+            + SRC.format(law="Jinoyat-protsessual kodeksi, 48, 226-moddalar") + "\n\n"
+            "Bu huquqlarni bilarmidingiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #huquqlarim #advokat #himoya"
+        ),
+    },
 ]

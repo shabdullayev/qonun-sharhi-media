@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Jinoyat-protsessual kodeksining qirq sakkizinchi moddasiga ko‘ra, nimada gumon qilinayotganingizni bilish, himoyachi olish va advokat yoki yaqin qarindoshga qo‘ng‘iroq qilish huquqingiz bor.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ko‘rsatuv berishga majburmanmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Yo‘q, ko‘rsatuv berishdan bosh tortishingiz mumkin. Ushlab turish ko‘pi bilan qirq sakkiz soat, uni faqat sud uzaytira oladi. Avval himoyachi talab qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

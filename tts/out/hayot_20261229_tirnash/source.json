@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining oltmish bir ikki prim moddasiga ko‘ra, zarar o‘ttiz bazaviy hisoblash miqdorigacha bo‘lsa, besh baravargacha jarima solinadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Zarar kattaroq bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Zarar o‘ttizdan yuz bazaviy miqdorgacha bo‘lsa, besh baravardan o‘n baravargacha jarima yoki o‘n besh sutkagacha qamoq. Videoni saqlang va ichki ishlar organiga ariza bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va haydovchi do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
