@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/tatil-uzaytirilgani-sababli-xususiy-maktab-va-otmlarda-tolov-ozgaradimi-65419",
   "https://kun.uz/news/2026/12/18/yangi-toshkent-162-mlrd-sarmoya-jalb-qilmoqda-birinchi-loyihalar-orasida-crystal-avenue-ham-bor-65365",
   "https://kun.uz/news/2026/12/18/apollon-11-uchirilgan-tarixiy-maydonga-ilk-bor-super-heavy-olib-kelindi-65411",
   "https://daryo.uz/2026/12/18/javohir-sindorov-suratidan-reklamada-ruxsatsiz-foydalangan-shaxs-sudga-berildi/",
@@ -1999,7 +1998,8 @@
   "https://qalampir.uz/uz/news/yaponiya-%D2%B3ukumati-rekord-darazhadagi-%D2%B3arbiy-byudzhetni-ma-k-ulladi-148839",
   "https://daryo.uz/2026/12/26/netflixda-2026-yili-taqdim-etilgan-yangi-multfilmlar-toplami-treyler/",
   "https://daryo.uz/2026/12/26/bayram-bu-futbol-angliyadagi-boxing-day-kunlari-haqida/",
-  "https://qalampir.uz/uz/news/isroil-%D2%B3amasga-k-urolsizlanish-uchun-sunggi-muddatni-belgiladi-148840"
+  "https://qalampir.uz/uz/news/isroil-%D2%B3amasga-k-urolsizlanish-uchun-sunggi-muddatni-belgiladi-148840",
+  "https://yuridikmaslahat.uz/maqolalar/aliment-qarzini-davlat-qachon-tolab-beradi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5093,
-   "title": "Adabiyot muzeyining eski binosida O‘zbek tili va yozuvi tarixi muzeyi tashkil etiladi",
-   "link": "https://kun.uz/news/2026/12/02/adabiyot-muzeyining-eski-binosida-ozbek-tili-va-yozuvi-tarixi-muzeyi-tashkil-etiladi-63197",
-   "at": "2026-12-02T15:42:34+05:00"
-  },
   {
    "message_id": 5094,
    "title": "Prezident Sirdaryo viloyatiga Turon nomini berish tashabbusini ilgari surdi",
@@ -3809,6 +3803,12 @@
    "title": "Kontrakt pulini to‘lash uchun kimlar yordam olishi mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulini-tolash-uchun-kimlar-yordam-olishi-mumkin",
    "at": "2026-12-26T12:55:49+05:00"
+  },
+  {
+   "message_id": 5465,
+   "title": "Aliment qarzini davlat qachon to‘lab beradi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/aliment-qarzini-davlat-qachon-tolab-beradi",
+   "at": "2026-12-26T15:16:29+05:00"
   }
  ],
  "maxid": {
