@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
-  "https://qalampir.uz/uz/news/zhurnalistlarga-suik-asd-tayyerlagan-eron-fuk-arolari-britaniyada-k-amaldi-148340",
   "https://kun.uz/news/2026/12/18/chigirtkaning-oyoqlarida-ham-hid-bilish-azolari-topildi-65428",
   "https://kun.uz/news/2026/12/18/dyunadagi-arrakis-sayyorasida-yarim-million-ulkan-chuvalchang-yashashi-mumkin-65424",
   "https://daryo.uz/2026/12/18/meksika-prezidenti-g20-sammitiga-ekonom-klassda-uchib-3-yulduzli-mehmonxonada-turdi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/26/bolalarga-qorbobo-aslida-yoqligini-qachon-va-qanday-aytish-kerak/",
   "https://qalampir.uz/uz/news/koreya-uzining-ilk-atom-suvosti-kemasini-k-urishga-kirishdi-148844",
   "https://qalampir.uz/uz/news/ak-sh-%D2%B3arbiy-dengiz-kuchlari-kemasi-kuba-tomon-yul-oldi-oav-148845",
-  "https://daryo.uz/2026/12/26/ozbekistonda-dekabr-oyida-tez-tibbiy-yordamga-chaqiruvlar-soni-3-4-foizga-kamaydi/"
+  "https://daryo.uz/2026/12/26/ozbekistonda-dekabr-oyida-tez-tibbiy-yordamga-chaqiruvlar-soni-3-4-foizga-kamaydi/",
+  "https://qalampir.uz/uz/news/yangi-yil-bayrami-kunlari-k-or-yegadimi-148846",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5095,
-   "title": "Реформируется система управления кинематографом",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/reformiruetsya_sistema_upravleniya_kinematografom",
-   "at": "2026-12-02T15:42:49+05:00"
-  },
   {
    "message_id": 5096,
    "title": "XVJ O‘zbekistonni davlat xizmatchilari daromadlarini deklaratsiyalashga yana bir bor chaqirdi",
@@ -3809,6 +3803,12 @@
    "title": "Har bir deputatga 6,5 mlrd so‘mdan: bu pul nimalarga ishlatiladi?",
    "link": "https://kun.uz/news/2026/12/26/har-bir-deputatga-65-mlrd-somdan-bu-pul-nimalarga-ishlatiladi-66642",
    "at": "2026-12-26T16:06:29+05:00"
+  },
+  {
+   "message_id": 5467,
+   "title": "Как организуют деятельность высших школ музыки и искусства",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
+   "at": "2026-12-26T16:46:54+05:00"
   }
  ],
  "maxid": {
