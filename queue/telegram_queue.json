@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-25T21:00:01+05:00",
+ "last_sent": "2026-12-26T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2071,10 +2071,13 @@
    "due": "2026-12-26T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6df42ebf9798107f66132ae033e16b0a2ed09297/videos/2026-12-26/0800_hayot_20261226_bayramish_tg.mp4",
    "caption": "Yangi yil kuni ishga chaqirishdimi? Qancha haq olishingiz kerak? 🎄\n\nDam olish kunlari va ishlanmaydigan bayram kunlaridagi (masalan, 1-yanvar) ish uchun kamida ikki hissa miqdorida haq to‘lanadi.\n✅ Qonunda sanab o‘tilgan favqulodda holatlardan tashqari, bu kunlarda xodim roziligisiz ishga jalb etilmaydi.\n✅ Xodim xohlasa, boshqa dam olish kuni beriladi — bunda ish kamida bir hissa to‘lanadi, dam olish kuni uchun esa haq to‘lanmaydi.\n\n📚 Manba: Mehnat kodeksi, 210 va 263-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz bayramda ishlaysizmi yoki dam olasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #yangiyil #ishhaqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-26T08:00:01+05:00",
+   "message_id": 5458,
+   "signed": true
   },
   {
    "id": "2026-12-26_hayot_20261226_tezlik",
