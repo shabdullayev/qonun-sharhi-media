@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/tramp-vetosini-enggan-kongress-va-yadroviy-zarba-haqida-soralayotgan-rossiyaliklar-kun-dayjesti-65451",
-  "https://daryo.uz/2026/12/18/2026-yilning-tanqidchilar-tomonidan-eng-yomon-deb-topilgan-10-ta-filmi/",
-  "https://daryo.uz/2026/12/18/ozbekistonda-dam-olish-kuni-harorat-yana-pasayib-qator-hududlarda-qor-yogishi-mumkin/",
   "https://qalampir.uz/uz/news/kia-k3-uchun-yangi-tulov-shartlari-e-lon-k-ilindi-oyiga-1-2-mln-sumdan-stavka-0-dan-148342",
   "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
   "https://daryo.uz/2026/12/18/ozbekistonga-sovuq-havo-massalari-kirib-kelishi-kutilmoqda/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/26/suniy-intellekt-barcha-kasblarni-tortib-olsa-odamlar-nima-qiladi/",
   "https://qalampir.uz/uz/news/britaniya-1-4-mlrd-dollarlik-khazinani-dengiz-tubidan-olib-chik-mok-chi-148862",
   "https://kun.uz/news/2026/12/26/afgonistonda-ozbekiston-tomonidan-barpo-etilgan-imom-buxoriy-madrasasi-ochildi-66666",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta",
+  "https://daryo.uz/2026/12/26/ozbekiston-aeroportlarida-yolovchilarni-rasmiylashtirishni-soddalashtirish-taklif-etildi/",
+  "https://qalampir.uz/uz/news/milliarder-bombasi-pentagon-yangi-yadroviy-ta%D2%B3diddan-khavotirdi-148863",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ohotnichi_putevki_budut_oformlyatsya_tolko_onlayn"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5098,
-   "title": "Norvegiyada erkak talabalar yetishmasligi sabab universitetlarga gender kvotalari joriy etishga ruxsat berildi",
-   "link": "https://daryo.uz/2026/12/02/norvegiyada-erkak-talabalar-yetishmasligi-sabab-universitetlarga-gender-kvotalari-joriy-etishga-ruxsat-berildi/",
-   "at": "2026-12-02T19:03:24+05:00"
-  },
   {
    "message_id": 5099,
    "title": "Дела о неплатежеспособности уходят в онлайн: что изменится с 1 декабря",
@@ -3809,6 +3803,12 @@
    "title": "Спортивные школы-интернаты станут школами мастерства по олимпийским видам спорта",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sportivnye_shkoly-internaty_stanut_shkolami_masterstva_po_olimpiyskim_vidam_sporta",
    "at": "2026-12-26T22:08:25+05:00"
+  },
+  {
+   "message_id": 5471,
+   "title": "Охотничьи путевки будут оформляться только онлайн",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ohotnichi_putevki_budut_oformlyatsya_tolko_onlayn",
+   "at": "2026-12-26T22:18:39+05:00"
   }
  ],
  "maxid": {
