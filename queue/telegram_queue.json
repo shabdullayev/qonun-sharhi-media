@@ -2158,6 +2158,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-29_hayot_20261229_uskuna",
+   "due": "2026-12-29T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/acda54d0f90f563cf790b63259f6a07add71f86c/videos/2026-12-29/0800_hayot_20261229_uskuna_tg.mp4",
+   "caption": "Ishda uskunani bilmasdan buzib qo‘ysangiz, butun narxini to‘laysizmi? 🛠️\n\nOdatda xodim yetkazilgan to‘g‘ridan-to‘g‘ri haqiqiy zarar uchun o‘zining o‘rtacha oylik ish haqi doirasida javob beradi.\n✅ Qasddan, mast holda yoki jinoyat natijasida zarar yetkazilsa — to‘liq miqdorda.\n✅ Zarar o‘rtacha oylikdan oshsa yoki aniqlanganiga 1 oy o‘tgan bo‘lsa — faqat sud orqali undiriladi.\n✅ Ish beruvchi qaror qilishdan oldin xizmat tekshiruvi o‘tkazib, sizdan yozma tushuntirish oladi.\n\n📚 Manba: Mehnat kodeksi, 340, 342, 347-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nIshda shunday holatga tushganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnat #ishhaqi #xodim",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-29_hayot_20261229_tirnash",
+   "due": "2026-12-29T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/acda54d0f90f563cf790b63259f6a07add71f86c/videos/2026-12-29/1300_hayot_20261229_tirnash_tg.mp4",
+   "caption": "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi? 🚗\n\nBirovning mulkini qasddan nobud qilish yoki unga zarar yetkazish uchun ma’muriy javobgarlik bor.\n✅ Zarar 30 BHMgacha bo‘lsa — BHM ning 5 baravarigacha jarima.\n✅ Zarar 30 dan 100 BHMgacha bo‘lsa — 5 baravaridan 10 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n✅ Kamera yozuvini saqlang, zararni suratga oling va ichki ishlar organiga ariza bering.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 61²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMashinangizga shunday zarar yetganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mashina #haydovchi #jarima",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-29_hayot_20261229_ushlangan",
+   "due": "2026-12-29T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/acda54d0f90f563cf790b63259f6a07add71f86c/videos/2026-12-29/2100_hayot_20261229_ushlangan_tg.mp4",
+   "caption": "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor? ⚖️\n\nGumon qilinuvchi nimada gumon qilinayotganini bilish, ushlangan paytdan himoyachiga ega bo‘lish va advokat yoki yaqin qarindoshiga qo‘ng‘iroq qilish huquqiga ega.\n✅ Ko‘rsatuv berish majburiy emas — undan bosh tortish mumkin.\n✅ Ushlab turish ko‘pi bilan 48 soat; uni faqat sud yana 48 soatga uzaytirishi mumkin.\n✅ So‘roqdan oldin himoyachi bilan uchrashishni talab qiling.\n\n📚 Manba: Jinoyat-protsessual kodeksi, 48, 226-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu huquqlarni bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #huquqlarim #advokat #himoya",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
