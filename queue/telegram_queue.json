@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-26T08:00:01+05:00",
+ "last_sent": "2026-12-26T13:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2084,10 +2084,13 @@
    "due": "2026-12-26T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/6df42ebf9798107f66132ae033e16b0a2ed09297/videos/2026-12-26/1300_hayot_20261226_tezlik_tg.mp4",
    "caption": "Kamera tezlikni oshirganingizni yozib oldimi? Jarimasi qancha? 🚗\n\nBelgilangan tezlikni 20 km/soatgacha oshirish — BHM ning 1 baravari, 20 dan 40 km/soatgacha — 5 baravari, 40 dan 60 km/soatgacha — 9 baravari, 60 km/soatdan ortiq — 15 baravari miqdorida jarima.\n✅ Qayd etilgan tezlikdan 5 km/soat (o‘lchash xatoligi) chegirib hisoblanadi.\n✅ Yo‘l belgilariga qarang — ayniqsa aholi punktlari va maktablar yonida.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 128³-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizning shahringizda tezlik kameralari ko‘pmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #jarima #haydovchi #yhxx",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-26T13:00:01+05:00",
+   "message_id": 5464,
+   "signed": true
   },
   {
    "id": "2026-12-26_hayot_20261226_bankilova",
