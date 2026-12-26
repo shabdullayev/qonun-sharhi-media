@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/18/bostonliqning-togli-hududlarida-qor-kochish-xavfi-elon-qilindi/",
-  "https://daryo.uz/2026/12/18/ozbekiston-xorijlik-ishchilar-uchun-yangi-mehnat-bozoriga-aylanayaptimi/",
-  "https://daryo.uz/2026/12/18/netflixning-mario-kasas-bosh-rolni-ijro-etgan-yangi-trilleri-imdbda-kutilmagan-hitga-aylandi/",
-  "https://qalampir.uz/uz/news/sindorov-suratidan-rukhsat-siz-foydalangan-avtosalon-khodimiga-chora-kurildi-148339",
   "https://qalampir.uz/uz/news/uzgidromet-tezkor-ogo%D2%B3lantirish-bilan-chik-di-41-148338",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_deyatelnost_vysshih_shkol_muzyki_i_iskusstva",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/2027_god_-_god_cifrovizacii_v_vodnom_hozyaystve",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/26/fargonada-otkazilgan-qishloq-xojaligi-darsi-ginnesning-rekordlar-kitobiga-kiritildi/",
   "https://qalampir.uz/uz/news/fargonada-250-mln-dollarlik-kriptooperatsiya-fosh-etildi-148841",
   "https://qalampir.uz/uz/news/yak-inlar-bilan-zhonli-mulok-ot-energiya-darazhasini-oshiradi-148843",
-  "https://qalampir.uz/uz/news/putin-2027-yilda-armiyaga-286-ming-kishini-chak-irmok-chi-148842"
+  "https://qalampir.uz/uz/news/putin-2027-yilda-armiyaga-286-ming-kishini-chak-irmok-chi-148842",
+  "https://kun.uz/news/2026/12/26/har-bir-deputatga-65-mlrd-somdan-bu-pul-nimalarga-ishlatiladi-66642",
+  "https://kun.uz/news/2026/12/26/ovqatni-birinchi-oringa-qoymang-yashash-uchun-eyish-kerakmi-yoki-eyish-uchun-yashash-66640",
+  "https://daryo.uz/2026/12/26/bolalarga-qorbobo-aslida-yoqligini-qachon-va-qanday-aytish-kerak/",
+  "https://qalampir.uz/uz/news/koreya-uzining-ilk-atom-suvosti-kemasini-k-urishga-kirishdi-148844"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5094,
-   "title": "Prezident Sirdaryo viloyatiga Turon nomini berish tashabbusini ilgari surdi",
-   "link": "https://daryo.uz/2026/12/02/prezident-sirdaryo-viloyatiga-turon-nomini-berish-tashabbusini-ilgari-surdi/",
-   "at": "2026-12-02T15:42:37+05:00"
-  },
   {
    "message_id": 5095,
    "title": "Реформируется система управления кинематографом",
@@ -3809,6 +3803,12 @@
    "title": "Aliment qarzini davlat qachon to‘lab beradi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/aliment-qarzini-davlat-qachon-tolab-beradi",
    "at": "2026-12-26T15:16:29+05:00"
+  },
+  {
+   "message_id": 5466,
+   "title": "Har bir deputatga 6,5 mlrd so‘mdan: bu pul nimalarga ishlatiladi?",
+   "link": "https://kun.uz/news/2026/12/26/har-bir-deputatga-65-mlrd-somdan-bu-pul-nimalarga-ishlatiladi-66642",
+   "at": "2026-12-26T16:06:29+05:00"
   }
  ],
  "maxid": {
