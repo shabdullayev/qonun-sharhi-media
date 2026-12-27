@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/superliganing-yangi-mavsumi-2027-yil-avgustda-boshlanadi-65498",
-  "https://daryo.uz/2026/12/18/ozbekiston-superligasining-yangi-taqvimi-va-transfer-oynalari-muddatlari-elon-qilindi/",
-  "https://daryo.uz/2026/12/18/rossiya-foydasiga-josuslik-qilmoqchi-bolgan-amerikalik-zobit-qolga-olindi/",
   "https://qalampir.uz/uz/news/100-marta-ishga-kechikkan-erkak-kompaniyani-sudga-berdi-148383",
   "https://daryo.uz/2026/12/18/reaktiv-kastyumli-harbiylar-va-firavnlar-qatarda-parad-otkazildi-video/",
   "https://daryo.uz/2026/12/18/maosh-1300-yevro-slovakiyada-avtotexniklar-uchun-bosh-ish-orinlari-elon-qilindi/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/27/bekobodda-ypx-xodimlari-va-haydovchi-ortasida-tortishuv-sodir-boldi-66694",
   "https://daryo.uz/2026/12/27/shifoxonalarni-moliyalashtirishda-yangi-model-haqidagi-xabarlarga-izoh-berildi/",
   "https://kun.uz/news/2026/12/27/keyingi-yil-toy-sindorov-bibisara-bilan-munosabatlari-haqida-gapirdi-66700",
-  "https://daryo.uz/2026/12/27/moldovaning-ukraina-bilan-chegarasi-yaqinida-dron-portladi/"
+  "https://daryo.uz/2026/12/27/moldovaning-ukraina-bilan-chegarasi-yaqinida-dron-portladi/",
+  "https://kun.uz/news/2026/12/27/yaponiyada-yakudza-mafiyasi-yoqolib-ketish-arafasida-66702",
+  "https://daryo.uz/2026/12/27/real-2027-yilda-ikki-super-yulduzni-xarid-qiladi/",
+  "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5102,
-   "title": "Создаются специальные детские сады для детей осужденных женщин",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdayutsya_specialnye_detskie_sady_dlya_detey_osujdennyh_jenshchin",
-   "at": "2026-12-02T20:13:45+05:00"
-  },
   {
    "message_id": 5103,
    "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
@@ -3809,6 +3803,12 @@
    "title": "Kontrakt pulidan 12 foiz daromad solig‘ini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulidan-12-foiz-daromad-soligini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-27T19:24:22+05:00"
+  },
+  {
+   "message_id": 5477,
+   "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
+   "at": "2026-12-27T20:44:37+05:00"
   }
  ],
  "maxid": {
