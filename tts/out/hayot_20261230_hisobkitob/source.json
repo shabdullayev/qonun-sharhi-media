@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ishdan bo‘shadingiz, lekin oxirgi oylik va ta’til pulini berishmayapti. Qachon to‘lashlari shart?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining bir yuz yetmish ikkinchi moddasiga ko‘ra, ish haqi va foydalanilmagan ta’til uchun kompensatsiya ishdan bo‘shagan kuningiz to‘lanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "O‘sha kuni ishga chiqmagan bo‘lsam-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Unda talab qilganingizdan keyin uch kundan kechiktirmay to‘lanadi. Mehnat daftarchasi va buyruq nusxasi esa bo‘shagan kuni beriladi. Talabingizni yozma topshiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

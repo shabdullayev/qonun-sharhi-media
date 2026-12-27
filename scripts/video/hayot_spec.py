@@ -2982,4 +2982,120 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #huquqlarim #advokat #himoya"
         ),
     },
+    {
+        "key": "hayot_20261230_hisobkitob",
+        "date": "2026-12-30", "slot": "0800",
+        "palette": "mint",
+        "hook": "Ishdan ketdingiz —\npulingiz qachon?",
+        "topic": "HISOB-KITOB",
+        "law": "Mehnat kodeksi, 171, 172-moddalar",
+        "law_short": "MK 171, 172-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ishdan bo‘shadingiz, lekin oxirgi oylik va ta’til pulini berishmayapti. Qachon to‘lashlari shart?",
+             "sub": "Ishdan bo‘shadingiz, lekin oxirgi oylik va ta’til pulini berishmayapti. Qachon to‘lashlari shart?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining bir yuz yetmish ikkinchi moddasiga ko‘ra, ish haqi va foydalanilmagan ta’til uchun kompensatsiya ishdan bo‘shagan kuningiz to‘lanadi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksining 172-moddasiga ko‘ra, ish haqi va foydalanilmagan ta’til uchun kompensatsiya ishdan bo‘shagan kuningiz to‘lanadi.",
+             "card": {"pill": "Mehnat kodeksi · 172-modda", "steps": ["Qolgan ish haqi", "Ta’til kompensatsiyasi", "Bo‘shagan kuni to‘lanadi"]}},
+            {"who": "qiz",
+             "tts": "O‘sha kuni ishga chiqmagan bo‘lsam-chi?",
+             "sub": "O‘sha kuni ishga chiqmagan bo‘lsam-chi?"},
+            {"who": "yigit",
+             "tts": "Unda talab qilganingizdan keyin uch kundan kechiktirmay to‘lanadi. Mehnat daftarchasi va buyruq nusxasi esa bo‘shagan kuni beriladi. Talabingizni yozma topshiring.",
+             "sub": "Unda talab qilganingizdan keyin 3 kundan kechiktirmay to‘lanadi. Mehnat daftarchasi va buyruq nusxasi esa bo‘shagan kuni beriladi. Talabingizni yozma topshiring.",
+             "card": {"pill": "Mehnat kodeksi · 172-modda", "big": "3 kun", "note": "talab qilingandan keyin, kechiktirmay"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ishdan bo‘shadingiz, oxirgi oylik va ta’til pulini qachon berishlari shart? 💼\n\n"
+            "Mehnat shartnomasi bekor qilinganda qolgan ish haqi, foydalanilmagan ta’til uchun kompensatsiya va boshqa to‘lovlar ishdan bo‘shagan kuni to‘lanadi.\n"
+            "✅ O‘sha kuni ishlamagan bo‘lsangiz — hisob-kitob talab qilinganidan keyin 3 kundan kechiktirmay to‘lanadi.\n"
+            "✅ Mehnat daftarchasi va bo‘shatish haqidagi buyruq nusxasi bo‘shagan kuni beriladi.\n"
+            "✅ Talabingizni yozma topshiring va nusxasini saqlang.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 171, 172-moddalar") + "\n\n"
+            "Sizga hisob-kitobni o‘z vaqtida berishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #ishhaqi #xodim"
+        ),
+    },
+    {
+        "key": "hayot_20261230_uysotish",
+        "date": "2026-12-30", "slot": "1300",
+        "palette": "peach",
+        "hook": "Uyni tilxat bilan\nolsa bo‘ladimi?",
+        "topic": "UY OLDI-SOTDI",
+        "law": "Fuqarolik kodeksi, 480, 488-moddalar",
+        "law_short": "FK 480, 488-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Uyni tilxat yozib, qo‘lma-qo‘l pul berib sotib olsa bo‘ladimi?",
+             "sub": "Uyni tilxat yozib, qo‘lma-qo‘l pul berib sotib olsa bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining to‘rt yuz sakson sakkizinchi moddasiga ko‘ra, uy yoki kvartirani sotish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi shart.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksining 488-moddasiga ko‘ra, uy yoki kvartirani sotish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi shart.",
+             "card": {"pill": "FK · 488-modda", "steps": ["Notarial tasdiq", "Davlat ro‘yxati"]}},
+            {"who": "qiz",
+             "tts": "Faqat tilxat bilan qolsa-chi?",
+             "sub": "Faqat tilxat bilan qolsa-chi?"},
+            {"who": "yigit",
+             "tts": "To‘rt yuz sakseninchi moddaga ko‘ra, shartnoma shakliga rioya qilinmasa, u haqiqiy emas. Pul berishdan oldin notariusga boring va uy hujjatlarini tekshiring.",
+             "sub": "480-moddaga ko‘ra, shartnoma shakliga rioya qilinmasa, u haqiqiy emas. Pul berishdan oldin notariusga boring va uy hujjatlarini tekshiring.",
+             "card": {"pill": "FK · 480-modda", "big": "Haqiqiy emas", "note": "shakliga rioya qilinmagan shartnoma"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va uy olmoqchi bo‘lganlarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va uy olmoqchi bo‘lganlarga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Uyni tilxat yozib, qo‘lma-qo‘l pul berib sotib olsa bo‘ladimi? 🏠\n\n"
+            "Uy yoki kvartirani sotish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi shart.\n"
+            "✅ Ko‘chmas mulkni sotish shartnomasi shakliga rioya qilinmasa, u haqiqiy emas.\n"
+            "✅ Pul berishdan oldin notariusga boring va uy hujjatlarini tekshiring.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 480, 488-moddalar") + "\n\n"
+            "Tanishlaringiz orasida tilxat bilan uy olganlar bormi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #uyjoy #notarius #mulk"
+        ),
+    },
+    {
+        "key": "hayot_20261230_alkogol",
+        "date": "2026-12-30", "slot": "2100",
+        "palette": "sky",
+        "hook": "Ko‘chada ichsangiz —\njarima?",
+        "topic": "ALKOGOL",
+        "law": "MJtK, 187-modda",
+        "law_short": "MJtK 187-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Yangi yil kechasi ko‘chada yoki parkda ichimlik ichsangiz, jarima bormi?",
+             "sub": "Yangi yil kechasi ko‘chada yoki parkda ichimlik ichsangiz, jarima bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz sakson yettinchi moddasiga ko‘ra, ko‘cha, park yoki jamoat transportida ichganlik uchun yarim bazaviy miqdorda jarima.",
+             "sub": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining 187-moddasiga ko‘ra, ko‘cha, park yoki jamoat transportida ichganlik uchun 0,5 BHM jarima.",
+             "card": {"pill": "MJtK · 187-modda", "rows": [["Birinchi marta", "0,5 BHM"], ["Takroran", "0,5–2 BHM"]], "note": "takroran — yoki 15 sutkagacha qamoq"}},
+            {"who": "qiz",
+             "tts": "To‘y yoki restoranda-chi?",
+             "sub": "To‘y yoki restoranda-chi?"},
+            {"who": "yigit",
+             "tts": "To‘y, marosim joylari va ruxsati bor kafelar bundan mustasno. Bir yil ichida takrorlansa, o‘n besh sutkagacha qamoq ham mumkin. Bayramni uyda nishonlang.",
+             "sub": "To‘y, marosim joylari va ruxsati bor kafelar bundan mustasno. Bir yil ichida takrorlansa, 15 sutkagacha qamoq ham mumkin. Bayramni uyda nishonlang.",
+             "card": {"pill": "Bir yil ichida takror", "big": "15 sutka", "note": "gacha qamoq yoki 2 BHMgacha jarima"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Yangi yil kechasi ko‘chada yoki parkda ichimlik ichsangiz, jarima bormi? 🎆\n\n"
+            "Ko‘cha, park, stadion, jamoat transporti kabi jamoat joylarida alkogol mahsulotini iste’mol qilish uchun BHMning yarmi miqdorida jarima solinadi.\n"
+            "✅ To‘y, marosim joylari hamda ruxsati bor kafe va restoranlar bundan mustasno.\n"
+            "✅ Bir yil ichida takrorlansa — BHMning yarmidan 2 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq.\n"
+            "✅ Bayramni xavfsiz, uyda nishonlang.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 187-modda") + "\n\n"
+            "Yangi yilni qayerda kutib olasiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #yangiyil #jarima #mjtk"
+        ),
+    },
 ]
