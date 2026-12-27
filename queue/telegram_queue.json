@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-26T21:00:03+05:00",
+ "last_sent": "2026-12-27T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2110,10 +2110,13 @@
    "due": "2026-12-27T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/0800_hayot_20261227_ushlab_tg.mp4",
    "caption": "Ish haqingizdan rahbar o‘zicha pul ushlab qolyaptimi? 💸\n\nUmumiy qoidaga ko‘ra, ish haqidan ushlab qolish xodimning yozma roziligi bilan amalga oshiriladi. Roziliksiz — faqat qonunda sanalgan hollarda (soliqlar, sud qarorlari va ijro hujjatlari, qaytarilmagan bo‘nak, o‘rtacha oylik ish haqidan oshmaydigan zarar va boshqalar).\n✅ Har bir to‘lovda jami ushlab qolish hisoblangan ish haqining 50 foizidan, aliment bo‘yicha esa 70 foizidan oshmasligi kerak.\n✅ Hisob-kitob varaqangizni so‘rang va har bir ushlab qolish asosini tekshiring.\n\n📚 Manba: Mehnat kodeksi, 269 va 270-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizning maoshingizdan ham ushlab qolishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnatkodeksi #ishhaqi #maosh",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-27T08:00:01+05:00",
+   "message_id": 5473,
+   "signed": true
   },
   {
    "id": "2026-12-27_hayot_20261227_yetkazish",
