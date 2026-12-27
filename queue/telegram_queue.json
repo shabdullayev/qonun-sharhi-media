@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-27T13:00:02+05:00",
+ "last_sent": "2026-12-27T21:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2136,10 +2136,13 @@
    "due": "2026-12-27T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/2100_hayot_20261227_yolgonchaqiruv_tg.mp4",
    "caption": "Hazil uchun 102 ga yoki 101 ga yolg‘on qo‘ng‘iroq qilsa, nima bo‘ladi? 🚨\n\nIchki ishlar organi, yong‘inga qarshi xizmat, tez tibbiy yordam va boshqa maxsus xizmatlarni qasddan aldab chaqirganlik uchun BHM ning 1 baravaridan 3 baravarigacha miqdorda jarima solinadi.\n✅ Soxta chaqiruv tufayli haqiqiy yordamga muhtoj odam kutib qoladi.\n✅ Bolalarga favqulodda raqamlar o‘yin emasligini tushuntiring.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 199-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nFarzandlaringiz favqulodda raqamlarni bilishadimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yolgonchaqiruv #favqulodda #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-27T21:00:01+05:00",
+   "message_id": 5478,
+   "signed": true
   },
   {
    "id": "2026-12-28_hayot_20261228_nikohyoshi",
