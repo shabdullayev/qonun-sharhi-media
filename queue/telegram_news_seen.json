@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/18/ozbekistonda-2026-yilning-eng-yaxshi-futbolchisi-sovrini-uchun-davogarlar-elon-qilindi/",
   "https://daryo.uz/2026/12/18/avo-bank-aksiya-doirasida-mijozlarning-mikroqarzlarini-tolab-bermoqda/",
   "https://daryo.uz/2026/12/18/gollivudda-zelenskiy-haqida-film-suratga-olinadi-bosh-rolni-avval-trampni-oynagan-aktyor-ijro-etadi/",
   "https://qalampir.uz/uz/news/eng-yakhshi-milliy-oshkhonalar-e-lon-k-ilindi-uzbekiston-nechanchi-urinda-148380",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/27/ziddiyatni-sezgan-edik-portugaliya-darvozaboni-ronalduning-jamoadan-ketishi-haqida/",
   "https://daryo.uz/2026/12/27/toshkentda-damas-bilan-chana-uchib-drift-qilgan-fuqarolar-jazolandi/",
   "https://kun.uz/news/2026/12/27/buxorodagi-yangi-quduqlardan-gaz-olindi-66690",
-  "https://daryo.uz/2026/12/27/nil-suvi-uchun-kurash-nega-efiopiya-misrdan-22-5-mlrd-dollar-talab-qilyapti/"
+  "https://daryo.uz/2026/12/27/nil-suvi-uchun-kurash-nega-efiopiya-misrdan-22-5-mlrd-dollar-talab-qilyapti/",
+  "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulidan-12-foiz-daromad-soligini-qanday-qaytarib-olish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5101,
-   "title": "“To‘g‘ri javob bersa, kompyuteri ochiladi” — Nig‘matilla Yo‘ldoshev prokurorlar ish kunini test yechishdan boshlayotgani",
-   "link": "https://daryo.uz/2026/12/02/togri-javob-bersa-kompyuteri-ochiladi-nigmatilla-yoldoshev-prokurorlar-ish-kunini-test-yechishdan-boshlayotganini-aytdi/",
-   "at": "2026-12-02T20:03:34+05:00"
-  },
   {
    "message_id": 5102,
    "title": "Создаются специальные детские сады для детей осужденных женщин",
@@ -3809,6 +3803,12 @@
    "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
    "at": "2026-12-27T16:23:32+05:00"
+  },
+  {
+   "message_id": 5476,
+   "title": "Kontrakt pulidan 12 foiz daromad solig‘ini qanday qaytarib olish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/kontrakt-pulidan-12-foiz-daromad-soligini-qanday-qaytarib-olish-mumkin",
+   "at": "2026-12-27T19:24:22+05:00"
   }
  ],
  "maxid": {
