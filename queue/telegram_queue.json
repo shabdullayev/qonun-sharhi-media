@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-27T08:00:01+05:00",
+ "last_sent": "2026-12-27T13:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2123,10 +2123,13 @@
    "due": "2026-12-27T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/9b1d4b45bf204fce8e514da7d2cce0039776e7bc/videos/2026-12-27/1300_hayot_20261227_yetkazish_tg.mp4",
    "caption": "Onlayn buyurtma qilgan tovaringiz vaqtida kelmadimi? 📦\n\nOldi-sotdi shartnomasi bo‘yicha tovarni topshirish muddati buzilsa, sotuvchi har bir kechikkan vaqt birligi (shartnomaga qarab kun yoki soat) uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida isteʼmolchiga penya to‘laydi.\n✅ Penyaning umumiy summasi topshirilmagan tovar bahosidan oshmaydi; shartnomada bu foizni kamaytirib bo‘lmaydi.\n✅ Penya to‘lash sotuvchini tovarni topshirishdan va zararni qoplashdan ozod qilmaydi. Sotuvchiga yozma talab yuboring, chek va yozishmalarni saqlang.\n\n📚 Manba: Isteʼmolchilarning huquqlarini himoya qilish to‘g‘risidagi qonun, 12¹-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizning buyurtmangiz ham kechikkanmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #isteʼmolchi #onlaynxarid #penya",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-27T13:00:02+05:00",
+   "message_id": 5474,
+   "signed": true
   },
   {
    "id": "2026-12-27_hayot_20261227_yolgonchaqiruv",
