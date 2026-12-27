@@ -2197,6 +2197,36 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2026-12-30_hayot_20261230_hisobkitob",
+   "due": "2026-12-30T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5bc93a5caadb8eebfb0e26bd51659f76bf8256f0/videos/2026-12-30/0800_hayot_20261230_hisobkitob_tg.mp4",
+   "caption": "Ishdan bo‘shadingiz, oxirgi oylik va ta’til pulini qachon berishlari shart? 💼\n\nMehnat shartnomasi bekor qilinganda qolgan ish haqi, foydalanilmagan ta’til uchun kompensatsiya va boshqa to‘lovlar ishdan bo‘shagan kuni to‘lanadi.\n✅ O‘sha kuni ishlamagan bo‘lsangiz — hisob-kitob talab qilinganidan keyin 3 kundan kechiktirmay to‘lanadi.\n✅ Mehnat daftarchasi va bo‘shatish haqidagi buyruq nusxasi bo‘shagan kuni beriladi.\n✅ Talabingizni yozma topshiring va nusxasini saqlang.\n\n📚 Manba: Mehnat kodeksi, 171, 172-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga hisob-kitobni o‘z vaqtida berishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #ishhaqi #xodim",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-30_hayot_20261230_uysotish",
+   "due": "2026-12-30T13:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5bc93a5caadb8eebfb0e26bd51659f76bf8256f0/videos/2026-12-30/1300_hayot_20261230_uysotish_tg.mp4",
+   "caption": "Uyni tilxat yozib, qo‘lma-qo‘l pul berib sotib olsa bo‘ladimi? 🏠\n\nUy yoki kvartirani sotish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi shart.\n✅ Ko‘chmas mulkni sotish shartnomasi shakliga rioya qilinmasa, u haqiqiy emas.\n✅ Pul berishdan oldin notariusga boring va uy hujjatlarini tekshiring.\n\n📚 Manba: Fuqarolik kodeksi, 480, 488-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nTanishlaringiz orasida tilxat bilan uy olganlar bormi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #uyjoy #notarius #mulk",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2026-12-30_hayot_20261230_alkogol",
+   "due": "2026-12-30T21:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5bc93a5caadb8eebfb0e26bd51659f76bf8256f0/videos/2026-12-30/2100_hayot_20261230_alkogol_tg.mp4",
+   "caption": "Yangi yil kechasi ko‘chada yoki parkda ichimlik ichsangiz, jarima bormi? 🎆\n\nKo‘cha, park, stadion, jamoat transporti kabi jamoat joylarida alkogol mahsulotini iste’mol qilish uchun BHMning yarmi miqdorida jarima solinadi.\n✅ To‘y, marosim joylari hamda ruxsati bor kafe va restoranlar bundan mustasno.\n✅ Bir yil ichida takrorlansa — BHMning yarmidan 2 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq.\n✅ Bayramni xavfsiz, uyda nishonlang.\n\n📚 Manba: Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 187-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nYangi yilni qayerda kutib olasiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yangiyil #jarima #mjtk",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
