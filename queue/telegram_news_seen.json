@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/18/karlsen-yaqin-kelajakda-sindarov-bilan-oynamoqchi-emasligini-aytdi-65490",
-  "https://daryo.uz/2026/12/18/endrik-joze-mourinyoning-jahlini-chiqardi/",
   "https://daryo.uz/2026/12/18/aholi-uchun-kurash-kochib-keluvchilarga-pul-taklif-qilayotgan-davlatlar/",
   "https://qalampir.uz/uz/news/superliganing-kuz-ba%D2%B3or-tizimidagi-mavsum-tak-vimi-elon-k-ilindi-148377",
   "https://qalampir.uz/uz/news/44-kg-piyez-nik-obidagi-gashish-ni-sotayetganlar-ushlandi-148375",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/27/kuba-atrofidagi-keskinlik-aqsh-orol-yaqiniga-zapravkachi-samolyotlarini-yubordi-66681",
   "https://qalampir.uz/uz/news/afgoniston-shavkat-mirziyeevning-pozitsiyasini-olk-ishladi-148875",
   "https://daryo.uz/2026/12/27/rossiya-82-mingdan-ortiq-migrantni-majburiy-chiqarib-yubordi/",
-  "https://qalampir.uz/uz/news/samark-and-viloyati-iib-bosh-boshk-armaga-aylantiriladi-148876"
+  "https://qalampir.uz/uz/news/samark-and-viloyati-iib-bosh-boshk-armaga-aylantiriladi-148876",
+  "https://daryo.uz/2026/12/27/urganchda-tungi-klub-yertolasiga-yashiringan-4-nafar-osmir-qizning-ota-onasi-javobgarlikka-tortildi/",
+  "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5100,
-   "title": "Ohangaronda 240 mln dollarlik chiqindilarni qayta ishlash zavodi qurilmoqda",
-   "link": "https://daryo.uz/2026/12/02/ohangaronda-240-mln-dollarlik-chiqindilarni-qayta-ishlash-zavodi-qurilmoqda/",
-   "at": "2026-12-02T19:33:26+05:00"
-  },
   {
    "message_id": 5101,
    "title": "“To‘g‘ri javob bersa, kompyuteri ochiladi” — Nig‘matilla Yo‘ldoshev prokurorlar ish kunini test yechishdan boshlayotgani",
@@ -3809,6 +3803,12 @@
    "title": "Ajrashish uchun qancha to‘lov qilinadi va uni kim to‘laydi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ajrashish-uchun-qancha-tolov-qilinadi-va-uni-kim-tolaydi",
    "at": "2026-12-26T22:48:44+05:00"
+  },
+  {
+   "message_id": 5475,
+   "title": "To‘lov-kontraktning 12 foizini qanday qaytarib olish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/tolov-kontraktning-12-foizini-qanday-qaytarib-olish-mumkin",
+   "at": "2026-12-27T16:23:32+05:00"
   }
  ],
  "maxid": {
