@@ -3098,4 +3098,119 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #yangiyil #jarima #mjtk"
         ),
     },
+    {
+        "key": "hayot_20261231_kasallik",
+        "date": "2026-12-31", "slot": "0800",
+        "palette": "teal",
+        "hook": "Kasal paytingizda\nbo‘shatisha oladimi?",
+        "topic": "KASALLIK",
+        "law": "Mehnat kodeksi, 163, 174-moddalar",
+        "law_short": "MK 163, 174-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kasal bo‘lib, kasallik varaqasida yotibman. Shu paytda ish beruvchi meni ishdan bo‘shatishi mumkinmi?",
+             "sub": "Kasal bo‘lib, kasallik varaqasida yotibman. Shu paytda ish beruvchi meni ishdan bo‘shatishi mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining bir yuz oltmish uchinchi moddasiga ko‘ra, kasallik va ta’til davrida ish beruvchi tashabbusi bilan bo‘shatish taqiqlanadi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksining 163-moddasiga ko‘ra, kasallik va ta’til davrida ish beruvchi tashabbusi bilan bo‘shatish taqiqlanadi.",
+             "card": {"pill": "Mehnat kodeksi · 163-modda", "steps": ["Kasallik davri", "Ta’til davri", "Bo‘shatish taqiqlanadi"]}},
+            {"who": "qiz",
+             "tts": "Istisno bormi?",
+             "sub": "Istisno bormi?"},
+            {"who": "yigit",
+             "tts": "Faqat tashkilot tugatilsa. Baribir bo‘shatishsa, bir yuz yetmish to‘rtinchi moddaga ko‘ra shikoyat qiling yoki sudga boring. Kasallik varaqasi nusxasini saqlang.",
+             "sub": "Faqat tashkilot tugatilsa. Baribir bo‘shatishsa, 174-moddaga ko‘ra shikoyat qiling yoki sudga boring. Kasallik varaqasi nusxasini saqlang.",
+             "card": {"pill": "Mehnat kodeksi · 174-modda", "big": "Sudga", "note": "qonuniyligini ish beruvchi isbotlaydi"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Kasallik varaqasida yotganingizda ishdan bo‘shatishlari mumkinmi? 🤒\n\n"
+            "Vaqtincha mehnatga qobiliyatsizlik (kasallik) va ta’til davrida ish beruvchi tashabbusi bilan mehnat shartnomasini bekor qilish taqiqlanadi.\n"
+            "✅ Istisno — tashkilot tugatilishi munosabati bilan bekor qilish.\n"
+            "✅ Baribir bo‘shatishsa — ish beruvchiga yoki sudga shikoyat qilishingiz mumkin; bo‘shatish qonuniyligini ish beruvchi isbotlaydi.\n"
+            "✅ Kasallik varaqasi va buyruq nusxasini saqlang.\n\n"
+            + SRC.format(law="Mehnat kodeksi, 163, 174-moddalar") + "\n\n"
+            "Sizda yoki tanishlaringizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #xodim #kasallikvaraqasi"
+        ),
+    },
+    {
+        "key": "hayot_20261231_xatopul",
+        "date": "2026-12-31", "slot": "1300",
+        "palette": "lavender",
+        "hook": "Kartangizga xato\npul tushdimi?",
+        "topic": "XATO PUL",
+        "law": "Fuqarolik kodeksi, 1023, 1028-moddalar",
+        "law_short": "FK 1023, 1028-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kartamga notanish odamdan xato pul tushib qoldi. Endi u pul meniki bo‘ladimi?",
+             "sub": "Kartamga notanish odamdan xato pul tushib qoldi. Endi u pul meniki bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining bir ming yigirma uchinchi moddasiga ko‘ra, asossiz olingan mol-mulk, shu jumladan pul, egasiga qaytarilishi shart.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksining 1023-moddasiga ko‘ra, asossiz olingan mol-mulk, shu jumladan pul, egasiga qaytarilishi shart.",
+             "card": {"pill": "FK · 1023-modda", "steps": ["Asos yo‘q", "Pul sizniki emas", "Egasiga qaytariladi"]}},
+            {"who": "qiz",
+             "tts": "Ishlatib qo‘ysam-chi?",
+             "sub": "Ishlatib qo‘ysam-chi?"},
+            {"who": "yigit",
+             "tts": "Bir ming yigirma sakkizinchi moddaga ko‘ra, xatoni bilgan yoki bilishingiz kerak bo‘lgan paytdan foiz ham hisoblanadi. Pulni ishlatmang, bankka murojaat qiling.",
+             "sub": "1028-moddaga ko‘ra, xatoni bilgan yoki bilishingiz kerak bo‘lgan paytdan foiz ham hisoblanadi. Pulni ishlatmang, bankka murojaat qiling.",
+             "card": {"pill": "FK · 1028-modda", "big": "+ foiz", "note": "xatoni bilgan paytdan boshlab"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Kartangizga notanish odamdan xato pul tushdimi? 💳\n\n"
+            "Qonun yoki bitimga asoslanmagan holda olingan mol-mulk, shu jumladan pul, egasiga qaytarilishi shart.\n"
+            "✅ Asossiz olingan pulga uni asossiz ekanini bilgan yoki bilishi lozim bo‘lgan vaqtdan foiz hisoblanadi.\n"
+            "✅ Pulni ishlatmang — bankka murojaat qilib, qaytarish yo‘lini aniqlang.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 1023, 1028-moddalar") + "\n\n"
+            "Sizga ham xato pul tushganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #karta #pul #fuqarolikhuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20261231_daraxt",
+        "date": "2026-12-31", "slot": "2100",
+        "palette": "mint",
+        "hook": "Daraxt kessangiz —\njarima bormi?",
+        "topic": "DARAXT",
+        "law": "MJtK, 79-modda",
+        "law_short": "MJtK 79-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ko‘cha bo‘yidagi daraxt xalaqit beryapti. O‘zim kesib tashlasam, jarima bormi?",
+             "sub": "Ko‘cha bo‘yidagi daraxt xalaqit beryapti. O‘zim kesib tashlasam, jarima bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining yetmish to‘qqizinchi moddasiga ko‘ra, daraxtni qonunga xilof kesgan fuqaroga yigirma beshdan ellik bazaviy miqdorgacha jarima.",
+             "sub": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining 79-moddasiga ko‘ra, daraxtni qonunga xilof kesgan fuqaroga 25 dan 50 BHMgacha jarima.",
+             "card": {"pill": "MJtK · 79-modda", "rows": [["Fuqaro", "25–50 BHM"], ["Mansabdor", "50–75 BHM"]]}},
+            {"who": "qiz",
+             "tts": "Takrorlansa-chi?",
+             "sub": "Takrorlansa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir yil ichida takrorlansa, ellikdan yetmish besh bazaviy miqdorgacha jarima va asbob musodara qilinadi. Daraxt xavfli bo‘lsa, o‘zingiz kesmang, hokimlikka murojaat qiling.",
+             "sub": "Bir yil ichida takrorlansa, 50 dan 75 BHMgacha jarima va asbob musodara qilinadi. Daraxt xavfli bo‘lsa, o‘zingiz kesmang, hokimlikka murojaat qiling.",
+             "card": {"pill": "Bir yil ichida takror", "big": "50–75 BHM", "note": "fuqarolar uchun, musodara bilan"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ko‘chadagi daraxtni o‘zboshimchalik bilan kessangiz, jarima bormi? 🌳\n\n"
+            "Daraxt va butalarni qonunga xilof ravishda kesish, shikastlantirish yoki yo‘q qilish uchun fuqarolarga BHMning 25 baravaridan 50 baravarigacha jarima solinadi.\n"
+            "✅ Bir yil ichida takrorlansa — fuqarolarga 50 baravaridan 75 baravarigacha jarima, huquqbuzarlik quroli musodara qilinadi.\n"
+            "✅ Daraxt xavf tug‘dirsa, o‘zingiz kesmang — hokimlikka murojaat qiling.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 79-modda") + "\n\n"
+            "Mahallangizda daraxtlar asraladimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #daraxt #ekologiya #jarima"
+        ),
+    },
 ]

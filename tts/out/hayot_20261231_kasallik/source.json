@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Kasal bo‘lib, kasallik varaqasida yotibman. Shu paytda ish beruvchi meni ishdan bo‘shatishi mumkinmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining bir yuz oltmish uchinchi moddasiga ko‘ra, kasallik va ta’til davrida ish beruvchi tashabbusi bilan bo‘shatish taqiqlanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Istisno bormi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Faqat tashkilot tugatilsa. Baribir bo‘shatishsa, bir yuz yetmish to‘rtinchi moddaga ko‘ra shikoyat qiling yoki sudga boring. Kasallik varaqasi nusxasini saqlang.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va hamkasblaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

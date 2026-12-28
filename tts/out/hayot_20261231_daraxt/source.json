@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ko‘cha bo‘yidagi daraxt xalaqit beryapti. O‘zim kesib tashlasam, jarima bormi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining yetmish to‘qqizinchi moddasiga ko‘ra, daraxtni qonunga xilof kesgan fuqaroga yigirma beshdan ellik bazaviy miqdorgacha jarima.",
+   "who": "yigit"
+  },
+  {
+   "text": "Takrorlansa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir yil ichida takrorlansa, ellikdan yetmish besh bazaviy miqdorgacha jarima va asbob musodara qilinadi. Daraxt xavfli bo‘lsa, o‘zingiz kesmang, hokimlikka murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va qo‘shnilaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

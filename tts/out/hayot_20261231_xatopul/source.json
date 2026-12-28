@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Kartamga notanish odamdan xato pul tushib qoldi. Endi u pul meniki bo‘ladimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Fuqarolik kodeksining bir ming yigirma uchinchi moddasiga ko‘ra, asossiz olingan mol-mulk, shu jumladan pul, egasiga qaytarilishi shart.",
+   "who": "yigit"
+  },
+  {
+   "text": "Ishlatib qo‘ysam-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir ming yigirma sakkizinchi moddaga ko‘ra, xatoni bilgan yoki bilishingiz kerak bo‘lgan paytdan foiz ham hisoblanadi. Pulni ishlatmang, bankka murojaat qiling.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
