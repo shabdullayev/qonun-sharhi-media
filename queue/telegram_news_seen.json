@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/20/yangi-snouden-aqshdan-samolyot-ogirlab-kanadaga-qochgan-haker-moskvaga-yetib-bordi/",
-  "https://daryo.uz/2026/12/20/milan-endrik-uchun-qancha-tolamoqchi-ekani-malum-boldi-marca/",
   "https://daryo.uz/2026/12/20/uch-kunda-toshkentdan-hududlarga-100-mingdan-ortiq-talaba-yetkazildi/",
   "https://qalampir.uz/uz/news/frantsiyada-ommaviy-namoyishlar-politsiya-662-kishini-k-ulga-oldi-148452",
   "https://daryo.uz/2026/12/20/ukrainani-bombardimon-qilayotgan-rossiyalik-ikki-uchuvchining-shaxsi-aniqlandi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/ak-sh-kubani-bombaladi-fotoreportazh-148946",
   "https://kun.uz/news/2026/12/28/yanvar-oyida-kutilayotgan-ob-havo-prognozi-elon-qilindi-66866",
   "https://daryo.uz/2026/12/28/rossiya-kemasi-goyib-bolgan-hududda-30-kilometrdan-ortiq-masofaga-chozilgan-neft-dogi-aniqlandi/",
-  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi"
+  "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
+  "https://qalampir.uz/uz/news/zhizzakhga-6-3-mlrd-dollar-khorizhiy-investitsiya-zhalb-etiladi-148947",
+  "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5118,
-   "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
-   "at": "2026-12-03T16:17:45+05:00"
-  },
   {
    "message_id": 5119,
    "title": "Uy-joy reklamasiga yangi talab: xaridorlar aldanishdan qanday himoya qilinadi?",
@@ -3809,6 +3803,12 @@
    "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
    "at": "2026-12-28T22:02:32+05:00"
+  },
+  {
+   "message_id": 5494,
+   "title": "Er-xotinning umumiy mulki qanday bo‘linadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
+   "at": "2026-12-28T22:12:32+05:00"
   }
  ],
  "maxid": {
