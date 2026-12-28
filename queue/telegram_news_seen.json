@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/maduro-operatsiyasi-ga-pul-tikkan-%D2%B3arbiy-sudlandi-148421",
   "https://qalampir.uz/uz/news/avazbek-ulmasaliyev-irok-klubiga-utishga-yak-in-oav-148422",
   "https://qalampir.uz/uz/news/besh-karra-zha%D2%B3on-chempioni-makhsus-urushda-%D2%B3alok-buldi-148420",
   "https://daryo.uz/2026/12/19/netflix-jonni-depp-haqida-hujjatli-film-suratga-oladi/",
@@ -1999,7 +1998,8 @@
   "https://qalampir.uz/uz/news/k-irgizistonda-khorizhliklar-uchun-surrogat-onalik-tak-ik-lanishi-mumkin-148917",
   "https://daryo.uz/2026/12/28/ozbekistonda-avtobenzin-ishlab-chiqarish-kunlik-hajmi-5-ming-tonnaga-yetkazildi/",
   "https://qalampir.uz/uz/news/19-kishini-uldirgan-ma%D2%B3kum-k-atl-etildi-148918",
-  "https://qalampir.uz/uz/news/kuba-ra%D2%B3bariyati-trampning-ta%D2%B3didlariga-ishonmagan-nyt-148919"
+  "https://qalampir.uz/uz/news/kuba-ra%D2%B3bariyati-trampning-ta%D2%B3didlariga-ishonmagan-nyt-148919",
+  "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5110,
-   "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjdeny_novye_mehanizmy_vyyavleniya_konfliktov_interesov_v_goszakupkah",
-   "at": "2026-12-03T10:46:50+05:00"
-  },
   {
    "message_id": 5111,
    "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
@@ -3809,6 +3803,12 @@
    "title": "Изменяется система оплаты труда сотрудников академических лицеев и техникумов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenyaetsya_sistema_oplaty_truda_sotrudnikov_akademicheskih_liceev_i_tehnikumov",
    "at": "2026-12-28T11:09:18+05:00"
+  },
+  {
+   "message_id": 5486,
+   "title": "O‘zbekiston Qahramoni Ravshanbek Qurbonov 80 yoshda vafot etdi",
+   "link": "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/",
+   "at": "2026-12-28T16:00:28+05:00"
   }
  ],
  "maxid": {
