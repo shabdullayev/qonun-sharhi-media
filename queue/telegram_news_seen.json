@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/k-ozogiston-milliy-khavfsizlik-uchun-shoshilinch-choralar-kuradi-148436",
-  "https://qalampir.uz/uz/news/portugaliyaning-sobik-ustozi-ak-sh-bilan-kelishuvga-erishdi-148435",
-  "https://qalampir.uz/uz/news/uzbekiston-doim-k-albimda-buladi-%D2%B3usanov-148434",
   "https://qalampir.uz/uz/news/pal-ma-yegi-%D2%B3ak-idagi-k-urk-inchli-gaplar-rostmi-148424",
   "https://daryo.uz/2026/12/19/aqsh-kompaniyasi-ozbekistonda-kichik-aes-qurish-loyihasini-organadi/",
   "https://qalampir.uz/uz/news/tramp-isroilga-k-ariyb-7-mlrd-dollarlik-k-urol-sotmok-chi-148437",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/kannavarodan-rad-zhavobini-olgan-lechche-yangi-bosh-murabbiy-tayinladi-148929",
   "https://kun.uz/news/2026/12/28/markaziy-osiyodagi-hamkorlik-toshkentdan-boshlandi-deutsche-welle-66827",
   "https://daryo.uz/2026/12/28/yevropa-aholisi-72-soatlik-zaxira-gamlashga-chaqirildi-ular-inqirozga-tayyormi/",
-  "https://qalampir.uz/uz/news/11-yeshli-k-izalok-ning-maktubi-messini-butun-bir-sha%D2%B3ar-a%D2%B3olisiga-yerdam-berishga-undadi-148930"
+  "https://qalampir.uz/uz/news/11-yeshli-k-izalok-ning-maktubi-messini-butun-bir-sha%D2%B3ar-a%D2%B3olisiga-yerdam-berishga-undadi-148930",
+  "https://kun.uz/news/2026/12/28/oyin-nomi-nima-virtual-toshkent-uch-kunda-306-ming-oyinchi-va-qariyb-7-mln-korish-yigdi-66820",
+  "https://qalampir.uz/uz/news/tuk-ayev-k-ozogiston-mudofaa-vaziri-urinbosarini-ishdan-%D2%B3aydadi-148931",
+  "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5115,
-   "title": "“Men hech kimning oilasini buzmadim”. Sitora Farmonova turmush o‘rtog‘ining sobiq ayoli va uch marta homilasi nobud bo‘l",
-   "link": "https://daryo.uz/2026/12/03/men-hech-kimning-oilasini-buzmadim-sitora-farmonova-turmush-ortogining-sobiq-ayoli-va-uch-marta-homilasi-nobud-bolgani-haqida-gapirdi/",
-   "at": "2026-12-03T14:47:17+05:00"
-  },
   {
    "message_id": 5116,
    "title": "«Ilm-fanda endi natija gapiradi» – senatorlar prezidentning ziyolilar bilan uchrashuvdagi tashabbuslari haqida",
@@ -3809,6 +3803,12 @@
    "title": "Расширяется система субсидий для сельхозпроизводителей",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryaetsya_sistema_subsidiy_dlya_selhozproizvoditeley",
    "at": "2026-12-28T17:01:16+05:00"
+  },
+  {
+   "message_id": 5490,
+   "title": "Bir bola uchun qancha aliment to‘lanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bir-bola-uchun-qancha-aliment-tolanadi",
+   "at": "2026-12-28T18:21:26+05:00"
   }
  ],
  "maxid": {
