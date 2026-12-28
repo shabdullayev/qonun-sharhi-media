@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/19/toshkentda-bir-guruh-osmirlar-14-yoshli-bolani-kaltaklagani-yuzasidan-jinoyat-ishi-qozgatildi/",
-  "https://kun.uz/news/2026/12/19/xorijda-shartnomasiz-ishlayotgan-migrantlarga-ham-ish-staji-uchun-soliq-tolash-imkoniyati-beriladi-65606",
-  "https://qalampir.uz/uz/news/khitoyda-raketa-vertikal-uchish-va-k-unish-sinovidan-muvaffak-iyatli-utdi-148425",
-  "https://daryo.uz/2026/12/19/paxtakor-braziliyalik-hujumchi-bilan-shartnomani-uzaytirdi/",
   "https://qalampir.uz/uz/news/nodirbek-zhuda-kuchli-shakhmatchi-karlsen-148426",
   "https://kun.uz/news/2026/12/19/ozbekistondagi-avtobus-yonalishlari-google-mapsga-qoshildi-65609",
   "https://daryo.uz/2026/12/19/qashqadaryoda-qariyb-571-mln-somlik-kriptoaktivlarning-noqonuniy-aylanmasi-aniqlandi/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/",
   "https://kun.uz/news/2026/12/28/taniqli-kardiolog-ravshanbek-qurbonov-vafot-etdi-66800",
   "https://daryo.uz/2026/12/28/kinotavsiya-janubiy-koreyaning-2026-yilgi-eng-sara-netflix-seriallari-treyler/",
-  "https://qalampir.uz/uz/news/mubashshir-a%D2%B3madning-sudi-kelasi-yilga-k-oldirildi-148920"
+  "https://qalampir.uz/uz/news/mubashshir-a%D2%B3madning-sudi-kelasi-yilga-k-oldirildi-148920",
+  "https://daryo.uz/2026/12/28/rossiya-askarlari-ukraina-dronlaridan-yashirinish-uchun-keksa-ayollar-kiyimidan-foydalanmoqda/",
+  "https://qalampir.uz/uz/news/uyida-650-ta-archa-bezatgan-zhuftlik-zha%D2%B3on-rekordini-urnatdi-148922",
+  "https://qalampir.uz/uz/news/k-arshida-sud-sodir-etilmagan-k-ilmish-uchun-zhazo-tayinlagani-aytilmok-da-148921",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennyh_za_mejdunarodnuyu_korrupciyu_vnesut_v_specialnyy_reestr"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5112,
-   "title": "Qo‘shiqchini restorandan chiqarib yuborib, holat videosini tarqatgan shaxs 15 sutkaga qamaldi",
-   "link": "https://kun.uz/news/2026/12/03/mubinloloni-restorandan-chiqarib-yuborib-holat-videosini-tarqatgan-shaxs-15-sutkaga-qamaldi-63311",
-   "at": "2026-12-03T11:26:39+05:00"
-  },
   {
    "message_id": 5113,
    "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
@@ -3809,6 +3803,12 @@
    "title": "Taniqli kardiolog Ravshanbek Qurbonov vafot etdi",
    "link": "https://kun.uz/news/2026/12/28/taniqli-kardiolog-ravshanbek-qurbonov-vafot-etdi-66800",
    "at": "2026-12-28T16:10:42+05:00"
+  },
+  {
+   "message_id": 5488,
+   "title": "Осужденных за международную коррупцию внесут в специальный реестр",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennyh_za_mejdunarodnuyu_korrupciyu_vnesut_v_specialnyy_reestr",
+   "at": "2026-12-28T16:40:54+05:00"
   }
  ],
  "maxid": {
