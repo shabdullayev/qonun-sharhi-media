@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/avazbek-ulmasaliyev-irok-klubiga-utishga-yak-in-oav-148422",
   "https://qalampir.uz/uz/news/besh-karra-zha%D2%B3on-chempioni-makhsus-urushda-%D2%B3alok-buldi-148420",
   "https://daryo.uz/2026/12/19/netflix-jonni-depp-haqida-hujjatli-film-suratga-oladi/",
   "https://daryo.uz/2026/12/19/toshkentda-bir-guruh-osmirlar-14-yoshli-bolani-kaltaklagani-yuzasidan-jinoyat-ishi-qozgatildi/",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/28/ozbekistonda-avtobenzin-ishlab-chiqarish-kunlik-hajmi-5-ming-tonnaga-yetkazildi/",
   "https://qalampir.uz/uz/news/19-kishini-uldirgan-ma%D2%B3kum-k-atl-etildi-148918",
   "https://qalampir.uz/uz/news/kuba-ra%D2%B3bariyati-trampning-ta%D2%B3didlariga-ishonmagan-nyt-148919",
-  "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/"
+  "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/",
+  "https://kun.uz/news/2026/12/28/taniqli-kardiolog-ravshanbek-qurbonov-vafot-etdi-66800"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5111,
-   "title": "Коррекционный класс в частной школе: государство платит до 11 БРВ в месяц за каждого ребенка",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/korrekcionnyy_klass_v_chastnoy_shkole_gosudarstvo_platit_do_11_brv_v_mesyac_za_kajdogo_rebenka",
-   "at": "2026-12-03T10:56:51+05:00"
-  },
   {
    "message_id": 5112,
    "title": "Qo‘shiqchini restorandan chiqarib yuborib, holat videosini tarqatgan shaxs 15 sutkaga qamaldi",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekiston Qahramoni Ravshanbek Qurbonov 80 yoshda vafot etdi",
    "link": "https://daryo.uz/2026/12/28/ozbekiston-qahramoni-ravshanbek-qurbonov-80-yoshda-vafot-etdi/",
    "at": "2026-12-28T16:00:28+05:00"
+  },
+  {
+   "message_id": 5487,
+   "title": "Taniqli kardiolog Ravshanbek Qurbonov vafot etdi",
+   "link": "https://kun.uz/news/2026/12/28/taniqli-kardiolog-ravshanbek-qurbonov-vafot-etdi-66800",
+   "at": "2026-12-28T16:10:42+05:00"
   }
  ],
  "maxid": {
