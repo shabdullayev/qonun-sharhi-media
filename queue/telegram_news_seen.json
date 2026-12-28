@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/toshkentdan-bir-kunda-k-ariyb-30-ming-talaba-chik-ib-ketdi-148396",
-  "https://kun.uz/news/2026/12/19/ozbekiston-maktablarida-virtual-oqituvchilar-paydo-boladi-65547",
-  "https://qalampir.uz/uz/news/mozharo-anchelotti-braziliyani-tark-etishi-mumkin-148398",
-  "https://qalampir.uz/uz/news/ra%D2%B3imova-2027-yilgi-australian-open-da-ishtirok-etadi-148397",
-  "https://daryo.uz/2026/12/19/fargonada-kuchli-tasir-qiluvchi-dori-vositalari-va-giyohvandlik-vositalari-aniqlandi/",
   "https://qalampir.uz/uz/news/apple-ning-sobik-khodimlari-alo%D2%B3ida-kompaniya-tashkil-etdi-148399",
   "https://kun.uz/news/2026/12/19/erda-122-daraja-issiqda-ham-kopayadigan-mavjudot-bor-65553",
   "https://kun.uz/news/2026/12/19/ilgari-biz-haqimizda-gapirishgan-bolsa-bugun-biz-bilan-maslahatlashishmoqda-bobur-bekmurodov-65562",
@@ -1999,7 +1994,12 @@
   "https://qalampir.uz/uz/news/rossiyadagi-dukonlarda-ugirliklar-keskin-kupaydi-148892",
   "https://qalampir.uz/uz/news/sovrin-yutishni-istayman-sergeyev-persepolis-da-k-olish-istagini-bildirdi-148891",
   "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
-  "https://kun.uz/news/2026/12/28/kemalarni-agdara-olgan-temir-qol-va-qadimgi-dunyoning-yana-6-ta-garoyib-quroli-66752"
+  "https://kun.uz/news/2026/12/28/kemalarni-agdara-olgan-temir-qol-va-qadimgi-dunyoning-yana-6-ta-garoyib-quroli-66752",
+  "https://kun.uz/news/2026/12/28/rossiya-suniy-yoldoshlar-soni-boyicha-sssrni-ikki-karra-ortda-qoldirdi-66754",
+  "https://qalampir.uz/uz/news/ukraina-ilk-bor-rossiyadagi-k-urol-zavodiga-uz-raketalari-bilan-zarba-berdi-148895",
+  "https://qalampir.uz/uz/news/urganchdagi-tungi-klub-yertulasidan-voyaga-yetmagan-k-izlar-topildi-148894",
+  "https://qalampir.uz/uz/news/sirdaredagi-tekhnikumda-ogir-zharo%D2%B3at-olgan-uk-uvchi-vafot-etdi-148893",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenyaetsya_sistema_oplaty_truda_sotrudnikov_akademicheskih_liceev_i_tehnikumov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5109,
-   "title": "Упрощаются процессы регистрации иностранных граждан",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
-   "at": "2026-12-03T09:26:30+05:00"
-  },
   {
    "message_id": 5110,
    "title": "Утверждены новые механизмы выявления конфликтов интересов в госзакупках",
@@ -3809,6 +3803,12 @@
    "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
    "at": "2026-12-28T10:49:02+05:00"
+  },
+  {
+   "message_id": 5484,
+   "title": "Изменяется система оплаты труда сотрудников академических лицеев и техникумов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/izmenyaetsya_sistema_oplaty_truda_sotrudnikov_akademicheskih_liceev_i_tehnikumov",
+   "at": "2026-12-28T11:09:18+05:00"
   }
  ],
  "maxid": {
