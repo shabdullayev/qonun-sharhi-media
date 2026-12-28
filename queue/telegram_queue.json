@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-28T08:00:01+05:00",
+ "last_sent": "2026-12-28T13:00:07+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2162,10 +2162,13 @@
    "due": "2026-12-28T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/cd6ecd8982e217c0b4dc0f34f75acc97a26f9335/videos/2026-12-28/1300_hayot_20261228_shikast_tg.mp4",
    "caption": "Janjalda urib, jarohat yetkazsa, qanday jazo bor? 🥊\n\nSog‘liqning 6 kundan ortiq, ammo 21 kundan ko‘p bo‘lmagan muddatga buzilishiga olib kelgan qasddan shikast — badanga yengil shikast. Jazo: BHM ning 25 baravaridan 50 baravarigacha jarima yoki 2 yilgacha axloq tuzatish ishlari, yoki 1 yilgacha ozodlikni cheklash, yoki 1 yilgacha ozodlikdan mahrum qilish.\n✅ Guruh bo‘lib, qurol yoki sovuq qurol sifatida ishlatiladigan narsa bilan yoxud diniy taassub zamirida sodir etilsa — 1 yildan 2 yilgacha ozodlikni cheklash yoki ozodlikdan mahrum qilish.\n✅ Jabrlansangiz, darhol tibbiy ko‘rikdan o‘ting, guvohlarni yozib oling va ichki ishlar organiga ariza bering.\n\n📚 Manba: Jinoyat kodeksi, 109-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nJanjalni tinch hal qilishning eng yaxshi yo‘li nima deb o‘ylaysiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #janjal #jarohat",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-28T13:00:07+05:00",
+   "message_id": 5485,
+   "signed": true
   },
   {
    "id": "2026-12-28_hayot_20261228_hisoblagich",
