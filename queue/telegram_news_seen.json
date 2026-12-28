@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/19/toshkentdan-bir-kunda-29-mingdan-ortiq-talaba-uyiga-jonab-ketdi-65532",
-  "https://kun.uz/news/2026/12/19/ukraina-dronlari-rossiyaning-janubiy-hududlariga-hujum-qildi-65530",
   "https://daryo.uz/2026/12/19/speed-chess-championship-nodirbek-abdusattorov-magnus-karlsenga-maglub-boldi/",
   "https://kun.uz/news/2026/12/19/nato-rossiya-chegarasiga-800-ming-harbiy-joylashtira-oladi-gerasimov-65538",
   "https://kun.uz/news/2026/12/19/ozbekiston-tortta-yangi-mehnat-bozoriga-yol-ochdi-65536",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/moldova-osmonida-dron-portladi-148887",
   "https://qalampir.uz/uz/news/2026-yilda-izhtimoiy-tarmok-larda-eng-kup-ommalashgan-suzlar-anik-landi-148888",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
-  "https://kun.uz/news/2026/12/28/toyota-eng-ishonchli-avtomobil-brendi-maqomini-boy-berdi-66739"
+  "https://kun.uz/news/2026/12/28/toyota-eng-ishonchli-avtomobil-brendi-maqomini-boy-berdi-66739",
+  "https://kun.uz/news/2026/12/28/samarqandda-1-yanvardan-ichki-ishlar-tizimi-ozgaradi-66765",
+  "https://qalampir.uz/uz/news/ronaldusiz-k-olgan-al-nasr-ning-galabali-seriyasiga-chek-k-uyildi-148889"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5106,
-   "title": "Moddiy yordam turlari: kimga qancha va qayerdan beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/moddiy-yordam-turlari-kimga-qancha-va-qayerdan-beriladi",
-   "at": "2026-12-02T21:24:10+05:00"
-  },
   {
    "message_id": 5107,
    "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
@@ -3809,6 +3803,12 @@
    "title": "Конституционный суд разъяснил, на кого распространяется неприкосновенность сотрудников Администрации Президента",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/konstitucionnyy_sud_razyasnil_na_kogo_rasprostranyaetsya_neprikosnovennost_sotrudnikov_administracii_prezidenta",
    "at": "2026-12-28T09:59:54+05:00"
+  },
+  {
+   "message_id": 5482,
+   "title": "Samarqandda 1-yanvardan ichki ishlar tizimi o‘zgaradi",
+   "link": "https://kun.uz/news/2026/12/28/samarqandda-1-yanvardan-ichki-ishlar-tizimi-ozgaradi-66765",
+   "at": "2026-12-28T10:18:48+05:00"
   }
  ],
  "maxid": {
