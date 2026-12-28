@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/nodirbek-zhuda-kuchli-shakhmatchi-karlsen-148426",
-  "https://kun.uz/news/2026/12/19/ozbekistondagi-avtobus-yonalishlari-google-mapsga-qoshildi-65609",
-  "https://daryo.uz/2026/12/19/qashqadaryoda-qariyb-571-mln-somlik-kriptoaktivlarning-noqonuniy-aylanmasi-aniqlandi/",
   "https://qalampir.uz/uz/news/hollywood-yezuvi-urnatilgan-yer-sotuvga-chik-di-148427",
   "https://daryo.uz/2026/12/19/pechenye-va-jelatindan-yasalgan-yeyiladigan-robot-falokatdan-jabrlanganlarni-oziq-ovqat-bilan-taminlaydi/",
   "https://qalampir.uz/uz/news/%D2%B3indistonda-fil-4-kishini-bosib-uldirdi-148428",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/28/rossiya-askarlari-ukraina-dronlaridan-yashirinish-uchun-keksa-ayollar-kiyimidan-foydalanmoqda/",
   "https://qalampir.uz/uz/news/uyida-650-ta-archa-bezatgan-zhuftlik-zha%D2%B3on-rekordini-urnatdi-148922",
   "https://qalampir.uz/uz/news/k-arshida-sud-sodir-etilmagan-k-ilmish-uchun-zhazo-tayinlagani-aytilmok-da-148921",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennyh_za_mejdunarodnuyu_korrupciyu_vnesut_v_specialnyy_reestr"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennyh_za_mejdunarodnuyu_korrupciyu_vnesut_v_specialnyy_reestr",
+  "https://kun.uz/news/2026/12/28/tramp-tarixda-qolmoqchi-kubaga-yollangan-zarbagacha-nimalar-bolgandi-66806",
+  "https://daryo.uz/2026/12/28/tramp-aqsh-kubaga-32-ta-bomba-tashlaganini-aytdi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryaetsya_sistema_subsidiy_dlya_selhozproizvoditeley"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5113,
-   "title": "Nikoh shartnomasi tuzmoqchi bo‘lganlar uchun 5 ta muhim qoida",
-   "link": "https://yuridikmaslahat.uz/maqolalar/nikoh-shartnomasi-tuzmoqchi-bolganlar-uchun-5-ta-muhim-qoida",
-   "at": "2026-12-03T11:57:01+05:00"
-  },
   {
    "message_id": 5115,
    "title": "“Men hech kimning oilasini buzmadim”. Sitora Farmonova turmush o‘rtog‘ining sobiq ayoli va uch marta homilasi nobud bo‘l",
@@ -3809,6 +3803,12 @@
    "title": "Осужденных за международную коррупцию внесут в специальный реестр",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennyh_za_mejdunarodnuyu_korrupciyu_vnesut_v_specialnyy_reestr",
    "at": "2026-12-28T16:40:54+05:00"
+  },
+  {
+   "message_id": 5489,
+   "title": "Расширяется система субсидий для сельхозпроизводителей",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryaetsya_sistema_subsidiy_dlya_selhozproizvoditeley",
+   "at": "2026-12-28T17:01:16+05:00"
   }
  ],
  "maxid": {
