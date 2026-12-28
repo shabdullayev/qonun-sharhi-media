@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/%D2%B3aydovchilarga-avtokredit-tulovida-k-ishki-ta-til-berilishi-mumkin-148388",
-  "https://qalampir.uz/uz/news/stalin-k-atagon-%D2%B3okimiyat-va-uzbekiston-tak-diri-148386",
   "https://daryo.uz/2026/12/18/saneg-litsenziyalari-tugatilib-aktivlari-davlatga-qarashli-turon-energy-mchjga-otkazilmoqda-manba/",
   "https://daryo.uz/2026/12/18/toshkentdan-bir-kunda-29-mingdan-ortiq-talaba-qishki-tatil-uchun-uyiga-jonab-ketdi/",
   "https://kun.uz/news/2026/12/18/valeriy-zalujniy-ukrainaning-britaniyadagi-elchisi-lavozimidan-istefoga-chiqdi-65512",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/28/toshkentda-40-ming-qalbaki-dollarni-20-mingga-sotgan-shaxs-ushlandi-66714",
   "https://kun.uz/news/2026/12/28/termiz-aeroportini-quyuq-tuman-qopladi-66722",
   "https://qalampir.uz/uz/news/ak-sh-eron-bilan-tugridan-tugri-muzokara-utkazishni-taklif-k-ildi-148880",
-  "https://kun.uz/news/2026/12/28/rossiyaning-raketa-zavodi-tunda-alanga-ichida-qoldi-66716"
+  "https://kun.uz/news/2026/12/28/rossiyaning-raketa-zavodi-tunda-alanga-ichida-qoldi-66716",
+  "https://kun.uz/news/2026/12/28/latviya-qosh-fuqarolik-qoidalarini-kuchaytirmoqchi-66720",
+  "https://qalampir.uz/uz/news/reperning-kontsertida-tik-ilinch-ok-ibatida-21-kishi-%D2%B3alok-buldi-148881"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5103,
-   "title": "O‘zbekistonda bola qanday huquqlarga ega va ularni kim himoya qiladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ozbekistonda-bola-qanday-huquqlarga-ega-va-ularni-kim-himoya-qiladi",
-   "at": "2026-12-02T20:43:58+05:00"
-  },
   {
    "message_id": 5105,
    "title": "“Farzandlarimiz baxti uchun faqat ezgu niyat bildirish yetarli emas” — senatorlar prezidentning nabirasiga yozgan maktub",
@@ -3809,6 +3803,12 @@
    "title": "«Ayollar daftari»ga kiritilgan xotin-qizlarga qanday yordamlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/ayollar-daftariga-kiritilgan-xotin-qizlarga-qanday-yordamlar-beriladi",
    "at": "2026-12-27T20:44:37+05:00"
+  },
+  {
+   "message_id": 5480,
+   "title": "Latviya qo‘sh fuqarolik qoidalarini kuchaytirmoqchi",
+   "link": "https://kun.uz/news/2026/12/28/latviya-qosh-fuqarolik-qoidalarini-kuchaytirmoqchi-66720",
+   "at": "2026-12-28T08:38:21+05:00"
   }
  ],
  "maxid": {
