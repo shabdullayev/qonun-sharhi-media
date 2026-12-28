@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/19/dunyoda-qarz-yuki-boyicha-yangi-rekordchi-paydo-boladi-65540",
-  "https://daryo.uz/2026/12/19/janubiy-koreyada-odamsimon-robotlardan-iborat-k-pop-guruhi-tashkil-etiladi/",
-  "https://qalampir.uz/uz/news/abdusattorov-karlsenga-maglub-buldi-148394",
-  "https://qalampir.uz/uz/news/md%D2%B3-yetakchilari-peterburgda-norasmiy-uchrashuv-utkazadi-148395",
-  "https://kun.uz/news/2026/12/19/nasaning-yangi-teleskopi-ikki-yillik-ishni-yarim-kunga-etmay-uddaladi-65545",
   "https://kun.uz/news/2026/12/19/qoqonda-lasettidan-3639-dona-kuchli-tasir-qiluvchi-dori-topildi-65543",
   "https://qalampir.uz/uz/news/toshkentdan-bir-kunda-k-ariyb-30-ming-talaba-chik-ib-ketdi-148396",
   "https://kun.uz/news/2026/12/19/ozbekiston-maktablarida-virtual-oqituvchilar-paydo-boladi-65547",
@@ -1999,7 +1994,12 @@
   "https://kun.uz/news/2026/12/28/kuba-trampning-tahdidlari-ortidan-taslim-bolmasligini-elon-qildi-66770",
   "https://daryo.uz/2026/12/28/migratsiya-agentligi-urushga-yollanish-tuzogiga-tushib-qolishdan-ogohlantirdi/",
   "https://daryo.uz/2026/12/28/deniel-redkliff-yangi-garri-potter-bilan-uchrashdi/",
-  "https://qalampir.uz/uz/news/yangi-toshkentda-buyurtmalar-dronlar-ork-ali-yetkazilishi-mumkin-148890"
+  "https://qalampir.uz/uz/news/yangi-toshkentda-buyurtmalar-dronlar-ork-ali-yetkazilishi-mumkin-148890",
+  "https://kun.uz/news/2026/12/28/samarqandda-maxsus-batalon-tashkil-etiladi-66772",
+  "https://daryo.uz/2026/12/28/rossiya-braziliyalik-futbolchini-razvedkachi-sergey-cherkasovga-almashdi/",
+  "https://qalampir.uz/uz/news/rossiyadagi-dukonlarda-ugirliklar-keskin-kupaydi-148892",
+  "https://qalampir.uz/uz/news/sovrin-yutishni-istayman-sergeyev-persepolis-da-k-olish-istagini-bildirdi-148891",
+  "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5107,
-   "title": "Как лицам с инвалидностью получить направление в реабилитационные центры",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_licam_s_invalidnostyu_poluchit_napravlenie_v_reabilitacionnye_centry",
-   "at": "2026-12-02T22:04:08+05:00"
-  },
   {
    "message_id": 5109,
    "title": "Упрощаются процессы регистрации иностранных граждан",
@@ -3809,6 +3803,12 @@
    "title": "Samarqandda 1-yanvardan ichki ishlar tizimi o‘zgaradi",
    "link": "https://kun.uz/news/2026/12/28/samarqandda-1-yanvardan-ichki-ishlar-tizimi-ozgaradi-66765",
    "at": "2026-12-28T10:18:48+05:00"
+  },
+  {
+   "message_id": 5483,
+   "title": "Shtat qisqartirilganda qanday xodimlarga ustunlik beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/shtat-qisqartirilganda-qanday-xodimlarga-ustunlik-beriladi",
+   "at": "2026-12-28T10:49:02+05:00"
   }
  ],
  "maxid": {
