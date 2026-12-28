@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/20/hafta-boshida-ozbekistonning-aksariyat-hududlarida-qor-yogadi/",
-  "https://kun.uz/news/2026/12/20/rossiya-garb-hujumga-tayyorgarlik-korayotganini-davo-qilmoqda-65657",
   "https://kun.uz/news/2026/12/20/kreml-kutmagan-oqibat-betaraf-davlatlar-nato-safiga-qoshildi-65559",
   "https://daryo.uz/2026/12/20/aqsh-serbiyadagi-portlashlar-ortida-rossiya-razvedkasi-turganini-taxmin-qilmoqda/",
   "https://daryo.uz/2026/12/20/amerikalik-aktyor-robert-dauni-shon-sharaf-xiyobonida-oz-yulduziga-ega-boldi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/28/toshkentda-elektr-energiyasi-va-gazdan-noqonuniy-foydalanish-holatlari-raqamli-tizim-orqali-aniqlanmoqda/",
   "https://kun.uz/news/2026/12/28/toshkentda-6-kishi-avtobusda-yol-haqini-10-martadan-ortiq-tolamagani-uchun-jarimaga-tortilgan-66870",
   "https://daryo.uz/2026/12/28/tramp-aqshning-kubaga-hujumi-sabablarini-tushuntirdi/",
-  "https://qalampir.uz/uz/news/yekh%D2%B3t-k-ozogistondagi-saylovlarda-zhiddiy-k-onunbuzilishlarni-k-ayd-etdi-148948"
+  "https://qalampir.uz/uz/news/yekh%D2%B3t-k-ozogistondagi-saylovlarda-zhiddiy-k-onunbuzilishlarni-k-ayd-etdi-148948",
+  "https://daryo.uz/2026/12/28/globe-soccer-awards-2026-mbappe-yil-futbolchisi-ronaldu-esa-futbol-tarixidagi-eng-buyuk-oyinchi-deb-topildi/",
+  "https://daryo.uz/2026/12/28/ozbekistondan-5-ming-dollargacha-tijorat-tovarini-olib-chiqayotganlar-malumotlarni-chegaraga-yetmasdan-onlayn-yuboradi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5119,
-   "title": "Uy-joy reklamasiga yangi talab: xaridorlar aldanishdan qanday himoya qilinadi?",
-   "link": "https://kun.uz/news/2026/12/03/uy-joy-reklamasiga-yangi-talab-xaridorlar-aldanishdan-qanday-himoya-qilinadi-63354",
-   "at": "2026-12-03T16:57:40+05:00"
-  },
   {
    "message_id": 5120,
    "title": "O‘zbekistonda uchuvchilikka o‘qiyotgan kursantlar kamida 15 yil harbiy xizmat o‘tashi majburiy bo‘lishi mumkin",
@@ -3809,6 +3803,12 @@
    "title": "Er-xotinning umumiy mulki qanday bo‘linadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/er-xotinning-umumiy-mulki-qanday-bolinadi",
    "at": "2026-12-28T22:12:32+05:00"
+  },
+  {
+   "message_id": 5495,
+   "title": "O‘zbekistondan 5 ming dollargacha tijorat tovarini olib chiqayotganlar ma’lumotlarni chegaraga yetmasdan onlayn yuboradi",
+   "link": "https://daryo.uz/2026/12/28/ozbekistondan-5-ming-dollargacha-tijorat-tovarini-olib-chiqayotganlar-malumotlarni-chegaraga-yetmasdan-onlayn-yuboradi/",
+   "at": "2026-12-28T23:12:48+05:00"
   }
  ],
  "maxid": {
