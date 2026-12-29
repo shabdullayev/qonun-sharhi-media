@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/hafta-davomida-qor-yogishi-va-tuman-tushishi-kutilmoqda-65784",
   "https://kun.uz/news/2026/12/21/myu-20-oringa-tushib-ketdi-vinisius-yana-tomosha-korsatdi-65780",
   "https://kun.uz/news/2026/12/21/atom-energetikasi-suverenitet-g20-va-tripp-yolagi-aqsh-davlat-departamenti-rasmiy-vakili-bilan-intervyu-65781",
   "https://daryo.uz/2026/12/21/rossiyada-alisher-navoiy-sherlarining-qariyb-200-yillik-qolyozmasi-aniqlandi/",
@@ -1999,7 +1998,8 @@
   "https://qalampir.uz/uz/news/bank-ochish-uchun-biznes-rezha-talablari-uzgardi-148992",
   "https://kun.uz/news/2026/12/29/afrikaning-kamida-9-ta-davlati-oz-fuqarolarini-urushga-yollagani-uchun-rossiyaga-norozilik-bildirdi-67002",
   "https://daryo.uz/2026/12/29/ozbekistonda-yuridik-shaxslarning-tolovga-qobiliyatsizlik-jarayonlari-raqamlashtiriladi/",
-  "https://qalampir.uz/uz/news/toshkentdagi-366-ta-avtobus-bekati-10-yilga-izharaga-beriladi-148993"
+  "https://qalampir.uz/uz/news/toshkentdagi-366-ta-avtobus-bekati-10-yilga-izharaga-beriladi-148993",
+  "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5135,
-   "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_mehanizmy_svyazi_s_inspektorami_profilaktiki_i_soobshcheniya_o_pravonarusheniyah",
-   "at": "2026-12-04T12:32:35+05:00"
-  },
   {
    "message_id": 5136,
    "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
@@ -3809,6 +3803,12 @@
    "title": "Malakali mutaxassis maqomini berish bo‘yicha «MalakaUz» tizimi joriy qilinadi",
    "link": "https://kun.uz/news/2026/12/29/malakali-mutaxassis-maqomini-berish-boyicha-malakauz-tizimi-joriy-qilinadi-66991",
    "at": "2026-12-29T17:58:02+05:00"
+  },
+  {
+   "message_id": 5511,
+   "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
+   "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
+   "at": "2026-12-29T18:38:30+05:00"
   }
  ],
  "maxid": {
