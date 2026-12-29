@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/20/shavkat-mirziyoev-amaliy-tashrif-bilan-sankt-peterburgga-boradi-65673",
-  "https://kun.uz/news/2026/12/20/2027-yilda-sodir-bolishi-mumkin-bolgan-muhim-voqealar-taxmin-qilindi-65675",
-  "https://daryo.uz/2026/12/20/shavkat-mirziyoyev-amaliy-tashrif-bilan-rossiyaga-boradi-2/",
-  "https://daryo.uz/2026/12/20/trampning-shimoliy-koreyaga-safari-va-naqd-pulga-qaytish-bloomberg-2027-yil-uchun-17-ta-noodatiy-prognoz-elon-qildi/",
   "https://kun.uz/news/2026/12/20/amerikalik-haker-samolyot-ogirlab-rossiyaga-qochib-ketdi-65676",
   "https://qalampir.uz/uz/news/shavkat-mirziyeev-ertaga-sankt-peterburgga-boradi-148465",
   "https://daryo.uz/2026/12/20/oltin-top-uchun-asosiy-davogarlar-reytingi-yangilandi-givemesport/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/29/biz-hali-ishimizni-tugatmadik-tramp-kubaga-hujum-bayonotida-mojaro-davom-etishiga-ishora-qildi-66933",
   "https://daryo.uz/2026/12/29/toshkent-metrosi-yangi-yil-kechasi-soat-1-gacha-ishlaydi/",
   "https://daryo.uz/2026/12/29/krishtianu-ronaldu-futbolchilik-faoliyatini-yakunlaganidan-keyin-nima-bilan-shugullanishiga-ishora-qildi/",
-  "https://qalampir.uz/uz/news/messi-ispaniyaning-futzal-klubini-sotib-oldi-148961"
+  "https://qalampir.uz/uz/news/messi-ispaniyaning-futzal-klubini-sotib-oldi-148961",
+  "https://kun.uz/news/2026/12/29/ozbekistonda-harbiylar-va-ularning-oilalari-uchun-pensiyaning-uch-turi-belgilandi-66907",
+  "https://daryo.uz/2026/12/29/polshada-1-5-tonna-narkotik-musodara-qilindi-ozbekiston-fuqarosi-qolga-olindi/",
+  "https://qalampir.uz/uz/news/fuk-aroni-ayevsiz-kaltaklagan-iib-ra%D2%B3bari-k-amaldi-video-148962",
+  "https://qalampir.uz/uz/news/virus-balosi-kasallik-tashuvchi-tuyalar-va-khavotirdagi-urta-osiye-148960"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5122,
-   "title": "Turon nomini olayotgan Sirdaryo, yangi davlat mukofotlari va kutubxonalar islohoti — senatorlar prezident taklifini olqi",
-   "link": "https://daryo.uz/2026/12/03/turon-nomini-olayotgan-sidaryo-yangi-davlat-mukofotlari-va-kutubxonalar-islohoti-senatorlar-prezident-taklifini-olqishladi/",
-   "at": "2026-12-03T18:28:02+05:00"
-  },
   {
    "message_id": 5123,
    "title": "Сокращены сроки правовой экспертизы НПА министерств и ведомств",
@@ -3809,6 +3803,12 @@
    "title": "Упрощаются процессы регистрации иностранных граждан",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
    "at": "2026-12-29T09:46:21+05:00"
+  },
+  {
+   "message_id": 5499,
+   "title": "O‘zbekistonda harbiylar va ularning oilalari uchun pensiyaning uch turi belgilandi",
+   "link": "https://kun.uz/news/2026/12/29/ozbekistonda-harbiylar-va-ularning-oilalari-uchun-pensiyaning-uch-turi-belgilandi-66907",
+   "at": "2026-12-29T10:36:23+05:00"
   }
  ],
  "maxid": {
