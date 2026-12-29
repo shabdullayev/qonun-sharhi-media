@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/uch-kunda-toshkentdan-108-mingdan-ortiq-talaba-hududlarga-jonab-ketdi-65709",
-  "https://qalampir.uz/uz/news/moldova-rossiyaga-k-arshi-sanktsiyalarga-k-ushilish-ok-ibatlaridan-khavotirda-tiv-148469",
-  "https://kun.uz/news/2026/12/21/qurol-savdosidan-eng-kop-pul-topgan-20-ta-kompaniya-malum-boldi-65721",
-  "https://daryo.uz/2026/12/21/namangan-aeroportida-tuman-sababli-samolyotlarni-qabul-qilish-cheklandi/",
   "https://kun.uz/news/2026/12/21/ozbekiston-saudiya-arabistonida-3-600-kvadrat-metrlik-pavilon-quradi-65719",
   "https://daryo.uz/2026/12/21/aqshda-toqqiz-marta-qatl-sanasi-belgilangan-mahbus-ozodlikka-chiqdi/",
   "https://daryo.uz/2026/12/21/teves-dostlari-jamoasi-boka-xuniors-afsonalarini-maglub-etdi-7-5-karlosda-poker-messida-xet-trik/",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/29/avval-apldagi-oyinlar-shaxmatga-oxshardi-mikel-arteta-liganing-qanday-ozgargani-haqida-gapirdi/",
   "https://qalampir.uz/uz/news/ak-sh-kelazhakda-oydagi-bazasiga-%D2%B3arbiylarni-yubormok-chi-148974",
   "https://qalampir.uz/uz/news/tayvanda-k-uyesh-panellari-bilan-k-oplangan-noodatiy-bino-k-urildi-148973",
-  "https://daryo.uz/2026/12/29/qishda-ham-qora-kozoynak-taqish-kerakmi-oftalmolog-tushuntirish-berdi/"
+  "https://daryo.uz/2026/12/29/qishda-ham-qora-kozoynak-taqish-kerakmi-oftalmolog-tushuntirish-berdi/",
+  "https://kun.uz/news/2026/12/29/uzpost-wildberriesdan-360-mlrd-som-foizsiz-qarz-oladi-66950",
+  "https://kun.uz/news/2026/12/29/xususiy-kompaniyalarga-uran-qazib-olish-uchun-renta-soligi-5-baravarga-kamaytirilishi-mumkin-66941",
+  "https://daryo.uz/2026/12/29/putinning-qoriqchilari-strava-orqali-uning-manzillarini-fosh-etmoqda-le-monde/",
+  "https://daryo.uz/2026/12/29/toshkentda-tort-nafar-talaba-qizga-shilqimlik-qilgan-universitet-oqituvchisi-uch-sutkaga-qamaldi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5129,
-   "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
-   "at": "2026-12-04T10:12:12+05:00"
-  },
   {
    "message_id": 5130,
    "title": "Prezident to‘rt nafar o‘zbekistonlikni orden va medallar bilan taqdirladi",
@@ -3809,6 +3803,12 @@
    "title": "Коммерческие товары до 5 000 долларов можно будет вывезти без таможенной декларации",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kommercheskie_tovary_do_5_000_dollarov_mojno_budet_vyvezti_bez_tamojennoy_deklaracii",
    "at": "2026-12-29T13:07:10+05:00"
+  },
+  {
+   "message_id": 5505,
+   "title": "Xususiy kompaniyalarga uran qazib olish uchun renta solig‘i 5 baravarga kamaytirilishi mumkin",
+   "link": "https://kun.uz/news/2026/12/29/xususiy-kompaniyalarga-uran-qazib-olish-uchun-renta-soligi-5-baravarga-kamaytirilishi-mumkin-66941",
+   "at": "2026-12-29T13:46:57+05:00"
   }
  ],
  "maxid": {
