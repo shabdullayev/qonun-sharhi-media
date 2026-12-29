@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "O‘g‘lim o‘n besh yoshda, qishki ta’tilda ishlamoqchi. Bunga ruxsat bormi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Mehnat kodeksining bir yuz o‘n sakkizinchi moddasiga ko‘ra, ishga o‘n olti yoshdan olinadi. O‘n besh yoshli o‘quvchi esa ota-ona yozma roziligi bilan bo‘sh vaqtida yengil ishda ishlay oladi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Necha soat ishlashi mumkin?",
+   "who": "qiz"
+  },
+  {
+   "text": "To‘rt yuz o‘n beshinchi moddaga ko‘ra, o‘n olti yoshgacha haftasiga yigirma to‘rt soatdan oshmaydi. Roziligini yozma rasmiylashtiring.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

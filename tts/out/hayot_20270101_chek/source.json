@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Do‘kondan narsa oldim, sotuvchi chek bermadi. U chek berishga majburmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Iste’molchilar huquqlarini himoya qilish qonunining o‘ninchi moddasiga ko‘ra, xaridorga kassa yoki tovar cheki beriladi. Cheksiz sotish taqiqlanadi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Narx haqida-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Oltinchi moddaga ko‘ra, sotuvchi narx va yaroqlilik muddati haqida to‘g‘ri, tushunarli ma’lumot berishi shart. Chekni talab qiling va saqlang, u xaridingizni tasdiqlaydi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

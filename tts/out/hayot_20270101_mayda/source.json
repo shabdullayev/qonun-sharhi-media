@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Bir yigit do‘kondan arzon narsani yashirib chiqibdi. Arzon bo‘lsa, jazo yo‘qmi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining oltmish birinchi moddasiga ko‘ra, korxona yoki tashkilot mulkini oz miqdorda talon-toroj qilganga birdan besh bazaviy miqdorgacha jarima.",
+   "who": "yigit"
+  },
+  {
+   "text": "Oz miqdor qancha?",
+   "who": "qiz"
+  },
+  {
+   "text": "O‘ttiz bazaviy miqdordan oshmagan mulk. Bir yil ichida takrorlansa, beshdan o‘n bazaviy miqdorgacha jarima. Guvoh bo‘lsangiz, do‘kon xodimiga xabar bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

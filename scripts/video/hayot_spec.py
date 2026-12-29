@@ -3213,4 +3213,120 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #daraxt #ekologiya #jarima"
         ),
     },
+    {
+        "key": "hayot_20270101_osmir",
+        "date": "2027-01-01", "slot": "0800",
+        "palette": "teal",
+        "hook": "O‘smir ta’tilda\nishlasa bo‘ladimi?",
+        "topic": "O‘SMIR ISHI",
+        "law": "Mehnat kodeksi, 118, 415-moddalar",
+        "law_short": "MK 118, 415-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "O‘g‘lim o‘n besh yoshda, qishki ta’tilda ishlamoqchi. Bunga ruxsat bormi?",
+             "sub": "O‘g‘lim 15 yoshda, qishki ta’tilda ishlamoqchi. Bunga ruxsat bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Mehnat kodeksining bir yuz o‘n sakkizinchi moddasiga ko‘ra, ishga o‘n olti yoshdan olinadi. O‘n besh yoshli o‘quvchi esa ota-ona yozma roziligi bilan bo‘sh vaqtida yengil ishda ishlay oladi.",
+             "sub": "Men Qonun sharhiman. Mehnat kodeksining 118-moddasiga ko‘ra, ishga 16 yoshdan olinadi. 15 yoshli o‘quvchi esa ota-ona yozma roziligi bilan bo‘sh vaqtida yengil ishda ishlay oladi.",
+             "card": {"pill": "Mehnat kodeksi · 118-modda", "rows": [["Umumiy", "16 yosh"], ["O‘quvchi", "15 yosh"]], "note": "15 yoshda — ota-ona yozma roziligi"}},
+            {"who": "qiz",
+             "tts": "Necha soat ishlashi mumkin?",
+             "sub": "Necha soat ishlashi mumkin?"},
+            {"who": "yigit",
+             "tts": "To‘rt yuz o‘n beshinchi moddaga ko‘ra, o‘n olti yoshgacha haftasiga yigirma to‘rt soatdan oshmaydi. Roziligini yozma rasmiylashtiring.",
+             "sub": "415-moddaga ko‘ra, 16 yoshgacha haftasiga 24 soatdan oshmaydi. Roziligini yozma rasmiylashtiring.",
+             "card": {"pill": "MK · 415-modda", "rows": [["15–16 yosh", "24 soat"], ["16–18 yosh", "36 soat"]], "note": "haftasiga ko‘pi bilan"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va ota-onalarga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "O‘smir farzandingiz ta’tilda ishlasa bo‘ladimi? 👦\n\n"
+            "Ishga qabul qilish umumiy qoidaga ko‘ra 16 yoshdan yo‘l qo‘yiladi.\n"
+            "✅ 15 yoshli o‘quvchilar o‘qishdan bo‘sh vaqtida, sog‘lig‘iga zarar yetkazmaydigan yengil ishda ota-ona (yoki o‘rnini bosuvchi shaxs)ning yozma roziligi bilan ishlashi mumkin.\n"
+            "✅ Ish vaqti: 15–16 yoshda haftasiga 24 soatdan, 16–18 yoshda 36 soatdan oshmaydi.\n"
+            "✅ 18 yoshgacha bo‘lganlarni tungi va ish vaqtidan tashqari ishlarga jalb qilish mumkin emas (417-modda).\n\n"
+            + SRC.format(law="Mehnat kodeksi, 118, 415, 417-moddalar") + "\n\n"
+            "Siz necha yoshda birinchi marta ishlagansiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #osmir #tatil"
+        ),
+    },
+    {
+        "key": "hayot_20270101_chek",
+        "date": "2027-01-01", "slot": "1300",
+        "palette": "peach",
+        "hook": "Do‘kon chek\nbermadimi?",
+        "topic": "CHEK",
+        "law": "Isteʼmolchilar huquqlari qonuni, 6, 10-moddalar",
+        "law_short": "Qonun 6, 10-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Do‘kondan narsa oldim, sotuvchi chek bermadi. U chek berishga majburmi?",
+             "sub": "Do‘kondan narsa oldim, sotuvchi chek bermadi. U chek berishga majburmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Iste’molchilar huquqlarini himoya qilish qonunining o‘ninchi moddasiga ko‘ra, xaridorga kassa yoki tovar cheki beriladi. Cheksiz sotish taqiqlanadi.",
+             "sub": "Men Qonun sharhiman. Iste’molchilar huquqlarini himoya qilish qonunining 10-moddasiga ko‘ra, xaridorga kassa yoki tovar cheki beriladi. Cheksiz sotish taqiqlanadi.",
+             "card": {"pill": "Qonun · 10-modda", "steps": ["Xarid qildingiz", "Chek beriladi", "Cheksiz sotish taqiqlanadi"]}},
+            {"who": "qiz",
+             "tts": "Narx haqida-chi?",
+             "sub": "Narx haqida-chi?"},
+            {"who": "yigit",
+             "tts": "Oltinchi moddaga ko‘ra, sotuvchi narx va yaroqlilik muddati haqida to‘g‘ri, tushunarli ma’lumot berishi shart. Chekni talab qiling va saqlang, u xaridingizni tasdiqlaydi.",
+             "sub": "6-moddaga ko‘ra, sotuvchi narx va yaroqlilik muddati haqida to‘g‘ri, tushunarli ma’lumot berishi shart. Chekni talab qiling va saqlang, u xaridingizni tasdiqlaydi.",
+             "card": {"pill": "Qonun · 6-modda", "big": "Narx + muddat", "note": "to‘g‘ri va tushunarli ma’lumot"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Do‘kon sizga chek bermadimi? 🧾\n\n"
+            "Oldi-sotdi amalga oshirilganda iste’molchiga kassa yoki tovar cheki beriladi; tovarni cheksiz sotish taqiqlanadi.\n"
+            "✅ Sotuvchi tovarning narxi, yaroqlilik muddati va boshqa zarur ma’lumotlarni to‘g‘ri va tushunarli qilib berishi shart.\n"
+            "✅ Chekni talab qiling va saqlang — u xaridingizni tasdiqlaydi.\n\n"
+            + SRC.format(law="«Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida»gi Qonun, 6, 10-moddalar") + "\n\n"
+            "Siz chekni har doim olasizmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #istemolchi #chek #dokon"
+        ),
+    },
+    {
+        "key": "hayot_20270101_mayda",
+        "date": "2027-01-01", "slot": "2100",
+        "palette": "sky",
+        "hook": "Arzon narsa —\njazosizmi?",
+        "topic": "TALON-TOROJ",
+        "law": "MJtK, 61-modda",
+        "law_short": "MJtK 61-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Bir yigit do‘kondan arzon narsani yashirib chiqibdi. Arzon bo‘lsa, jazo yo‘qmi?",
+             "sub": "Bir yigit do‘kondan arzon narsani yashirib chiqibdi. Arzon bo‘lsa, jazo yo‘qmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining oltmish birinchi moddasiga ko‘ra, korxona yoki tashkilot mulkini oz miqdorda talon-toroj qilganga birdan besh bazaviy miqdorgacha jarima.",
+             "sub": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining 61-moddasiga ko‘ra, korxona yoki tashkilot mulkini oz miqdorda talon-toroj qilganga 1 dan 5 BHMgacha jarima.",
+             "card": {"pill": "MJtK · 61-modda", "rows": [["Birinchi", "1–5 BHM"], ["Takror", "5–10 BHM"]], "note": "takror — bir yil ichida"}},
+            {"who": "qiz",
+             "tts": "Oz miqdor qancha?",
+             "sub": "Oz miqdor qancha?"},
+            {"who": "yigit",
+             "tts": "O‘ttiz bazaviy miqdordan oshmagan mulk. Bir yil ichida takrorlansa, beshdan o‘n bazaviy miqdorgacha jarima. Guvoh bo‘lsangiz, do‘kon xodimiga xabar bering.",
+             "sub": "30 BHMdan oshmagan mulk. Bir yil ichida takrorlansa, 5 dan 10 BHMgacha jarima. Guvoh bo‘lsangiz, do‘kon xodimiga xabar bering.",
+             "card": {"pill": "Oz miqdor", "big": "≤ 30 BHM", "note": "o‘g‘irlangan mulk qiymati"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Do‘kondan arzon narsa olib chiqilsa — jazosizmi? 🛒\n\n"
+            "Korxona, muassasa yoki tashkilot mulkini oz miqdorda talon-toroj qilish uchun BHMning 1 baravaridan 5 baravarigacha jarima solinadi.\n"
+            "✅ Oz miqdor — o‘g‘irlangan mulk qiymati BHMning 30 baravaridan oshmasa.\n"
+            "✅ Jazodan keyin bir yil ichida takrorlansa — BHMning 5 baravaridan 10 baravarigacha jarima.\n"
+            "✅ Guvoh bo‘lsangiz, do‘kon xodimiga yoki ichki ishlar organiga xabar bering.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 61-modda") + "\n\n"
+            "Sizningcha, bunday holatlarga qanday qarash kerak? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mjtk #jarima #dokon"
+        ),
+    },
 ]
