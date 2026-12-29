@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/hakerlar-frantsiya-bankidan-220-mln-evro-ogirladi-65703",
-  "https://kun.uz/news/2026/12/21/ozbekiston-eron-orqali-fors-korfaziga-chiqish-imkoniyatlarini-kengaytirmoqchi-65705",
   "https://kun.uz/news/2026/12/21/kanada-ukrainaga-315-mlrd-dollar-ajratadi-65707",
   "https://qalampir.uz/uz/news/toshkentda-lacetti-tracker-bilan-tuk-nashib-agdarilib-ketdi-video-148467",
   "https://kun.uz/news/2026/12/21/toshkent-viloyatida-qor-yogishi-boshlandi-65717",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/29/oyga-uchadigan-astronavtlarni-aqsh-harbiylari-himoya-qilishi-mumkin-66930",
   "https://daryo.uz/2026/12/29/oglimni-yolgiz-katta-qilyapman-munisa-rizayeva-turmushidagi-yolgizlikdan-shikoyat-qildi-video/",
   "https://daryo.uz/2026/12/29/xususiy-bandlik-agentliklariga-xorijga-ishga-yuborgan-har-bir-ozbekistonlik-uchun-pul-mukofoti-beriladi/",
-  "https://qalampir.uz/uz/news/karimov-eng-istik-bolli-futbolchilar-k-atoriga-kirdi-148971"
+  "https://qalampir.uz/uz/news/karimov-eng-istik-bolli-futbolchilar-k-atoriga-kirdi-148971",
+  "https://daryo.uz/2026/12/29/ozbekistonda-30-dekabr-kuni-harorat-yana-kotariladi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_samarkandskoy_oblasti_vnedryayutsya_novye_metody_profilaktiki_pravonarusheniy"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5127,
-   "title": "MIB qarzdorligini qanday tekshirish mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
-   "at": "2026-12-04T09:52:01+05:00"
-  },
   {
    "message_id": 5128,
    "title": "Davlat xaridlarida manfaatlar to‘qnashuvini aniqlashning yangi mexanizmlari tasdiqlandi",
@@ -3809,6 +3803,12 @@
    "title": "1-yanvardan valyuta operatsiyalarini hisobga olishning yangi tartibi kuchga kiradi",
    "link": "https://kun.uz/news/2026/12/29/1-yanvardan-valyuta-operatsiyalarini-hisobga-olishning-yangi-tartibi-kuchga-kiradi-66903",
    "at": "2026-12-29T12:06:35+05:00"
+  },
+  {
+   "message_id": 5502,
+   "title": "В Самаркандской области внедряются новые методы профилактики правонарушений",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_samarkandskoy_oblasti_vnedryayutsya_novye_metody_profilaktiki_pravonarusheniy",
+   "at": "2026-12-29T12:46:58+05:00"
   }
  ],
  "maxid": {
