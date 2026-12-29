@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/20/darvozabon-hushini-yoqotgan-raqib-futbolchisining-hayotini-saqlab-qoldi-video/",
-  "https://daryo.uz/2026/12/20/ozbekiston-jstga-azo-bolgach-telefonlar-uchun-boj-bekor-qilinadimi/",
-  "https://daryo.uz/2026/12/20/bred-pitt-63-yoshda-gollivudning-eng-kelishgan-aktyori-yoshligida-qanday-bolgan/",
-  "https://qalampir.uz/uz/news/isroilda-yangi-%D2%B3ukumatga-k-arshi-namoyishlarda-politsiyachilar-zharo%D2%B3atlandi-148460",
   "https://daryo.uz/2026/12/20/chempion-hikoyalari-andreas-pereyra-otasi-manchesterdagi-yillari-ogir-jarohati-va-bir-odamni-dinga-olib-kirgani-haqida/",
   "https://qalampir.uz/uz/news/irok-dan-keyin-eronda-%D2%B3am-gta-vi-tak-ik-landi-148461",
   "https://daryo.uz/2026/12/20/zelenskiy-aqshga-elchi-tayinlashda-qiynalmoqda-ft/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/29/zelenskiy-rossiyaning-yangi-yirik-zarbasidan-ogohlantirdi-66888",
   "https://kun.uz/news/2026/12/29/fotoqopqonlar-orqali-ozbekistonning-yovvoyi-tabiatiga-sayohat-66897",
   "https://daryo.uz/2026/12/29/sindorov-va-karlsen-barselonadagi-turnirda-ozaro-toqnash-kelishi-mumkin/",
-  "https://qalampir.uz/uz/news/ukrainaga-yangi-yil-sovgasi-rossiya-yirik-%D2%B3uzhumga-tayyerlanmok-da-148954"
+  "https://qalampir.uz/uz/news/ukrainaga-yangi-yil-sovgasi-rossiya-yirik-%D2%B3uzhumga-tayyerlanmok-da-148954",
+  "https://kun.uz/news/2026/12/29/toshkentda-qizil-chiroqda-ortga-yurgan-kia-k5-tortta-mashinani-urib-yubordi-66911",
+  "https://daryo.uz/2026/12/29/toshkent-bozorlarida-3-ming-tonna-oziq-ovqat-zaxiraga-jamlandi/",
+  "https://qalampir.uz/uz/news/mbappe-yilning-eng-yakhshi-futbolchisi-deb-topildi-148955",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5121,
-   "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
-   "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
-   "at": "2026-12-03T17:38:06+05:00"
-  },
   {
    "message_id": 5122,
    "title": "Turon nomini olayotgan Sirdaryo, yangi davlat mukofotlari va kutubxonalar islohoti — senatorlar prezident taklifini olqi",
@@ -3809,6 +3803,12 @@
    "title": "Andijon viloyati hokimi ishdan olingani haqidagi xabarlar asossiz ekani ma’lum qilindi",
    "link": "https://kun.uz/news/2026/12/29/andijon-viloyati-hokimi-ishdan-olingani-haqidagi-xabarlar-asossiz-ekani-malum-qilindi-66878",
    "at": "2026-12-29T01:03:19+05:00"
+  },
+  {
+   "message_id": 5498,
+   "title": "Упрощаются процессы регистрации иностранных граждан",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uproshchayutsya_processy_registracii_inostrannyh_grajdan",
+   "at": "2026-12-29T09:46:21+05:00"
   }
  ],
  "maxid": {
