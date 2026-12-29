@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/rasman-sindorov-tata-steel-chess-turnirida-ishtirok-etmaydi-148491",
-  "https://daryo.uz/2026/12/21/rossiya-gaziga-qaramlik-yevropa-qanday-qutuldi-va-ozbekiston-nimani-organishi-kerak/",
-  "https://qalampir.uz/uz/news/khitoyda-ulimga-olib-keluvchi-virus-anik-landi-148492",
-  "https://daryo.uz/2026/12/21/talabalarsiz-toshkent-oliygohlarni-poytaxtdan-tashqariga-kochirish-tirbandlikni-kamaytiradimi/",
   "https://daryo.uz/2026/12/21/men-argentina-milliy-jamoasini-doim-soginib-yashayman-lionel-messi/",
   "https://daryo.uz/2026/12/21/rossiya-zaporojyening-bosib-olingan-qismida-14-yoshdan-turmush-qurishga-ruxsat-berdi/",
   "https://qalampir.uz/uz/news/kiyevda-turt-oy-davomida-zhamoat-transporti-bepul-buladi-148494",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/29/95-yoshli-raul-kastro-agar-aqsh-kubaga-bostirib-kirsa-oilasiga-ozini-yoq-qilishni-buyurdi-67004",
   "https://kun.uz/news/2026/12/29/maktab-kinoteatrlarga-chiqmoqda-70-mln-tomosha-yiggan-veb-serial-qahramonlari-endi-toliq-metrajli-filmda-66995",
   "https://daryo.uz/2026/12/29/kaspiyda-halok-bolgan-14-nafar-harbiyning-ota-onasi-toqayevdan-aybdorlarga-ogirroq-jazo-tayinlanishini-talab-qildi/",
-  "https://qalampir.uz/uz/news/ozarbayzhonda-makhsus-karantin-rezhimi-uzaytirildi-3-148995"
+  "https://qalampir.uz/uz/news/ozarbayzhonda-makhsus-karantin-rezhimi-uzaytirildi-3-148995",
+  "https://kun.uz/news/2026/12/29/ukraina-boshqa-davlatlarda-ham-rossiyaga-qarshi-kurash-olib-bormoqda-67005",
+  "https://daryo.uz/2026/12/29/har-bir-goli-uchun-bittadan-ronalduga-berilgan-sovrin-992-kristall-bilan-bezatilgani-malum-boldi/",
+  "https://daryo.uz/2026/12/29/yangi-yilni-qanday-kutib-olish-mumkin-bayramni-noodatiy-tarzda-otkazishga-yordam-beradigan-goyalar/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5136,
-   "title": "Подразделения охраны будут предоставлять услуги телохранителей и наблюдение с помощью дронов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
-   "at": "2026-12-04T12:52:40+05:00"
-  },
   {
    "message_id": 5138,
    "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
@@ -3809,6 +3803,12 @@
    "title": "2026-yilda ipoteka subsidiyasi qanday olinadi? Shartlar va ariza",
    "link": "https://yuridikmaslahat.uz/maqolalar/2026-yilda-ipoteka-subsidiyasi-qanday-olinadi-shartlar-va-ariza",
    "at": "2026-12-29T18:38:30+05:00"
+  },
+  {
+   "message_id": 5512,
+   "title": "Учреждены новые государственные награды",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
+   "at": "2026-12-29T19:18:40+05:00"
   }
  ],
  "maxid": {
