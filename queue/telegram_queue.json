@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-29T08:00:03+05:00",
+ "last_sent": "2026-12-29T13:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2201,10 +2201,13 @@
    "due": "2026-12-29T13:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/acda54d0f90f563cf790b63259f6a07add71f86c/videos/2026-12-29/1300_hayot_20261229_tirnash_tg.mp4",
    "caption": "Kimdir mashinangizni ataylab tirnab yoki oynasini sindirib ketsa, unga nima bo‘ladi? 🚗\n\nBirovning mulkini qasddan nobud qilish yoki unga zarar yetkazish uchun ma’muriy javobgarlik bor.\n✅ Zarar 30 BHMgacha bo‘lsa — BHM ning 5 baravarigacha jarima.\n✅ Zarar 30 dan 100 BHMgacha bo‘lsa — 5 baravaridan 10 baravarigacha jarima yoki 15 sutkagacha maʼmuriy qamoq.\n✅ Kamera yozuvini saqlang, zararni suratga oling va ichki ishlar organiga ariza bering.\n\n📚 Manba: Maʼmuriy javobgarlik to‘g‘risidagi kodeks, 61²-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMashinangizga shunday zarar yetganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mashina #haydovchi #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-29T13:00:01+05:00",
+   "message_id": 5503,
+   "signed": true
   },
   {
    "id": "2026-12-29_hayot_20261229_ushlangan",
