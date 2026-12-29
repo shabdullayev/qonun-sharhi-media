@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/20/aqsh-senati-65-yil-ichida-ilk-bor-mudofaa-byudjetini-tasdiqlamasligi-mumkin-65697",
-  "https://daryo.uz/2026/12/20/trampning-ogli-reklama-qilgan-kompaniya-mijozlarni-aldashda-ayblandi/",
-  "https://daryo.uz/2026/12/20/namanganda-rulda-onasini-videoga-olgan-bloger-jarimaga-tortildi/",
-  "https://kun.uz/news/2026/12/20/sadir-japarovning-bolajak-prezident-saylovidagi-raqiblari-malum-boldi-65699",
   "https://daryo.uz/2026/12/20/yosh-konservatorlar-aqsh-vitse-prezidenti-jey-di-vensning-nutqiga-xalaqit-berdi-ular-nimadan-norozi/",
   "https://daryo.uz/2026/12/20/urushga-tayyorlaning-nato-microsoft-va-boshqa-texnologik-gigantlarga-murojaat-qildi/",
   "https://kun.uz/news/2026/12/20/qirgizistonda-ei-sanktsiyalari-royxatiga-kiritilgan-kompaniya-faoliyati-toxtatildi-65701",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/29/harbiylar-uchun-nogironlik-pensiyasi-tort-xil-miqdorda-belgilandi-66922",
   "https://daryo.uz/2026/12/29/putin-reklamada-kop-farzandli-oilalarni-targib-qilishni-buyurdi/",
   "https://qalampir.uz/uz/news/khorizhda-ishlamok-chi-bulganlarga-uk-ish-kharazhatlari-k-oplab-beriladi-148970",
-  "https://kun.uz/news/2026/12/29/xitoyda-140-ming-yil-avval-yashagan-sirli-insonning-suyagi-topildi-66900"
+  "https://kun.uz/news/2026/12/29/xitoyda-140-ming-yil-avval-yashagan-sirli-insonning-suyagi-topildi-66900",
+  "https://kun.uz/news/2026/12/29/1-yanvardan-valyuta-operatsiyalarini-hisobga-olishning-yangi-tartibi-kuchga-kiradi-66903",
+  "https://kun.uz/news/2026/12/29/putin-finlyandiyaga-uchib-kirgan-rossiya-qanotli-raketasi-uchun-uzr-soradi-stubb-66937",
+  "https://daryo.uz/2026/12/29/lionel-messi-ispaniyada-futzal-klubini-sotib-oldi/",
+  "https://daryo.uz/2026/12/29/2026-yilda-mobiuz-abonentlari-oyiga-ortacha-39-gigabaytdan-internet-ishlatdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5125,
-   "title": "Как организуют конкурс на получение грантов в сфере культуры и искусства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_konkurs_na_poluchenie_grantov_v_sfere_kultury_i_iskusstva",
-   "at": "2026-12-03T23:19:15+05:00"
-  },
   {
    "message_id": 5127,
    "title": "MIB qarzdorligini qanday tekshirish mumkin?",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda ayrim harbiy xizmatchilar umrbod pensiya olish huquqiga ega bo‘ladi",
    "link": "https://daryo.uz/2026/12/29/ozbekistonda-ayrim-harbiy-xizmatchilar-umrbod-pensiya-olish-huquqiga-ega-boladi/",
    "at": "2026-12-29T10:56:25+05:00"
+  },
+  {
+   "message_id": 5501,
+   "title": "1-yanvardan valyuta operatsiyalarini hisobga olishning yangi tartibi kuchga kiradi",
+   "link": "https://kun.uz/news/2026/12/29/1-yanvardan-valyuta-operatsiyalarini-hisobga-olishning-yangi-tartibi-kuchga-kiradi-66903",
+   "at": "2026-12-29T12:06:35+05:00"
   }
  ],
  "maxid": {
