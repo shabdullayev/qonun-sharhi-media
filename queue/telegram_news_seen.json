@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/toshkentdan-andijonga-qoshimcha-poezd-qatnovlari-yolga-qoyildi-65736",
-  "https://daryo.uz/2026/12/21/qashqadaryoda-voyaga-yetmagan-qizga-shilqimlik-qilgan-yigit-7-sutkaga-qamaldi/",
-  "https://kun.uz/news/2026/12/21/eron-energiya-tanqisligi-sababli-davlat-idoralari-va-maktablarni-yopadi-65738",
   "https://qalampir.uz/uz/news/muzaffarbek-turaboyyev-masters-turniri-chempioni-buldi-148477",
   "https://qalampir.uz/uz/news/k-uyuk-tuman-sabab-vodiy-aeroportlarida-samoletlar-parvozi-cheklandi-148476",
   "https://kun.uz/news/2026/12/21/audi-va-mercedes-benz-ishonchlilik-reytingida-oxirgi-uchlikdan-joy-oldi-65741",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/transport-universiteti-uk-ituvchisi-talaba-k-izlarga-shilk-imlik-k-ildi-148980",
   "https://kun.uz/news/2026/12/29/aqsh-bilan-diplomatik-aloqalarni-uzgan-kuba-va-yaponiyada-qatl-etilgan-qotillar-kun-dayjesti-66966",
   "https://daryo.uz/2026/12/29/asir-tushgandan-kora-olganim-afzal-95-yoshli-kuba-sobiq-prezidenti-oilasiga-kutilmagan-topshiriq-berdi/",
-  "https://qalampir.uz/uz/news/netan-yakhu-bosh-vazir-k-arorgo%D2%B3ini-ayzenkotga-bermayapti-148981"
+  "https://qalampir.uz/uz/news/netan-yakhu-bosh-vazir-k-arorgo%D2%B3ini-ayzenkotga-bermayapti-148981",
+  "https://daryo.uz/2026/12/29/samarqandda-hammom-tabiiy-gazdan-noqonuniy-foydalanib-20-mlrd-somdan-ortiq-zarar-yetkazdi/",
+  "https://qalampir.uz/uz/news/2026-yilda-mobiuz-abonentlari-oyiga-urtacha-39-gigabaytdan-internet-ishlatdi-148963",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_pravila_kontrolya_kachestva_neprodovolstvennyh_tovarov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5130,
-   "title": "Prezident to‘rt nafar o‘zbekistonlikni orden va medallar bilan taqdirladi",
-   "link": "https://kun.uz/news/2026/12/04/prezident-tort-nafar-ozbekistonlikni-orden-va-medallar-bilan-taqdirladi-63450",
-   "at": "2026-12-04T10:32:00+05:00"
-  },
   {
    "message_id": 5131,
    "title": "Ibn Sinoning qariyb 900-yillik qo‘lyozmasi nusxasi O‘zbekistonga keltiriladi",
@@ -3809,6 +3803,12 @@
    "title": "Xususiy kompaniyalarga uran qazib olish uchun renta solig‘i 5 baravarga kamaytirilishi mumkin",
    "link": "https://kun.uz/news/2026/12/29/xususiy-kompaniyalarga-uran-qazib-olish-uchun-renta-soligi-5-baravarga-kamaytirilishi-mumkin-66941",
    "at": "2026-12-29T13:46:57+05:00"
+  },
+  {
+   "message_id": 5506,
+   "title": "Вводятся новые правила контроля качества непродовольственных товаров",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vvodyatsya_novye_pravila_kontrolya_kachestva_neprodovolstvennyh_tovarov",
+   "at": "2026-12-29T14:57:33+05:00"
   }
  ],
  "maxid": {
