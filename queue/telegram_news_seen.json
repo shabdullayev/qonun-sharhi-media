@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/21/159-mln-som-choychaqa-va-40-ming-soatdan-ortiq-muloqot-uklon-2026-yil-yakunlarini-sarhisob-qildi/",
   "https://daryo.uz/2026/12/21/haqiqatni-gapirishni-organing-melaniya-tramp-epshteyn-bilan-aloqadorligi-haqidagi-yangi-ayblovlarni-rad-etdi/",
   "https://daryo.uz/2026/12/21/ozbekistonga-xitoydan-200-ming-bosh-qoramol-va-400-ming-bosh-qoy-olib-kelinadi/",
   "https://qalampir.uz/uz/news/rossiyada-ishlayetgan-uzbekistonliklar-soni-keskin-kamaydi-148508",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/29/sherzod-esonov-faoliyatini-yevropa-klubida-davom-ettirishi-mumkin-oav/",
   "https://qalampir.uz/uz/news/toshkentdagi-maktablar-%D2%B3ududi-bepul-izharaga-beriladi-149009",
   "https://daryo.uz/2026/12/29/toshkentda-2027-yilda-500-ta-yangi-avtobus-xarid-qilinib-30-kilometrdan-ortiq-brt-yolaklari-barpo-etiladi/",
-  "https://kun.uz/news/2026/12/29/prezident-toshkent-shahrini-rivojlantirish-boyicha-vazifalarni-belgiladi-67027"
+  "https://kun.uz/news/2026/12/29/prezident-toshkent-shahrini-rivojlantirish-boyicha-vazifalarni-belgiladi-67027",
+  "https://yuridikmaslahat.uz/maqolalar/pensiya-stajini-ishlamaydigan-ota-onaga-qanday-yozdirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5138,
-   "title": "Ish beruvchi xodimni qaysi hollarda ishdan bo‘shata oladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/ish-beruvchi-xodimni-qaysi-hollarda-ishdan-boshata-oladi",
-   "at": "2026-12-04T17:23:29+05:00"
-  },
   {
    "message_id": 5139,
    "title": "O‘zbekistonda qiymati 15 mln dollargacha bo‘lgan loyihalarni Vazirlar Mahkamasi qarori bilan tasdiqlash talab etilmaydi",
@@ -3809,6 +3803,12 @@
    "title": "Учреждены новые государственные награды",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/uchrejdeny_novye_gosudarstvennye_nagrady",
    "at": "2026-12-29T19:18:40+05:00"
+  },
+  {
+   "message_id": 5515,
+   "title": "Pensiya stajini ishlamaydigan ota-onaga qanday yozdirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/pensiya-stajini-ishlamaydigan-ota-onaga-qanday-yozdirish-mumkin",
+   "at": "2026-12-29T23:20:08+05:00"
   }
  ],
  "maxid": {
