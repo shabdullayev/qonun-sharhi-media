@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/ozbekistonda-mobil-tariflarni-mustaqil-shakllantirish-imkoniyati-paydo-bolishi-mumkin-65763",
-  "https://daryo.uz/2026/12/21/ozbekistonda-bu-hafta-sovuq-va-quruq-ob-havo-bolishi-kutilmoqda/",
-  "https://daryo.uz/2026/12/21/biz-ikkinchi-bolimda-arsenaldan-ancha-yaxshiroq-oynadik-maurisio-pochettino/",
-  "https://kun.uz/news/2026/12/21/sibirda-alisher-navoiyning-200-yillik-sherlar-toplami-aniqlandi-65755",
-  "https://daryo.uz/2026/12/21/tramp-kelganida-ornidan-turmadi-braziliya-prezidenti-g20-dagi-xatti-harakatini-tushuntirdi-video/",
   "https://qalampir.uz/uz/news/yevropa-kiyevning-rossiyaga-zarba-rezhalarini-ak-shdan-yashiryapti-oav-148482",
   "https://kun.uz/news/2026/12/21/xitoy-osmonida-sirli-qiruvchi-samolyot-ilk-bor-korindi-65757",
   "https://daryo.uz/2026/12/21/shakira-ilk-gonorarini-nimaga-sarflagani-va-bu-holat-uning-hayotini-qanday-ozgartirgani-haqida-sozlab-berdi/",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/29/disney-filmlari-2026-yilda-6-milliard-dollar-daromad-keltirdi/",
   "https://kun.uz/news/2026/12/29/hatto-moskvada-ham-bunday-narx-yoq-ayrim-tsitrus-mevalar-narxi-suniy-ravishda-oshirildi-66868",
   "https://daryo.uz/2026/12/29/aholi-xarajatlarini-kamaytiradi-energoregulyator-elektromobillarni-zaryadlashga-keshbek-berilishi-haqida/",
-  "https://qalampir.uz/uz/news/2026-yilning-eng-mu%D2%B3im-vok-ealari-suratlarda-148988"
+  "https://qalampir.uz/uz/news/2026-yilning-eng-mu%D2%B3im-vok-ealari-suratlarda-148988",
+  "https://kun.uz/news/2026/12/29/bor-lekin-ishlamaydi-bodi-kamera-ochiq-bolganda-kim-haq-66968",
+  "https://kun.uz/news/2026/12/29/uztelecom-kompaniyasining-toshkent-data-markazi-raqamli-kelajak-uchun-32-megavatt-66983",
+  "https://qalampir.uz/uz/news/ertaga-k-anday-ob-%D2%B3avo-buladi-58-148989",
+  "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+  "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5132,
-   "title": "Ijtimoiy himoya sohasida o‘rnak ko‘rsatayotgan to‘rt nafar fuqaro mukofotlandi",
-   "link": "https://daryo.uz/2026/12/04/ijtimoiy-himoya-sohasida-ornak-korsatayotgan-tort-nafar-fuqaro-mukofotlandi/",
-   "at": "2026-12-04T11:02:09+05:00"
-  },
-  {
-   "message_id": 5133,
-   "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
-   "at": "2026-12-04T11:22:22+05:00"
-  },
   {
    "message_id": 5134,
    "title": "22 soniyalik auksion: manfaatlar to‘qnashuvi Aksilkorrupsiya hamda prokuratura uchun har xil ma’noni anglatadimi?",
@@ -3809,6 +3797,18 @@
    "title": "В Ферганской области создается специальная промзона «Узбекистан-Турция»",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_ferganskoy_oblasti_sozdaetsya_specialnaya_promzona_uzbekistan-turciya",
    "at": "2026-12-29T16:38:01+05:00"
+  },
+  {
+   "message_id": 5508,
+   "title": "O‘tgan yilgi foydalanilmagan ta’tildan foydalanish mumkinmi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/otgan-yilgi-foydalanilmagan-tatildan-foydalanish-mumkinmi",
+   "at": "2026-12-29T17:08:04+05:00"
+  },
+  {
+   "message_id": 5509,
+   "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
+   "at": "2026-12-29T17:08:07+05:00"
   }
  ],
  "maxid": {
