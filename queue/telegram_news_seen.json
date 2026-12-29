@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/nomuvofik-ma%D2%B3sulot-sotgan-tadbirkorga-600-b%D2%B3mgacha-zharima-solinadi-148484",
-  "https://kun.uz/news/2026/12/21/toshkent-avtovokzalidan-hududlarga-sakkizta-qoshimcha-avtobus-qatnovi-ochildi-65769",
-  "https://qalampir.uz/uz/news/k-amashida-voyaga-yetmagan-k-izga-shilk-imlik-k-ilgan-18-yeshli-yigit-k-amaldi-148486",
   "https://kun.uz/news/2026/12/21/ozbekistonda-zargarlikni-davlat-granti-asosida-organish-mumkin-boladi-65772",
   "https://daryo.uz/2026/12/21/yangi-yil-oldi-super-arzon-narxlar-diskontda-65-foizgacha-chegirmalar-va-maxsus-takliflar/",
   "https://qalampir.uz/uz/news/eronda-energiyani-tezhash-uchun-maktablar-va-davlat-idoralari-yepiladi-148487",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/29/uch-yoshgacha-bolgan-bolalarning-burni-va-tomogini-yuvish-taqiqlangani-haqida-xabar-tarqaldi-lor-shifokori-izoh-berdi/",
   "https://daryo.uz/2026/12/29/toshkentda-fuqarolarni-aldab-ularning-kredit-mablagini-ozlashtirgan-koll-markaz-fosh-etildi/",
   "https://daryo.uz/2026/12/29/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-oshdi-2/",
-  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-beshinchi-kun-oshdi-148990"
+  "https://qalampir.uz/uz/news/dollar-kursi-ketma-ket-beshinchi-kun-oshdi-148990",
+  "https://kun.uz/news/2026/12/29/malakali-mutaxassis-maqomini-berish-boyicha-malakauz-tizimi-joriy-qilinadi-66991",
+  "https://daryo.uz/2026/12/29/urush-bolsa-qayerga-qochish-kerak-eng-xavfsiz-davlatlar-royxati-elon-qilindi/",
+  "https://qalampir.uz/uz/news/sobik-amaldorning-rafik-asi-chak-alok-lar-savdosida-gumonlanyapti-148991"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5134,
-   "title": "22 soniyalik auksion: manfaatlar to‘qnashuvi Aksilkorrupsiya hamda prokuratura uchun har xil ma’noni anglatadimi?",
-   "link": "https://kun.uz/news/2026/12/04/22-soniyalik-auktsion-manfaatlar-toqnashuvi-aksilkorruptsiya-hamda-prokuratura-uchun-har-xil-manoni-anglatadimi-63322",
-   "at": "2026-12-04T12:32:20+05:00"
-  },
   {
    "message_id": 5135,
    "title": "Вводятся новые механизмы связи с инспекторами профилактики и сообщения о правонарушениях",
@@ -3809,6 +3803,12 @@
    "title": "Surat yoki videoni tarqatish bilan qo‘rqitish uchun qanday javobgarlik mavjud?",
    "link": "https://yuridikmaslahat.uz/maqolalar/surat-yoki-videoni-tarqatish-bilan-qorqitish-uchun-qanday-javobgarlik-mavjud",
    "at": "2026-12-29T17:08:07+05:00"
+  },
+  {
+   "message_id": 5510,
+   "title": "Malakali mutaxassis maqomini berish bo‘yicha «MalakaUz» tizimi joriy qilinadi",
+   "link": "https://kun.uz/news/2026/12/29/malakali-mutaxassis-maqomini-berish-boyicha-malakauz-tizimi-joriy-qilinadi-66991",
+   "at": "2026-12-29T17:58:02+05:00"
   }
  ],
  "maxid": {
