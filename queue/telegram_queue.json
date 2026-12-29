@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-29T13:00:01+05:00",
+ "last_sent": "2026-12-29T21:00:07+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2214,10 +2214,13 @@
    "due": "2026-12-29T21:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/acda54d0f90f563cf790b63259f6a07add71f86c/videos/2026-12-29/2100_hayot_20261229_ushlangan_tg.mp4",
    "caption": "Sizni gumon bilan ushlab qolishsa, qanday huquqlaringiz bor? ⚖️\n\nGumon qilinuvchi nimada gumon qilinayotganini bilish, ushlangan paytdan himoyachiga ega bo‘lish va advokat yoki yaqin qarindoshiga qo‘ng‘iroq qilish huquqiga ega.\n✅ Ko‘rsatuv berish majburiy emas — undan bosh tortish mumkin.\n✅ Ushlab turish ko‘pi bilan 48 soat; uni faqat sud yana 48 soatga uzaytirishi mumkin.\n✅ So‘roqdan oldin himoyachi bilan uchrashishni talab qiling.\n\n📚 Manba: Jinoyat-protsessual kodeksi, 48, 226-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nBu huquqlarni bilarmidingiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #huquqlarim #advokat #himoya",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-29T21:00:07+05:00",
+   "message_id": 5513,
+   "signed": true
   },
   {
    "id": "2026-12-30_hayot_20261230_hisobkitob",
