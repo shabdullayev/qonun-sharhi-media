@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/ucell-uzining-birinchi-ma-lumotlarni-k-ayta-ishlash-markazini-ishga-tushirmok-da-148547",
-  "https://kun.uz/news/2026/12/22/komir-sotib-olgan-oilalar-kompensatsiya-olishi-mumkin-tartibi-qanday-65927",
   "https://kun.uz/news/2026/12/22/ozbekistonda-muomaladagi-bank-kartalari-soni-80-milliontadan-oshdi-65936",
   "https://daryo.uz/2026/12/22/qozogistonda-40-sm-qalinlikda-qor-yogdi-kochani-tozalashga-3-5-ming-kishi-jalb-qilindi-video/",
   "https://daryo.uz/2026/12/22/afsonaviy-qizil-yuk-mashinalaridan-chorsuning-mandarinlarigacha-coca-cola-ilk-bor-ozbekistonga-xos-yangi-yil-hikoyasini-sozlab-berdi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/30/qishning-sovuq-kunlarida-hayotingizni-yengillashtiradigan-ajoyib-gadjetlar/",
   "https://qalampir.uz/uz/news/rossiya-va-ukraina-350-ga-350-formatida-asirlarni-almashdi-149050",
   "https://kun.uz/news/2026/12/30/8-ta-mukofot-olgan-yozuvchi-suniy-intellektdan-foydalanganlikda-ayblandi-67130",
-  "https://daryo.uz/2026/12/30/oyda-ham-internet-boladi/"
+  "https://daryo.uz/2026/12/30/oyda-ham-internet-boladi/",
+  "https://kun.uz/news/2026/12/30/prezident-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-imzoladi-67132",
+  "https://daryo.uz/2026/12/30/2026-yil-yakunlari-boyicha-dunyoning-eng-yaxshi-bokschilari-reytingi-elon-qilindi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5161,
-   "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/tuhmat-uchun-qanday-javobgarlik-bor-va-qayerga-ariza-beriladi",
-   "at": "2026-12-07T13:56:41+05:00"
-  },
   {
    "message_id": 5162,
    "title": "Как организуют тендеры для крупных проектов градостроительства",
@@ -3809,6 +3803,12 @@
    "title": "Дети, нуждающиеся в социальной защите, получат к Новому году по 500 долларов на вклады",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady",
    "at": "2026-12-30T17:45:47+05:00"
+  },
+  {
+   "message_id": 5531,
+   "title": "Prezident 2027-yilgi Davlat byudjeti to‘g‘risidagi qonunni imzoladi",
+   "link": "https://kun.uz/news/2026/12/30/prezident-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-imzoladi-67132",
+   "at": "2026-12-30T19:16:22+05:00"
   }
  ],
  "maxid": {
