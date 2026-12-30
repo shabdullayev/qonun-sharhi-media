@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/ozbekistonda-muomaladagi-bank-kartalari-soni-80-milliontadan-oshdi-65936",
-  "https://daryo.uz/2026/12/22/qozogistonda-40-sm-qalinlikda-qor-yogdi-kochani-tozalashga-3-5-ming-kishi-jalb-qilindi-video/",
-  "https://daryo.uz/2026/12/22/afsonaviy-qizil-yuk-mashinalaridan-chorsuning-mandarinlarigacha-coca-cola-ilk-bor-ozbekistonga-xos-yangi-yil-hikoyasini-sozlab-berdi/",
   "https://daryo.uz/2026/12/22/komir-sotib-olgan-ehtiyojmand-oilalarga-15-2-mlrd-som-kompensatsiya-tolab-berildi/",
   "https://qalampir.uz/uz/news/markaziy-osiye-mamlakatlari-tulov-tizimlarini-birlashtirmok-chi-148554",
   "https://qalampir.uz/uz/news/ak-shda-ulkan-k-anot-shaklidagi-yulovchi-samoleti-ishlab-chik-ilyapti-148553",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/30/8-ta-mukofot-olgan-yozuvchi-suniy-intellektdan-foydalanganlikda-ayblandi-67130",
   "https://daryo.uz/2026/12/30/oyda-ham-internet-boladi/",
   "https://kun.uz/news/2026/12/30/prezident-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-imzoladi-67132",
-  "https://daryo.uz/2026/12/30/2026-yil-yakunlari-boyicha-dunyoning-eng-yaxshi-bokschilari-reytingi-elon-qilindi/"
+  "https://daryo.uz/2026/12/30/2026-yil-yakunlari-boyicha-dunyoning-eng-yaxshi-bokschilari-reytingi-elon-qilindi/",
+  "https://daryo.uz/2026/12/30/uzex-2026-yilning-top-10-muhim-voqeasi/",
+  "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-davlat-byudjeti-togrisidagi-qonun-qabul-qilindi/",
+  "https://qalampir.uz/uz/news/prezident-2027-yil-uchun-davlat-byudzheti-tugrisidagi-k-onunni-imzoladi-149051"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5162,
-   "title": "Как организуют тендеры для крупных проектов градостроительства",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/kak_organizuyut_tendery_dlya_krupnyh_proektov_gradostroitelstva",
-   "at": "2026-12-07T16:57:09+05:00"
-  },
-  {
-   "message_id": 5163,
-   "title": "Утвержден порядок антикоррупционных проверок в госорганах и организациях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/utverjden_poryadok_antikorrupcionnyh_proverok_v_gosorganah_i_organizaciyah",
-   "at": "2026-12-07T17:07:09+05:00"
-  },
   {
    "message_id": 5164,
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
@@ -3809,6 +3797,18 @@
    "title": "Prezident 2027-yilgi Davlat byudjeti to‘g‘risidagi qonunni imzoladi",
    "link": "https://kun.uz/news/2026/12/30/prezident-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-imzoladi-67132",
    "at": "2026-12-30T19:16:22+05:00"
+  },
+  {
+   "message_id": 5532,
+   "title": "O‘zbekistonda 2027-yil uchun davlat byudjeti to‘g‘risidagi qonun qabul qilindi",
+   "link": "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-davlat-byudjeti-togrisidagi-qonun-qabul-qilindi/",
+   "at": "2026-12-30T19:36:22+05:00"
+  },
+  {
+   "message_id": 5533,
+   "title": "Prezident 2027 yil uchun Davlat byudjeti to‘g‘risidagi qonunni imzoladi",
+   "link": "https://qalampir.uz/uz/news/prezident-2027-yil-uchun-davlat-byudzheti-tugrisidagi-k-onunni-imzoladi-149051",
+   "at": "2026-12-30T19:36:26+05:00"
   }
  ],
  "maxid": {
