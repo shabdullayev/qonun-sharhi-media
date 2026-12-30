@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/shveytsariya-jon-boshiga-oltin-xaridida-aqshni-15-karra-ortda-qoldirdi-65887",
   "https://daryo.uz/2026/12/22/ozbekistonda-dendrologiya-boglari-muhofaza-etiladigan-tabiiy-hududlar-toifasiga-kiritiladi/",
   "https://daryo.uz/2026/12/22/turkiyada-ikki-kun-ketma-ket-kuchli-zilzila-yuz-berdi-video/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/podrazdeleniya_ohrany_budut_predostavlyat_uslugi_telohraniteley_i_nablyudenie_s_pomoshchyu_dronov",
@@ -1999,7 +1998,8 @@
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/napravlyat_grajdan_na_rabotu_za_rubej_budut_tolko_chastnye_agentstva_zanyatosti",
   "https://daryo.uz/2026/12/30/tojikistonda-bolalarga-nisbatan-jinsiy-jinoyatlar-uchun-kimyoviy-kastratsiya-joriy-etiladi/",
   "https://daryo.uz/2026/12/30/hokimlarning-migratsiya-masalalari-boyicha-maslahatchisi-lavozimi-joriy-etiladi/",
-  "https://qalampir.uz/uz/news/pentagon-khitoyning-tayvanga-bosk-inidan-ogo%D2%B3lantirdi-149038"
+  "https://qalampir.uz/uz/news/pentagon-khitoyning-tayvanga-bosk-inidan-ogo%D2%B3lantirdi-149038",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5151,
-   "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_finansovaya_ustoychivost_predpriyatiy_legkoy_promyshlennosti",
-   "at": "2026-12-06T00:49:56+05:00"
-  },
   {
    "message_id": 5158,
    "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
@@ -3809,6 +3803,12 @@
    "title": "Направлять граждан на работу за рубеж будут только частные агентства занятости",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/napravlyat_grajdan_na_rabotu_za_rubej_budut_tolko_chastnye_agentstva_zanyatosti",
    "at": "2026-12-30T15:25:11+05:00"
+  },
+  {
+   "message_id": 5528,
+   "title": "Производители, импортеры и маркетплейсы будут отвечать за безопасность продукции",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
+   "at": "2026-12-30T15:45:12+05:00"
   }
  ],
  "maxid": {
