@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/22/ozbekiston-u-20-jamoasi-yaponiyadagi-turnirda-ishtirok-etadi/",
-  "https://qalampir.uz/uz/news/samark-andda-kadastr-palatasi-mulozimi-3000-pora-bilan-ushlandi-148544",
-  "https://kun.uz/news/2026/12/22/xitoyda-uch-kishiga-yuqqan-koronavirusning-manbai-topilmadi-65900",
-  "https://daryo.uz/2026/12/22/bor-budidan-ayrilgan-ozjan-deniz-oyinga-aylangan-serial-va-muddatidan-oldin-tugatilayotgan-loyihalar-turk-kinosi-yangiliklari/",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady",
   "https://kun.uz/news/2026/12/22/tokio-kochalaridagi-mashinalar-harakati-kosmosdan-tasvirga-olindi-65895",
   "https://daryo.uz/2026/12/22/toshkentda-mashina-ichida-uyatsiz-buzuq-harakatlar-sodir-etgan-shaxs-ushlandi/",
   "https://qalampir.uz/uz/news/1-million-askar-putin-2027-yilga-katta-rezha-tuzdi-148546",
@@ -1999,7 +1994,12 @@
   "https://daryo.uz/2026/12/30/eng-qiyin-damlarda-ham-baxtni-his-etish-mumkin-garri-potter-filmlaridagi-muhim-hayotiy-saboqlar/",
   "https://kun.uz/news/2026/12/30/70-ta-startapga-5-million-dollar-president-tech-award-tanlovi-qanday-otdi-67110",
   "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/",
-  "https://qalampir.uz/uz/news/urganchda-restoranga-ut-ketdi-149043"
+  "https://qalampir.uz/uz/news/urganchda-restoranga-ut-ketdi-149043",
+  "https://daryo.uz/2026/12/30/antikorrupsiya-agentligi-davlat-xizmatchilariga-toy-xizmat-avtomobili-va-sovga-boyicha-taqiqlarni-eslatdi/",
+  "https://daryo.uz/2026/12/30/sardor-mamadaliyev-sherali-jorayevning-qoshigini-ijro-etgani-uchun-belgilangan-68-mln-jarimani-tangalar-bilan-tolashini-malum-qildi/",
+  "https://daryo.uz/2026/12/30/toshkent-davlat-sirki-va-xalqlar-dostligi-saroyini-xususiy-sektorga-otkazish-rejalashtirilmoqda/",
+  "https://qalampir.uz/uz/news/uzbekistonga-ung-rulli-avtomobillarni-olib-kirishga-rukhsat-beriladi-149044",
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qanday-hisoblanadi-va-qancha-tolanadi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5158,
-   "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
-   "at": "2026-12-07T10:15:59+05:00"
-  },
   {
    "message_id": 5159,
    "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
@@ -3809,6 +3803,12 @@
    "title": "Производители, импортеры и маркетплейсы будут отвечать за безопасность продукции",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
    "at": "2026-12-30T15:45:12+05:00"
+  },
+  {
+   "message_id": 5529,
+   "title": "Dekret puli qanday hisoblanadi va qancha to‘lanadi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qanday-hisoblanadi-va-qancha-tolanadi",
+   "at": "2026-12-30T17:35:49+05:00"
   }
  ],
  "maxid": {
