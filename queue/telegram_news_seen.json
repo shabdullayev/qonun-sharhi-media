@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/sindorov-speed-chess-turniri-yarim-finaliga-chik-di-148534",
-  "https://kun.uz/news/2026/12/22/rossiyada-mehnat-qobiliyatini-yoqotgan-ozbekistonlikka-1-million-rubl-kompensatsiya-undirildi-65881",
-  "https://daryo.uz/2026/12/22/speed-chess-championship-javohir-sindorov-firuzjani-yengib-yarim-finalga-chiqdi/",
-  "https://kun.uz/news/2026/12/22/aqshning-suniy-intellekt-chiplariga-oid-yangi-cheklovlari-evropa-va-xitoy-noroziligiga-sabab-boldi-65883",
   "https://qalampir.uz/uz/news/kannavaro-italiya-zhamoasi-taklifiga-rozi-buldi-148535",
   "https://qalampir.uz/uz/news/bmt-tarikhida-ilk-bor-ayel-kishi-ra%D2%B3bar-etib-tayinlandi-148536",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/proizvoditeli_importery_i_marketpleysy_budut_otvechat_za_bezopasnost_produkcii",
@@ -1999,7 +1995,11 @@
   "https://daryo.uz/2026/12/30/kim-chen-in-yaponiyani-saraton-osimtasi-deb-atadi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovlen_novyy_poryadok_pensionnogo_obespecheniya_voennoslujashchih_i_chlenov_ih_semey",
   "https://kun.uz/news/2026/12/30/gazoda-qurbonlar-soni-75-mingga-etdi-google-hakerlik-hujumiga-uchradi-kun-dayjesti-67106",
-  "https://qalampir.uz/uz/news/rossiya-ukraina-sababli-ilon-maskka-ta%D2%B3did-k-ilgan-oav-149037"
+  "https://qalampir.uz/uz/news/rossiya-ukraina-sababli-ilon-maskka-ta%D2%B3did-k-ilgan-oav-149037",
+  "https://kun.uz/news/2026/12/30/avtomobil-tanlashda-nimalarga-etibor-berish-kerak-geely-misolida-maxsus-tahlil-67112",
+  "https://daryo.uz/2026/12/30/yevropaning-top-klublari-etiboridagi-yangi-husanov-u-chelsi-korigida-bolishga-ham-ulgurdi/",
+  "https://daryo.uz/2026/12/30/katta-bola-bolishni-xohlayman-ota-onamni-umraga-yuborsam-barcha-tuzalib-ketsa-bemor-bolalar-qorbobodan-nima-kutmoqda/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/napravlyat_grajdan_na_rabotu_za_rubej_budut_tolko_chastnye_agentstva_zanyatosti"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5150,
-   "title": "Uy-joyga majburiy kiritish tartibi",
-   "link": "https://yuridikmaslahat.uz/maqolalar/uy-joyga-majburiy-kiritish-tartibi",
-   "at": "2026-12-05T21:09:09+05:00"
-  },
   {
    "message_id": 5151,
    "title": "Повысится финансовая устойчивость предприятий легкой промышленности",
@@ -3809,6 +3803,12 @@
    "title": "Установлен новый порядок пенсионного обеспечения военнослужащих и членов их семей",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovlen_novyy_poryadok_pensionnogo_obespecheniya_voennoslujashchih_i_chlenov_ih_semey",
    "at": "2026-12-30T15:05:11+05:00"
+  },
+  {
+   "message_id": 5527,
+   "title": "Направлять граждан на работу за рубеж будут только частные агентства занятости",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/napravlyat_grajdan_na_rabotu_za_rubej_budut_tolko_chastnye_agentstva_zanyatosti",
+   "at": "2026-12-30T15:25:11+05:00"
   }
  ],
  "maxid": {
