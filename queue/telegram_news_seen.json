@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/22/samarqandda-kadastr-xodimi-pora-olayotganida-ushlandi/",
-  "https://daryo.uz/2026/12/22/buxoroda-yetti-nafar-qizni-tutqunlikda-saqlab-ularni-fohishalikka-majburlagan-tungi-klub-rahbari-8-yil-u-2-oyga-qamaldi/",
-  "https://daryo.uz/2026/12/22/ozbekistonda-qishki-tatilda-oqituvchilarni-maktabga-kelishga-majburlashga-yol-qoyilmaydi-vazirlik/",
   "https://daryo.uz/2026/12/22/ozbekiston-u-16-jamoasi-germaniya-yoshlariga-qarshi-ikkita-ortoqlik-oyini-otkazadi/",
   "https://qalampir.uz/uz/news/ertaga-osmonni-sunggi-9-yildagi-eng-katta-super-oy-yeritadi-148558",
   "https://qalampir.uz/uz/news/ertaga-ob-%D2%B3avo-k-anday-bulishi-aytildi-39-148559",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/2-yashar-k-izalok-49-ta-magnit-sharchani-yutib-yubordi-149054",
   "https://kun.uz/news/2026/12/30/ozbekiston-raisligi-davrida-orolni-qutqarish-xalqaro-jamgarmasi-tadbirlari-korib-chiqildi-67140",
   "https://daryo.uz/2026/12/30/psj-turkiyalik-futbolchini-100-mln-yevroga-sotib-olishi-mumkin/",
-  "https://qalampir.uz/uz/news/1-yanvardan-uy-zhoy-va-yer-soligi-oshiriladi-149055"
+  "https://qalampir.uz/uz/news/1-yanvardan-uy-zhoy-va-yer-soligi-oshiriladi-149055",
+  "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
+  "https://daryo.uz/2026/12/30/estoniya-rossiya-chegarasi-yaqinida-ikkinchi-jahon-urushi-davridagi-aerodromlarni-tiklayotganini-malum-qildi/",
+  "https://qalampir.uz/uz/news/zhsst-davlatlarni-yangi-pandemiyaga-tayyerlanishga-chak-irdi-149056"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5164,
-   "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud faoliyatiga oid axborot bilan tanishdi",
-   "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-konstitutsiyaviy-sud-faoliyatiga-oid-axborot-bilan-tanishdi/",
-   "at": "2026-12-07T17:57:08+05:00"
-  },
   {
    "message_id": 5165,
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisi bilan qonuniylikni mustahkamlash masalalarini muhokama qildi",
@@ -3809,6 +3803,12 @@
    "title": "Prezident 2027 yil uchun Davlat byudjeti to‘g‘risidagi qonunni imzoladi",
    "link": "https://qalampir.uz/uz/news/prezident-2027-yil-uchun-davlat-byudzheti-tugrisidagi-k-onunni-imzoladi-149051",
    "at": "2026-12-30T19:36:26+05:00"
+  },
+  {
+   "message_id": 5535,
+   "title": "1-yanvardan uy-joy va yer solig‘i stavkalari oshiriladi",
+   "link": "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
+   "at": "2026-12-30T20:46:39+05:00"
   }
  ],
  "maxid": {
