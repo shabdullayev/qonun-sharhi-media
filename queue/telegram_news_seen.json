@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/turkiyada-6-k-avatli-bino-k-ulab-tushdi-k-urbon-bor-video-148533",
-  "https://kun.uz/news/2026/12/22/ozbekistonning-noyob-tabiiy-manzaralarini-virtual-sayohat-orqali-tomosha-qilish-mumkin-boladi-65875",
-  "https://kun.uz/news/2026/12/22/misrda-firavn-ramzes-ii-ning-ogliga-tegishli-maqbara-topildi-65877",
   "https://kun.uz/news/2026/12/22/zalujniy-elchilikdan-istefo-berdi-endi-prezidentlik-uchun-kurashadimi-65885",
   "https://daryo.uz/2026/12/22/namangandagi-savdo-kompleksida-yongin-yuz-berdi/",
   "https://qalampir.uz/uz/news/sindorov-speed-chess-turniri-yarim-finaliga-chik-di-148534",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/30/xorazmda-1-4-mlrd-somlik-kriptoaktivlar-noqonuniy-aylanmasi-bilan-shugullanganlar-ushlandi/",
   "https://qalampir.uz/uz/news/khitoy-samoleti-ilk-bor-antarktidaga-parvoz-k-ildi-149035",
   "https://daryo.uz/2026/12/30/rossiya-aqshning-kaspiy-dengizidagi-temir-darvoza-operatsiyasiga-qarshi-chiqdi/",
-  "https://qalampir.uz/uz/news/bolalarni-k-irgan-vazir-bolalar-%D2%B3uk-uk-i-%D2%B3imoyachisi-buldi-149036"
+  "https://qalampir.uz/uz/news/bolalarni-k-irgan-vazir-bolalar-%D2%B3uk-uk-i-%D2%B3imoyachisi-buldi-149036",
+  "https://daryo.uz/2026/12/30/rixsi-ibrohimova-89-yoshda-chernobil-fojiasini-korgan-mashhur-boshlovchini-kelin-qilgan-va-deputatlikka-saylangan-aktrisa-haqida-foto-video/",
+  "https://daryo.uz/2026/12/30/kim-chen-in-yaponiyani-saraton-osimtasi-deb-atadi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovlen_novyy_poryadok_pensionnogo_obespecheniya_voennoslujashchih_i_chlenov_ih_semey"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5149,
-   "title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
-   "link": "https://kun.uz/news/2026/12/05/prezident-qishloq-xojaligi-sohasi-vakillaridan-bir-guruhini-mukofotladi-63682",
-   "at": "2026-12-05T21:08:54+05:00"
-  },
   {
    "message_id": 5150,
    "title": "Uy-joyga majburiy kiritish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "Определены дополнительные выходные дни и переносы в 2027 году",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_dopolnitelnye_vyhodnye_dni_i_perenosy_v_2027_godu",
    "at": "2026-12-30T13:04:19+05:00"
+  },
+  {
+   "message_id": 5526,
+   "title": "Установлен новый порядок пенсионного обеспечения военнослужащих и членов их семей",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovlen_novyy_poryadok_pensionnogo_obespecheniya_voennoslujashchih_i_chlenov_ih_semey",
+   "at": "2026-12-30T15:05:11+05:00"
   }
  ],
  "maxid": {
