@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/21/pele-yoki-ronaldu-mingta-gol-haqidagi-mojaro-yana-avj-oldi/",
-  "https://daryo.uz/2026/12/21/zeekr-brilliantlar-bilan-bezatilgan-208-5-ming-dollarlik-minivenni-taqdim-etdi/",
   "https://qalampir.uz/uz/news/oltin-koni-35-kishini-bosib-k-oldi-148527",
   "https://kun.uz/news/2026/12/21/xitoyda-koronovirusning-xavfli-mers-shtammi-aniqlandi-65848",
   "https://kun.uz/news/2026/12/21/koenigsegg-tomonidan-ragnarok-superkari-taqdim-etildi-65846",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/30/kubaning-kobalt-zaxirasi-aqsh-va-kanadaning-jami-zaxirasidan-ham-kop-67076",
   "https://kun.uz/news/2026/12/30/olim-sari-yuborish-odatiy-holga-aylandi-ota-onalar-prezidentga-petitsiya-yubordi-67075",
   "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-qoshimcha-dam-olish-kunlari-belgilandi/",
-  "https://qalampir.uz/uz/news/2027-yilda-k-ushimcha-dam-olish-kunlari-belgilandi-149023"
+  "https://qalampir.uz/uz/news/2027-yilda-k-ushimcha-dam-olish-kunlari-belgilandi-149023",
+  "https://daryo.uz/2026/12/30/real-yil-yakuniga-kora-yevropaning-eng-kuchli-ligalaridagi-eng-yaxshi-jamoa-espn/",
+  "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5144,
-   "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/osujdennye_smogut_poluchat_vysshee_i_professionalnoe_obrazovanie_v_koloniyah",
-   "at": "2026-12-05T14:17:45+05:00"
-  },
   {
    "message_id": 5145,
    "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda 2027-yil uchun qo‘shimcha dam olish kunlari belgilandi",
    "link": "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-qoshimcha-dam-olish-kunlari-belgilandi/",
    "at": "2026-12-30T11:33:36+05:00"
+  },
+  {
+   "message_id": 5521,
+   "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
+   "at": "2026-12-30T11:44:05+05:00"
   }
  ],
  "maxid": {
