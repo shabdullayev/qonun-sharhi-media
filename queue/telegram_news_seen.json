@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/evropaning-rossiya-hujumi-haqidagi-xavotirlari-nimalar-malum-65840",
-  "https://daryo.uz/2026/12/21/putin-natoni-zabt-eta-olmaydi-vahimani-toxtating-polsha-tiv-rossiya-bilan-ehtimoliy-urush-haqida/",
-  "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
-  "https://daryo.uz/2026/12/21/ozbekistonda-kuz-mavsumida-26-ming-gektar-yangi-bog-va-tokzor-barpo-etildi/",
   "https://daryo.uz/2026/12/21/pele-yoki-ronaldu-mingta-gol-haqidagi-mojaro-yana-avj-oldi/",
   "https://daryo.uz/2026/12/21/zeekr-brilliantlar-bilan-bezatilgan-208-5-ming-dollarlik-minivenni-taqdim-etdi/",
   "https://qalampir.uz/uz/news/oltin-koni-35-kishini-bosib-k-oldi-148527",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069",
   "https://daryo.uz/2026/12/30/ozbekiston-noyabrda-1-24-mlrd-dollarlik-oltin-eksport-qildi/",
   "https://kun.uz/news/2026/12/30/2027-yilda-ozbekistonliklar-8-kungacha-qoshimcha-dam-oladi-67078",
-  "https://daryo.uz/2026/12/30/aqsh-kubaning-aktivlarini-qolga-kiritish-uchun-unga-hujum-qilgan-usa-today/"
+  "https://daryo.uz/2026/12/30/aqsh-kubaning-aktivlarini-qolga-kiritish-uchun-unga-hujum-qilgan-usa-today/",
+  "https://kun.uz/news/2026/12/30/kubaning-kobalt-zaxirasi-aqsh-va-kanadaning-jami-zaxirasidan-ham-kop-67076",
+  "https://kun.uz/news/2026/12/30/olim-sari-yuborish-odatiy-holga-aylandi-ota-onalar-prezidentga-petitsiya-yubordi-67075",
+  "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-qoshimcha-dam-olish-kunlari-belgilandi/",
+  "https://qalampir.uz/uz/news/2027-yilda-k-ushimcha-dam-olish-kunlari-belgilandi-149023"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5143,
-   "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sport_uhodit_v_cifru_zaly_-_cherez_mysport_diplomy_-_s_qr-kodom",
-   "at": "2026-12-05T12:37:28+05:00"
-  },
   {
    "message_id": 5144,
    "title": "Осужденные смогут получать высшее и профессиональное образование в колониях",
@@ -3809,6 +3803,12 @@
    "title": "Hokimliklarga asossiz yashirilgan hujjatlarni e’lon qilish uchun ikki hafta muhlat berildi",
    "link": "https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069",
    "at": "2026-12-30T11:13:34+05:00"
+  },
+  {
+   "message_id": 5520,
+   "title": "O‘zbekistonda 2027-yil uchun qo‘shimcha dam olish kunlari belgilandi",
+   "link": "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-qoshimcha-dam-olish-kunlari-belgilandi/",
+   "at": "2026-12-30T11:33:36+05:00"
   }
  ],
  "maxid": {
