@@ -1,10 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/21/navoiy-aeroportida-yangi-yuk-reyslarini-ochgan-aviakompaniyalarga-chegirma-berilishi-mumkin/",
-  "https://daryo.uz/2026/12/21/antarktidaning-eng-chekka-hududidan-lenin-haykali-topildi/",
-  "https://qalampir.uz/uz/news/toshkentda-cobalt-ichida-zhinsiy-alok-a-k-ilayetganlar-k-ulga-tushdi-video-148528",
-  "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/",
-  "https://kun.uz/news/2026/12/21/keksalar-eng-kop-afsuslanadigan-ikkita-asosiy-xato-aytildi-65850",
   "https://qalampir.uz/uz/news/a%D2%B3tam-samarkandskiyga-vor-v-zakone-mak-omi-berildi-oav-148526",
   "https://daryo.uz/2026/12/21/atlantika-boylab-uchayotgan-samolyotda-chaqaloq-tugildi-air-caraibes-unga-25-yoshgacha-bepul-uchish-imkoniyatini-berdi/",
   "https://daryo.uz/2026/12/21/ozbekistonda-1-yanvardan-xayriya-mablaglarini-yigish-boyicha-milliy-platforma-ishga-tushirilishi-mumkin/",
@@ -1999,7 +1994,12 @@
   "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
   "https://kun.uz/news/2026/12/30/toshkentda-jamoat-transporti-4-kun-ketma-ket-yakshanba-jadvali-boyicha-qatnaydi-67082",
   "https://kun.uz/news/2026/12/30/nega-ayrim-xaridlar-uchun-keshbek-berilmaydi-67073",
-  "https://qalampir.uz/uz/news/raul-kastro-ak-sh-kubaga-bostirib-kirsa-oilasiga-uzini-uldirishni-buyurdi-oav-149024"
+  "https://qalampir.uz/uz/news/raul-kastro-ak-sh-kubaga-bostirib-kirsa-oilasiga-uzini-uldirishni-buyurdi-oav-149024",
+  "https://kun.uz/news/2026/12/30/xitoy-samolyoti-9-davlat-osha-ilk-bor-antarktidaga-uchib-bordi-67085",
+  "https://daryo.uz/2026/12/30/yangi-yil-munosabati-bilan-ketma-ket-4-kun-dam-olinadi/",
+  "https://daryo.uz/2026/12/30/birlashtiruvchi-ezgu-ishlar-kindness-starts-here-hikoyasi/",
+  "https://daryo.uz/2026/12/30/derazalarga-naqsh-chizishdan-fizika-qonunlarini-buzishgacha-nega-qorboboni-hamma-yaxshi-koradi/",
+  "https://qalampir.uz/uz/news/kim-garbga-yadro-k-uroli-buyicha-ul-timatum-k-uydi-149025"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5145,
-   "title": "Gaz hisoblagichi buzilsa, ta’mirlash xarajatini kim to‘laydi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/gaz-hisoblagichi-buzilsa-tamirlash-xarajatini-kim-tolaydi",
-   "at": "2026-12-05T15:17:58+05:00"
-  },
-  {
-   "message_id": 5146,
-   "title": "Nasiya savdo bozorini tartibga soluvchi alohida qonun qabul qilinadi",
-   "link": "https://kun.uz/news/2026/12/05/nasiya-savdo-bozorini-tartibga-soluvchi-alohida-qonun-qabul-qilinadi-63661",
-   "at": "2026-12-05T17:08:14+05:00"
-  },
   {
    "message_id": 5147,
    "title": "Усиливается контроль за безопасностью аттракционов",
@@ -3809,6 +3797,18 @@
    "title": "20 kg gaz ballonini to‘ldirish qancha turadi va kimga kompensatsiya beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/20-kg-gaz-ballonini-toldirish-qancha-turadi-va-kimga-kompensatsiya-beriladi",
    "at": "2026-12-30T11:44:05+05:00"
+  },
+  {
+   "message_id": 5522,
+   "title": "Yangi yil munosabati bilan ketma-ket 4 kun dam olinadi",
+   "link": "https://daryo.uz/2026/12/30/yangi-yil-munosabati-bilan-ketma-ket-4-kun-dam-olinadi/",
+   "at": "2026-12-30T12:03:51+05:00"
+  },
+  {
+   "message_id": 5523,
+   "title": "Derazalarga naqsh chizishdan fizika qonunlarini buzishgacha: nega Qorboboni hamma yaxshi ko‘radi?",
+   "link": "https://daryo.uz/2026/12/30/derazalarga-naqsh-chizishdan-fizika-qonunlarini-buzishgacha-nega-qorboboni-hamma-yaxshi-koradi/",
+   "at": "2026-12-30T12:03:53+05:00"
   }
  ],
  "maxid": {
