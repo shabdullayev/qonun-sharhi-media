@@ -3329,4 +3329,118 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #mjtk #jarima #dokon"
         ),
     },
+    {
+        "key": "hayot_20270102_huquqdan",
+        "date": "2027-01-02", "slot": "0800",
+        "palette": "lavender",
+        "hook": "Huquqdan mahrum\nqilsa bo‘ladimi?",
+        "topic": "OTA-ONALIK HUQUQI",
+        "law": "Oila kodeksi, 79, 80, 81-moddalar",
+        "law_short": "OK 79, 80, 81-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Bolasiga umuman qaramaydigan otani ota-onalik huquqidan mahrum qilsa bo‘ladimi?",
+             "sub": "Bolasiga umuman qaramaydigan otani ota-onalik huquqidan mahrum qilsa bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining yetmish to‘qqizinchi moddasiga ko‘ra, ota-ona burchidan bo‘yin tovlasa, bolaga shafqatsiz munosabatda bo‘lsa yoki surunkali ichkilikboz bo‘lsa, huquqdan mahrum qilinishi mumkin.",
+             "sub": "Men Qonun sharhiman. Oila kodeksining 79-moddasiga ko‘ra, ota-ona burchidan bo‘yin tovlasa, bolaga shafqatsiz munosabatda bo‘lsa yoki surunkali ichkilikboz bo‘lsa, huquqdan mahrum qilinishi mumkin.",
+             "card": {"pill": "Oila kodeksi · 79-modda", "steps": ["Burchdan bo‘yin tovlash", "Shafqatsiz munosabat", "Ichkilik, giyohvandlik"]}},
+            {"who": "qiz",
+             "tts": "Unda aliment to‘lamay qo‘yadimi?",
+             "sub": "Unda aliment to‘lamay qo‘yadimi?"},
+            {"who": "yigit",
+             "tts": "Yo‘q. Sakson birinchi moddaga ko‘ra, bolani ta’minlash majburiyati saqlanadi. Da’voni ota-onadan biri, prokuror yoki vasiylik organi sudga beradi.",
+             "sub": "Yo‘q. 81-moddaga ko‘ra, bolani ta’minlash majburiyati saqlanadi. Da’voni ota-onadan biri, prokuror yoki vasiylik organi sudga beradi.",
+             "card": {"pill": "OK · 80, 81-moddalar", "big": "Aliment saqlanadi", "note": "huquqdan mahrum qilish — faqat sud orqali"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Bolasiga qaramaydigan ota yoki onani ota-onalik huquqidan mahrum qilsa bo‘ladimi? 👨‍👧\n\n"
+            "Ota-ona (ulardan biri) burchini bajarishdan, shu jumladan aliment to‘lashdan bo‘yin tovlasa, huquqlarini suiiste’mol qilsa, bolaga shafqatsiz munosabatda bo‘lsa yoki surunkali alkogolizm yoxud giyohvandlikka chalingan bo‘lsa, huquqdan mahrum qilinishi mumkin.\n"
+            "✅ Bu faqat sud tartibida hal qilinadi; da’voni ota-onadan biri, prokuror, vasiylik va homiylik organi kabi tashkilotlar beradi.\n"
+            "✅ Huquqdan mahrum qilish bolani ta’minlash majburiyatidan ozod qilmaydi — sud aliment masalasini ham hal qiladi.\n\n"
+            + SRC.format(law="Oila kodeksi, 79, 80, 81-moddalar") + "\n\n"
+            "Sizningcha, bu qoida bolalarni yetarlicha himoya qiladimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #otaona #bolahuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20270102_kartanarx",
+        "date": "2027-01-02", "slot": "1300",
+        "palette": "mint",
+        "hook": "Kartaga to‘lasangiz\nqimmatmi?",
+        "topic": "KARTA NARXI",
+        "law": "MJtK, 164-modda",
+        "law_short": "MJtK 164-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Kartaga to‘lasam qimmat, naqdga arzon deyishdi. Mumkinmi?",
+             "sub": "Kartaga to‘lasam qimmat, naqdga arzon deyishdi. Mumkinmi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining bir yuz oltmish to‘rtinchi moddasiga ko‘ra, to‘lov naqd yoki kartaligiga qarab narxni sun’iy oshirish yoki tushirish uchun o‘ttiz bazaviy miqdorda jarima solinadi.",
+             "sub": "Men Qonun sharhiman. Ma’muriy javobgarlik kodeksining 164-moddasiga ko‘ra, to‘lov naqd yoki kartaligiga qarab narxni sun’iy oshirish yoki tushirish uchun 30 BHM jarima solinadi.",
+             "card": {"pill": "MJtK · 164-modda", "big": "30 BHM", "note": "to‘lov turiga qarab narxni o‘zgartirish"}},
+            {"who": "qiz",
+             "tts": "Xaridor nima qilsin?",
+             "sub": "Xaridor nima qilsin?"},
+            {"who": "yigit",
+             "tts": "Chek va narx yorlig‘ini suratga olib, shikoyat qiling. Savdo qoidalarini buzgan fuqaroga o‘n, mansabdor shaxsga yigirma bazaviy miqdorda jarima solinadi.",
+             "sub": "Chek va narx yorlig‘ini suratga olib, shikoyat qiling. Savdo qoidalarini buzgan fuqaroga 10, mansabdor shaxsga 20 BHM jarima solinadi.",
+             "card": {"pill": "MJtK · 164-modda, 1-qism", "rows": [["Fuqaro", "10 BHM"], ["Mansabdor", "20 BHM"]], "note": "savdo qoidalarini buzish"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Kartaga to‘lasangiz narx qimmatroq bo‘ladimi? 💳\n\n"
+            "To‘lov naqd pulda yoki bank kartasi orqali amalga oshirilishiga qarab tovar yoki xizmat narxini sun’iy oshirish yoxud pasaytirish uchun BHMning 30 baravari miqdorida jarima solinadi.\n"
+            "✅ Savdo yoki xizmat ko‘rsatish qoidalarini buzish uchun fuqarolarga BHMning 10, mansabdor shaxslarga 20 baravari miqdorida jarima nazarda tutilgan.\n"
+            "✅ Narx yorlig‘i va chekni suratga olib, vakolatli organga shikoyat qiling.\n\n"
+            + SRC.format(law="Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 164-modda") + "\n\n"
+            "Sizga ham kartaga to‘lasangiz qimmat deyishganmi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #mjtk #istemolchi #karta"
+        ),
+    },
+    {
+        "key": "hayot_20270102_pora",
+        "date": "2027-01-02", "slot": "2100",
+        "palette": "teal",
+        "hook": "Pora so‘rashsa,\nnima qilasiz?",
+        "topic": "PORA",
+        "law": "Jinoyat kodeksi, 211-modda",
+        "law_short": "JK 211-modda",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Idorada ishimni tez bitirish uchun pul so‘rashdi. Bersam, menga ham jazo bormi?",
+             "sub": "Idorada ishimni tez bitirish uchun pul so‘rashdi. Bersam, menga ham jazo bormi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Jinoyat kodeksining ikki yuz o‘n birinchi moddasiga ko‘ra, pora bergan ham javob beradi: ellikdan yuz bazaviy miqdorgacha jarima yoki besh yilgacha ozodlikdan mahrum qilish.",
+             "sub": "Men Qonun sharhiman. Jinoyat kodeksining 211-moddasiga ko‘ra, pora bergan ham javob beradi: 50 dan 100 BHMgacha jarima yoki 5 yilgacha ozodlikdan mahrum qilish.",
+             "card": {"pill": "Jinoyat kodeksi · 211-modda", "rows": [["Jarima", "50–100 BHM"], ["Qamoq", "5 yilgacha"]], "note": "yoki ozodlikni cheklash"}},
+            {"who": "qiz",
+             "tts": "Majburlab so‘rashgan bo‘lsa-chi?",
+             "sub": "Majburlab so‘rashgan bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Izohga ko‘ra, tovlamachilik qilingan bo‘lsa va siz o‘ttiz kun ichida o‘zingiz xabar berib, pushaymon bo‘lib, jinoyatni ochishga yordam bersangiz, javobgarlikdan ozod qilinasiz.",
+             "sub": "Izohga ko‘ra, tovlamachilik qilingan bo‘lsa va siz 30 kun ichida o‘zingiz xabar berib, pushaymon bo‘lib, jinoyatni ochishga yordam bersangiz, javobgarlikdan ozod qilinasiz.",
+             "card": {"pill": "JK 211-modda · izoh", "steps": ["Tovlamachilik qilindi", "30 kun ichida xabar", "Yordam bersangiz — ozod"]}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va tanishlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va tanishlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Sizdan pora so‘rashsa, nima qilasiz? 🚫\n\n"
+            "Pora bergan shaxs ham javobgar: BHMning 50 baravaridan 100 baravarigacha jarima, 2 yildan 5 yilgacha ozodlikni cheklash yoki 5 yilgacha ozodlikdan mahrum qilish.\n"
+            "✅ Agar pora so‘rab tovlamachilik qilingan bo‘lsa va shaxs 30 sutka ichida ixtiyoriy ravishda xabar bersa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishga faol yordam bersa — javobgarlikdan ozod qilinadi.\n"
+            "✅ Pora bermang — darhol huquqni muhofaza qiluvchi organlarga xabar bering.\n\n"
+            + SRC.format(law="Jinoyat kodeksi, 211-modda") + "\n\n"
+            "Sizningcha, poraxo‘rlikka qarshi eng samarali yo‘l qaysi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #pora #korrupsiya"
+        ),
+    },
 ]

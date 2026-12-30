@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Bolasiga umuman qaramaydigan otani ota-onalik huquqidan mahrum qilsa bo‘ladimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining yetmish to‘qqizinchi moddasiga ko‘ra, ota-ona burchidan bo‘yin tovlasa, bolaga shafqatsiz munosabatda bo‘lsa yoki surunkali ichkilikboz bo‘lsa, huquqdan mahrum qilinishi mumkin.",
+   "who": "yigit"
+  },
+  {
+   "text": "Unda aliment to‘lamay qo‘yadimi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Yo‘q. Sakson birinchi moddaga ko‘ra, bolani ta’minlash majburiyati saqlanadi. Da’voni ota-onadan biri, prokuror yoki vasiylik organi sudga beradi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va yaqinlaringizga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}
