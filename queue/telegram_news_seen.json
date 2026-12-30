@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/tokio-kochalaridagi-mashinalar-harakati-kosmosdan-tasvirga-olindi-65895",
-  "https://daryo.uz/2026/12/22/toshkentda-mashina-ichida-uyatsiz-buzuq-harakatlar-sodir-etgan-shaxs-ushlandi/",
   "https://qalampir.uz/uz/news/1-million-askar-putin-2027-yilga-katta-rezha-tuzdi-148546",
   "https://qalampir.uz/uz/news/ba%D2%B3odir-zhalolov-olimpiada-chempionini-zhangga-chorladi-148545",
   "https://kun.uz/news/2026/12/22/oyni-aylanib-qaytgan-uruglar-erda-kutilmagan-natija-berdi-65904",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/30/sardor-mamadaliyev-sherali-jorayevning-qoshigini-ijro-etgani-uchun-belgilangan-68-mln-jarimani-tangalar-bilan-tolashini-malum-qildi/",
   "https://daryo.uz/2026/12/30/toshkent-davlat-sirki-va-xalqlar-dostligi-saroyini-xususiy-sektorga-otkazish-rejalashtirilmoqda/",
   "https://qalampir.uz/uz/news/uzbekistonga-ung-rulli-avtomobillarni-olib-kirishga-rukhsat-beriladi-149044",
-  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qanday-hisoblanadi-va-qancha-tolanadi"
+  "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qanday-hisoblanadi-va-qancha-tolanadi",
+  "https://daryo.uz/2026/12/30/markaziy-osiyodagi-birinchi-airbus-a350-900-samolyoti-toshkentda-fotoreportaj/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5159,
-   "title": "За каждым крупным инвестпроектом закрепят ответственного исполнителя",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/za_kajdym_krupnym_investproektom_zakrepyat_otvetstvennogo_ispolnitelya",
-   "at": "2026-12-07T12:06:17+05:00"
-  },
   {
    "message_id": 5161,
    "title": "Tuhmat uchun qanday javobgarlik bor va qayerga ariza beriladi?",
@@ -3809,6 +3803,12 @@
    "title": "Dekret puli qanday hisoblanadi va qancha to‘lanadi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/dekret-puli-qanday-hisoblanadi-va-qancha-tolanadi",
    "at": "2026-12-30T17:35:49+05:00"
+  },
+  {
+   "message_id": 5530,
+   "title": "Дети, нуждающиеся в социальной защите, получат к Новому году по 500 долларов на вклады",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/deti_nujdayushchiesya_v_socialnoy_zashchite_poluchat_k_novomu_godu_po_500_dollarov_na_vklady",
+   "at": "2026-12-30T17:45:47+05:00"
   }
  ],
  "maxid": {
