@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00, 13:00 va 21:00 da — Instagram va YouTube bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-29T21:00:07+05:00",
+ "last_sent": "2026-12-30T08:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2227,10 +2227,13 @@
    "due": "2026-12-30T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/5bc93a5caadb8eebfb0e26bd51659f76bf8256f0/videos/2026-12-30/0800_hayot_20261230_hisobkitob_tg.mp4",
    "caption": "Ishdan bo‘shadingiz, oxirgi oylik va ta’til pulini qachon berishlari shart? 💼\n\nMehnat shartnomasi bekor qilinganda qolgan ish haqi, foydalanilmagan ta’til uchun kompensatsiya va boshqa to‘lovlar ishdan bo‘shagan kuni to‘lanadi.\n✅ O‘sha kuni ishlamagan bo‘lsangiz — hisob-kitob talab qilinganidan keyin 3 kundan kechiktirmay to‘lanadi.\n✅ Mehnat daftarchasi va bo‘shatish haqidagi buyruq nusxasi bo‘shagan kuni beriladi.\n✅ Talabingizni yozma topshiring va nusxasini saqlang.\n\n📚 Manba: Mehnat kodeksi, 171, 172-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga hisob-kitobni o‘z vaqtida berishganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #ishhaqi #xodim",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-30T08:00:01+05:00",
+   "message_id": 5516,
+   "signed": true
   },
   {
    "id": "2026-12-30_hayot_20261230_uysotish",
