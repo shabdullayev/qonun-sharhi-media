@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/21/dunyoning-eng-boy-tadbirkorlarini-qoriqlash-qanchaga-tushishi-malum-boldi/",
-  "https://daryo.uz/2026/12/21/samarqandga-kochalarni-supuruvchi-va-yuvuvchi-10-ta-maxsus-texnika-olib-kelindi/",
-  "https://qalampir.uz/uz/news/2026-yilning-eng-mu%D2%B3im-10-ta-kashfiyeti-e-lon-k-ilindi-148524",
   "https://daryo.uz/2026/12/21/ozbekistonda-yil-boshidan-buyon-4-milliard-somlik-noqonuniy-pirotexnika-vositalari-olib-qoyildi/",
   "https://kun.uz/news/2026/12/21/si-agentlar-nazoratdan-chiqib-virtual-toy-otkazishdi-va-qiz-modelini-yaratishdi-65842",
   "https://kun.uz/news/2026/12/21/evropaning-rossiya-hujumi-haqidagi-xavotirlari-nimalar-malum-65840",
@@ -1999,7 +1996,10 @@
   "https://qalampir.uz/uz/news/rossiya-zelenskiyni-yuk-k-ilish-rezhalarini-ishlab-chik-k-an-budanov-149022",
   "https://qalampir.uz/uz/news/toshkentni-rak-amlashtirishga-1-2-trln-sum-azhratiladi-149021",
   "https://qalampir.uz/uz/news/toshkentga-500-ta-yangi-avtobus-olib-kelinadi-149020",
-  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin"
+  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
+  "https://kun.uz/news/2026/12/30/er-yuzidagi-chollar-maydoni-40-yilda-qariyb-900-ming-kvadrat-kilometrga-qisqargan-67071",
+  "https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069",
+  "https://daryo.uz/2026/12/30/ozbekiston-noyabrda-1-24-mlrd-dollarlik-oltin-eksport-qildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5142,
-   "title": "Yoshlar uchun Germaniyada ishlash va o‘qish imkoniyatlari kengayadi",
-   "link": "https://kun.uz/news/2026/12/05/yoshlar-uchun-germaniyada-ishlash-va-oqish-imkoniyatlari-kengayadi-63605",
-   "at": "2026-12-05T10:36:57+05:00"
-  },
   {
    "message_id": 5143,
    "title": "Спорт уходит в цифру: залы – через MySport, дипломы – с QR-кодом",
@@ -3809,6 +3803,12 @@
    "title": "MIB qarzdorligini qanday tekshirish mumkin?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
    "at": "2026-12-30T11:03:49+05:00"
+  },
+  {
+   "message_id": 5519,
+   "title": "Hokimliklarga asossiz yashirilgan hujjatlarni e’lon qilish uchun ikki hafta muhlat berildi",
+   "link": "https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069",
+   "at": "2026-12-30T11:13:34+05:00"
   }
  ],
  "maxid": {
