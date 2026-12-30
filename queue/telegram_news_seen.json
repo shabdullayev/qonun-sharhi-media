@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/21/turkiya-superligasidagi-uch-nafar-ozbekistonlik-futbolchining-transfer-qiymati-pasaydi/",
-  "https://daryo.uz/2026/12/21/ozbekistonda-dokon-va-marketpleyslardagi-mahsulotlar-xavfsizligi-sotuvga-chiqqanidan-keyin-ham-tekshiriladi/",
-  "https://kun.uz/news/2026/12/21/2026-yilning-eng-boy-oilalari-reytingi-elon-qilindi-65854",
   "https://daryo.uz/2026/12/21/barselona-alvares-bilan-bogliq-ish-boyicha-jarimadan-ozod-qilindi/",
   "https://daryo.uz/2026/12/21/ozbekistonda-onlayn-savdo-maydonchalari-xavfli-mahsulot-sotib-olganlarni-xabardor-qilishi-shart-boladi/",
   "https://daryo.uz/2026/12/21/gazoda-38-kunlik-chaqaloq-sovuqdan-vafot-etdi-fransiya-insonparvarlik-yordamiga-qoyilgan-cheklovlarni-tanqid-qildi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/30/ozbekistonning-oltita-viloyatida-qor-kochishi-xavfi-elon-qilindi-2/",
   "https://qalampir.uz/uz/news/uzgidromet-shoshilinch-ogo%D2%B3lantirish-bilan-chik-di-37-149029",
   "https://qalampir.uz/uz/news/yangi-yil-bayrami-kunlari-toshkentda-zhamoat-transporti-k-anday-ishlaydi-149028",
-  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo"
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
+  "https://daryo.uz/2026/12/30/kinotavsiya-qasos-mavzusidagi-eng-qiziqarli-va-yuqori-reytingga-ega-10-ta-turk-seriali/",
+  "https://daryo.uz/2026/12/30/mogulistonda-11-yoshli-bola-buddistlar-yetakchisi-boldi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_dopolnitelnye_vyhodnye_dni_i_perenosy_v_2027_godu"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5148,
-   "title": "“Fuqarolik jamiyati haftaligi” bo‘lib o‘tdi",
-   "link": "https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671",
-   "at": "2026-12-05T19:18:35+05:00"
-  },
   {
    "message_id": 5149,
    "title": "Prezident qishloq xo‘jaligi sohasi vakillaridan bir guruhini mukofotladi",
@@ -3809,6 +3803,12 @@
    "title": "Создается Центр агроинтеграции для внедрения цифровых технологий в сельское хозяйство",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_centr_agrointegracii_dlya_vnedreniya_cifrovyh_tehnologiy_v_selskoe_hozyaystvo",
    "at": "2026-12-30T12:54:16+05:00"
+  },
+  {
+   "message_id": 5525,
+   "title": "Определены дополнительные выходные дни и переносы в 2027 году",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/opredeleny_dopolnitelnye_vyhodnye_dni_i_perenosy_v_2027_godu",
+   "at": "2026-12-30T13:04:19+05:00"
   }
  ],
  "maxid": {
