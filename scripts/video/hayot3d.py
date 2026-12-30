@@ -4,7 +4,8 @@
 hayot3d.py <kalit> <tts_out_dir> <chiqish.mp4> [--clips <papka>] [--preview SONIYA]
 
 Har bir gap uchun gapirayotgan boshlovchining videosi (clips/<kalit>/NN.mp4, lab harakati ovozga mos,
-Runway/ElevenLabs'da img/hosts/<qiz|yigit>.png dan yaratiladi). Video bo‘lmasa — o‘sha boshlovchining 3D
+OpenArt'da img/hosts/<qiz|yigit>.png va o‘sha gapning ovozidan yaratiladi; 2026-12-30 dan har videoning
+birinchi gapi — 00.mp4, 4:3 yotiq, pastki oynada ko‘rsatiladi). Video bo‘lmasa — o‘sha boshlovchining 3D
 portreti yengil «tirik» harakat bilan (nafas, sekin zoom) ishlatiladi.
 
 Montaj: gapiruvchiga kesim (zoom-punch + yorug‘ chaqnash), kartochka paytida ekran ikkiga bo‘linadi
@@ -42,22 +43,61 @@ def cover(img, w=W, h=H):
     return img.crop((x, y, x + w, y + h))
 
 
-class ClipReader:
-    """Gap videosini kadrma-kadr (60 fps, 1080×1920) o‘qiydi; tugasa oxirgi kadr qoladi."""
+def clip_audio_offset(clip, ref_audio, sr=8000):
+    """Klip ichida bizning ovoz necha soniyadan boshlanishini topadi (model ovoz oldidan pauza qo‘shadi).
 
-    def __init__(self, path):
+    Klipning o‘z ovozi bilan gap ovozini (tts/out/.../NN.mp3) solishtiradi; aniq mos kelmasa 0 qaytaradi.
+    """
+    def pcm(path):
+        try:
+            b = subprocess.check_output(["ffmpeg", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"],
+                                        stderr=subprocess.DEVNULL)
+        except Exception:
+            return np.zeros(0, dtype=np.float32)
+        return np.frombuffer(b, dtype=np.int16).astype(np.float32) / 32768
+    a, b = pcm(clip), pcm(ref_audio)
+    if len(a) < sr or len(b) < sr // 2:
+        return 0.0
+    n = 1 << int(np.ceil(np.log2(len(a) + len(b))))
+    cc = np.fft.irfft(np.fft.rfft(a, n) * np.conj(np.fft.rfft(b, n)), n)
+    pos = np.abs(cc[:min(len(a), 3 * sr)])            # faqat 0…3 s kechikish
+    i = int(np.argmax(pos))
+    if pos[i] < 8 * (np.median(np.abs(cc)) + 1e-9):
+        return 0.0
+    return i / sr
+
+
+class ClipReader:
+    """Gap videosini kadrma-kadr (60 fps) o‘qiydi; tugasa oxirgi kadr qoladi.
+
+    Tik (9:16) klip 1080×1920 ga moslanadi. Yotiq klip (masalan OpenArt'dan 4:3, 960×720) pastki oyna
+    o‘lchamiga (WIN) moslanadi va oynada to‘g‘ridan-to‘g‘ri ko‘rsatiladi (self.land = True).
+    """
+
+    def __init__(self, path, ref_audio=None):
+        self.off = clip_audio_offset(path, ref_audio) if ref_audio else 0.0
+        try:
+            cw, ch = (int(x) for x in subprocess.check_output(
+                ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                 "-of", "csv=p=0:s=x", path]).decode().strip().split("x")[:2])
+        except Exception:
+            cw, ch = W, H
+        self.land = cw > ch
+        self.size = (WIN[2] - WIN[0], WIN[3] - WIN[1]) if self.land else (W, H)
+        w, h = self.size
         self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", path, "-an", "-vf",
-                                   f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1",
+                                   f"fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},setsar=1",
                                    "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         self.last = None
         self.n = 0
 
     def get(self, idx):
+        w, h = self.size
         while self.n <= idx:
-            b = self.p.stdout.read(W * H * 3)
-            if len(b) < W * H * 3:
+            b = self.p.stdout.read(w * h * 3)
+            if len(b) < w * h * 3:
                 break
-            self.last = Image.frombuffer("RGB", (W, H), b, "raw", "RGB", 0, 1)
+            self.last = Image.frombuffer("RGB", (w, h), b, "raw", "RGB", 0, 1)
             self.n += 1
         return self.last
 
@@ -247,10 +287,15 @@ def main():
         p = clip_paths[i]
         if os.path.exists(p):
             if i not in readers:
-                readers[i] = ClipReader(p)
-            fr = readers[i].get(max(0, int((t - starts[i]) * FPS)))
+                readers[i] = ClipReader(p, mp3[i])
+            fr = readers[i].get(max(0, int((t - starts[i] + readers[i].off) * FPS)))
             if fr is not None:
-                return fr
+                if readers[i].land:
+                    # yotiq klip: oynada o‘zi, fon uchun esa o‘rtasidan 9:16 kesim (baribir xiralashtiriladi)
+                    bw = fr.height * W / H
+                    port = fr.resize((W, H), Image.BILINEAR, box=((fr.width - bw) / 2, 0, (fr.width + bw) / 2, fr.height))
+                    return port, fr
+                return fr, None
         # zaxira: portret, nafas olish + ovozga mos «jonli» harakat (bosh qimirlashi, yengil sakrash)
         fi_ = min(int(t * FPS), len(mo) - 1)
         talking = starts[i] <= t <= starts[i] + durs[i] + 0.1
@@ -262,7 +307,7 @@ def main():
         dy = (H - ch) * 0.45 - 10 * e
         dx = min(max(dx, 0), W - cw)
         dy = min(max(dy, 0), H - ch)
-        return img.resize((W, H), Image.BICUBIC, box=(dx, dy, dx + cw, dy + ch))
+        return img.resize((W, H), Image.BICUBIC, box=(dx, dy, dx + cw, dy + ch)), None
 
     win_w, win_h = WIN[2] - WIN[0], WIN[3] - WIN[1]
     win_mask = rounded_mask(win_w, win_h, 46)
@@ -285,7 +330,7 @@ def main():
         t = fi / FPS
         si = max(i for i in range(len(lines)) if starts[i] - 0.12 <= t or i == 0)
         who = lines[si]["who"]
-        src = host_frame(si, t)
+        src, win_src = host_frame(si, t)
         if preview is not None and os.path.exists(clip_paths[si]):
             for r in list(readers.values()):
                 r.p.kill()
@@ -321,7 +366,13 @@ def main():
             bg = Image.blend(bg, tint, 0.45)
             # oyna: yuz atrofidagi kesim
             fx0, fy0, fx1, fy1 = FACE_BAND[who]
-            fb = full.resize((win_w, win_h), Image.BICUBIC, box=(fx0, fy0, fx1, fy0 + (fx1 - fx0) * win_h / win_w))
+            if win_src is not None:
+                # yotiq «jonli» klip: yengil zoom bilan oynaga to‘g‘ridan-to‘g‘ri
+                zw, zh = win_src.width / z, win_src.height / z
+                wx, wy = (win_src.width - zw) / 2, (win_src.height - zh) * 0.35
+                fb = win_src.resize((win_w, win_h), Image.BICUBIC, box=(wx, wy, wx + zw, wy + zh))
+            else:
+                fb = full.resize((win_w, win_h), Image.BICUBIC, box=(fx0, fy0, fx1, fy0 + (fx1 - fx0) * win_h / win_w))
             # to‘liq ekrandan oynaga silliq o‘tish
             x0 = int(WIN[0] * sp)
             y0 = int(WIN[1] * sp)
