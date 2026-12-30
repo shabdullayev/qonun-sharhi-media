@@ -1,12 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/21/ukraina-zarbalari-qrim-koprigidagi-harakatni-butunlay-toxtatib-qoydi-65834",
-  "https://kun.uz/news/2026/12/21/ypx-formasini-kiygan-blogerlar-va-orzudagi-mobil-tarif-mahalliy-dayjest-65836",
-  "https://daryo.uz/2026/12/21/mbappe-oziga-xos-rekord-ornadi/",
-  "https://daryo.uz/2026/12/21/navoiyda-kanalga-chomilishga-borgan-ikki-osmir-tok-urishi-oqibatida-halok-boldi-tadbirkor-va-suvchiga-sud-hukmi-oqildi/",
-  "https://qalampir.uz/uz/news/byd-uzbekistonda-yangi-energiya-manbalarida-ishlaydigan-90-minginchi-avtomobilini-tantanali-ravishda-egasiga-topshirdi-148513",
-  "https://qalampir.uz/uz/news/makkazhukhori-sotuvchisining-sevgilisi-milliardermi-148522",
-  "https://daryo.uz/2026/12/21/toshkentda-uylar-yaxshi-isimayaptimi-qayerga-murojaat-qilish-mumkin-telefon-raqamlari/",
   "https://daryo.uz/2026/12/21/dunyoning-eng-boy-tadbirkorlarini-qoriqlash-qanchaga-tushishi-malum-boldi/",
   "https://daryo.uz/2026/12/21/samarqandga-kochalarni-supuruvchi-va-yuvuvchi-10-ta-maxsus-texnika-olib-kelindi/",
   "https://qalampir.uz/uz/news/2026-yilning-eng-mu%D2%B3im-10-ta-kashfiyeti-e-lon-k-ilindi-148524",
@@ -1999,7 +1992,14 @@
   "https://kun.uz/news/2026/12/30/iroq-2027-yilda-iqtisodiy-osish-boyicha-dunyoda-birinchi-oringa-chiqishi-mumkin-67062",
   "https://daryo.uz/2026/12/30/abduqodir-husanovning-evertonga-qarshi-oyini-qanday-baholandi/",
   "https://kun.uz/news/2026/12/30/ozbekistonda-16-ta-suv-ombori-dronlardan-himoyaga-olindi-67064",
-  "https://daryo.uz/2026/12/30/yangi-garri-potter-dominik-maklaflin-serialning-birinchi-mavsumi-uchun-qancha-gonorar-olgani-malum-boldi/"
+  "https://daryo.uz/2026/12/30/yangi-garri-potter-dominik-maklaflin-serialning-birinchi-mavsumi-uchun-qancha-gonorar-olgani-malum-boldi/",
+  "https://kun.uz/news/2026/12/30/saudiya-arabistonida-ulkan-kozgu-shahar-qurilishi-kamida-2030-yilgacha-toxtatildi-67066",
+  "https://daryo.uz/2026/12/30/matbuotga-bosim-qamoq-taqiq-va-senzura-qozogistonda-axborotni-kim-cheklayapti/",
+  "https://daryo.uz/2026/12/30/butun-oilamiz-bilan-bitta-xonaga-tiqilib-olamiz-qishda-boshab-qoladigan-turizm-mahallasidan-reportaj/",
+  "https://qalampir.uz/uz/news/rossiya-zelenskiyni-yuk-k-ilish-rezhalarini-ishlab-chik-k-an-budanov-149022",
+  "https://qalampir.uz/uz/news/toshkentni-rak-amlashtirishga-1-2-trln-sum-azhratiladi-149021",
+  "https://qalampir.uz/uz/news/toshkentga-500-ta-yangi-avtobus-olib-kelinadi-149020",
+  "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5141,
-   "title": "Повысится открытость в процессах принятия решений местных Кенгашей",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/povysitsya_otkrytost_v_processah_prinyatiya_resheniy_mestnyh_kengashey",
-   "at": "2026-12-04T21:34:28+05:00"
-  },
   {
    "message_id": 5142,
    "title": "Yoshlar uchun Germaniyada ishlash va o‘qish imkoniyatlari kengayadi",
@@ -3809,6 +3803,12 @@
    "title": "Hokimliklarga asossiz yopiq saqlangan hujjatlarni e’lon qilish uchun ikki hafta berildi",
    "link": "https://daryo.uz/2026/12/30/hokimliklarga-asossiz-yopiq-saqlangan-hujjatlarni-elon-qilish-uchun-ikki-hafta-berildi/",
    "at": "2026-12-30T09:53:11+05:00"
+  },
+  {
+   "message_id": 5518,
+   "title": "MIB qarzdorligini qanday tekshirish mumkin?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/mib-qarzdorligini-qanday-tekshirish-mumkin",
+   "at": "2026-12-30T11:03:49+05:00"
   }
  ],
  "maxid": {
