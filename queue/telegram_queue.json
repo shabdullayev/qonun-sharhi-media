@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-30T08:00:01+05:00",
+ "last_sent": "2026-12-30T20:00:07+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2240,10 +2240,13 @@
    "due": "2026-12-30T20:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/8cc1246c570023fe554b153c75f9cbe824ac6832/videos/2026-12-30/2000_hayot_20261230_alkogol_tg.mp4",
    "caption": "Yangi yil kechasi ko‘chada yoki parkda ichimlik ichsangiz, jarima bormi? 🎆\n\nKo‘cha, park, stadion, jamoat transporti kabi jamoat joylarida alkogol mahsulotini iste’mol qilish uchun BHMning yarmi miqdorida jarima solinadi.\n✅ To‘y, marosim joylari hamda ruxsati bor kafe va restoranlar bundan mustasno.\n✅ Bir yil ichida takrorlansa — BHMning yarmidan 2 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq.\n✅ Bayramni xavfsiz, uyda nishonlang.\n\n📚 Manba: Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 187-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nYangi yilni qayerda kutib olasiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #yangiyil #jarima #mjtk",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-30T20:00:07+05:00",
+   "message_id": 5534,
+   "signed": true
   },
   {
    "id": "2026-12-31_hayot_20261231_kasallik",
