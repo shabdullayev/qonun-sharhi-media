@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/shavkat-mirziyoev-eoii-davlatlari-bilan-qogozsiz-savdoga-otishni-taklif-qildi-66019",
-  "https://daryo.uz/2026/12/22/maradona-olimi-boyicha-olti-nafar-tibbiyot-xodimi-qamoq-jazosiga-hukm-qilindi/",
   "https://daryo.uz/2026/12/22/shavkat-mirziyoyev-yoii-sammitida-marketpleyslar-va-logistika-markazlarini-yagona-tarmoqqa-birlashtirishni-taklif-qildi/",
   "https://kun.uz/news/2026/12/22/aqsh-ehtimoliy-harbiy-operatsiya-doirasida-kuba-yaqinida-harbiy-mashgulotlar-boshladi-66023",
   "https://qalampir.uz/uz/news/sssssssssssss-148584",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2026/12/31/oquvchilari-xalqaro-tanlovlarda-golib-bolgan-kasbiy-talim-ustalari-200-mln-som-miqdorida-ragbatlantiriladi-67244",
   "https://daryo.uz/2026/12/31/ozbekistonda-ayrim-oziq-ovqat-va-istemol-tovarlari-uchun-nol-bojxona-boji-muddati-2028-yilgacha-uzaytirildi/",
   "https://daryo.uz/2026/12/31/messi-ronaldu-pele-yoki-maradona-barcha-davrlarning-eng-yaxshi-futbolchilari-reytingi-tuzildi-fourfourtwo/",
-  "https://daryo.uz/2026/12/31/ipoteka-krediti-miqdori-toshkentda-600-viloyatlarda-475-mln-somgacha-oshiriladi/"
+  "https://daryo.uz/2026/12/31/ipoteka-krediti-miqdori-toshkentda-600-viloyatlarda-475-mln-somgacha-oshiriladi/",
+  "https://kun.uz/news/2026/12/31/tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etilmoqda-67246",
+  "https://daryo.uz/2026/12/31/ozbekistonda-3-yanvardan-havo-soviydi-yomgir-va-qor-yogadi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5173,
-   "title": "Konstitutsiya kuni munosabati bilan jazo muddatini o‘tayotgan 768 nafar mahkum afv etildi",
-   "link": "https://daryo.uz/2026/12/07/konstitutsiya-kuni-munosabati-bilan-jazo-muddatini-otayotgan-768-nafar-mahkum-afv-etildi/",
-   "at": "2026-12-07T20:07:38+05:00"
-  },
   {
    "message_id": 5174,
    "title": "Prezident 768 nafar mahkumni afv etdi",
@@ -3809,6 +3803,12 @@
    "title": "Davlat organlarida boshqaruv xodimlarining 2 347 ta shtat birligi qisqartiriladi",
    "link": "https://kun.uz/news/2026/12/31/davlat-organlarida-boshqaruv-xodimlarining-2-347-ta-shtat-birligi-qisqartiriladi-67238",
    "at": "2026-12-31T16:03:04+05:00"
+  },
+  {
+   "message_id": 5547,
+   "title": "Tadbirkor jarima ustidan shikoyat qilganda uning ijrosini to‘xtatib turish taklif etilmoqda",
+   "link": "https://kun.uz/news/2026/12/31/tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etilmoqda-67246",
+   "at": "2026-12-31T18:53:52+05:00"
   }
  ],
  "maxid": {
