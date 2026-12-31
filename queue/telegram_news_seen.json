@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/22/chinozda-oqituvchi-va-oquvchilarni-archa-bayramiga-jalb-etish-boyicha-topshiriq-bergan-xodimga-hayfsan-berildi/",
-  "https://daryo.uz/2026/12/22/ozbekistonda-qamoqqa-olish-va-uy-qamogini-bekor-qilish-vakolati-faqat-sudga-beriladi/",
-  "https://qalampir.uz/uz/news/bts-express-uzbekistonda-400-filialini-ochdi-148564",
   "https://kun.uz/news/2026/12/22/airbus-ozbekiston-iivga-h125-vertolyotlarini-etkazib-berganini-malum-qildi-65986",
   "https://daryo.uz/2026/12/22/ukraina-oz-ballistik-raketasi-bilan-ilk-bor-nishonga-zarba-berdi-zelenskiy/",
   "https://daryo.uz/2026/12/22/ozbekistonda-tibbiyot-startaplariga-200-mln-somgacha-mablag-ajratiladi/",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2026/12/31/31-dekabrga-ukrainaning-2026-yil-davomida-rossiyaga-bergan-zarbalari-oqibatlari-suratlarda/",
   "https://kun.uz/news/2026/12/31/olimlar-inson-miyasi-eng-tez-ishlaydigan-vaqtni-aniqladi-67206",
   "https://daryo.uz/2026/12/31/2026-yilda-vafot-etgan-ozbek-sanati-va-madaniyati-vakillari/",
-  "https://qalampir.uz/uz/news/zaynab-khonlarova-90-yeshda-aliyev-afsonaviy-khonandani-mukofotladi-149067"
+  "https://qalampir.uz/uz/news/zaynab-khonlarova-90-yeshda-aliyev-afsonaviy-khonandani-mukofotladi-149067",
+  "https://kun.uz/news/2026/12/31/chelsi-4-ta-liverpul-5-ta-gol-urdi-arsenalda-6-67220",
+  "https://kun.uz/news/2026/12/31/dunyodagi-tasdiqlangan-neft-zaxiralarining-yarmidan-kopi-atigi-4-ta-davlatda-jamlangan-67214",
+  "https://daryo.uz/2026/12/31/quyosh-panellaridan-olingan-energiya-uchun-2027-yilda-fuqarolarga-400-mlrd-som-subsidiya-ajratiladi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5168,
-   "title": "Konstitutsiyaga so‘zsiz amal qilishga yanada ko‘proq e’tibor qaratishimiz zarur - prezident",
-   "link": "https://kun.uz/news/2026/12/07/konstitutsiyaga-sozsiz-amal-qilishga-yanada-koproq-etibor-qaratishimiz-zarur-prezident-63858",
-   "at": "2026-12-07T18:47:16+05:00"
-  },
   {
    "message_id": 5169,
    "title": "Shavkat Mirziyoyev O‘zbekiston xalqini Konstitutsiya kuni bilan tabrikladi",
@@ -3809,6 +3803,12 @@
    "title": "Tibbiyot xodimlariga 2027-yildan qanday yangi imtiyozlar beriladi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/tibbiyot-xodimlariga-2027-yildan-qanday-yangi-imtiyozlar-beriladi",
    "at": "2026-12-31T09:50:53+05:00"
+  },
+  {
+   "message_id": 5541,
+   "title": "Quyosh panellaridan olingan energiya uchun 2027-yilda fuqarolarga 400 mlrd so‘m subsidiya ajratiladi",
+   "link": "https://daryo.uz/2026/12/31/quyosh-panellaridan-olingan-energiya-uchun-2027-yilda-fuqarolarga-400-mlrd-som-subsidiya-ajratiladi/",
+   "at": "2026-12-31T11:51:23+05:00"
   }
  ],
  "maxid": {
