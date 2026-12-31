@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/andijonda-oqituvchilarga-topshiriq-yosh-xodimlar-qorbobo-va-qorqiz-qiyofasiga-kirishi-kerak-65993",
   "https://daryo.uz/2026/12/22/ronaldu-2026-yilda-internetda-eng-kop-qidirilgan-futbolchi-boldi/",
   "https://daryo.uz/2026/12/22/oshadigan-soliqlar-11-mlrd-dollargacha-qarz-olish-limiti-senat-2027-yilgi-byudjet-qonunini-maqulladi/",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
@@ -1999,7 +1998,8 @@
   "https://daryo.uz/2026/12/31/ozbekistonda-nodavlat-kasbiy-talimda-25-ming-dollarlik-depozit-talabi-bekor-qilinadi/",
   "https://qalampir.uz/uz/news/tramp-ak-shda-khitoy-avtomobillarini-sotishni-tak-ik-ladi-149071",
   "https://daryo.uz/2026/12/31/dunyo-mamlakatlarida-qorbobolar-qanday-ataladi-va-avvallari-qanday-korinishda-bolgan/",
-  "https://daryo.uz/2026/12/31/meksika-kuba-rasmiylariga-boshpana-berishga-tayyorligini-bildirdi/"
+  "https://daryo.uz/2026/12/31/meksika-kuba-rasmiylariga-boshpana-berishga-tayyorligini-bildirdi/",
+  "https://daryo.uz/2026/12/31/ozbekistonda-tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etildi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5170,
-   "title": "Shavkat Mirziyoyev o‘zbekistonliklarni Konstitutsiyaning 34 yilligi bilan tabrikladi",
-   "link": "https://qalampir.uz/uz/news/shavkat-mirziyeev-uzbekistonliklarni-konstitutsiyaning-34-yilligi-bilan-tabrikladi-147690",
-   "at": "2026-12-07T18:57:29+05:00"
-  },
   {
    "message_id": 5171,
    "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekiston davlat organlarida shtat birliklari soni qisqartiriladi",
    "link": "https://daryo.uz/2026/12/31/ozbekiston-davlat-organlarida-shtat-birliklari-soni-qisqartiriladi/",
    "at": "2026-12-31T12:11:40+05:00"
+  },
+  {
+   "message_id": 5543,
+   "title": "O‘zbekistonda tadbirkor jarima ustidan shikoyat qilganda uning ijrosini to‘xtatib turish taklif etildi",
+   "link": "https://daryo.uz/2026/12/31/ozbekistonda-tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etildi/",
+   "at": "2026-12-31T14:22:22+05:00"
   }
  ],
  "maxid": {
