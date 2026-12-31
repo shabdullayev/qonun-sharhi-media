@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/22/ozbekistonda-elektromobil-egalariga-zaryadlash-uchun-keshbek-berilishi-mumkin/",
-  "https://qalampir.uz/uz/news/serbiyadagi-portlashni-rossiya-razvedkasi-uyushtirgan-ak-sh-razvedkasi-148585",
-  "https://daryo.uz/2026/12/22/namanganda-fuqaro-50-grammga-yaqin-oltinni-ichki-azolariga-yashirib-hindistonga-olib-ketmoqchi-boldi/",
-  "https://daryo.uz/2026/12/22/katta-portlashdan-oldin-nima-bolgan-koinotning-haligacha-javobi-topilmagan-11-ta-siri/",
   "https://qalampir.uz/uz/news/uzbekiston-2027-yilda-85-trln-sumgacha-k-arz-olishi-mumkin-148586",
   "https://daryo.uz/2026/12/22/tadbirbozlik-sindromi-sindorovni-sindirib-qoymaylik/",
   "https://daryo.uz/2026/12/22/ozbekistonga-mandarin-importi-10-oyda-40-foizga-oshdi/",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/31/2027-yilning-birinchi-kunida-qanday-ob-havo-boladi-67234",
   "https://daryo.uz/2026/12/31/2026-yilda-turmush-qurgan-ozbek-shou-biznesi-vakillari-foto-video/",
   "https://kun.uz/news/2026/12/31/braziliyada-fojia-neymarning-jamoadoshi-oila-azolari-bilan-birga-chokib-ketdi-67232",
-  "https://daryo.uz/2026/12/31/metaning-si-boyicha-rahbari-odamlarni-ahmoq-degani-uchun-uzr-soradi/"
+  "https://daryo.uz/2026/12/31/metaning-si-boyicha-rahbari-odamlarni-ahmoq-degani-uchun-uzr-soradi/",
+  "https://kun.uz/news/2026/12/31/davlat-organlarida-boshqaruv-xodimlarining-2-347-ta-shtat-birligi-qisqartiriladi-67238",
+  "https://daryo.uz/2026/12/31/qish-sonatasi-yulduzlari-yillar-davomida-qanchalik-ozgargan-foto/",
+  "https://daryo.uz/2026/12/31/dunyoni-hayratga-solgan-ozbekiston/",
+  "https://qalampir.uz/uz/news/2027-yilning-ilk-kunida-ob-%D2%B3avo-k-anday-buladi-149073"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5172,
-   "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/shtraf_ne_oplachen_60_dney_-_mashinu_otpravyat_na_shtrafstoyanku",
-   "at": "2026-12-07T18:57:43+05:00"
-  },
   {
    "message_id": 5173,
    "title": "Konstitutsiya kuni munosabati bilan jazo muddatini o‘tayotgan 768 nafar mahkum afv etildi",
@@ -3809,6 +3803,12 @@
    "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
    "at": "2026-12-31T14:43:04+05:00"
+  },
+  {
+   "message_id": 5545,
+   "title": "Davlat organlarida boshqaruv xodimlarining 2 347 ta shtat birligi qisqartiriladi",
+   "link": "https://kun.uz/news/2026/12/31/davlat-organlarida-boshqaruv-xodimlarining-2-347-ta-shtat-birligi-qisqartiriladi-67238",
+   "at": "2026-12-31T16:03:04+05:00"
   }
  ],
  "maxid": {
