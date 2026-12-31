@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/kia-k5-va-sportage-uchun-makhsus-taklif-15-gacha-foyda-%D2%B3amda-5-yilgacha-muddatli-tulov-148562",
-  "https://daryo.uz/2026/12/22/moskva-dunyodagi-eng-katta-qishloq-markes-militsiya-bolimiga-qanday-tushib-qoldi-va-nega-sovetlar-merilin-monroni-tanimaydi/",
-  "https://daryo.uz/2026/12/22/xitoyda-ommalashayotgan-koreys-seriali-pe-su-jining-erkaklar-harami-va-2026-yilning-xalq-tanlagan-aktyorlari-koreys-kinosi-yangiliklari/",
   "https://qalampir.uz/uz/news/toshkent-%D2%B3okimligi-yangi-yil-bezaklari-uchun-2-1-mlrd-sum-sarflaydi-148568",
   "https://daryo.uz/2026/12/22/iqtisodiyot-va-moliya-vazirligining-yuqori-lavozimli-amaldori-xizmat-xonasida-giyohvand-modda-bilan-ushlangani-aytilmoqda/",
   "https://daryo.uz/2026/12/22/aqsh-meni-maduro-kabi-ogirlab-ketishiga-tayyorlangandik-grenlandiya-bosh-vaziri/",
@@ -1999,7 +1996,10 @@
   "https://kun.uz/news/2026/12/31/eski-ammo-ishlab-turibdi-chimyondagi-44-yillik-kanat-yoli-qanchalik-xavfsiz-67092",
   "https://kun.uz/news/2026/12/31/prezidentning-sport-boyicha-sobiq-vakili-odil-abdurahmonov-rektor-boldi-67177",
   "https://kun.uz/news/2026/12/31/rossiya-va-ukraina-ortasida-48-soatlik-yangi-yil-sulhi-kuchga-kirdi-67171",
-  "https://daryo.uz/2026/12/31/rossiya-va-ukraina-ortasida-yangi-yil-sulhi-boshlandi/"
+  "https://daryo.uz/2026/12/31/rossiya-va-ukraina-ortasida-yangi-yil-sulhi-boshlandi/",
+  "https://kun.uz/news/2026/12/31/rossiyada-700-nafar-ozbekistonlikka-140-145-ming-rubl-oylik-taklif-qilinmoqda-67173",
+  "https://daryo.uz/2026/12/31/ozbekistonda-1-yanvardan-nimalar-ozgaradi-3/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_edinaya_cifrovaya_sistema_ucheta_dragocennyh_metallov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5165,
-   "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisi bilan qonuniylikni mustahkamlash masalalarini muhokama qildi",
-   "link": "https://kun.uz/news/2026/12/07/shavkat-mirziyoev-konstitutsiyaviy-sud-raisi-bilan-qonuniylikni-mustahkamlash-masalalarini-muhokama-qildi-63851",
-   "at": "2026-12-07T18:07:07+05:00"
-  },
   {
    "message_id": 5166,
    "title": "Shavkat Mirziyoyev Konstitutsiyaviy sud raisini qabul qildi",
@@ -3809,6 +3803,12 @@
    "title": "1-yanvardan uy-joy va yer solig‘i stavkalari oshiriladi",
    "link": "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
    "at": "2026-12-30T20:46:39+05:00"
+  },
+  {
+   "message_id": 5538,
+   "title": "Создается единая цифровая система учета драгоценных металлов",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/sozdaetsya_edinaya_cifrovaya_sistema_ucheta_dragocennyh_metallov",
+   "at": "2026-12-31T09:10:36+05:00"
   }
  ],
  "maxid": {
