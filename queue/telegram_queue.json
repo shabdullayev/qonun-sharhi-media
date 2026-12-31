@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-30T20:00:07+05:00",
+ "last_sent": "2026-12-31T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2253,10 +2253,13 @@
    "due": "2026-12-31T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/7c46fdff48853127fe8a31e32f50575990956523/videos/2026-12-31/0800_hayot_20261231_kasallik_tg.mp4",
    "caption": "Kasallik varaqasida yotganingizda ishdan bo‘shatishlari mumkinmi? 🤒\n\nVaqtincha mehnatga qobiliyatsizlik (kasallik) va ta’til davrida ish beruvchi tashabbusi bilan mehnat shartnomasini bekor qilish taqiqlanadi.\n✅ Istisno — tashkilot tugatilishi munosabati bilan bekor qilish.\n✅ Baribir bo‘shatishsa — ish beruvchiga yoki sudga shikoyat qilishingiz mumkin; bo‘shatish qonuniyligini ish beruvchi isbotlaydi.\n✅ Kasallik varaqasi va buyruq nusxasini saqlang.\n\n📚 Manba: Mehnat kodeksi, 163, 174-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizda yoki tanishlaringizda shunday holat bo‘lganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #xodim #kasallikvaraqasi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2026-12-31T08:00:02+05:00",
+   "message_id": 5537,
+   "signed": true
   },
   {
    "id": "2026-12-31_hayot_20261230_uysotish",
