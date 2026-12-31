@@ -1,9 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/rossiya-khavfli-virus-tark-alishi-ortidan-khitoyga-surov-yubordi-148578",
-  "https://kun.uz/news/2026/12/22/farzandli-bolgan-otalarga-5-kunlik-haq-tolanadigan-tatil-beriladi-65989",
-  "https://daryo.uz/2026/12/22/toshkentdan-besh-kun-ichida-268-mingdan-ortiq-talaba-hududlarga-jonab-ketdi/",
-  "https://daryo.uz/2026/12/22/ozbek-sportidagi-2026-yilning-6-eng-muhim-voqeasi/",
   "https://daryo.uz/2026/12/22/bu-bir-korishdagi-muhabbat-edi-enrike-iglesias-anna-kurnikova-bilan-munosabatlari-qanday-boshlangani-haqida-sozlab-berdi/",
   "https://daryo.uz/2026/12/22/starshipning-navbatdagi-sinov-parvozi-suratlarda/",
   "https://qalampir.uz/uz/news/ikki-ok-ayik-grenlandiyadan-islandiyaga-borib-k-oldi-148579",
@@ -1999,7 +1995,11 @@
   "https://kun.uz/news/2026/12/31/ukraina-dronlari-kurskka-zarba-berdi-kamida-19-kishi-oldirildi-67221",
   "https://kun.uz/news/2026/12/31/bank-aybi-bilan-pulidan-ayrilgan-ozbekistonliklarga-etkazilgan-zarar-qoplanadi-67216",
   "https://daryo.uz/2026/12/31/2026-yil-ozbek-futboli-tarixida-eng-muhim-10-voqea/",
-  "https://daryo.uz/2026/12/31/bitaniyada-erkak-haydovchilik-imtihonidan-176-marta-ota-olmay-rekord-ornatdi/"
+  "https://daryo.uz/2026/12/31/bitaniyada-erkak-haydovchilik-imtihonidan-176-marta-ota-olmay-rekord-ornatdi/",
+  "https://kun.uz/news/2026/12/31/turkiyada-avtobus-jarga-qulab-23-kishi-halok-boldi-67226",
+  "https://kun.uz/news/2026/12/31/tramp-arkasidan-703-metrlik-osmonopar-binogacha-2026-yilning-eng-shov-shuvli-memoriy-loyihalari-67218",
+  "https://daryo.uz/2026/12/31/ozbekiston-davlat-organlarida-shtat-birliklari-soni-qisqartiriladi/",
+  "https://qalampir.uz/uz/news/davlat-organlarida-2-mingdan-ortik-shtat-k-isk-artiriladi-149068"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5169,
-   "title": "Shavkat Mirziyoyev O‘zbekiston xalqini Konstitutsiya kuni bilan tabrikladi",
-   "link": "https://daryo.uz/2026/12/07/shavkat-mirziyoyev-ozbekiston-xalqini-konstitutsiya-kuni-bilan-tabrikladi/",
-   "at": "2026-12-07T18:47:20+05:00"
-  },
   {
    "message_id": 5170,
    "title": "Shavkat Mirziyoyev o‘zbekistonliklarni Konstitutsiyaning 34 yilligi bilan tabrikladi",
@@ -3809,6 +3803,12 @@
    "title": "Quyosh panellaridan olingan energiya uchun 2027-yilda fuqarolarga 400 mlrd so‘m subsidiya ajratiladi",
    "link": "https://daryo.uz/2026/12/31/quyosh-panellaridan-olingan-energiya-uchun-2027-yilda-fuqarolarga-400-mlrd-som-subsidiya-ajratiladi/",
    "at": "2026-12-31T11:51:23+05:00"
+  },
+  {
+   "message_id": 5542,
+   "title": "O‘zbekiston davlat organlarida shtat birliklari soni qisqartiriladi",
+   "link": "https://daryo.uz/2026/12/31/ozbekiston-davlat-organlarida-shtat-birliklari-soni-qisqartiriladi/",
+   "at": "2026-12-31T12:11:40+05:00"
   }
  ],
  "maxid": {
