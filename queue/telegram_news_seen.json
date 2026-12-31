@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://kun.uz/news/2026/12/22/toyloqda-tayyorlov-guruhlari-tarbiyachilariga-oz-hisobidan-tatilga-chiqish-buyurildi-65983",
-  "https://daryo.uz/2026/12/22/zalujniy-pavel-durovni-sudga-berdi/",
   "https://daryo.uz/2026/12/22/ozbekistonda-6-6-mingdan-ortiq-xodimdan-iborat-1200-ta-avariya-brigadasi-uzluksiz-navbatchilik-qilmoqda/",
   "https://qalampir.uz/uz/news/uyiga-k-ayta-olmayetgan-viloyatliklar-va-%D2%B3aydovchilar-muammosi-148581",
   "https://kun.uz/news/2026/12/22/zaporijjyadagi-vaziyat-ogirlashmoqda-shahar-ikkiga-bolinib-qolgan-66000",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2026/12/31/ozbekistonda-tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etildi/",
   "https://kun.uz/news/2026/12/31/kuba-qanday-davlat-va-uni-kimlar-boshqaradi-67228",
   "https://daryo.uz/2026/12/31/an-nassr-krishtianu-ronalduning-1000-goli-sharafiga-maxsus-marosim-otkazishni-korib-chiqmoqda/",
-  "https://qalampir.uz/uz/news/shavkat-mirziyeev-nursulton-nazarboyevni-yangi-yil-bilan-tabrikladi-149072"
+  "https://qalampir.uz/uz/news/shavkat-mirziyeev-nursulton-nazarboyevni-yangi-yil-bilan-tabrikladi-149072",
+  "https://daryo.uz/2026/12/31/qirgiziston-tikuvchilik-sanoati-ozbekistondan-10-yil-ortda-ekanini-malum-qildi/",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5171,
-   "title": "Установлены требования к организации туристических объектов на территории водохранилищ",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/ustanovleny_trebovaniya_k_organizacii_turisticheskih_obektov_na_territorii_vodohranilishch",
-   "at": "2026-12-07T18:57:41+05:00"
-  },
   {
    "message_id": 5172,
    "title": "Штраф не оплачен 60 дней – машину отправят на штрафстоянку",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda tadbirkor jarima ustidan shikoyat qilganda uning ijrosini to‘xtatib turish taklif etildi",
    "link": "https://daryo.uz/2026/12/31/ozbekistonda-tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etildi/",
    "at": "2026-12-31T14:22:22+05:00"
+  },
+  {
+   "message_id": 5544,
+   "title": "Добровольные пожертвования в Зеленый благотворительный фонд освобождаются от налогообложения",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/dobrovolnye_pojertvovaniya_v_zelenyy_blagotvoritelnyy_fond_osvobojdayutsya_ot_nalogooblojeniya",
+   "at": "2026-12-31T14:43:04+05:00"
   }
  ],
  "maxid": {
