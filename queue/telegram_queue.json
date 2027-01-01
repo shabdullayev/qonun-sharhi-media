@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2027-01-01T08:00:02+05:00",
+ "last_sent": "2027-01-01T20:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2292,10 +2292,13 @@
    "due": "2027-01-01T20:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/8cc1246c570023fe554b153c75f9cbe824ac6832/videos/2027-01-01/2000_hayot_20261231_daraxt_tg.mp4",
    "caption": "Ko‘chadagi daraxtni o‘zboshimchalik bilan kessangiz, jarima bormi? 🌳\n\nDaraxt va butalarni qonunga xilof ravishda kesish, shikastlantirish yoki yo‘q qilish uchun fuqarolarga BHMning 25 baravaridan 50 baravarigacha jarima solinadi.\n✅ Bir yil ichida takrorlansa — fuqarolarga 50 baravaridan 75 baravarigacha jarima, huquqbuzarlik quroli musodara qilinadi.\n✅ Daraxt xavf tug‘dirsa, o‘zingiz kesmang — hokimlikka murojaat qiling.\n\n📚 Manba: Maʼmuriy javobgarlik toʻgʻrisidagi kodeks, 79-modda (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nMahallangizda daraxtlar asraladimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #daraxt #ekologiya #jarima",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2027-01-01T20:00:02+05:00",
+   "message_id": 5556,
+   "signed": true
   },
   {
    "id": "2027-01-02_hayot_20270101_osmir",
