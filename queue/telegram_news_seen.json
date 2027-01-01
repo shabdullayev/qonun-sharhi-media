@@ -1,6 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/vazifani-bazhara-olmadim-prezidentning-sobik-masla%D2%B3atchisi-ishdan-olinganini-izo%D2%B3ladi-148604",
   "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mery_socialnoy_i_finansovoy_podderjki_medicinskih_i_farmacevticheskih_rabotnikov",
   "https://kun.uz/news/2026/12/23/eoii-etakchilari-armanistonni-azolik-masalasida-referendum-otkazishga-chaqirdi-66060",
   "https://daryo.uz/2026/12/23/qiymati-300-million-bolgan-selfi-changan-sovrin-sifatida-avtomobil-bolgan-keng-kolamli-yutuqli-oyinini-elon-qildi/",
@@ -1999,7 +1998,8 @@
   "https://kun.uz/news/2027/01/01/ozbekiston-2027-yilda-bir-yola-tortta-xalqaro-tuzilmaga-raislik-qiladi-67303",
   "https://daryo.uz/2027/01/01/zelenskiy-rasman-zalujniyni-elchilikdan-ishdan-oldi/",
   "https://kun.uz/news/2027/01/01/qurol-savdosidan-eng-kop-pul-topgan-30-ta-kompaniya-malum-boldi-67305",
-  "https://daryo.uz/2027/01/01/bayram-kunlari-qayerga-borish-mumkin-toshkentdagi-yangi-yil-archalari-va-shou-dasturlar-jadvali/"
+  "https://daryo.uz/2027/01/01/bayram-kunlari-qayerga-borish-mumkin-toshkentdagi-yangi-yil-archalari-va-shou-dasturlar-jadvali/",
+  "https://kun.uz/news/2027/01/01/endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin-67307"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5174,
-   "title": "Prezident 768 nafar mahkumni afv etdi",
-   "link": "https://kun.uz/news/2026/12/07/prezident-768-nafar-mahkumni-afv-etdi-63869",
-   "at": "2026-12-07T20:27:37+05:00"
-  },
   {
    "message_id": 5175,
    "title": "Prezident Konstitutsiya kuni munosabati bilan 768 nafar mahkumni afv etdi",
@@ -3809,6 +3803,12 @@
    "title": "Tadbirkor jarima ustidan shikoyat qilganda uning ijrosini to‘xtatib turish taklif etilmoqda",
    "link": "https://kun.uz/news/2026/12/31/tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etilmoqda-67246",
    "at": "2026-12-31T18:53:52+05:00"
+  },
+  {
+   "message_id": 5550,
+   "title": "Endi ilmiy maqolalar asosida ham dissertatsiya tayyorlash mumkin",
+   "link": "https://kun.uz/news/2027/01/01/endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin-67307",
+   "at": "2027-01-01T11:08:01+05:00"
   }
  ],
  "maxid": {
