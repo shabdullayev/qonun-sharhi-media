@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2026-12-31T20:00:02+05:00",
+ "last_sent": "2027-01-01T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2279,10 +2279,13 @@
    "due": "2027-01-01T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/8cc1246c570023fe554b153c75f9cbe824ac6832/videos/2027-01-01/0800_hayot_20261231_xatopul_tg.mp4",
    "caption": "Kartangizga notanish odamdan xato pul tushdimi? 💳\n\nQonun yoki bitimga asoslanmagan holda olingan mol-mulk, shu jumladan pul, egasiga qaytarilishi shart.\n✅ Asossiz olingan pulga uni asossiz ekanini bilgan yoki bilishi lozim bo‘lgan vaqtdan foiz hisoblanadi.\n✅ Pulni ishlatmang — bankka murojaat qilib, qaytarish yo‘lini aniqlang.\n\n📚 Manba: Fuqarolik kodeksi, 1023, 1028-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizga ham xato pul tushganmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #karta #pul #fuqarolikhuquqi",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2027-01-01T08:00:02+05:00",
+   "message_id": 5549,
+   "signed": true
   },
   {
    "id": "2027-01-01_hayot_20261231_daraxt",
