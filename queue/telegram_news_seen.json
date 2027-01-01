@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/mak-sadim-italiyaga-k-aytish-kannavaro-rezhalarini-ochik-ladi-148616",
-  "https://kun.uz/news/2026/12/23/har-yili-1500-nafar-tibbiyot-xodimining-uy-olishiga-yordam-beriladi-66101",
   "https://qalampir.uz/uz/news/sul%D2%B3-arafasida-rossiya-kiyev-va-zaporozh-yeni-bombardimon-k-ildi-148619",
   "https://qalampir.uz/uz/news/uzbekistonlik-3-tennischi-australian-open-da-ishtirok-etadi-148618",
   "https://daryo.uz/2026/12/23/soat-22-00-da-hamma-tashqi-chiroqlarni-ochirib-otirsin-bekobod-hokimi-tadbirkorlarga-topshiriq-berdi/",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/sayyera-2027-yilni-kutib-oldi-yangi-yil-kechasining-eng-yerk-in-kadrlari-foto-149085",
   "https://daryo.uz/2027/01/01/singapurda-1-yanvar-kuni-tugilgan-chaqaloqlarga-oltin-quyma-beriladi/",
   "https://kun.uz/news/2027/01/01/kuba-aqshga-bosh-egmasligini-bildirdi-67327",
-  "https://daryo.uz/2027/01/01/kinotavsiya-sehr-mojiza-va-sarguzashtlarga-boy-8-ta-film-treyler/"
+  "https://daryo.uz/2027/01/01/kinotavsiya-sehr-mojiza-va-sarguzashtlarga-boy-8-ta-film-treyler/",
+  "https://daryo.uz/2027/01/01/ozbekistonda-endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin/",
+  "https://qalampir.uz/uz/news/dune-yetakchilari-yangi-yil-tabrigida-nimalar-dedi-149086"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5179,
-   "title": "«O‘zi bir, so‘zi bir, ishi bir» tamoyili temiryo‘lchilar uchun ham bosh mezon",
-   "link": "https://kun.uz/news/2026/12/07/ozi-bir-sozi-bir-ishi-bir-tamoyili-temiryolchilar-uchun-ham-bosh-mezon-63876",
-   "at": "2026-12-07T21:27:48+05:00"
-  },
   {
    "message_id": 5181,
    "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda 11 ta vazirlik va idorada bittadan rahbar o‘rinbosari lavozimi qisqartiriladi",
    "link": "https://daryo.uz/2027/01/01/ozbekistonda-11-ta-vazirlik-va-idorada-bittadan-rahbar-orinbosari-lavozimi-qisqartiriladi/",
    "at": "2027-01-01T15:39:34+05:00"
+  },
+  {
+   "message_id": 5554,
+   "title": "O‘zbekistonda endi ilmiy maqolalar asosida ham dissertatsiya tayyorlash mumkin",
+   "link": "https://daryo.uz/2027/01/01/ozbekistonda-endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin/",
+   "at": "2027-01-01T16:49:42+05:00"
   }
  ],
  "maxid": {
