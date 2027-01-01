@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://qalampir.uz/uz/news/netan-yakhu-%D2%B3okimiyatdan-ketish-oldidan-eronga-%D2%B3uzhum-k-ilishni-buyurgan-148625",
-  "https://qalampir.uz/uz/news/shveytsariya-rossiyaga-k-arshi-yangi-sanktsiyalar-zhoriy-etdi-148624",
   "https://daryo.uz/2026/12/23/qirgizistonda-prezidentlik-poygasi-boshlandi-nomzodlarga-nimalar-ruxsat-etiladi-yu-nimalar-taqiqlanadi/",
   "https://qalampir.uz/uz/news/gazoda-12-kunlik-chak-alok-sovuk-dan-vafot-etdi-148628",
   "https://qalampir.uz/uz/news/urushda-ogir-zharo%D2%B3at-olgan-bolaning-surati-yil-fotosi-buldi-148627",
@@ -1999,7 +1997,9 @@
   "https://qalampir.uz/uz/news/dune-buylab-160-ming-km-prezident-2026-yilda-k-ayerlarga-safar-k-ildi-149088",
   "https://kun.uz/news/2027/01/01/ilon-mask-2026-yilda-dunyodagi-eng-boy-odam-maqomini-saqlab-qoldi-67337",
   "https://kun.uz/news/2027/01/01/qirgizistonda-22-nafar-chaqaloq-topilgach-chet-elliklar-uchun-surrogat-onalik-taqiqlandi-67339",
-  "https://daryo.uz/2027/01/01/yilni-yaxshi-boshlash-uchun-birinchi-haftadayoq-bajarish-kerak-bolgan-7-ta-ish/"
+  "https://daryo.uz/2027/01/01/yilni-yaxshi-boshlash-uchun-birinchi-haftadayoq-bajarish-kerak-bolgan-7-ta-ish/",
+  "https://kun.uz/news/2027/01/01/muhim-oziq-ovqatlar-uchun-nol-stavkali-bojlar-yana-bir-yilga-uzaytirildi-67342",
+  "https://daryo.uz/2027/01/01/shavkat-mirziyoyev-2026-yilda-qaysi-davlatlarga-tashrif-buyurdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5181,
-   "title": "Ведомства не смогут своими приказами вводить новые сборы и лицензии",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vedomstva_ne_smogut_svoimi_prikazami_vvodit_novye_sbory_i_licenzii",
-   "at": "2026-12-08T10:10:24+05:00"
-  },
   {
    "message_id": 5182,
    "title": "За воду – только безналично, а справки о штрафах и выездах – онлайн бесплатно",
@@ -3809,6 +3803,12 @@
    "title": "O‘zbekistonda endi ilmiy maqolalar asosida ham dissertatsiya tayyorlash mumkin",
    "link": "https://daryo.uz/2027/01/01/ozbekistonda-endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin/",
    "at": "2027-01-01T16:49:42+05:00"
+  },
+  {
+   "message_id": 5555,
+   "title": "Muhim oziq-ovqatlar uchun nol stavkali bojlar yana bir yilga uzaytirildi",
+   "link": "https://kun.uz/news/2027/01/01/muhim-oziq-ovqatlar-uchun-nol-stavkali-bojlar-yana-bir-yilga-uzaytirildi-67342",
+   "at": "2027-01-01T19:00:24+05:00"
   }
  ],
  "maxid": {
