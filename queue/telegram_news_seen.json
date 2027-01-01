@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/23/qiymati-300-million-bolgan-selfi-changan-sovrin-sifatida-avtomobil-bolgan-keng-kolamli-yutuqli-oyinini-elon-qildi/",
-  "https://qalampir.uz/uz/news/pokiston-afgonistondagi-uylarni-bombaladm-k-urbonlar-bor-148608",
   "https://qalampir.uz/uz/news/uefa-turtinchi-yevropa-kubogini-tashkil-etishi-mumkin-148609",
   "https://qalampir.uz/uz/news/toshkentdan-268-mingdan-ortik-talaba-chik-ib-ketdi-148607",
   "https://kun.uz/news/2026/12/23/toshkentda-yolni-kengaytirmasdan-otkazuvchanlikni-30-foizgacha-oshirishga-erishildi-66062",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2027/01/01/bayram-kunlari-qayerga-borish-mumkin-toshkentdagi-yangi-yil-archalari-va-shou-dasturlar-jadvali/",
   "https://kun.uz/news/2027/01/01/endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin-67307",
   "https://kun.uz/news/2027/01/01/xitoyda-mashinalarga-atom-batareyasi-ornatilishi-mumkin-67309",
-  "https://daryo.uz/2027/01/01/16-yoshli-angliyalik-hujumchi-real-madrid-klubiga-otdi/"
+  "https://daryo.uz/2027/01/01/16-yoshli-angliyalik-hujumchi-real-madrid-klubiga-otdi/",
+  "https://kun.uz/news/2027/01/01/bolalar-ombudsmanining-murojaatini-paysalga-solgan-amaldorlar-jarima-tolaydi-67311",
+  "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mery_socialnoy_i_finansovoy_podderjki_medicinskih_i_farmacevticheskih_rabotnikov"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5175,
-   "title": "Prezident Konstitutsiya kuni munosabati bilan 768 nafar mahkumni afv etdi",
-   "link": "https://qalampir.uz/uz/news/prezident-konstitutsiya-kuni-munosabati-bilan-768-nafar-ma%D2%B3kumni-afv-etdi-147696",
-   "at": "2026-12-07T20:27:41+05:00"
-  },
-  {
-   "message_id": 5176,
-   "title": "Akademik ta’til 1-kurs talabasiga qaysi hollarda beriladi?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/akademik-tatil-1-kurs-talabasiga-qaysi-hollarda-beriladi",
-   "at": "2026-12-07T20:37:53+05:00"
-  },
   {
    "message_id": 5178,
    "title": "Xalqaro anjumanlar saroyida Konstitutsiyaning 34 yilligi nishonlandi",
@@ -3809,6 +3797,18 @@
    "title": "Endi ilmiy maqolalar asosida ham dissertatsiya tayyorlash mumkin",
    "link": "https://kun.uz/news/2027/01/01/endi-ilmiy-maqolalar-asosida-ham-dissertatsiya-tayyorlash-mumkin-67307",
    "at": "2027-01-01T11:08:01+05:00"
+  },
+  {
+   "message_id": 5551,
+   "title": "Bolalar ombudsmanining murojaatini paysalga solgan amaldorlar jarima to‘laydi",
+   "link": "https://kun.uz/news/2027/01/01/bolalar-ombudsmanining-murojaatini-paysalga-solgan-amaldorlar-jarima-tolaydi-67311",
+   "at": "2027-01-01T11:28:28+05:00"
+  },
+  {
+   "message_id": 5552,
+   "title": "Расширяются меры социальной и финансовой поддержки медицинских и фармацевтических работников",
+   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/rasshiryayutsya_mery_socialnoy_i_finansovoy_podderjki_medicinskih_i_farmacevticheskih_rabotnikov",
+   "at": "2027-01-01T11:28:44+05:00"
   }
  ],
  "maxid": {
