@@ -1,0 +1,30 @@
+{
+ "source": "ElevenLabs eleven_v4",
+ "voices": {
+  "qiz": "Laylo (be8NaFhayAGetAu9Itv2)",
+  "yigit": "Akmal - Reels & Shorts (xYNr7ASOv9x4zO9QtMy8)"
+ },
+ "post": "silence trim, atempo 1.13, loudnorm",
+ "segments": [
+  {
+   "text": "Ajrashgandan keyin bolaga qancha aliment to‘lanadi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Men Qonun sharhiman. Oila kodeksining to‘qson to‘qqizinchi moddasiga ko‘ra, kelishuv bo‘lmasa, sud daromaddan bir bola uchun to‘rtdan bir, ikki bola uchun uchdan bir, uch va undan ortiq bola uchun yarmini undiradi.",
+   "who": "yigit"
+  },
+  {
+   "text": "Daromadi kam bo‘lsa-chi?",
+   "who": "qiz"
+  },
+  {
+   "text": "Bir bola uchun eng kam ish haqining yigirma olti yarim foizidan kam bo‘lmaydi. O‘tgan davr uchun esa ko‘pi bilan uch yillik aliment undiriladi, shuning uchun sudga kechiktirmay ariza bering.",
+   "who": "yigit"
+  },
+  {
+   "text": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+   "who": "qiz"
+  }
+ ]
+}

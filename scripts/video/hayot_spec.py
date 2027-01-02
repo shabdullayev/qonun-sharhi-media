@@ -3443,4 +3443,80 @@ VIDEOS = [
             "#qonunsharhi #huquq #xorazm #urganch #jinoyatkodeksi #pora #korrupsiya"
         ),
     },
+    {
+        "key": "hayot_20270105_aliment",
+        "date": "2027-01-05", "slot": "0800",
+        "palette": "peach",
+        "hook": "Bolaga qancha\naliment?",
+        "topic": "ALIMENT",
+        "law": "Oila kodeksi, 99, 136-moddalar",
+        "law_short": "OK 99, 136-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ajrashgandan keyin bolaga qancha aliment to‘lanadi?",
+             "sub": "Ajrashgandan keyin bolaga qancha aliment to‘lanadi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Oila kodeksining to‘qson to‘qqizinchi moddasiga ko‘ra, kelishuv bo‘lmasa, sud daromaddan bir bola uchun to‘rtdan bir, ikki bola uchun uchdan bir, uch va undan ortiq bola uchun yarmini undiradi.",
+             "sub": "Men Qonun sharhiman. Oila kodeksining 99-moddasiga ko‘ra, kelishuv bo‘lmasa, sud daromaddan bir bola uchun 1/4, ikki bola uchun 1/3, uch va undan ortiq bola uchun 1/2 qismini undiradi.",
+             "card": {"pill": "Oila kodeksi · 99-modda", "rows": [["1 bola", "1/4"], ["2 bola", "1/3"], ["3+ bola", "1/2"]], "note": "oylik ish haqi va boshqa daromaddan"}},
+            {"who": "qiz",
+             "tts": "Daromadi kam bo‘lsa-chi?",
+             "sub": "Daromadi kam bo‘lsa-chi?"},
+            {"who": "yigit",
+             "tts": "Bir bola uchun eng kam ish haqining yigirma olti yarim foizidan kam bo‘lmaydi. O‘tgan davr uchun esa ko‘pi bilan uch yillik aliment undiriladi, shuning uchun sudga kechiktirmay ariza bering.",
+             "sub": "Bir bola uchun eng kam ish haqining 26,5 foizidan kam bo‘lmaydi. O‘tgan davr uchun esa ko‘pi bilan 3 yillik aliment undiriladi, shuning uchun sudga kechiktirmay ariza bering.",
+             "card": {"pill": "OK · 99, 136-moddalar", "big": "26,5%", "note": "EKIH dan kam emas · o‘tgan davr — 3 yilgacha"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va kerakli odamga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ajrashgandan keyin bolaga qancha aliment to‘lanadi? 👶\n\n"
+            "Ota-ona o‘rtasida kelishuv bo‘lmasa, sud ish haqi va boshqa daromaddan har oy undiradi: bir bola uchun — 1/4, ikki bola uchun — 1/3, uch va undan ortiq bola uchun — 1/2 qismi.\n"
+            "✅ Bir bola uchun aliment eng kam ish haqining 26,5 foizidan kam bo‘lmasligi kerak.\n"
+            "✅ O‘tgan davr uchun aliment, undirish choralari ko‘rilgan bo‘lsa, sudga murojaat qilingan kundan oldingi 3 yil doirasida undiriladi — arizani kechiktirmang.\n\n"
+            + SRC.format(law="Oila kodeksi, 99, 136-moddalar") + "\n\n"
+            "Sizningcha, aliment miqdori bolaga yetarlimi? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #aliment #bolahuquqi"
+        ),
+    },
+    {
+        "key": "hayot_20270105_topilma",
+        "date": "2027-01-05", "slot": "2000",
+        "palette": "sky",
+        "hook": "Topgan narsa\nsizniki bo‘ladimi?",
+        "topic": "TOPILMA",
+        "law": "Fuqarolik kodeksi, 192, 193, 194-moddalar",
+        "law_short": "FK 192, 193, 194-moddalar",
+        "lines": [
+            {"who": "qiz",
+             "tts": "Ko‘chadan telefon topib oldim. Endi u meniki bo‘ladimi?",
+             "sub": "Ko‘chadan telefon topib oldim. Endi u meniki bo‘ladimi?"},
+            {"who": "yigit",
+             "tts": "Men Qonun sharhiman. Fuqarolik kodeksining bir yuz to‘qson ikkinchi moddasiga ko‘ra, topilmani darhol egasiga qaytarish shart. Egasi noma’lum bo‘lsa, ichki ishlar organiga yoki mahallaga xabar bering.",
+             "sub": "Men Qonun sharhiman. Fuqarolik kodeksining 192-moddasiga ko‘ra, topilmani darhol egasiga qaytarish shart. Egasi noma’lum bo‘lsa, ichki ishlar organiga yoki mahallaga xabar bering.",
+             "card": {"pill": "Fuqarolik kodeksi · 192-modda", "steps": ["Egasiga qaytaring", "Noma’lum bo‘lsa — IIO", "Yoki mahallaga xabar"]}},
+            {"who": "qiz",
+             "tts": "Egasi chiqmasa-chi?",
+             "sub": "Egasi chiqmasa-chi?"},
+            {"who": "yigit",
+             "tts": "Xabar berganingizdan keyin olti oyda egasi topilmasa, ashyo sizniki bo‘ladi. Egasi topilsa, qiymatining yigirma foizigacha mukofot so‘rashingiz mumkin. Yashirgan kishiga mukofot yo‘q.",
+             "sub": "Xabar berganingizdan keyin 6 oyda egasi topilmasa, ashyo sizniki bo‘ladi. Egasi topilsa, qiymatining 20 foizigacha mukofot so‘rashingiz mumkin. Yashirgan kishiga mukofot yo‘q.",
+             "card": {"pill": "FK · 193, 194-moddalar", "rows": [["Muddat", "6 oy"], ["Mukofot", "20% gacha"]], "note": "yashirsangiz — mukofot yo‘q"}},
+            {"who": "qiz",
+             "tts": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "sub": "Saqlab qo‘ying va do‘stlaringizga yuboring. Men Qonun sharhiman.",
+             "end": True},
+        ],
+        "caption": (
+            "Ko‘chadan topgan narsangiz sizniki bo‘ladimi? 📱\n\n"
+            "Topib olgan shaxs egasini darhol xabardor qilib, ashyoni qaytarishi shart. Egasi noma’lum bo‘lsa, ichki ishlar organiga, davlat organiga yoki mahallaga xabar beriladi.\n"
+            "✅ Xabar berilgan kundan 6 oy ichida egasi aniqlanmasa, topilma topib olgan shaxsning mulkiga aylanadi.\n"
+            "✅ Egasidan ashyo qiymatining 20 foizigacha mukofot va saqlash xarajatlarini talab qilish mumkin. Topilmani yashirgan yoki xabar bermagan kishiga mukofot berilmaydi.\n\n"
+            + SRC.format(law="Fuqarolik kodeksi, 192, 193, 194-moddalar") + "\n\n"
+            "Siz topib olgan narsani egasiga qaytarganmisiz? Izohda yozing 👇\n\n"
+            "#qonunsharhi #huquq #xorazm #urganch #fuqarolikkodeksi #topilma #halollik"
+        ),
+    },
 ]
