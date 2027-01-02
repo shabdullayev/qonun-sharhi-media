@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/23/kaspiy-dengizi-sayozlashishi-oqibatida-qozogistonda-qirgoq-chizigi-40-kilometrgacha-chekindi/",
-  "https://daryo.uz/2026/12/23/uefa-yana-bir-turnir-tashkil-etish-imkoniyatini-korib-chiqmoqda/",
   "https://daryo.uz/2026/12/23/2027-yilda-kreditlar-boyicha-xarajatlarni-qanday-kamaytirish-mumkin/",
   "https://kun.uz/news/2026/12/23/ozbekiston-afgonistonga-240-tonna-gumanitar-yordam-etkazdi-66172",
   "https://daryo.uz/2026/12/23/ozbekistonda-427-ta-madaniy-meros-obyekti-avariya-holatida-ekani-aytildi/",
@@ -1999,7 +1997,9 @@
   "https://daryo.uz/2027/01/02/zolushkadan-malika-dianagacha-malikalar-haqidagi-eng-qiziqarli-10-ta-film/",
   "https://qalampir.uz/uz/news/ukraina-rossiyani-sul%D2%B3ni-k-ariyb-10-ming-marta-buzganlikda-aybladi-149117",
   "https://daryo.uz/2027/01/02/apl-2026-27-yilgi-mavsumining-eng-omadsiz-transferlari-royxati-elon-qilindi/",
-  "https://qalampir.uz/uz/news/sha%D2%B3boz-va-navruz-guru%D2%B3ining-a-zosi-sha%D2%B3boz-vafot-etdi-149118"
+  "https://qalampir.uz/uz/news/sha%D2%B3boz-va-navruz-guru%D2%B3ining-a-zosi-sha%D2%B3boz-vafot-etdi-149118",
+  "https://daryo.uz/2027/01/02/ozbekistonda-aholi-murojaatlariga-loqaydlik-qilgan-360-nafar-mansabdor-lavozimidan-olindi/",
+  "https://daryo.uz/2027/01/02/tojikiston-eronga-qarshi-zarbalarni-toxtatish-va-diplomatiyaga-qaytishga-chaqirdi/"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5188,
-   "title": "Aviareys kechiksa, yo‘lovchi nimalarni talab qilishi mumkin?",
-   "link": "https://yuridikmaslahat.uz/maqolalar/aviareys-kechiksa-yolovchi-nimalarni-talab-qilishi-mumkin",
-   "at": "2026-12-09T10:35:34+05:00"
-  },
   {
    "message_id": 5189,
    "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
@@ -3809,6 +3803,12 @@
    "title": "Mashinasi bor oilalar ham bola puli olishi mumkinmi?",
    "link": "https://yuridikmaslahat.uz/maqolalar/mashinasi-bor-oilalar-ham-bola-puli-olishi-mumkinmi",
    "at": "2027-01-02T07:33:52+05:00"
+  },
+  {
+   "message_id": 5561,
+   "title": "O‘zbekistonda aholi murojaatlariga loqaydlik qilgan 360 nafar mansabdor lavozimidan olindi",
+   "link": "https://daryo.uz/2027/01/02/ozbekistonda-aholi-murojaatlariga-loqaydlik-qilgan-360-nafar-mansabdor-lavozimidan-olindi/",
+   "at": "2027-01-02T15:25:35+05:00"
   }
  ],
  "maxid": {
