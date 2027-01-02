@@ -2362,6 +2362,26 @@
    "fails": 0,
    "error": null,
    "retry_after": null
+  },
+  {
+   "id": "2027-01-05_hayot_20270105_aliment",
+   "due": "2027-01-05T08:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/64d99013c02b59b4ab84c888ad9553f3862303d1/videos/2027-01-05/0800_hayot_20270105_aliment_tg.mp4",
+   "caption": "Ajrashgandan keyin bolaga qancha aliment to‘lanadi? 👶\n\nOta-ona o‘rtasida kelishuv bo‘lmasa, sud ish haqi va boshqa daromaddan har oy undiradi: bir bola uchun — 1/4, ikki bola uchun — 1/3, uch va undan ortiq bola uchun — 1/2 qismi.\n✅ Bir bola uchun aliment eng kam ish haqining 26,5 foizidan kam bo‘lmasligi kerak.\n✅ O‘tgan davr uchun aliment, undirish choralari ko‘rilgan bo‘lsa, sudga murojaat qilingan kundan oldingi 3 yil doirasida undiriladi — arizani kechiktirmang.\n\n📚 Manba: Oila kodeksi, 99, 136-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSizningcha, aliment miqdori bolaga yetarlimi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #oilakodeksi #aliment #bolahuquqi",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
+  },
+  {
+   "id": "2027-01-05_hayot_20270105_topilma",
+   "due": "2027-01-05T20:00:00+05:00",
+   "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/64d99013c02b59b4ab84c888ad9553f3862303d1/videos/2027-01-05/2000_hayot_20270105_topilma_tg.mp4",
+   "caption": "Ko‘chadan topgan narsangiz sizniki bo‘ladimi? 📱\n\nTopib olgan shaxs egasini darhol xabardor qilib, ashyoni qaytarishi shart. Egasi noma’lum bo‘lsa, ichki ishlar organiga, davlat organiga yoki mahallaga xabar beriladi.\n✅ Xabar berilgan kundan 6 oy ichida egasi aniqlanmasa, topilma topib olgan shaxsning mulkiga aylanadi.\n✅ Egasidan ashyo qiymatining 20 foizigacha mukofot va saqlash xarajatlarini talab qilish mumkin. Topilmani yashirgan yoki xabar bermagan kishiga mukofot berilmaydi.\n\n📚 Manba: Fuqarolik kodeksi, 192, 193, 194-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz topib olgan narsani egasiga qaytarganmisiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #fuqarolikkodeksi #topilma #halollik",
+   "status": "pending",
+   "fails": 0,
+   "error": null,
+   "retry_after": null
   }
  ]
 }
