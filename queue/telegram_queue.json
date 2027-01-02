@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2027-01-01T20:00:02+05:00",
+ "last_sent": "2027-01-02T08:00:02+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2305,10 +2305,13 @@
    "due": "2027-01-02T08:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/8cc1246c570023fe554b153c75f9cbe824ac6832/videos/2027-01-02/0800_hayot_20270101_osmir_tg.mp4",
    "caption": "O‘smir farzandingiz ta’tilda ishlasa bo‘ladimi? 👦\n\nIshga qabul qilish umumiy qoidaga ko‘ra 16 yoshdan yo‘l qo‘yiladi.\n✅ 15 yoshli o‘quvchilar o‘qishdan bo‘sh vaqtida, sog‘lig‘iga zarar yetkazmaydigan yengil ishda ota-ona (yoki o‘rnini bosuvchi shaxs)ning yozma roziligi bilan ishlashi mumkin.\n✅ Ish vaqti: 15–16 yoshda haftasiga 24 soatdan, 16–18 yoshda 36 soatdan oshmaydi.\n✅ 18 yoshgacha bo‘lganlarni tungi va ish vaqtidan tashqari ishlarga jalb qilish mumkin emas (417-modda).\n\n📚 Manba: Mehnat kodeksi, 118, 415, 417-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz necha yoshda birinchi marta ishlagansiz? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #mehnathuquqi #osmir #tatil",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2027-01-02T08:00:02+05:00",
+   "message_id": 5560,
+   "signed": true
   },
   {
    "id": "2027-01-02_hayot_20270101_chek",
