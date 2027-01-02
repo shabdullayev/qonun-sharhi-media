@@ -1,7 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/24/rossiya-va-ukraina-ortasida-2-kunlik-rojdestvo-sulhi-kuchga-kirdi/",
-  "https://kun.uz/news/2026/12/24/qalin-tuman-sabab-5-ta-samolyot-toshkent-va-buxoroga-qona-olmadi-66219",
   "https://kun.uz/news/2026/12/24/aqsh-va-xitoy-savdo-urushini-yana-yarim-yilga-muzlatdi-66197",
   "https://kun.uz/news/2026/12/24/shavkat-mirziyoev-600-ming-qashqadaryolikning-daromadini-oshirishni-topshirdi-66211",
   "https://daryo.uz/2026/12/24/toshkentdan-istanbulga-uchgan-ozbekistonlik-yolovchi-vafot-etdi/",
@@ -1999,7 +1997,9 @@
   "https://kun.uz/news/2027/01/02/eronda-qurbonlar-soni-161-nafarga-etdi-tramp-toliq-galabagacha-toxtamasligini-aytmoqda-67400",
   "https://daryo.uz/2027/01/02/barselona-apl-klubidan-futbolchi-xarid-qilishi-mumkin/",
   "https://qalampir.uz/uz/news/tramp-eron-utgan-yilgi-kuchiga-ega-emasligini-aytdi-video-149136",
-  "https://kun.uz/news/2027/01/02/xominaiy-halok-bolgan-taqdirda-eronga-kim-rahbarlik-qilishi-mumkinligi-aytildi-67402"
+  "https://kun.uz/news/2027/01/02/xominaiy-halok-bolgan-taqdirda-eronga-kim-rahbarlik-qilishi-mumkinligi-aytildi-67402",
+  "https://daryo.uz/2027/01/02/ozbekistonda-xorijiy-davlatlar-vizasiga-hujjat-topshirish-imkoniyati-tortta-hududda-yaratiladi/",
+  "https://yuridikmaslahat.uz/maqolalar/bola-parvarishi-nafaqasini-endi-kim-tolaydi-va-kimlar-oladi"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,12 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5192,
-   "title": "“Yangi O‘zbekiston” partiyasi fraksiyasi ro‘yxatga olindi",
-   "link": "https://daryo.uz/2026/12/09/yangi-ozbekiston-partiyasi-fraksiyasi-royxatga-olindi/",
-   "at": "2026-12-09T11:55:33+05:00"
-  },
   {
    "message_id": 5194,
    "title": "Himoya orderini berish va uning amal qilish tartibi",
@@ -3809,6 +3803,12 @@
    "title": "Внедряются новые механизмы оценки эффективности инвестиционных и инфраструктурных проектов",
    "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/vnedryayutsya_novye_mehanizmy_ocenki_effektivnosti_investicionnyh_i_infrastrukturnyh_proektov",
    "at": "2027-01-02T19:26:32+05:00"
+  },
+  {
+   "message_id": 5566,
+   "title": "Bola parvarishi nafaqasini endi kim to‘laydi va kimlar oladi?",
+   "link": "https://yuridikmaslahat.uz/maqolalar/bola-parvarishi-nafaqasini-endi-kim-tolaydi-va-kimlar-oladi",
+   "at": "2027-01-02T20:56:50+05:00"
   }
  ],
  "maxid": {
