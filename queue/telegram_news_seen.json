@@ -1,8 +1,5 @@
 {
  "links": [
-  "https://daryo.uz/2026/12/23/otashkesim-arafasida-rossiya-ukrainani-kun-boyi-bombardimon-qildi-kamida-9-kishi-halok-boldi-foto/",
-  "https://qalampir.uz/uz/news/%D2%B3isob-palatasiga-yangi-rais-tayinlandi-2-148662",
-  "https://kun.uz/news/2026/12/23/alisher-samadov-prezident-maslahatchisi-aydos-qoshanov-hisob-palatasi-raisi-boldi-66180",
   "https://daryo.uz/2026/12/23/jch-2030-saralash-bosqichi-qachon-boshlanishi-malum-boldi/",
   "https://qalampir.uz/uz/news/prezident-oliy-mazhlis-palatalari-va-siyesiy-partiyalar-ra%D2%B3barlari-bilan-uchrashdi-148663",
   "https://kun.uz/news/2026/12/23/ozbekneftgaz-raisi-abdugani-sanginov-lavozimidan-ozod-etildi-66182",
@@ -1999,7 +1996,10 @@
   "https://daryo.uz/2027/01/02/istanbulda-670-ming-aholi-gazoni-qollab-namoyishga-chiqdi-video/",
   "https://kun.uz/news/2027/01/02/ruli-ong-tomondagi-avtomobillar-va-poyga-mashinalari-bojxona-bojidan-ozod-qilinadi-67384",
   "https://kun.uz/news/2027/01/02/quyoshli-xonadon-subsidiyasi-endi-ikki-manbadan-moliyalashtiriladi-67376",
-  "https://qalampir.uz/uz/news/saudiyada-eron-%D2%B3uzhumidan-12-kishi-%D2%B3alok-buldi-149126"
+  "https://qalampir.uz/uz/news/saudiyada-eron-%D2%B3uzhumidan-12-kishi-%D2%B3alok-buldi-149126",
+  "https://kun.uz/news/2027/01/02/aholi-murojaatlari-boyicha-qonunbuzilishlarga-yol-qoygan-400ga-yaqin-mansabdor-mamuriy-javobgarlikka-tortildi-67391",
+  "https://daryo.uz/2027/01/02/mehmonxona-va-restoranlarda-alkogol-hamda-tamakini-naqd-pulga-sotishga-ruxsat-berildi/",
+  "https://qalampir.uz/uz/news/k-irgizistonda-polietilen-paketlar-tak-ik-landi-149127"
  ],
  "seeded": [
   "Kun.uz",
@@ -2010,18 +2010,6 @@
   "Yuridikmaslahat.uz"
  ],
  "posted": [
-  {
-   "message_id": 5189,
-   "title": "Бесплатный проезд в городском транспорте будут предоставлять по социальной карте",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/besplatnyy_proezd_v_gorodskom_transporte_budut_predostavlyat_po_socialnoy_karte",
-   "at": "2026-12-09T10:45:31+05:00"
-  },
-  {
-   "message_id": 5190,
-   "title": "В Ташкенте создается филиал Курчатовского института",
-   "link": "https://www.norma.uz/ru/novoe_v_zakonodatelstve/v_tashkente_sozdaetsya_filial_kurchatovskogo_instituta",
-   "at": "2026-12-09T10:45:34+05:00"
-  },
   {
    "message_id": 5191,
    "title": "Ijtimoiy reyestr yuritishda qaysi daromadlar hisobga olinmaydi?",
@@ -3809,6 +3797,18 @@
    "title": "O‘zbekistonda aholi murojaatlariga loqaydlik qilgan 360 nafar mansabdor lavozimidan olindi",
    "link": "https://daryo.uz/2027/01/02/ozbekistonda-aholi-murojaatlariga-loqaydlik-qilgan-360-nafar-mansabdor-lavozimidan-olindi/",
    "at": "2027-01-02T15:25:35+05:00"
+  },
+  {
+   "message_id": 5562,
+   "title": "Aholi murojaatlari bo‘yicha qonunbuzilishlarga yo‘l qo‘ygan 400ga yaqin mansabdor ma’muriy javobgarlikka tortildi",
+   "link": "https://kun.uz/news/2027/01/02/aholi-murojaatlari-boyicha-qonunbuzilishlarga-yol-qoygan-400ga-yaqin-mansabdor-mamuriy-javobgarlikka-tortildi-67391",
+   "at": "2027-01-02T18:16:03+05:00"
+  },
+  {
+   "message_id": 5563,
+   "title": "Mehmonxona va restoranlarda alkogol hamda tamakini naqd pulga sotishga ruxsat berildi",
+   "link": "https://daryo.uz/2027/01/02/mehmonxona-va-restoranlarda-alkogol-hamda-tamakini-naqd-pulga-sotishga-ruxsat-berildi/",
+   "at": "2027-01-02T18:16:07+05:00"
   }
  ],
  "maxid": {
