@@ -1,6 +1,6 @@
 {
  "rule": "Har kuni 08:00 va 20:00 da — Instagram bilan bir vaqtda (bir ishga tushishda bitta video). Vaqti o‘tgan bo‘lsa ham navbat bilan yuboriladi.",
- "last_sent": "2027-01-02T08:00:02+05:00",
+ "last_sent": "2027-01-02T20:00:01+05:00",
  "items": [
   {
    "id": "2026-11-11_jk114",
@@ -2318,10 +2318,13 @@
    "due": "2027-01-02T20:00:00+05:00",
    "url": "https://raw.githubusercontent.com/shabdullayev/qonun-sharhi-media/8cc1246c570023fe554b153c75f9cbe824ac6832/videos/2027-01-02/2000_hayot_20270101_chek_tg.mp4",
    "caption": "Do‘kon sizga chek bermadimi? 🧾\n\nOldi-sotdi amalga oshirilganda iste’molchiga kassa yoki tovar cheki beriladi; tovarni cheksiz sotish taqiqlanadi.\n✅ Sotuvchi tovarning narxi, yaroqlilik muddati va boshqa zarur ma’lumotlarni to‘g‘ri va tushunarli qilib berishi shart.\n✅ Chekni talab qiling va saqlang — u xaridingizni tasdiqlaydi.\n\n📚 Manba: «Isteʼmolchilarning huquqlarini himoya qilish toʻgʻrisida»gi Qonun, 6, 10-moddalar (lex.uz). Maʼlumot uchun, huquqiy maslahat emas.\n\nSiz chekni har doim olasizmi? Izohda yozing 👇\n\n#qonunsharhi #huquq #xorazm #urganch #istemolchi #chek #dokon",
-   "status": "pending",
+   "status": "sent",
    "fails": 0,
    "error": null,
-   "retry_after": null
+   "retry_after": null,
+   "sent_at": "2027-01-02T20:00:01+05:00",
+   "message_id": 5565,
+   "signed": true
   },
   {
    "id": "2027-01-03_hayot_20270101_mayda",
